@@ -1,6 +1,376 @@
 {
- "derniere_veille": "2026-11-28",
+ "derniere_veille": "2026-11-29",
  "sujets": [
+  {
+   "id": "espagne-elections",
+   "rubrique": "Europe et monde",
+   "titre": "Espagne : élections générales anticipées du 29 novembre",
+   "resume": "Les Espagnols votent le 29 novembre 2026 pour des élections générales anticipées convoquées par Pedro Sánchez. Les sondages de novembre placent le PP d'Alberto Núñez Feijóo en tête, sans majorité absolue ; les résultats n'étaient pas connus à la rédaction de la veille.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Savoir situer l'Espagne, partenaire majeur de la France dans l'UE, et lire un scrutin européen : mode de scrutin, coalitions, conséquences possibles sur les positions européennes (migrations, budget, Ukraine).",
+   "carte": {
+    "centre": "Élections en Espagne",
+    "branches": [
+     {
+      "t": "Le scrutin",
+      "f": [
+       "Élections générales anticipées le 29 novembre 2026",
+       "Annoncées le 5 octobre par le Premier ministre Pedro Sánchez",
+       "Scrutin proportionnel par circonscriptions : une majorité passe souvent par des alliances"
+      ]
+     },
+     {
+      "t": "La campagne",
+      "f": [
+       "19 nov. : seul face-à-face télévisé entre Pedro Sánchez et Alberto Núñez Feijóo",
+       "Thèmes dominants : le logement et la corruption"
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "Pedro Sánchez, Premier ministre",
+       "Alberto Núñez Feijóo, chef du Parti populaire (PP)",
+       "Vox, dont le PP pourrait dépendre"
+      ]
+     },
+     {
+      "t": "Les sondages",
+      "f": [
+       "Sondaxe : PP 30,8 % (130 sièges), PSOE 26,4 % (106 sièges)",
+       "POLITICO / PF Global : PP 29,5 %, PSOE 27,2 %",
+       "Selon un autre sondage, PP et Vox additionneraient ≈ 192 sièges",
+       "Selon l'AFP, le PP serait vainqueur sans majorité absolue et dépendrait de Vox"
+      ]
+     },
+     {
+      "t": "Enjeux européens",
+      "f": [
+       "Positions possibles de l'Espagne sur les migrations, le budget européen et l'Ukraine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-05",
+     "t": "Pedro Sánchez annonce des élections générales anticipées.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Seul débat télévisé Sánchez–Feijóo, dominé par le logement et la corruption.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Élections générales anticipées en Espagne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Jour du scrutin ; les derniers sondages donnent le PP en tête devant le PSOE, résultats non connus à la rédaction de la veille.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "mouvement-lyceen",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Le mouvement lycéen et étudiant",
+   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Selon le ministre, environ 3 000 procédures disciplinaires ont été engagées et plus de 400 exclusions définitives prononcées.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
+   "carte": {
+    "centre": "Mouvement lycéen",
+    "branches": [
+     {
+      "t": "Ampleur",
+      "f": [
+       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
+       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
+       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
+       "Plus de 50 campus universitaires bloqués le 10 nov.",
+       "Blessés : 609 selon Public Sénat ; 190 élèves selon le ministre, dont 98 la semaine précédant le 23 nov."
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Manque de personnels et remplacements non assurés",
+       "Classes chargées et bâti dégradé",
+       "Parcoursup",
+       "Contre les 1 588 suppressions de postes du PLF 2027"
+      ]
+     },
+     {
+      "t": "Réponses du gouvernement",
+      "f": [
+       "Consultation du 5 au 23 oct. : plus de 90 000 contributions (≈ 100 000 selon DH)",
+       "3 000 remplaçants déployés dans les lycées en tension",
+       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
+       "Cours de rattrapage possibles en février ou à Pâques (9 nov.) ; plateforme de concertation et plus d'élus lycéens au CSE",
+       "Fermeté : poursuites systématiques (13 nov.) ; télégramme aux recteurs pour systématiser les sanctions"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Édouard Geffray, ministre de l'Éducation nationale",
+       "Philippe Baptiste, ministre de l'Enseignement supérieur",
+       "Sébastien Lecornu, Premier ministre",
+       "USL, Renouveau lycéen, Les Lycéens !",
+       "Intersyndicale de l'éducation (FSU, UNSA, FO, CFDT, CGT, SUD)"
+      ]
+     },
+     {
+      "t": "Règles à connaître",
+      "f": [
+       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
+       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
+       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
+       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)",
+       "Droit d'expression des lycéens protégé par le code de l'éducation ; le blocage entrave le service public"
+      ]
+     },
+     {
+      "t": "Où en est-on ?",
+      "f": [
+       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
+       "Début nov. : ≈ 2,2 % des établissements touchés selon le ministère, chiffre contesté par des syndicats",
+       "Mouvement « résiduel » selon le ministre ; lycées bloqués au plus bas depuis le début (23 nov.)",
+       "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres",
+       "Le ministre juge les blocages « illégaux » et maintient les dates du baccalauréat"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-06",
+     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
+     "v": "2026-10-10"
+    },
+    {
+     "d": "2026-10-07",
+     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-08",
+     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-17",
+     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-23",
+     "t": "Fin de la consultation Agora.",
+     "v": "2026-10-23"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Après Abou Dhabi (10-11 novembre), les négociations se poursuivent sans accord de paix signalé ; les Européens, divisés sur leur rôle, cherchent leur place face à un Kremlin qui ne les a pas acceptés, et la Commission propose un nouveau prêt de 45 Md€ à Kiev.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants, notamment sur le territoire",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "Mi-nov. : le Kremlin n'a pas accepté les Européens ; selon Jared Kushner, pas d'accord sans eux",
+       "16 nov. : à Bruxelles, les Européens se divisent sur leur rôle dans la négociation",
+       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "La Commission propose un nouveau prêt de 45 Md€ à Kiev"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
+       "Nuit du 29 au 30 oct. : 105 drones neutralisés sur 134",
+       "Frappe à Komyshuvakha (Zaporijjia) : au moins 26 morts, bilans divergents"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    }
+   ]
+  },
   {
    "id": "budget-education-superieur",
    "rubrique": "Éducation et jeunesse",
@@ -613,192 +983,6 @@
    ]
   },
   {
-   "id": "espagne-elections",
-   "rubrique": "Europe et monde",
-   "titre": "Espagne : élections générales anticipées du 29 novembre",
-   "resume": "Annoncées le 5 octobre par Pedro Sánchez, des élections générales anticipées ont lieu le 29 novembre 2026. Selon l'AFP, la majorité des sondages donnent le PP vainqueur sans majorité absolue.",
-   "statut": "À venir",
-   "maj": "2026-11-27",
-   "enjeu": "Savoir situer l'Espagne, partenaire majeur de la France dans l'UE, et lire un scrutin européen : mode de scrutin, coalitions, conséquences possibles sur les positions européennes (migrations, budget, Ukraine).",
-   "carte": {
-    "centre": "Élections en Espagne",
-    "branches": [
-     {
-      "t": "Le scrutin",
-      "f": [
-       "Élections générales anticipées le 29 novembre 2026",
-       "Annoncées le 5 octobre par le Premier ministre Pedro Sánchez"
-      ]
-     },
-     {
-      "t": "La campagne",
-      "f": [
-       "19 nov. : seul face-à-face télévisé entre Pedro Sánchez et Alberto Núñez Feijóo",
-       "Thèmes dominants : le logement et la corruption"
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "Pedro Sánchez, Premier ministre",
-       "Alberto Núñez Feijóo, chef du Parti populaire (PP)",
-       "Vox, dont le PP pourrait dépendre"
-      ]
-     },
-     {
-      "t": "Les sondages",
-      "f": [
-       "Selon l'AFP, la majorité des sondages donnent le PP vainqueur",
-       "Sans majorité absolue, il dépendrait de Vox"
-      ]
-     },
-     {
-      "t": "Enjeux européens",
-      "f": [
-       "Positions possibles de l'Espagne sur les migrations, le budget européen et l'Ukraine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-05",
-     "t": "Pedro Sánchez annonce des élections générales anticipées.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Seul débat télévisé Sánchez–Feijóo, dominé par le logement et la corruption.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Élections générales anticipées en Espagne.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), les négociations se poursuivent et les Européens cherchent leur place (équipe de sept membres décidée à Dublin, accord du Kremlin non acquis) ; le sommet de Shenzhen du 19 novembre s'est conclu par une « déclaration de paix » sans avancée sur l'Ukraine.",
-   "statut": "En cours",
-   "maj": "2026-11-27",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le territoire",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : Conseil européen informel à Dublin",
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays) ; le Kremlin réserve sa réponse",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
-       "Selon le chancelier allemand, l'Europe participera bientôt aux négociations ; le Kremlin ne l'a pas encore acceptée"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 29 au 30 oct. : 105 drones neutralisés sur 134",
-       "Frappe à Komyshuvakha (Zaporijjia) : au moins 26 morts, bilans divergents"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
    "id": "golfe-iran",
    "rubrique": "Europe et monde",
    "titre": "Golfe, Iran et détroit d'Ormuz",
@@ -893,170 +1077,6 @@
     {
      "d": "2026-11-25",
      "t": "Les Gardiens de la révolution affirment que deux pétroliers ont heurté des mines ; information non confirmée de manière indépendante.",
-     "v": "2026-11-26"
-    }
-   ]
-  },
-  {
-   "id": "mouvement-lyceen",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Le mouvement lycéen et étudiant",
-   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Selon le ministre, environ 3 000 procédures disciplinaires ont été engagées et plus de 400 exclusions définitives prononcées.",
-   "statut": "En cours",
-   "maj": "2026-11-26",
-   "enjeu": "Un attaché de l'Éducation nationale doit savoir distinguer ce qui relève de l'État (postes, remplacements, programmes) de ce qui relève des collectivités (bâtiments), et connaître les instances de dialogue des établissements.",
-   "carte": {
-    "centre": "Mouvement lycéen",
-    "branches": [
-     {
-      "t": "Ampleur",
-      "f": [
-       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
-       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
-       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
-       "Plus de 50 campus universitaires bloqués le 10 nov.",
-       "Blessés : 609 selon Public Sénat ; 190 élèves selon le ministre, dont 98 la semaine précédant le 23 nov."
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Manque de personnels et remplacements non assurés",
-       "Classes chargées et bâti dégradé",
-       "Parcoursup",
-       "Contre les 1 588 suppressions de postes du PLF 2027"
-      ]
-     },
-     {
-      "t": "Réponses du gouvernement",
-      "f": [
-       "Consultation Agora du 5 au 23 oct. : plus de 90 000 contributions",
-       "3 000 remplaçants déployés dans les lycées en tension",
-       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
-       "Cours de rattrapage possibles en février ou à Pâques (9 nov.) ; plateforme de concertation et plus d'élus lycéens au CSE",
-       "Fermeté : poursuites systématiques (13 nov.) ; télégramme aux recteurs pour systématiser les sanctions"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Édouard Geffray, ministre de l'Éducation nationale",
-       "Philippe Baptiste, ministre de l'Enseignement supérieur",
-       "Sébastien Lecornu, Premier ministre",
-       "USL, Renouveau lycéen, Les Lycéens !",
-       "Intersyndicale de l'éducation (FSU, UNSA, FO, CFDT, CGT, SUD)"
-      ]
-     },
-     {
-      "t": "Règles à connaître",
-      "f": [
-       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
-       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
-       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
-       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)"
-      ]
-     },
-     {
-      "t": "Où en est-on ?",
-      "f": [
-       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
-       "9 nov. : Matignon reçoit les organisations, puis premier comité Parcoursup",
-       "Mouvement « résiduel » selon le ministre ; lycées bloqués au plus bas depuis le début (23 nov.)",
-       "Comité lycéens-enseignants attendu fin novembre",
-       "Le ministre rappelle l'illégalité des blocages et maintient les dates du baccalauréat"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-06",
-     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
-     "v": "2026-10-10"
-    },
-    {
-     "d": "2026-10-07",
-     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-08",
-     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-17",
-     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-23",
-     "t": "Fin de la consultation Agora.",
-     "v": "2026-10-23"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
      "v": "2026-11-26"
     }
    ]
