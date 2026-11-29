@@ -1,6 +1,197 @@
 {
- "derniere_veille": "2026-11-28",
+ "derniere_veille": "2026-11-29",
  "sujets": [
+  {
+   "id": "commerce-ue-etats-unis",
+   "rubrique": "Union européenne",
+   "titre": "Commerce : droits de douane américains et Union européenne",
+   "resume": "Le 25 novembre, le représentant américain au commerce propose des droits de douane contre quatorze économies au titre de la section 301, dont 15 % pour l'Union. Bruxelles rappelle le plafond de 15 % « tout compris » agréé en 2025.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Compétence exclusive de l'Union en matière de politique commerciale commune : la Commission négocie et répond, sur mandat du Conseil. Tension entre un accord politique non contraignant et l'outil juridique national américain ; instrument anti-coercition évoqué par certains commentateurs.",
+   "carte": {
+    "centre": "Section 301",
+    "branches": [
+     {
+      "t": "Proposition américaine",
+      "f": [
+       "25 nov. : conclusions de l'USTR Jamieson Greer sur les surcapacités",
+       "Quatorze économies visées",
+       "Union : 15 %, option jusqu'à 20 % selon plusieurs analyses",
+       "Exclus : produits déjà soumis à des droits sectoriels"
+      ]
+     },
+     {
+      "t": "Réaction européenne",
+      "f": [
+       "La Commission « prend note » et examinera les conclusions",
+       "Rappel du plafond de 15 % « tout compris » de la déclaration de 2025"
+      ]
+     },
+     {
+      "t": "Autres réactions",
+      "f": [
+       "Chine : jusqu'à 20 %, dénonce l'« unilatéralisme »",
+       "Japon et Brésil protestent"
+      ]
+     },
+     {
+      "t": "Calendrier",
+      "f": [
+       "Commentaires publics jusqu'au 5 janv. 2027",
+       "Pas d'entrée en vigueur avant 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-25",
+     "t": "L'USTR propose des droits de douane contre quatorze économies, dont l'Union, au titre de la section 301.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2027-01-05",
+     "t": "Fin de la période de commentaires publics ouverte par l'USTR.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "golfe-ormuz",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Golfe, Ormuz et Asie-Pacifique",
+   "resume": "Après des attaques contre des navires dans le détroit d'Ormuz et la mort de deux techniciens italiens au Koweït, la France condamne le 26 novembre les attaques répétées des Houthis contre l'Arabie saoudite.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien.",
+   "carte": {
+    "centre": "Golfe et Asie-Pacifique",
+    "branches": [
+     {
+      "t": "Golfe et Ormuz",
+      "f": [
+       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
+       "Attaques contre les navires à un niveau record",
+       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
+       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
+       "Reuters n'a pas pu vérifier ces affirmations",
+       "JMIC : sept pétroliers touchés depuis le 16 nov.",
+       "Téhéran exige la levée du blocus naval américain des ports iraniens"
+      ]
+     },
+     {
+      "t": "Asie-Pacifique",
+      "f": [
+       "APEC à Shenzhen",
+       "ASEAN à Manille, 15-17 novembre"
+      ]
+     },
+     {
+      "t": "Koweït",
+      "f": [
+       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
+       "Cible : station de surveillance de la défense aérienne ; deux blessés",
+       "Koweït dénonce une « agression iranienne »",
+       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
+       "Abbas Araghchi dément toute implication"
+      ]
+     },
+     {
+      "t": "Yémen et Houthis",
+      "f": [
+       "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
+       "Cibles : notamment des infrastructures civiles à Riyad",
+       "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
+       "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-15",
+     "t": "Sommet de l'ASEAN à Manille.",
+     "v": "2026-11-16"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Frappe américaine sur l'île de Qeshm.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "palestine-elections",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Palestine : élections et réforme de l'Autorité palestinienne",
+   "resume": "Le 28 novembre, la France et sept partenaires appellent l'Autorité palestinienne à tenir des élections législatives et présidentielle au premier trimestre 2027. Mahmoud Abbas les a reportées au 11 septembre 2027.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Ligne française sur la solution à deux États : soutien à l'Autorité palestinienne conditionné à sa réforme et à son renouvellement démocratique. Diplomatie de coalition à géométrie variable et rôle de l'observation électorale européenne.",
+   "carte": {
+    "centre": "Élections palestiniennes",
+    "branches": [
+     {
+      "t": "Déclaration du 28 nov.",
+      "f": [
+       "Australie, Belgique, Canada, France, Luxembourg, Norvège, Pologne, Royaume-Uni",
+       "Élections au premier trimestre 2027",
+       "Respect des engagements de la Déclaration de New York",
+       "Vote dans l'ensemble du territoire occupé"
+      ]
+     },
+     {
+      "t": "Report",
+      "f": [
+       "Législatives prévues le 28 nov. 2026, premières depuis 2006",
+       "Oct. 2026 : Mahmoud Abbas les reporte au 11 sept. 2027, avec la présidentielle",
+       "Abbas invoque les « obstacles » liés aux mesures israéliennes",
+       "Israël rejette toute responsabilité"
+      ]
+     },
+     {
+      "t": "Appui proposé",
+      "f": [
+       "Observateurs électoraux de l'Union européenne",
+       "Soutien à la commission électorale indépendante"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-10",
+     "t": "Mahmoud Abbas reporte les législatives au 11 septembre 2027 et les couple avec la présidentielle.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Huit pays, dont la France, appellent à des élections palestiniennes au premier trimestre 2027.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2027-09-11",
+     "t": "Nouvelle date fixée pour les élections législatives et présidentielle palestiniennes.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
   {
    "id": "bce-presidence",
    "rubrique": "Union européenne",
@@ -341,71 +532,6 @@
     {
      "d": "2026-12-17",
      "t": "Conseil européen des 17 et 18 décembre : accord espéré sur le cadre 2028-2034 et le prêt à l'Ukraine.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "golfe-ormuz",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Golfe, Ormuz et Asie-Pacifique",
-   "resume": "Après des attaques contre des navires dans le détroit d'Ormuz, deux techniciens italiens sont tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït, ce que Téhéran dément.",
-   "statut": "En cours",
-   "maj": "2026-11-27",
-   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs.",
-   "carte": {
-    "centre": "Golfe et Asie-Pacifique",
-    "branches": [
-     {
-      "t": "Golfe et Ormuz",
-      "f": [
-       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
-       "Attaques contre les navires à un niveau record",
-       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
-       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
-       "Reuters n'a pas pu vérifier ces affirmations",
-       "JMIC : sept pétroliers touchés depuis le 16 nov.",
-       "Téhéran exige la levée du blocus naval américain des ports iraniens"
-      ]
-     },
-     {
-      "t": "Asie-Pacifique",
-      "f": [
-       "APEC à Shenzhen",
-       "ASEAN à Manille, 15-17 novembre"
-      ]
-     },
-     {
-      "t": "Koweït",
-      "f": [
-       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
-       "Cible : station de surveillance de la défense aérienne ; deux blessés",
-       "Koweït dénonce une « agression iranienne »",
-       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
-       "Abbas Araghchi dément toute implication"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-15",
-     "t": "Sommet de l'ASEAN à Manille.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Frappe américaine sur l'île de Qeshm.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
      "v": "2026-11-27"
     }
    ]
