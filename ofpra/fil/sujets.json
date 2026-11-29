@@ -1,6 +1,219 @@
 {
- "derniere_veille": "2026-11-28",
+ "derniere_veille": "2026-11-29",
  "sujets": [
+  {
+   "id": "hubs-de-retour-rwanda",
+   "rubrique": "Union européenne",
+   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
+   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union pour des déboutés ne pouvant être renvoyés dans leur pays d'origine. Aucun accord n'est encore signé ; selon Brussels Signal, un projet pilote d'une centaine de personnes est envisagé en 2027.",
+   "statut": "À venir",
+   "maj": "2026-11-29",
+   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
+   "carte": {
+    "centre": "Hub de retour au Rwanda",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
+       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
+       "La France ne participe pas au projet"
+      ]
+     },
+     {
+      "t": "Public visé",
+      "f": [
+       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
+       "Non renvoyables dans leur pays d'origine",
+       "Mineurs exclus",
+       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
+       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
+       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
+      ]
+     },
+     {
+      "t": "Critiques",
+      "f": [
+       "Une coalition de 47 ONG demande l'abandon du projet",
+       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
+      ]
+     },
+     {
+      "t": "Notions à ne pas confondre",
+      "f": [
+       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
+       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
+       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
+       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
+       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
+       "Rappeler le principe de non-refoulement"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-16",
+     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "route-libye-crete",
+   "rubrique": "Union européenne",
+   "titre": "Route Libye–Crète : arrivées massives et naufrages au sud de la Grèce",
+   "resume": "Plus de 1 100 personnes ont débarqué en Crète et sur l'îlot de Gavdos entre le 27 et le 28 novembre 2026, selon les garde-côtes grecs, et deux migrants sont morts. Plus de 23 000 personnes ont rejoint la Crète et les îles voisines depuis le début de 2026.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "La Grèce figure parmi les États sous pression qui bénéficieront du mécanisme de solidarité du Pacte en 2027. Ces flux se traduisent ensuite en demandes d'asile, reprises Dublin ou relocalisations, et posent la question de l'identification précoce des vulnérabilités, notamment des mineurs.",
+   "carte": {
+    "centre": "Route Libye–Crète",
+    "branches": [
+     {
+      "t": "Chiffres",
+      "f": [
+       "Plus de 1 100 arrivées en Crète et à Gavdos du 27 au 28 novembre 2026 (garde-côtes grecs)",
+       "Plus de 23 000 arrivées en Crète et îles voisines depuis début 2026",
+       "Au moins 22 morts début novembre 2026 sur cette route"
+      ]
+     },
+     {
+      "t": "Opérations de secours",
+      "f": [
+       "Gavdos : deux personnes mortes, 41 mises en sécurité, avec Frontex et un navire privé",
+       "102 personnes, dont 16 femmes et cinq mineurs, conduites au port d'Héraklion"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Garde-côtes grecs",
+       "Frontex",
+       "L'OIM alerte sur la faiblesse des capacités de recherche et de sauvetage"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Lien avec la solidarité du Pacte, dont la Grèce bénéficiera en 2027",
+       "Suites possibles : demandes d'asile, reprises Dublin, relocalisations",
+       "Identifier tôt les personnes vulnérables, notamment les mineurs"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-28",
+     "t": "Plus de 1 100 migrants arrivent en Crète et à Gavdos en un peu plus de 24 heures ; deux personnes meurent lors d'un sauvetage à Gavdos.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils (au moins 2 230 tués entre janvier et fin octobre 2026 selon l'ONU) ; fin novembre 2026, le gouvernement lié à l'armée rejette une médiation éthiopienne et les combats s'étendent dans l'État du Nil-Bleu.",
+   "statut": "En cours",
+   "maj": "2026-11-29",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan connaît des violences généralisées, une extension des combats au Kordofan et des frappes sur les infrastructures civiles, à apprécier pour la protection subsidiaire et le risque de violence aveugle.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit",
+      "f": [
+       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
+       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
+       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu"
+      ]
+     },
+     {
+      "t": "Bilan civil 2026",
+      "f": [
+       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
+       "Plus de 1 630 tués par des drones, soit près des trois quarts",
+       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées"
+      ]
+     },
+     {
+      "t": "Frappes récentes",
+      "f": [
+       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
+       "Frappes sur Nyala, capitale du Darfour du Sud, près de locaux humanitaires"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones au profit des FSR, ce qu'Addis-Abeba dément",
+       "Fermeture mutuelle d'un consulat et expulsion de diplomates entre les deux pays"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "Tenir compte de l'extension des combats au Kordofan et des frappes sur les infrastructures civiles",
+       "Suivre l'extension des combats à de nouvelles régions (Nil-Bleu) et l'échec des médiations, région par région"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    }
+   ]
+  },
   {
    "id": "cnda-azerbaidjan-orientation-sexuelle",
    "rubrique": "Droit et contentieux",
@@ -465,66 +678,6 @@
     {
      "d": "2026-11-25",
      "t": "Date prévue de signature de la convention OFII-OFPRA au siège de l'Amicale du Nid à Paris.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide est de plus en plus meurtrier pour les civils : selon l'ONU, au moins 2 230 civils ont été tués entre janvier et fin octobre 2026, dont plus de 1 630 par des drones.",
-   "statut": "En cours",
-   "maj": "2026-11-27",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan connaît des violences généralisées, une extension des combats au Kordofan et des frappes sur les infrastructures civiles, à apprécier pour la protection subsidiaire et le risque de violence aveugle.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit",
-      "f": [
-       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
-       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum"
-      ]
-     },
-     {
-      "t": "Bilan civil 2026",
-      "f": [
-       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
-       "Plus de 1 630 tués par des drones, soit près des trois quarts",
-       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées"
-      ]
-     },
-     {
-      "t": "Frappes récentes",
-      "f": [
-       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
-       "Frappes sur Nyala, capitale du Darfour du Sud, près de locaux humanitaires"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "Tenir compte de l'extension des combats au Kordofan et des frappes sur les infrastructures civiles"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
      "v": "2026-11-27"
     }
    ]
