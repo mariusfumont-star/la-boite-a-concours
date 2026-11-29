@@ -617,6 +617,10 @@ img{max-width:100%}
         <p class="lede">Remplissez votre parcours au fil de l'eau. L'application met en forme votre dossier RAEP à mesure que vous écrivez et prépare les questions que le jury pourrait vous poser à partir de lui.</p>
       </div>
       <div class="banner">Le dossier RAEP est remis selon les consignes de l'arrêté d'ouverture : en 2026, document à retourner par courriel au plus tard le 18 novembre, en cinq exemplaires agrafés par voie postale, avec le modèle publié par l'Office. Suivez le modèle officiel. Mettez l'accent sur les compétences et n'écrivez que ce que vous pouvez défendre à l'oral : le jury a le dossier en main.</div>
+      <div class="sheet" id="raepImp"><h3>J'ai déjà rempli mon RAEP</h3>
+        <p class="prose" style="margin:0 0 10px;font-size:.95rem">Téléversez votre dossier (Word, PDF avec texte ou .txt). Il est lu <strong>sur votre appareil</strong> : le fichier n'est ni envoyé ni conservé. L'application range ce qu'elle reconnaît dans les onglets ci-dessous (sans rien écraser) et conserve quelques passages clés. Le tout alimente les questions du jury et la trame de présentation, exactement comme si vous aviez rempli le formulaire. Relisez et corrigez ensuite chaque onglet.</p>
+        <div class="row"><label class="btn" for="raepImpFile" style="cursor:pointer">Téléverser mon RAEP</label><input id="raepImpFile" type="file" accept=".docx,.pdf,.txt,.md" style="position:absolute;left:-9999px"></div>
+        <p id="raepImpMsg" class="prose" style="margin:10px 0 0;font-size:.9rem" role="status" aria-live="polite"></p></div>
       <div class="row" style="justify-content:space-between"><div class="seg" id="raepTabs" role="group" aria-label="Parties du dossier"></div><span class="pill acc" id="raepFill"></span></div>
       <div id="raepBody"></div>
       <div class="sheet"><h3>Avant de téléverser</h3><div id="ck-raep"></div></div>
@@ -2010,9 +2014,169 @@ function rInput(label, val, onv, opts={}){
 }
 let raepTimer=null;
 function raepChanged(){ $("#raepFill").textContent = "Dossier rempli à "+raepFill()+" %"; $("#nav-raep").textContent = raepFill()+" %"; clearTimeout(raepTimer); raepTimer=setTimeout(()=>saveQuiet(),700); }
+/*RAEPIMPORT*/
+const _na = s => String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const DATE_RE = /((?:0?[1-9]|1[0-2])\s*[\/.]\s*)?((?:19|20)\d{2})\s*(?:-|–|—|à|au|jusqu'?(?:à|a|au))\s*(?:((?:0?[1-9]|1[0-2])\s*[\/.]\s*)?((?:19|20)\d{2})|aujourd'?hui|ce jour|present|présent|actuel(?:lement)?|en cours)/i;
+const DEPUIS_RE = /depuis\s+(?:le\s+)?(?:(?:\d{1,2}\s*[\/.]\s*)|(?:janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)\s+)?((?:19|20)\d{2})/i;
+const MOIS = {janvier:1,fevrier:2,mars:3,avril:4,mai:5,juin:6,juillet:7,aout:8,septembre:9,octobre:10,novembre:11,decembre:12};
+function _ym(m,y){ return y ? y+"-"+String(+(m||1)).padStart(2,"0") : ""; }
+function _lab(l){ return String(l).replace(/^\s*(?:[-•*▪●◦·]|\d+[.)]|[ivx]+[.)-])\s*/i,"").trim(); }
+function _secOf(line){
+  const raw = line.trim(); if(raw.length>60 || /[.;]$/.test(raw) || /^[-•*▪●◦·]/.test(raw) || raw.replace(/^\s*(?:partie\s*)?\d+\s*[.)\-:–]/i,"").match(/\d/) || raw.split(/\s+/).length>8) return null;
+  const s = _na(raw.replace(/^\s*(?:partie|rubrique|chapitre)?\s*(?:\d+|[ivx]+)\s*[.)\-:–]\s*/i,"")).replace(/\s*:\s*$/,"");
+  if(s.length<4) return null;
+  if(/^(identif|etat civil|renseignements (personnels|generaux)|coordonnees|situation (actuelle|administrative))/.test(s)) return "ident";
+  if(/^(parcours|experiences?|activites professionnelles|postes? occupes|emplois|historique|carriere|presentation des acquis)/.test(s)) return "parcours";
+  if(/^(formations?|diplomes?|cursus|etudes|titres)/.test(s)) return "form";
+  if(/^(competences?|connaissances|savoirs?|savoir-faire|savoir-etre|aptitudes|qualites)/.test(s)) return "comp";
+  if(/^(projet|motivations?|perspectives?|ce que j.apporter|apports?|conclusion|postes? vises?)/.test(s)) return "projet";
+  return null;
+}
+function raepParse(text){
+  const out = {ident:{}, exp:[], form:{dip:"",cont:""}, comp:{sav:"",sf:"",se:"",mgmt:""}, projet:{postes:"",motiv:"",apport:""}, vrac:[]};
+  const L = String(text||"").replace(/\r/g,"").split(/\n/).map(x=>x.replace(/\s+/g," ").trim()).filter(Boolean);
+  /* identification par libellés */
+  const grab = (res) => { for(const l of L.slice(0,200)){ for(const r of res){ const m = l.match(r); if(m && m[1] && m[1].trim().length>1) return m[1].trim().slice(0,120); } } return ""; };
+  const I = out.ident;
+  const whole = L.slice(0,60).join(" ");
+  if(/\b(Madame|Mme)\b/.test(whole)) I.civ="Madame"; else if(/\b(Monsieur|M\.|Mr)\s/.test(whole)) I.civ="Monsieur";
+  I.nom = grab([/^(?:nom(?: d'usage| de famille| patronymique)?)\s*:\s*(.+)$/i]);
+  I.prenom = grab([/^pr[ée]noms?\s*:\s*(.+)$/i]);
+  I.corps = grab([/^(?:corps(?: et grade)?|grade|corps\/grade)\s*:\s*(.+)$/i]);
+  I.admin = grab([/^(?:administration(?: d'appartenance)?|minist[èe]re|employeur|structure)\s*:\s*(.+)$/i]);
+  I.affect = grab([/^(?:affectation(?: actuelle)?|service(?: actuel| d'affectation)?)\s*:\s*(.+)$/i]);
+  I.poste = grab([/^(?:poste actuel|fonctions? actuelles?|intitul[ée] du poste(?: actuel)?|emploi actuel)\s*:\s*(.+)$/i]);
+  const cat = (L.map(l=>l.match(/^cat[ée]gorie(?: actuelle)?\s*:\s*(.+)$/i)).find(Boolean)||[,""])[1]; if(/\b[ABC]\b/.test(cat)){ const c=cat.match(/\b([ABC])\b/)[1]; I.cat="Catégorie "+c; }
+  const anc = grab([/anciennet[ée][^:]*:\s*(\d{1,2})/i]); if(anc) I.anc = anc;
+  Object.keys(I).forEach(k=>{ if(!I[k]) delete I[k]; });
+  /* découpage en sections */
+  const secs = []; let cur = {k:"debut", lines:[]}; secs.push(cur);
+  L.forEach(l=>{
+    let k=null, inline=""; const ci=l.indexOf(":");
+    if(ci>2 && ci<=40 && l.slice(ci+1).trim()){ const kk=_secOf(l.slice(0,ci)); if(kk && kk!=="ident"){ k=kk; inline=l.slice(ci+1).trim(); l=l.slice(0,ci); } }
+    if(!k) k=_secOf(l);
+    if(k){ cur={k, head:l, lines:inline?[inline]:[]}; secs.push(cur); } else cur.lines.push(l); });
+  const used = new Set();
+  /* parcours */
+  secs.filter(s=>s.k==="parcours").forEach(s=>{
+    used.add(s);
+    let b=null; const blocks=[];
+    s.lines.forEach(l=>{ if(DATE_RE.test(l) || (DEPUIS_RE.test(l) && l.length<140)){ b={head:l, rest:[]}; blocks.push(b); } else if(b) b.rest.push(l); });
+    blocks.forEach(b=>{
+      const e = {}; let h = b.head;
+      const m = h.match(DATE_RE), d = h.match(DEPUIS_RE);
+      if(m){ e.debut=_ym(m[1]&&m[1].replace(/\D/g,""), m[2]); if(m[4]) e.fin=_ym(m[3]&&m[3].replace(/\D/g,""), m[4]); h=h.replace(DATE_RE,""); }
+      else if(d){ e.debut=_ym(0,d[1]); h=h.replace(DEPUIS_RE,""); }
+      h = h.replace(/^[\s:–—\-|,;()]+|[\s:–—\-|,;()]+$/g,"").trim();
+      let rest = b.rest.slice(); const secsub = {missions:[],resp:[],real:[],comps:[]}; let sub="missions"; let poste = h; const free=[];
+      rest.forEach(l=>{
+        const n=_na(l).replace(/\s*:\s*$/,"");
+        let lm;
+        if((lm=l.match(/^(?:employeur|administration|structure)\s*:\s*(.+)$/i))){ e.employeur=lm[1].slice(0,120); return; }
+        if((lm=l.match(/^(?:service|direction|bureau)\s*:\s*(.+)$/i))){ e.service=lm[1].slice(0,120); return; }
+        if((lm=l.match(/^(?:poste|intitul[ée](?: du poste)?|fonction)\s*:\s*(.+)$/i))){ poste=lm[1].slice(0,120); return; }
+        if(/^(missions?|activites|taches|principales missions)$/.test(n)){ sub="missions"; return; }
+        if(/^(responsabilites?|niveau de responsabilite|autonomie)$/.test(n)){ sub="resp"; return; }
+        if(/^(realisations?|resultats|projets? (marquants|menes|conduits)|reussites?|faits marquants|realisations marquantes)$/.test(n)){ sub="real"; return; }
+        if(/^(competences?( developpees| acquises)?|acquis)$/.test(n)){ sub="comps"; return; }
+        free.push(l); secsub[sub].push(_lab(l));
+      });
+      if(!poste && free.length){ poste = _lab(free[0]); secsub.missions.shift(); }
+      if(!e.employeur && free.length){ /* première ligne courte en majuscules ou "chez" = employeur */ }
+      e.poste = poste.slice(0,140);
+      e.missions = secsub.missions.join("\n"); e.resp = secsub.resp.join("\n"); e.real = secsub.real.join("\n"); e.comps = secsub.comps.join("\n");
+      const enc = (b.rest.join(" ")+" "+b.head).match(/encadr\w*[^.]{0,40}?(\d{1,3})\s*agents?|(\d{1,3})\s*agents?[^.]{0,30}encadr/i);
+      if(enc) e.enc = String(enc[1]||enc[2]);
+      if(e.poste || e.missions) out.exp.push(e);
+    });
+    if(!blocks.length) s.lines.forEach(l=>out.vrac.push(_lab(l)));
+  });
+  /* formation */
+  secs.filter(s=>s.k==="form").forEach(s=>{ used.add(s);
+    const dip=[], cont=[];
+    s.lines.forEach(l=>{ const t=_lab(l); const n=_na(t); if(/^(diplomes?|formation initiale|formations? continues?|formations? professionnelles?)$/.test(n.replace(/\s*:\s*$/,""))) return;
+      if(/(licence|master|bac\b|baccalaureat|dut\b|bts\b|doctorat|diplome|capacite en droit|deug|iep|sciences po|ifag|institut|universite|ecole)/.test(n) && !/(stage|session|journee|module)/.test(n)) dip.push(t); else cont.push(t); });
+    out.form.dip += (out.form.dip&&dip.length?"\n":"")+dip.join("\n"); out.form.cont += (out.form.cont&&cont.length?"\n":"")+cont.join("\n"); });
+  /* compétences */
+  secs.filter(s=>s.k==="comp").forEach(s=>{ used.add(s);
+    const hn=_na(s.head||""); let key = /savoir-?\s?etre|qualites/.test(hn)?"se": /savoir-?\s?faire|aptitudes/.test(hn)?"sf": /connaissances|savoirs?\b/.test(hn)?"sav": "sf";
+    s.lines.forEach(l=>{ const n=_na(l).replace(/\s*:\s*$/,"");
+      if(/^(connaissances|savoirs?)(\s*\(.*\))?$/.test(n)){ key="sav"; return; }
+      if(/^(savoir-?\s?faire|aptitudes|competences techniques)$/.test(n)){ key="sf"; return; }
+      if(/^(savoir-?\s?etre|qualites( professionnelles)?|competences comportementales)$/.test(n)){ key="se"; return; }
+      if(/^(management|encadrement|management et encadrement|competences manageriales)$/.test(n)){ key="mgmt"; return; }
+      const t=_lab(l); if(t) out.comp[key] += (out.comp[key]?"\n":"")+t; });
+    if(/management|encadrement/.test(hn) && !/connaissances|savoir/.test(hn)){ out.comp.mgmt += (out.comp.mgmt?"\n":"")+out.comp.sf; out.comp.sf=""; } });
+  /* projet */
+  secs.filter(s=>s.k==="projet").forEach(s=>{ used.add(s);
+    const hn=_na(s.head||""); const body=s.lines.map(_lab).join("\n");
+    if(/poste/.test(hn)){ const ls=s.lines.map(_lab); out.projet.postes += (out.projet.postes?"; ":"")+(ls[0]||""); if(ls.length>1) out.projet.motiv += (out.projet.motiv?"\n":"")+ls.slice(1).join("\n"); }
+    else if(/apport|ce que j/.test(hn)) out.projet.apport += (out.projet.apport?"\n":"")+body;
+    else out.projet.motiv += (out.projet.motiv?"\n":"")+body; });
+  /* vrac : lignes utiles hors rubriques reconnues */
+  secs.forEach(s=>{ if(!used.has(s)) s.lines.forEach(l=>{ const t=_lab(l); if(t.length>=40 && t.length<=220 && !/:\s*\S/.test(t.slice(0,25)) && !/raep|reconnaissance des acquis|concours/i.test(t)) out.vrac.push(t); }); });
+  out.vrac = [...new Set(out.vrac.map(x=>x.slice(0,220)))].slice(0,40);
+  return out;
+}
+function raepMerge(R, P){
+  let nf=0; const setS = (o,k,v)=>{ if(v && !String(o[k]||"").trim()){ o[k]=String(v).slice(0,6000); nf++; } };
+  Object.keys(P.ident).forEach(k=>setS(R.ident,k,P.ident[k]));
+  const have = new Set(R.exp.map(e=>_na(e.poste)+"|"+(e.debut||"")));
+  P.exp.forEach(e=>{ const key=_na(e.poste)+"|"+(e.debut||""); if(!have.has(key)){ R.exp.push(e); have.add(key); nf++; } });
+  const addL = (o,k,v)=>{ const cur=lines(o[k]), neu=lines(v).filter(x=>!cur.some(c=>_na(c)===_na(x))); if(neu.length){ o[k]=(cur.concat(neu)).join("\n").slice(0,6000); nf++; } };
+  addL(R.form,"dip",P.form.dip); addL(R.form,"cont",P.form.cont);
+  ["sav","sf","se","mgmt"].forEach(k=>addL(R.comp,k,P.comp[k]));
+  setS(R.projet,"postes",P.projet.postes); setS(R.projet,"motiv",P.projet.motiv); setS(R.projet,"apport",P.projet.apport);
+  if(P.vrac && P.vrac.length){ R.vrac = P.vrac.slice(0,40); }
+  return nf;
+}
+/*FINRAEPIMPORT*/
+function loadScript(src){ return new Promise((res,rej)=>{ if(document.querySelector('script[data-lib="'+src+'"]')) return res(); const s=document.createElement("script"); s.src=src; s.dataset.lib=src; s.onload=res; s.onerror=()=>rej(new Error("lib")); document.head.append(s); }); }
+async function raepExtract(file){
+  const name=file.name.toLowerCase();
+  if(file.size>15*1024*1024) throw new Error("Fichier trop volumineux (15 Mo maximum).");
+  if(/\.(txt|md)$/.test(name)) return await file.text();
+  const buf = await file.arrayBuffer();
+  if(/\.docx$/.test(name)){
+    await loadScript("https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js");
+    const r = await window.mammoth.extractRawText({arrayBuffer:buf}); return r.value;
+  }
+  if(/\.pdf$/.test(name)){
+    await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js");
+    const lib = window.pdfjsLib;
+    const wr = await fetch("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"); const wb = await wr.blob();
+    lib.GlobalWorkerOptions.workerSrc = URL.createObjectURL(wb);
+    const pdf = await lib.getDocument({data:buf}).promise; let txt="";
+    for(let p=1;p<=Math.min(pdf.numPages,40);p++){
+      const tc = await (await pdf.getPage(p)).getTextContent(); let y=null, line="";
+      tc.items.forEach(it=>{ const yy=Math.round(it.transform[5]); if(y!==null && Math.abs(yy-y)>3){ txt+=line+"\n"; line=""; } y=yy; line+=it.str+(it.hasEOL?"":""); });
+      txt+=line+"\n";
+    }
+    return txt;
+  }
+  throw new Error("Format non pris en charge. Utilisez un fichier Word (.docx), PDF ou texte (.txt). Pour un ancien .doc ou .odt, enregistrez-le d'abord en .docx.");
+}
+async function raepImportFile(file){
+  const st = $("#raepImpMsg"); st.textContent = "Lecture du fichier sur votre appareil…";
+  try{
+    const txt = await raepExtract(file);
+    if(String(txt).replace(/\s/g,"").length<200){ st.textContent="Je n'ai pas pu lire de texte dans ce fichier (document scanné ou vide). Fournissez un Word ou un PDF avec texte sélectionnable."; return; }
+    const P = raepParse(txt), R = raepData(); const n = raepMerge(R,P);
+    const nExp=P.exp.length;
+    st.textContent = n||P.vrac.length ? "Lecture terminée : "+nExp+" expérience"+(nExp>1?"s":"")+" reconnue"+(nExp>1?"s":"")+", "+n+" rubrique"+(n>1?"s":"")+" renseignée"+(n>1?"s":"")+", "+P.vrac.length+" passage"+(P.vrac.length>1?"s":"")+" conservé"+(P.vrac.length>1?"s":"")+" pour les questions. Vérifiez chaque onglet : rien n'est écrasé, seules les cases vides ont été remplies."
+      : "Le texte a été lu mais aucune rubrique n'a pu être reconnue. Vérifiez que les titres du dossier (Identification, Parcours, Formation, Compétences, Projet) figurent dans le document.";
+    save();
+  }catch(e){ st.textContent = e && e.message && e.message!=="lib" ? e.message : "Lecture impossible : vérifiez votre connexion (la lecture du fichier charge un module) ou essayez un autre format."; }
+}
+function wireRaepImport(){
+  const inp=$("#raepImpFile"); if(!inp||inp._w) return; inp._w=true;
+  inp.addEventListener("change",()=>{ const f=inp.files[0]; if(f) raepImportFile(f); inp.value=""; });
+}
+
 function rtip(t){ return el("div",{class:"rtip"}, t); }
 function renderRaep(){
   if(!unlocked()) return;
+  wireRaepImport();
   const R = raepData();
   const seg = $("#raepTabs"); seg.replaceChildren();
   RAEP_TABS.forEach((t,i)=>{ const b=el("button",{type:"button","aria-pressed":String(i===raepTab),text:t}); b.addEventListener("click",()=>{ raepTab=i; renderRaep(); }); seg.append(b); });
@@ -2140,6 +2304,7 @@ function parcoursQuestions(){
   const I = R.ident||{}, ex = (R.exp||[]).filter(e=>e.poste);
   const comps = [].concat(...ex.map(e=>lines(e.comps)), lines(R.comp&&R.comp.sav), lines(R.comp&&R.comp.sf), lines(R.comp&&R.comp.mgmt));
   const reals = [].concat(...ex.map(e=>lines(e.real).map(r=>[e,r])));
+  (R.vrac||[]).slice(0,10).forEach(r=>reals.push([{poste:I.poste||"votre parcours"},r]));
   const resps = [].concat(...ex.map(e=>lines(e.resp).map(r=>[e,r])));
   const encs = ex.filter(e=>+e.enc>0);
   const out = [];
