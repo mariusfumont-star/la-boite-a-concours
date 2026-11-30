@@ -1,0 +1,134 @@
+{
+ "date": "2026-11-30",
+ "titre": "Budget 2027 : le Sénat adopte la partie « recettes » ; titres de séjour : des droits plus chers votés au Sénat ; rappel sur le vote du budget ; Espagne : la droite gagne les élections",
+ "chapo": "Le dimanche 29 novembre, le Sénat a adopté la première partie du budget de l'État pour 2027, celle qui fixe les impôts et les recettes. Parmi les amendements votés, le prix d'une première demande de titre de séjour et celui d'une naturalisation augmenteraient fortement, mais rien n'est encore définitif. En Espagne, le Parti populaire (droite) arrive en tête des élections législatives et peut obtenir la majorité avec le parti Vox.",
+ "chiffres": [
+  {
+   "valeur": "5,1 %",
+   "libelle": "déficit public prévu pour 2027 dans la version du Sénat, selon le ministre des Comptes publics"
+  },
+  {
+   "valeur": "600 €",
+   "libelle": "prix d'une première demande de titre de séjour voté par le Sénat (300 € auparavant), mesure non définitive"
+  },
+  {
+   "valeur": "1 000 €",
+   "libelle": "droits de naturalisation votés par le Sénat (255 € auparavant), mesure non définitive"
+  },
+  {
+   "valeur": "176",
+   "libelle": "nombre de sièges pour avoir la majorité absolue au Congrès des députés espagnol (350 sièges)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Budget de l'État",
+   "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du projet de loi de finances",
+   "resume": "Le dimanche 29 novembre 2026, le Sénat a adopté la première partie du projet de loi de finances (PLF) pour 2027, celle qui concerne les recettes, c'est-à-dire surtout les impôts et les taxes. L'Assemblée nationale avait rejeté ce texte avant qu'il arrive au Sénat. Les sénateurs l'ont beaucoup modifié : par exemple, l'abattement fiscal de 10 % sur les pensions de retraite est maintenu mais plafonné à 1 000 euros par foyer, et l'effort demandé aux collectivités territoriales passe d'environ 5,5 milliards d'euros à environ 2,4 milliards. Selon le ministre de l'Action et des Comptes publics, David Amiel, cette version porte le déficit public prévu à 5,1 % du produit intérieur brut (PIB), soit 0,1 point de plus que l'objectif du Gouvernement. Des discussions entre le Premier ministre, Sébastien Lecornu, et les groupes politiques s'ouvrent le lundi 30 novembre.",
+   "enjeu": "Les mots « loi de finances », « recettes », « dépenses », « déficit » et « amendement » reviennent souvent dans les textes d'explication : il faut savoir les définir simplement. À l'oral, le jury peut demander pourquoi le budget de l'État compte pour un agent : il finance les services publics et les salaires des agents.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 29 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+    },
+    {
+     "nom": "Public Sénat, 29 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque automne, le Gouvernement présente au Parlement un projet de loi de finances qui prévoit les recettes et les dépenses de l'État pour l'année suivante. Pour 2027, l'Assemblée nationale a rejeté le texte ; il a donc été transmis au Sénat. Le 29 novembre 2026, le Sénat a adopté la partie « recettes » après l'avoir largement amendée. Il doit maintenant examiner la seconde partie, consacrée aux dépenses, avant la suite de la procédure.",
+    "acteurs": [
+     "Le Sénat : seconde assemblée du Parlement, il examine et vote le budget après l'Assemblée nationale",
+     "Christine Lavarde : rapporteure générale de la commission des finances du Sénat, elle présente l'avis de la commission sur le texte",
+     "David Amiel : ministre chargé des Comptes publics, il défend le budget au nom du Gouvernement",
+     "Sébastien Lecornu : Premier ministre, il dirige le Gouvernement et négocie avec les groupes politiques"
+    ],
+    "notions": [
+     {
+      "terme": "Loi de finances",
+      "def": "Loi qui fixe, pour une année, les recettes et les dépenses de l'État. On l'appelle souvent « le budget »."
+     },
+     {
+      "terme": "Amendement",
+      "def": "Proposition de modification d'un texte de loi, déposée par un parlementaire ou le Gouvernement, puis votée ou rejetée."
+     },
+     {
+      "terme": "Déficit public",
+      "def": "Situation où les dépenses publiques sont plus élevées que les recettes. On l'exprime en pourcentage du PIB, la richesse produite en un an dans le pays."
+     },
+     {
+      "terme": "Abattement",
+      "def": "Somme ou pourcentage retiré d'un revenu avant de calculer l'impôt, ce qui fait baisser l'impôt à payer."
+     }
+    ],
+    "analyse": "Pour l'instant, rien n'est définitif : les mesures votées par le Sénat peuvent encore changer. Pour les usagers, le budget décide de certains impôts (retraites, réductions d'impôt) et du prix de certaines démarches. Pour les agents, il fixe les moyens des services et les créations ou suppressions de postes. Un agent d'accueil doit donc répondre avec prudence : une mesure « votée au Sénat » n'est pas encore une loi.",
+    "situation": {
+     "cas": "Adjoint administratif à l'accueil d'un centre des finances publiques, un retraité vous demande si son abattement de 10 % sur sa pension va disparaître, car il l'a entendu à la radio.",
+     "demarche": [
+      "Accueillir l'usager poliment et écouter sa question jusqu'au bout",
+      "Expliquer simplement que le budget 2027 est encore en discussion au Parlement et que rien n'est définitif",
+      "Ne pas donner d'avis personnel ni de calcul hasardeux sur sa situation",
+      "L'orienter vers impots.gouv.fr ou vers un agent spécialisé pour une question sur son dossier",
+      "Lui indiquer que les règles définitives seront publiées après l'adoption de la loi"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce qu'une loi de finances ?",
+     "Pourquoi un agent d'accueil doit-il rester prudent quand un usager parle d'une mesure discutée au Parlement ?",
+     "Citez les deux assemblées qui forment le Parlement."
+    ],
+    "themes": []
+   }
+  },
+  {
+   "theme": "Démarches et usagers",
+   "titre": "Titres de séjour et naturalisation : le Sénat vote une forte hausse des droits à payer",
+   "resume": "Pendant l'examen du budget 2027, le Sénat a adopté un amendement du sénateur Bruno Retailleau (groupe Les Républicains). Il porte le prix d'une première demande de titre de séjour de 300 euros à 600 euros. Il fait aussi passer les droits de naturalisation, c'est-à-dire la somme payée pour demander la nationalité française, de 255 euros à 1 000 euros. Cette mesure figure dans la partie « recettes » adoptée par le Sénat le 29 novembre 2026. Elle n'est pas encore en vigueur : le budget doit poursuivre son parcours au Parlement.",
+   "enjeu": "L'accueil des étrangers est une mission importante des préfectures, où travaillent de nombreux adjoints administratifs. À l'oral, une mise en situation peut porter sur un usager inquiet du coût d'une démarche : il faut donner une information exacte, sans inventer, et orienter vers les sources officielles.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 29 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : comment le budget de l'État est-il voté ?",
+   "resume": "Le budget de l'État est voté chaque année par le Parlement, sous la forme d'une loi de finances. Le Gouvernement prépare le projet et le dépose à l'Assemblée nationale à l'automne. Le texte est ensuite examiné par le Sénat, en deux parties : d'abord les recettes, puis les dépenses. La Constitution donne au Parlement un délai de 70 jours pour se prononcer ; si les deux assemblées ne sont pas d'accord, une commission mixte paritaire peut chercher un texte commun. L'actualité du Sénat ce week-end illustre bien ce parcours.",
+   "enjeu": "Le vote du budget est un classique de culture générale à l'oral et un thème fréquent des textes d'explication. Savoir expliquer en quelques phrases simples qui décide du budget et comment est une preuve de bonne connaissance de l'administration.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 29 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Espagne : le Parti populaire gagne les législatives et peut gouverner avec Vox",
+   "resume": "Le dimanche 29 novembre 2026, les Espagnols ont élu leurs députés lors d'élections législatives anticipées, convoquées par le chef du Gouvernement socialiste Pedro Sánchez. Selon les résultats provisoires du ministère espagnol de l'Intérieur, le Parti populaire (PP, droite) d'Alberto Núñez Feijóo obtient 134 sièges, le Parti socialiste (PSOE) 116 et Vox (extrême droite) 52. Ensemble, le PP et Vox dépassent la majorité absolue, fixée à 176 sièges sur 350. Pedro Sánchez a reconnu sa défaite et félicité Alberto Núñez Feijóo. Le futur chef du Gouvernement devra ensuite obtenir la confiance des députés lors d'un vote d'investiture.",
+   "enjeu": "Cette élection montre le fonctionnement d'un régime parlementaire, où le chef du Gouvernement doit avoir le soutien des députés. À l'oral, il est utile de pouvoir comparer avec la France et de connaître l'Espagne, pays voisin et membre de l'Union européenne.",
+   "sources": [
+    {
+     "nom": "Toute l'Europe, 29 novembre 2026",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/elections-en-espagne-pedro-sanchez-et-le-psoe-devances-par-le-parti-populaire-d-alberto-nunez-feijoo-l-extreme-droite-vers-une-percee-historique/"
+    },
+    {
+     "nom": "Defimedia (dépêche Al Jazeera), 30 novembre 2026",
+     "url": "https://defimedia.info/legislatives-en-espagne-pedro-sanchez-reconnait-sa-defaite-le-parti-populaire-et-vox-obtiennent"
+    },
+    {
+     "nom": "Qactus (dépêche EFE), 30 novembre 2026",
+     "url": "https://qactus.fr/2026/11/30/espagne-pedro-sanchez-reconnait-victoire/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes à l'accueil d'une préfecture. Un usager, très inquiet, vous dit qu'il a entendu que le titre de séjour coûte désormais 600 euros et qu'il ne peut pas payer. Que lui répondez-vous et comment l'accompagnez-vous ?",
+ "genere": "2026-11-30T07:16:36+01:00"
+}
