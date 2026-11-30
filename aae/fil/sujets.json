@@ -1,13 +1,131 @@
 {
- "derniere_veille": "2026-11-29",
+ "derniere_veille": "2026-11-30",
  "sujets": [
+  {
+   "id": "budget-education-superieur",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, + 500 M€ pour l'enseignement supérieur dont 143 M€ pour les Crous) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les dépenses du 30 novembre au 9 décembre ; les annonces restent conditionnées au vote du budget.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
+   "carte": {
+    "centre": "Budget éducation 2027",
+    "branches": [
+     {
+      "t": "Enseignement scolaire",
+      "f": [
+       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
+       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
+       "Autre présentation : crédits de paiement de la mission de 89,62 à 90,86 Md€ (+ 1,24 Md€, + 1,38 %), soit un périmètre différent",
+       "Selon le ministre Geffray (21 oct.) : 64 Md€, soit + 1,2 Md€ ; les 1 588 suppressions pourraient être revues à la baisse"
+      ]
+     },
+     {
+      "t": "Enseignement supérieur",
+      "f": [
+       "+ 500 M€ en 2027 par rapport à 2026 (annonce de Philippe Baptiste), enveloppe menacée si le PLF n'est pas voté",
+       "Repas à 1 € dans les Crous financé en année pleine (143 M€), avec 600 emplois supplémentaires dans les Crous",
+       "Enseignement supérieur et recherche : 29,5 Md€ selon L'Étudiant",
+       "Sénat (5 nov.) : crédits de l'ANR stabilisés, + 300 M€ pour la recherche ; non-respect de la LPR critiqué (programme 150)",
+       "Repas à 1 € généralisé à tous les étudiants depuis mai 2026, « victime de son succès » : 143 M€ pour les Crous"
+      ]
+     },
+     {
+      "t": "Une mesure retirée",
+      "f": [
+       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
+       "Annoncée, puis retirée le soir même face à la contestation",
+       "Elle devait rapporter environ 300 M€"
+      ]
+     },
+     {
+      "t": "Ce qui s'y ajoute",
+      "f": [
+       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
+       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5"
+      ]
+     },
+     {
+      "t": "Lire le budget",
+      "f": [
+       "Mission « Enseignement scolaire » : programmes du 1er degré, du 2nd degré, de la vie de l'élève…",
+       "Le budget doit être adopté pour préserver le repas à 1 €, selon le ministre",
+       "Note de commission ≠ vote : suppression du programme 191 et frais d'inscription modulés selon les revenus évoqués",
+       "Justification avancée : la baisse démographique des effectifs d'élèves"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "Le rapporteur LR veut une revalorisation plus forte des enseignants en milieu de carrière",
+       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
+       "Le ministre Édouard Geffray devait être auditionné par la commission de la culture le 25 nov.",
+       "Crédits examinés en séance pendant la seconde partie du PLF (30 nov. – 9 déc.)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
+     "v": "2026-11-07"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-21",
+     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
   {
    "id": "espagne-elections",
    "rubrique": "Europe et monde",
    "titre": "Espagne : élections générales anticipées du 29 novembre",
-   "resume": "Les Espagnols votent le 29 novembre 2026 pour des élections générales anticipées convoquées par Pedro Sánchez. Les sondages de novembre placent le PP d'Alberto Núñez Feijóo en tête, sans majorité absolue ; les résultats n'étaient pas connus à la rédaction de la veille.",
+   "resume": "Aux élections générales anticipées du 29 novembre 2026, le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges sur 350, devant le PSOE (116) et Vox (52), selon un décompte provisoire ; la majorité absolue est à 176 sièges. Pedro Sánchez a reconnu la victoire du PP.",
    "statut": "En cours",
-   "maj": "2026-11-29",
+   "maj": "2026-11-30",
    "enjeu": "Savoir situer l'Espagne, partenaire majeur de la France dans l'UE, et lire un scrutin européen : mode de scrutin, coalitions, conséquences possibles sur les positions européennes (migrations, budget, Ukraine).",
    "carte": {
     "centre": "Élections en Espagne",
@@ -47,7 +165,17 @@
      {
       "t": "Enjeux européens",
       "f": [
-       "Positions possibles de l'Espagne sur les migrations, le budget européen et l'Ukraine"
+       "Positions possibles de l'Espagne sur les migrations, le budget européen et l'Ukraine",
+       "Partenaire de la France pour Erasmus+ et la coopération universitaire"
+      ]
+     },
+     {
+      "t": "Les résultats (provisoires)",
+      "f": [
+       "PP : 132 sièges sur 350 ; PSOE : 116 ; Vox : 52 (ministère de l'Intérieur, relayé par la presse)",
+       "Majorité absolue fixée à 176 sièges : aucun parti ne l'atteint seul",
+       "Participation supérieure à 78 % selon les sources citées",
+       "Pedro Sánchez reconnaît la victoire du PP et félicite Alberto Núñez Feijóo"
       ]
      }
     ]
@@ -72,6 +200,400 @@
      "d": "2026-11-29",
      "t": "Jour du scrutin ; les derniers sondages donnent le PP en tête devant le PSOE, résultats non connus à la rédaction de la veille.",
      "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Selon le décompte provisoire, le PP obtient 132 sièges, le PSOE 116 et Vox 52 ; Pedro Sánchez reconnaît la victoire du PP.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
+   "resume": "Contesté par les lycéens, Parcoursup doit connaître une « évolution forte » à la session 2027 avant d'être remplacé en 2028. La plateforme ouvre le 17 décembre 2026, mais les universités attendent encore des consignes sur les nouveautés.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
+   "carte": {
+    "centre": "Parcoursup",
+    "branches": [
+     {
+      "t": "Le bilan 2026",
+      "f": [
+       "1 046 000 candidats pour environ 25 000 formations",
+       "+ 66 000 candidats par rapport à 2025",
+       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
+       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
+       "33 établissements déréférencés pour difficultés économiques"
+      ]
+     },
+     {
+      "t": "Les critiques",
+      "f": [
+       "Manque de transparence des critères et des algorithmes",
+       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
+       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
+      ]
+     },
+     {
+      "t": "Les annonces du 26 octobre",
+      "f": [
+       "« Évolution forte » dès la session 2027",
+       "Remplacement de la plateforme en 2028",
+       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
+       "Réponses expliquées aux candidats sans qu'ils aient à les demander"
+      ]
+     },
+     {
+      "t": "Le comité de réforme",
+      "f": [
+       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
+       "Première réunion le 9 nov., quittée par une partie des organisations",
+       "Premières recommandations attendues courant novembre",
+       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
+       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
+      ]
+     },
+     {
+      "t": "Les trois volets (ministre)",
+      "f": [
+       "L'avant : orientation et choix des spécialités",
+       "L'outil : amélioration de la plateforme",
+       "L'après : réponses données aux candidats",
+       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur, présidée par Gilles Roussel"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
+       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-14",
+     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
+     "v": "2026-10-24"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Premier comité de réforme, dans un climat tendu.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Publication de la carte des formations pour la session 2027.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "plf-2027",
+   "rubrique": "Finances publiques",
+   "titre": "Le projet de loi de finances 2027",
+   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre. Le Sénat a examiné les recettes du 20 au 29 novembre et examine les dépenses du 30 novembre au 9 décembre, date du vote solennel prévu. Le PLFSS, distinct, est passé en CMP le 26 novembre.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
+   "carte": {
+    "centre": "PLF 2027",
+    "branches": [
+     {
+      "t": "Le texte",
+      "f": [
+       "Déposé le 1er octobre 2026 (projet n° 3210)",
+       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026"
+      ]
+     },
+     {
+      "t": "Le parcours à l'Assemblée",
+      "f": [
+       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
+       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
+       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
+       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
+      ]
+     },
+     {
+      "t": "Conséquence",
+      "f": [
+       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
+       "Il part au Sénat dans la version initiale du Gouvernement",
+       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
+      ]
+     },
+     {
+      "t": "Les règles du jeu",
+      "f": [
+       "LOLF : le budget est réparti en missions, programmes et actions",
+       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
+       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
+       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
+       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "La commission des finances propose d'adopter la mission Recherche et enseignement supérieur, sous réserve d'un amendement",
+       "Mission Enseignement scolaire examinée le 28 oct. : amendements en préparation sur les postes et la carrière des professeurs",
+       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
+       "Recettes examinées du 20 au 29 nov. ; dépenses (2de partie) du 30 nov. au 9 déc., vote solennel prévu le 9 déc.",
+       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique"
+      ]
+     },
+     {
+      "t": "Autour du budget",
+      "f": [
+       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
+       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
+       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-09",
+     "t": "La commission des finances rejette la partie recettes.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
+     "v": "2026-10-28"
+    },
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le vote solennel prévu n'a pas lieu.",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
+     "v": "2026-11-09"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Le Sénat commence l'examen du PLF 2027.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
+     "v": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "remuneration-fonction-publique",
+   "rubrique": "Fonction publique",
+   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
+   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
+   "carte": {
+    "centre": "Rémunérations publiques",
+    "branches": [
+     {
+      "t": "Les décisions",
+      "f": [
+       "Gel du point d'indice en 2027 pour les trois versants, prolongé dans le PLF 2027",
+       "2 oct. : minimum de traitement relevé de six points d'indice, environ 400 000 agents sortent de l'indemnité différentielle",
+       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
+       "13 nov. : hausse du Smic répercutée aux agents publics et points d'indice supplémentaires pour les agents les moins bien rémunérés",
+       "PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État (selon Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Matignon, le 13 novembre",
+      "f": [
+       "Pas de hausse générale du point d'indice",
+       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
+       "Concertation d'un mois sur cinq chantiers (rémunérations et carrières), jusqu'à la mi-décembre environ",
+       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
+       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
+      ]
+     },
+     {
+      "t": "Les mobilisations",
+      "f": [
+       "Journée de grève et de manifestations le 5 novembre",
+       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
+       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
+       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)"
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "David Amiel, ministre chargé de la fonction publique",
+       "Sébastien Lecornu, Premier ministre",
+       "Intersyndicale de la fonction publique",
+       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
+      ]
+     },
+     {
+      "t": "Les notions",
+      "f": [
+       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
+       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
+       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
+       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté"
+      ]
+     },
+     {
+      "t": "Propositions du Sénat",
+      "f": [
+       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
+       "Forfaitisation du supplément familial de traitement",
+       "Temps partiel thérapeutique rémunéré à 90 %",
+       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
+     "v": "2026-11-30"
     }
    ]
   },
@@ -372,116 +894,6 @@
    ]
   },
   {
-   "id": "budget-education-superieur",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (64 Md€ pour l'école selon le ministre, + 500 M€ pour l'enseignement supérieur dont 143 M€ pour les Crous) tandis que 1 588 postes d'enseignants seraient supprimés. Les annonces restent conditionnées au vote du budget, débattu au Sénat.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
-   "carte": {
-    "centre": "Budget éducation 2027",
-    "branches": [
-     {
-      "t": "Enseignement scolaire",
-      "f": [
-       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
-       "1 588 emplois d'enseignants supprimés, dont 1 250 dans le public (414 dans le 1er degré, 836 dans le 2nd)",
-       "Autre présentation : crédits de paiement de la mission de 89,62 à 90,86 Md€ (+ 1,24 Md€, + 1,38 %), soit un périmètre différent",
-       "Selon le ministre Geffray (21 oct.) : 64 Md€, soit + 1,2 Md€ ; les 1 588 suppressions pourraient être revues à la baisse",
-       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5"
-      ]
-     },
-     {
-      "t": "Enseignement supérieur",
-      "f": [
-       "+ 500 M€ en 2027 par rapport à 2026 (annonce de Philippe Baptiste), enveloppe menacée si le PLF n'est pas voté",
-       "Repas à 1 € dans les Crous financé en année pleine (143 M€), avec 600 emplois supplémentaires dans les Crous",
-       "Enseignement supérieur et recherche : 29,5 Md€ selon L'Étudiant",
-       "Sénat (5 nov.) : crédits de l'ANR stabilisés, + 300 M€ pour la recherche ; non-respect de la LPR critiqué (programme 150)",
-       "Repas à 1 € généralisé à tous les étudiants depuis mai 2026, « victime de son succès » : 143 M€ pour les Crous"
-      ]
-     },
-     {
-      "t": "Une mesure retirée",
-      "f": [
-       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
-       "Annoncée, puis retirée le soir même face à la contestation",
-       "Elle devait rapporter environ 300 M€"
-      ]
-     },
-     {
-      "t": "Ce qui s'y ajoute",
-      "f": [
-       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)"
-      ]
-     },
-     {
-      "t": "Lire le budget",
-      "f": [
-       "Mission « Enseignement scolaire » : programmes du 1er degré, du 2nd degré, de la vie de l'élève…",
-       "Le budget doit être adopté pour préserver le repas à 1 €, selon le ministre",
-       "Note de commission ≠ vote : suppression du programme 191 et frais d'inscription modulés selon les revenus évoqués",
-       "Justification avancée : la baisse démographique des effectifs d'élèves"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Le rapporteur LR veut une revalorisation plus forte des enseignants en milieu de carrière"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
-     "v": "2026-11-07"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": "cij-birmanie-genocide",
    "rubrique": "Europe et monde",
    "titre": "La CIJ juge que la Birmanie a commis un génocide contre les Rohingyas",
@@ -527,377 +939,6 @@
     {
      "d": "2026-11-19",
      "t": "La CIJ juge, par neuf voix contre six selon la presse, que la Birmanie a commis un génocide contre les Rohingyas.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "parcoursup",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit connaître une « évolution forte » à la session 2027 avant d'être remplacé en 2028. Le paramétrage des formations pour 2027 se déroule du 12 novembre au 10 décembre.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
-   "carte": {
-    "centre": "Parcoursup",
-    "branches": [
-     {
-      "t": "Le bilan 2026",
-      "f": [
-       "1 046 000 candidats pour environ 25 000 formations",
-       "+ 66 000 candidats par rapport à 2025",
-       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
-       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
-       "33 établissements déréférencés pour difficultés économiques"
-      ]
-     },
-     {
-      "t": "Les critiques",
-      "f": [
-       "Manque de transparence des critères et des algorithmes",
-       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
-       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
-      ]
-     },
-     {
-      "t": "Les annonces du 26 octobre",
-      "f": [
-       "« Évolution forte » dès la session 2027",
-       "Remplacement de la plateforme en 2028",
-       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
-       "Réponses expliquées aux candidats sans qu'ils aient à les demander"
-      ]
-     },
-     {
-      "t": "Le comité de réforme",
-      "f": [
-       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
-       "Première réunion le 9 nov., quittée par une partie des organisations",
-       "Premières recommandations attendues courant novembre",
-       "Paramétrage 2027 du 12 nov. au 10 déc. ; carte des formations publiée le 17 déc.",
-       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
-      ]
-     },
-     {
-      "t": "Les trois volets (ministre)",
-      "f": [
-       "L'avant : orientation et choix des spécialités",
-       "L'outil : amélioration de la plateforme",
-       "L'après : réponses données aux candidats",
-       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur, présidée par Gilles Roussel"
-      ]
-     },
-     {
-      "t": "Limite",
-      "f": [
-       "Certains paramètres relèvent de la loi : seule la loi peut les modifier"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-14",
-     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
-     "v": "2026-10-24"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Premier comité de réforme, dans un climat tendu.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Publication de la carte des formations pour la session 2027.",
-     "v": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "id": "plf-2027",
-   "rubrique": "Finances publiques",
-   "titre": "Le projet de loi de finances 2027",
-   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre et est examiné par le Sénat depuis le 20 novembre ; le vote solennel est prévu le 9 décembre. Le PLFSS, distinct, est passé en CMP le 26 novembre.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
-   "carte": {
-    "centre": "PLF 2027",
-    "branches": [
-     {
-      "t": "Le texte",
-      "f": [
-       "Déposé le 1er octobre 2026 (projet n° 3210)",
-       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026"
-      ]
-     },
-     {
-      "t": "Le parcours à l'Assemblée",
-      "f": [
-       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
-       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
-       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
-       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
-      ]
-     },
-     {
-      "t": "Conséquence",
-      "f": [
-       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
-       "Il part au Sénat dans la version initiale du Gouvernement",
-       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
-      ]
-     },
-     {
-      "t": "Les règles du jeu",
-      "f": [
-       "LOLF : le budget est réparti en missions, programmes et actions",
-       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
-       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
-       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
-       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "La commission des finances propose d'adopter la mission Recherche et enseignement supérieur, sous réserve d'un amendement",
-       "Mission Enseignement scolaire examinée le 28 oct. : amendements en préparation sur les postes et la carrière des professeurs",
-       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
-       "Première partie examinée jusqu'au 28 ou 29 nov. ; vote solennel sur l'ensemble prévu le 9 décembre 2026",
-       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique"
-      ]
-     },
-     {
-      "t": "Autour du budget",
-      "f": [
-       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
-       "« Jaune » budgétaire : charge des pensions de l'État par ministère"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "La commission des finances rejette la partie recettes.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-10-27",
-     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
-     "v": "2026-10-28"
-    },
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le vote solennel prévu n'a pas lieu.",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
-     "v": "2026-11-09"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Le Sénat commence l'examen du PLF 2027.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "remuneration-fonction-publique",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées (huit points d'indice pour le bas de grille, concertation d'un mois), contestées par les syndicats. Au Sénat, la commission des finances propose environ 900 M€ d'économies sur la fonction publique, qui restent à voter.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
-   "carte": {
-    "centre": "Rémunérations publiques",
-    "branches": [
-     {
-      "t": "Les décisions",
-      "f": [
-       "Gel du point d'indice en 2027 pour les trois versants, prolongé dans le PLF 2027",
-       "2 oct. : minimum de traitement relevé de six points d'indice, environ 400 000 agents sortent de l'indemnité différentielle",
-       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
-       "13 nov. : hausse du Smic répercutée aux agents publics et points d'indice supplémentaires pour les agents les moins bien rémunérés",
-       "Sénat (commission des finances) : environ 900 M€ d'économies proposées, à voter en séance"
-      ]
-     },
-     {
-      "t": "Matignon, le 13 novembre",
-      "f": [
-       "Pas de hausse générale du point d'indice",
-       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
-       "Concertation d'un mois sur cinq chantiers (rémunérations et carrières), jusqu'à la mi-décembre environ",
-       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
-       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
-      ]
-     },
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "Journée de grève et de manifestations le 5 novembre",
-       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
-       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)"
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "David Amiel, ministre chargé de la fonction publique",
-       "Sébastien Lecornu, Premier ministre",
-       "Intersyndicale de la fonction publique",
-       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
-      ]
-     },
-     {
-      "t": "Les notions",
-      "f": [
-       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
-       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
-       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier"
-      ]
-     },
-     {
-      "t": "Propositions du Sénat",
-      "f": [
-       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
-       "Forfaitisation du supplément familial de traitement",
-       "Temps partiel thérapeutique rémunéré à 90 %",
-       "Proposition de commission : applicable seulement après adoption définitive du budget"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
      "v": "2026-11-28"
     }
    ]
