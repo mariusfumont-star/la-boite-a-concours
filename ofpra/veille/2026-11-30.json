@@ -1,0 +1,139 @@
+{
+ "date": "2026-11-30",
+ "titre": "Budget de l'asile : le Sénat pointe une dotation de l'OFPRA en baisse ; grève dans la fonction publique le 1er décembre ; le Kordofan se vide",
+ "chapo": "Le rapport spécial du Sénat sur la mission « Immigration, asile et intégration » relève des crédits en baisse et une dotation de l'Office français de protection des réfugiés et apatrides (OFPRA) en recul, dans un contexte de gel des effectifs. Les huit organisations syndicales de la fonction publique appellent à une journée de grève le mardi 1er décembre pour le dégel du point d'indice. Le Haut-Commissariat des Nations unies pour les réfugiés (HCR) alerte sur la fermeture d'espaces sûrs pour les femmes réfugiées, tandis qu'au Soudan les déplacements forcés se poursuivent au Kordofan.",
+ "chiffres": [
+  {
+   "valeur": "-2 %",
+   "libelle": "Évolution des crédits de paiement de la mission « Immigration, asile et intégration » dans le projet de loi de finances pour 2027, selon le rapport spécial du Sénat"
+  },
+  {
+   "valeur": "42 000",
+   "libelle": "Naturalisations en 2025, contre environ 49 000 en 2024 (rapport spécial du Sénat)"
+  },
+  {
+   "valeur": "171",
+   "libelle": "Espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations du HCR"
+  },
+  {
+   "valeur": "383 000",
+   "libelle": "Personnes déplacées au Kordofan (Soudan) entre octobre 2025 et octobre 2026, selon l'Organisation internationale pour les migrations (OIM)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : le rapport spécial du Sénat relève une dotation de l'OFPRA en baisse et des délais d'instruction « encore élevés »",
+   "resume": "La commission des finances du Sénat a publié le rapport spécial sur la mission « Immigration, asile et intégration » du projet de loi de finances pour 2027 (rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026). La rapporteure spéciale est Marie-Carole Ciuntu. Le rapport décrit un budget « en diminution de 2 % en crédits de paiement ». Pour le programme 303 « Immigration et asile », il évoque des crédits en légère diminution qui « masquent » une baisse massive des dépenses d'investissement, et juge que l'objectif de 3 000 places de rétention en 2029 sera reporté au moins à 2030. Sur l'asile, il signale des délais d'instruction encore élevés et une dotation de l'OFPRA en baisse dans un contexte de gel des effectifs. Il relève aussi le recul des naturalisations : environ 49 000 en 2024, 42 000 en 2025.",
+   "enjeu": "Le budget de l'OFPRA conditionne directement sa capacité à tenir les délais d'instruction fixés par le droit européen. Pour la note comme pour l'oral, il faut savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303). La mission sera examinée en séance au Sénat dans les prochains jours.",
+   "sources": [
+    {
+     "nom": "Sénat, rapport n° 156 (2026-2027), tome III, annexe 16, 19 novembre 2026",
+     "url": "https://www.senat.fr/rap/l26-156-316/l26-156-316.html"
+    },
+    {
+     "nom": "Sénat, même rapport, partie sur l'accès à la nationalité",
+     "url": "https://www.senat.fr/rap/l26-156-316/l26-156-3168.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Depuis la loi organique relative aux lois de finances (LOLF) de 2001, le budget de l'État est présenté par missions, programmes et actions. La mission « Immigration, asile et intégration » comprend le programme 303 « Immigration et asile », qui porte notamment la subvention pour charges de service public de l'OFPRA et l'allocation pour demandeur d'asile, et le programme 104 « Intégration et accès à la nationalité française ». Chaque automne, les rapporteurs spéciaux des commissions des finances analysent ces crédits avant le vote en séance. Le rapport sénatorial pour 2027, déposé le 19 novembre 2026, décrit un budget en baisse de 2 % en crédits de paiement.",
+    "acteurs": [
+     "Commission des finances du Sénat : contrôle et rapport spécial sur les crédits",
+     "Marie-Carole Ciuntu, rapporteure spéciale : auteure du rapport sur la mission",
+     "Ministère de l'Intérieur : responsable des programmes 303 et 104",
+     "OFPRA : opérateur financé par une subvention pour charges de service public",
+     "Parlement : vote des crédits en loi de finances"
+    ],
+    "notions": [
+     {
+      "terme": "Programme 303 « Immigration et asile »",
+      "def": "Programme budgétaire du ministère de l'Intérieur qui finance la garantie du droit d'asile (OFPRA, hébergement, allocation pour demandeur d'asile) et la lutte contre l'immigration irrégulière."
+     },
+     {
+      "terme": "Rapport spécial",
+      "def": "Rapport d'un parlementaire de la commission des finances qui analyse les crédits d'une mission budgétaire avant leur vote."
+     },
+     {
+      "terme": "Crédits de paiement (CP)",
+      "def": "Plafond des dépenses pouvant être payées dans l'année, à distinguer des autorisations d'engagement qui permettent de prendre des engagements juridiques."
+     },
+     {
+      "terme": "Subvention pour charges de service public",
+      "def": "Dotation versée par l'État à un opérateur, comme l'OFPRA, pour financer les missions de service public qui lui sont confiées."
+     }
+    ],
+    "analyse": "Une dotation en baisse avec des effectifs gelés oblige l'OFPRA à chercher des gains de productivité : organisation des entretiens, outils numériques, priorisation des dossiers. Les délais d'instruction ont des effets en chaîne : durée de prise en charge dans le dispositif d'accueil, coût de l'allocation pour demandeur d'asile, situation des personnes. Le rapport alimente le débat parlementaire, sans préjuger du vote final des crédits.",
+    "situation": {
+     "cas": "Attaché au service financier de l'OFPRA, vous devez préparer pour la direction une note sur les conséquences de la dotation 2027 pour l'activité d'instruction.",
+     "demarche": [
+      "Rassembler les données : projet annuel de performances, rapports parlementaires, exécution des années précédentes",
+      "Comparer la dotation 2027 aux dépenses de personnel et de fonctionnement prévues",
+      "Mesurer l'effet probable sur les délais et le stock de demandes, avec des hypothèses explicites",
+      "Proposer des leviers : organisation du travail, outils numériques, priorisation, mutualisations",
+      "Présenter des scénarios chiffrés et les points d'alerte à remonter à la tutelle"
+     ]
+    },
+    "questions": [
+     "Comment est financé l'OFPRA et qui exerce la tutelle sur l'office ?",
+     "Quel lien faites-vous entre les délais d'instruction et le coût global de l'asile ?",
+     "Qu'est-ce qu'un indicateur de performance au sens de la LOLF ? Donnez un exemple pour l'OFPRA."
+    ],
+    "themes": [
+     "T15",
+     "T08",
+     "T01"
+    ]
+   }
+  },
+  {
+   "theme": "Asile et protection",
+   "titre": "Violences de genre : le HCR alerte sur la fermeture d'espaces sûrs pour les femmes réfugiées faute de financements",
+   "resume": "Le 27 novembre 2026, à l'occasion des 16 jours d'activisme contre les violences basées sur le genre (25 novembre - 10 décembre), le HCR a présenté son rapport sur ces violences. Dans 14 opérations nationales, 171 espaces sûrs pour femmes et filles ont fermé en 2025 et il n'en reste que 203. Les programmes du HCR contre les violences de genre n'ont été financés qu'à moins d'un tiers de leurs besoins en 2025. Plus de 60 millions de femmes et de filles seraient exposées à des risques accrus, et seules 9 % des survivantes ont été orientées vers des services juridiques. Edem Wosornu, Haute-Commissaire adjointe chargée de la protection, a déclaré à Genève : « Nous ne devons pas confondre le silence avec la sécurité ».",
+   "enjeu": "Les violences sexuelles et de genre subies dans le pays d'origine ou sur le parcours migratoire sont au cœur de nombreuses demandes d'asile. Un futur attaché doit savoir repérer ces vulnérabilités, adapter l'entretien et orienter vers l'accompagnement adapté. Ce sujet prolonge la convention signée récemment entre l'Office français de l'immigration et de l'intégration (OFII) et l'OFPRA.",
+   "sources": [
+    {
+     "nom": "ONU Info, 27 novembre 2026",
+     "url": "https://news.un.org/fr/story/2026/11/1159915"
+    },
+    {
+     "nom": "OFPRA, signature de la convention OFII / OFPRA, novembre 2026",
+     "url": "https://www.ofpra.gouv.fr/actualites/signature-de-la-convention-ofii-ofpra-pour-renforcer-la-protection-des-personnes"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Point d'indice : nouvelle journée de grève et de manifestations dans la fonction publique le mardi 1er décembre",
+   "resume": "Les huit organisations syndicales représentatives de la fonction publique appellent à une journée de grève et de rassemblements le mardi 1er décembre 2026, par un communiqué intersyndical du 20 novembre. Elles demandent le dégel et la revalorisation du point d'indice, ainsi qu'une refonte des grilles indiciaires. Elles estiment inacceptable que le point d'indice reste gelé une quatrième année. Cette journée fait suite aux mobilisations du 5 et du 17 novembre. Un nouveau rendez-vous entre le Premier ministre et les organisations syndicales est annoncé pour le 11 décembre.",
+   "enjeu": "Le dialogue social et la politique de rémunération concernent tous les agents, y compris ceux de l'OFPRA. Un futur attaché, encadrant de proximité, doit connaître les règles du droit de grève dans la fonction publique et savoir organiser la continuité du service. Ce type de sujet se prête à une question d'oral sur la posture du manager.",
+   "sources": [
+    {
+     "nom": "Actu Alt Plus, 17 novembre 2026, mis à jour le 27 novembre 2026",
+     "url": "https://www.actu-alt-plus.com/idees-solutions/prochaine-greve-fonction-publique-date-apres-17-novembre-2026/43055/"
+    },
+    {
+     "nom": "Boursorama, agenda de la semaine du 30 novembre 2026",
+     "url": "https://boursorama.com/bourse/actualites/agenda-france-international-semaine-du-30-novembre-b1464fe64e2f5cc55b63f0977bb2ba6b"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Pays d'origine et géopolitique",
+   "titre": "Soudan : au Kordofan, plus de 15 000 nouvelles personnes déplacées en novembre selon l'OIM",
+   "resume": "Selon l'Organisation internationale pour les migrations (OIM), citée par ONU Info le 27 novembre 2026, plus de 383 000 personnes ont été déplacées dans la région du Kordofan entre octobre 2025 et octobre 2026. En novembre, plus de 15 000 personnes supplémentaires ont fui, dans 21 épisodes de déplacement recensés au Kordofan occidental. Près de 12 720 d'entre elles venaient de la seule localité d'Abu Zabad. Selon l'OIM, 70 % des ménages interrogés au Kordofan occidental ont des besoins de protection. Les déplacés se dirigent vers le Kordofan du Nord, le Nil Blanc et Khartoum.",
+   "enjeu": "Le Soudan figure parmi les nationalités importantes de la demande d'asile en France et en Europe. L'instruction doit s'appuyer sur une information actualisée, région par région, car la situation évolue vite et diffère entre le Darfour, le Kordofan et Khartoum. Les déplacements répétés illustrent l'absence d'alternative de protection interne fiable.",
+   "sources": [
+    {
+     "nom": "ONU Info, 27 novembre 2026",
+     "url": "https://news.un.org/fr/story/2026/11/1159913"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le rapport parlementaire sur le budget 2027 évoque une dotation de l'OFPRA en baisse et des effectifs gelés, alors que les délais d'instruction restent élevés. Vous êtes chef de section : quelles mesures proposez-vous pour maintenir la qualité de l'instruction tout en réduisant les délais ?",
+ "genere": "2026-11-30T07:38:06+01:00"
+}
