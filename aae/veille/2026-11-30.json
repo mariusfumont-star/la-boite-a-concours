@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-30",
+ "titre": "Budget 2027 : le Sénat aborde les dépenses ; Parcoursup 2027 en attente ; la droite l'emporte en Espagne",
+ "chapo": "Le Sénat entame aujourd'hui l'examen de la seconde partie du budget 2027, celle des dépenses, dont les crédits de l'école et de la fonction publique. Pour l'enseignement supérieur, l'ouverture de Parcoursup est fixée au 17 décembre, mais les universités attendent encore des consignes sur les nouveautés annoncées. À l'international, les élections espagnoles du 29 novembre donnent la première place au Parti populaire.",
+ "chiffres": [
+  {
+   "valeur": "1 588",
+   "libelle": "suppressions de postes d'enseignants titulaires prévues par le PLF 2027 (démographie scolaire)"
+  },
+  {
+   "valeur": "8 025",
+   "libelle": "créations nettes d'ETP dans la fonction publique d'État prévues par le PLF 2027"
+  },
+  {
+   "valeur": "1 046 000",
+   "libelle": "candidats à Parcoursup en 2026, soit 66 000 de plus qu'en 2025"
+  },
+  {
+   "valeur": "132",
+   "libelle": "sièges du PP en Espagne (décompte provisoire, sur 350 ; majorité à 176)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : le Sénat examine les dépenses à partir d'aujourd'hui, dont les crédits de l'école",
+   "resume": "Selon le Sénat, l'examen de la seconde partie du projet de loi de finances (PLF) pour 2027, consacrée aux dépenses, a lieu du lundi 30 novembre au mercredi 9 décembre. La première partie (recettes) a été examinée du 20 au 29 novembre. Le rapport de la commission des finances sur la mission « Enseignement scolaire » relève une hausse de 1,2 milliard d'euros, liée notamment à la contribution au compte d'affectation spéciale « Pensions », au glissement vieillesse-technicité et à la protection sociale complémentaire. Le projet prévoit la suppression de 1 588 emplois d'enseignants titulaires au titre de la baisse démographique, dont 1 250 dans le public et 338 dans le privé. Le ministre Édouard Geffray devait être auditionné sur le PLF par la commission de la culture du Sénat le 25 novembre.",
+   "enjeu": "Un attaché doit savoir suivre la procédure budgétaire : les crédits de l'école sont votés mission par mission, puis ventilés en programmes LOLF. Les suppressions de postes liées à la démographie posent la question de la carte scolaire et de l'équité territoriale. Les chiffres définitifs dépendront de la navette et du texte finalement adopté.",
+   "sources": [
+    {
+     "nom": "Sénat – Le PLF 2027 (la loi en clair)",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+    },
+    {
+     "nom": "Sénat – Rapport sur la mission Enseignement scolaire",
+     "url": "https://www.senat.fr/rap/l26-156-314/l26-156-314_mono.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le budget de l'État est fixé chaque année par une loi de finances, dont le cadre est la loi organique relative aux lois de finances (LOLF). Le PLF 2027 a été déposé à l'automne 2026. Il comprend une première partie (recettes et équilibre) et une seconde partie (dépenses par mission). Le Sénat examine en séance la seconde partie du 30 novembre au 9 décembre. La mission « Enseignement scolaire » est la première mission de l'État par ses moyens.",
+    "acteurs": [
+     "Ministre de l'Éducation nationale : défend les crédits et les schémas d'emplois devant le Parlement",
+     "Commission des finances du Sénat : rapporteurs spéciaux qui contrôlent et amendent les crédits",
+     "Commission de la culture du Sénat : avis budgétaire sur l'enseignement scolaire",
+     "Direction du budget (Bercy) : arbitrages et plafonds d'emplois",
+     "Rectorats : répartition des moyens entre départements et établissements"
+    ],
+    "notions": [
+     {
+      "terme": "Mission / programme / action (LOLF)",
+      "def": "Une mission regroupe des programmes concourant à une politique publique ; chaque programme est confié à un responsable qui rend compte de sa performance."
+     },
+     {
+      "terme": "Schéma d'emplois",
+      "def": "Solde entre les entrées et les sorties d'agents sur une année, qui traduit les créations ou suppressions de postes."
+     },
+     {
+      "terme": "Glissement vieillesse-technicité (GVT)",
+      "def": "Évolution de la masse salariale due à l'avancement d'échelon et aux changements de grade des agents."
+     },
+     {
+      "terme": "Navette parlementaire",
+      "def": "Va-et-vient du texte entre l'Assemblée nationale et le Sénat jusqu'à un texte identique, ou recours à la commission mixte paritaire."
+     }
+    ],
+    "analyse": "Ce dossier montre l'arbitrage entre contrainte budgétaire et évolution démographique : moins d'élèves ne signifie pas moins de besoins, notamment en zone rurale ou en éducation prioritaire. Pour un cadre, l'enjeu est de traduire les dotations en moyens concrets (dotations horaires globales, carte des formations) en dialogue avec les collectivités. Le risque est de décider sur des chiffres encore provisoires, puisque le vote final n'est pas acquis.",
+    "situation": {
+     "cas": "Secrétaire général d'académie, vous apprenez qu'une baisse de dotation en emplois est envisagée pour la prochaine rentrée alors que le budget n'est pas adopté. Comment préparez-vous la répartition des moyens ?",
+     "demarche": [
+      "Rappeler le stade de la procédure : seul le texte voté fait foi, préparer plusieurs scénarios",
+      "Analyser les prévisions d'effectifs par département et par établissement",
+      "Identifier les zones fragiles (rural, éducation prioritaire) et les priorités nationales",
+      "Consulter les instances de dialogue social avant toute décision de répartition",
+      "Communiquer de façon transparente aux chefs d'établissement et aux élus"
+     ]
+    },
+    "questions": [
+     "Comment est voté le budget de l'État et quel est le rôle du Sénat ?",
+     "Qu'est-ce que la LOLF et qu'a-t-elle changé pour les gestionnaires publics ?",
+     "Comment répartir des moyens en baisse sans dégrader l'équité territoriale ?"
+    ],
+    "themes": [
+     "T08",
+     "T12",
+     "T14"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "PLF 2027 : des créations nettes de postes dans l'État, mais un Sénat qui prévoit des économies sur les agents",
+   "resume": "Selon Acteurs publics, le PLF 2027 prévoit une création nette de 8 025 équivalents temps plein dans la fonction publique d'État, malgré les efforts annoncés sur la masse salariale. Le ministère de la Fonction publique indique que trois mesures et un chantier pluriannuel ont été annoncés lors du rendez-vous salarial, et qu'ils n'entreront en vigueur que si le PLF 2027 est adopté. Parmi elles figurent le décompte de l'expérience professionnelle et l'amélioration des promotions. Le Sénat a, de son côté, rogné le supplément familial de traitement et le temps partiel thérapeutique dans son examen, d'après Acteurs publics. Un article du projet de loi prévoit enfin de rendre visible la part des crédits de chaque ministère consacrée aux pensions.",
+   "enjeu": "Les mesures statutaires et indemnitaires dépendent du vote du budget : un attaché doit distinguer ce qui est annoncé de ce qui est adopté. Ce dossier illustre l'équilibre entre maîtrise de la dépense publique et attractivité des carrières. À l'oral, savoir citer les leviers RH (promotion, rémunération, protection sociale) est utile.",
+   "sources": [
+    {
+     "nom": "Acteurs publics – 8 000 postes nets dans l'État",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-gouvernement-projette-la-creation-nette-de-8-000-postes-de-fonctionnaires-de-letat/"
+    },
+    {
+     "nom": "Ministère de la Fonction publique – Rendez-vous salarial",
+     "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/retour-sur-le-rendez-vous-salarial-de-la-fonction-publique"
+    },
+    {
+     "nom": "Acteurs publics – Le Sénat et le SFT",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-senat-rabote-le-supplement-familial-de-traitement-et-le-temps-partiel-therapeutique-des-fonctionnaires/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Enseignement supérieur",
+   "titre": "Parcoursup : ouverture le 17 décembre, mais les universités attendent des précisions sur les nouveautés 2027",
+   "resume": "Selon Service-public.fr, le calendrier publié début novembre fixe l'ouverture de la plateforme Parcoursup au jeudi 17 décembre 2026. La phase de paramétrage des formations a démarré le 12 novembre, d'après le Bulletin officiel du 24 septembre. Selon L'Étudiant (9 novembre), les établissements ne savent pas précisément quelles évolutions seront appliquées après la mobilisation lycéenne et les promesses de transparence faites par le gouvernement. Le bilan 2026 du ministère recense 1 046 000 candidats, soit 66 000 de plus qu'en 2025. Une aide de 500 euros est prévue pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur.",
+   "enjeu": "Parcoursup est le principal outil d'accès à l'enseignement supérieur et un sujet récurrent d'oral : transparence des algorithmes locaux, équité d'accès, orientation. Un attaché doit pouvoir expliquer le calendrier et le rôle des acteurs (lycées, universités, rectorats).",
+   "sources": [
+    {
+     "nom": "Service-public.fr – Calendrier Parcoursup",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17923?lang=fr"
+    },
+    {
+     "nom": "Ministère de l'Enseignement supérieur – Bilan Parcoursup 2026",
+     "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-10/Bilan%20de%20la%20proc%C3%A9dure%20d%27admission%20Parcoursup%202026.pdf"
+    },
+    {
+     "nom": "L'Étudiant – Parcoursup 2027, formations dans le flou",
+     "url": "https://www.letudiant.fr/etudes/parcoursup/parcoursup-2027-face-aux-nouveautes-annoncees-les-formations-dans-le-flou.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Espagne : le Parti populaire arrive en tête des législatives, Vox progresse",
+   "resume": "Selon le décompte provisoire du ministère espagnol de l'Intérieur relayé par la presse, le Parti populaire (PP) d'Alberto Núñez Feijóo obtient 132 sièges sur 350 aux législatives du 29 novembre 2026. Le PSOE de Pedro Sánchez en obtient 116 et Vox 52. La majorité absolue est fixée à 176 sièges. Pedro Sánchez a reconnu la victoire du PP et a appelé Alberto Núñez Feijóo pour le féliciter. La participation dépasserait 78 %, selon les sources citées. Les chiffres restent provisoires et varient légèrement selon les médias.",
+   "enjeu": "Un futur attaché doit comprendre les conséquences d'un changement de majorité chez un grand partenaire européen : orientation de l'Espagne au Conseil de l'UE, positions sur le budget européen, l'Ukraine et les migrations. Pour la France, c'est aussi un partenaire en matière d'Erasmus+ et de coopération universitaire.",
+   "sources": [
+    {
+     "nom": "Toute l'Europe",
+     "url": "https://touteleurope.eu/vie-politique-des-etats-membres/elections-en-espagne-pedro-sanchez-et-le-psoe-devances-par-le-parti-populaire-d-alberto-nunez-feijoo-l-extreme-droite-vers-une-percee-historique"
+    },
+    {
+     "nom": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2303821/espagne-sanchez-elections-vox-extreme-droite"
+    },
+    {
+     "nom": "Libnanews – décompte provisoire",
+     "url": "https://libnanews.com/legislatives-espagnoles-le-pp-et-vox-au-dessus-de-la-majorite-dans-le-decompte-provisoire/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le Sénat examine les crédits de l'école alors que 1 588 suppressions de postes d'enseignants sont prévues : comment, en tant qu'attaché, répartiriez-vous des moyens en baisse sans accroître les inégalités entre territoires ?",
+ "genere": "2026-11-30T09:00:00+01:00"
+}
