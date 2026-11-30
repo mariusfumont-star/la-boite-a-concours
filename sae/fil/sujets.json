@@ -1,6 +1,201 @@
 {
- "derniere_veille": "2026-11-29",
+ "derniere_veille": "2026-11-30",
  "sujets": [
+  {
+   "id": "espagne-legislatives",
+   "rubrique": "Union européenne",
+   "titre": "Espagne : législatives anticipées et alternance",
+   "resume": "Le 29 novembre, le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées (132 à 134 sièges). Avec Vox (52 à 53 sièges), le bloc de droite dépasse la majorité absolue de 176 sièges. Pedro Sánchez reconnaît sa défaite après huit ans au pouvoir. Emmanuel Macron félicite le vainqueur.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "L'Espagne est la quatrième économie de la zone euro et un partenaire central de la France au Conseil européen (Méditerranée, migration, budget). Une nouvelle majorité peut modifier les équilibres au Conseil pendant la négociation du cadre financier 2028-2034. Savoir expliquer ce qu'engage un message de félicitations d'un chef d'État.",
+   "carte": {
+    "centre": "Législatives espagnoles",
+    "branches": [
+     {
+      "t": "Résultats",
+      "f": [
+       "Vote le 29 nov., après dissolution des Cortes le 6 oct.",
+       "PP : 132 à 134 sièges",
+       "PSOE : environ 115 à 117 sièges",
+       "Vox : 52 à 53 sièges, contre 33 auparavant",
+       "Majorité absolue : 176 sièges sur 350",
+       "Participation : environ 79 %"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Alberto Núñez Feijóo (PP) : « changement radical »",
+       "Pedro Sánchez (PSOE) reconnaît sa défaite",
+       "Santiago Abascal (Vox)"
+      ]
+     },
+     {
+      "t": "Réactions",
+      "f": [
+       "Emmanuel Macron félicite Feijóo et remercie Sánchez",
+       "« Pour une Europe plus forte et plus souveraine »",
+       "Ursula von der Leyen félicite Feijóo",
+       "Giorgia Meloni félicite Feijóo et Abascal"
+      ]
+     },
+     {
+      "t": "Enjeux européens",
+      "f": [
+       "Équilibres au Conseil européen",
+       "Négociation du cadre financier 2028-2034",
+       "Continuité de la relation franco-espagnole"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-06",
+     "t": "Dissolution des Cortes et convocation d'élections anticipées en Espagne.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Le PP remporte les législatives ; avec Vox, il dépasse la majorité absolue.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Emmanuel Macron félicite Alberto Núñez Feijóo et remercie Pedro Sánchez.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "gaza-force-stabilisation",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Gaza : Force internationale de stabilisation",
+   "resume": "Le 29 novembre, le cabinet de sécurité israélien approuve un déploiement pilote de la Force internationale de stabilisation (FIS) à Gaza, sous pression américaine. Israël lui assigne pour seule mission le désarmement du Hamas. Aucune date de déploiement n'est fixée.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "La FIS est un instrument central du cadre de cessez-le-feu soutenu par les États-Unis ; la France et le Royaume-Uni ont contribué en 2025 à lui donner une base juridique au Conseil de sécurité. Distinguer une force autorisée par le Conseil de sécurité d'une opération de maintien de la paix des Nations unies.",
+   "carte": {
+    "centre": "FIS à Gaza",
+    "branches": [
+     {
+      "t": "Décision israélienne",
+      "f": [
+       "29 nov. : déploiement initial à titre pilote",
+       "Approuvé en juillet, puis bloqué",
+       "Décision sous pression des États-Unis"
+      ]
+     },
+     {
+      "t": "Mandat selon Israël",
+      "f": [
+       "Seule mission : désarmement du Hamas",
+       "Pas de reconstruction avant démilitarisation complète"
+      ]
+     },
+     {
+      "t": "Mise en œuvre",
+      "f": [
+       "Aucune date annoncée",
+       "Premiers contingents possibles : Maroc, Ouganda (presse)",
+       "Accord sur le statut des forces signé par Israël (Nikolaï Mladenov, Conseil de la paix)"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Base posée au Conseil de sécurité en 2025",
+       "Contribution française et britannique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Le cabinet de sécurité israélien approuve un déploiement pilote de la FIS à Gaza, après l'avoir approuvé en juillet puis bloqué.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "rubrique": "Organisations internationales",
+   "titre": "ONU et organisations internationales",
+   "resume": "Course à la succession d'António Guterres, réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines) ; la FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+   "statut": "En cours",
+   "maj": "2026-11-30",
+   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026 ; savoir présenter le processus de désignation et les organes de l'ONU. La sécurité alimentaire croise conflits, climat et financement de l'aide humanitaire ; l'accès humanitaire est un point d'oral classique. Le rejet par le TIDM de la demande argentine illustre le règlement des différends de la convention sur le droit de la mer et les limites de la compétence des juridictions sur la souveraineté territoriale.",
+   "carte": {
+    "centre": "ONU",
+    "branches": [
+     {
+      "t": "Succession de Guterres",
+      "f": [
+       "Mandat achevé le 31 décembre 2026",
+       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)"
+      ]
+     },
+     {
+      "t": "Autres",
+      "f": [
+       "Houngbo réélu à la tête de l'OIT",
+       "Conseil de la paix pour Gaza",
+       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+      ]
+     },
+     {
+      "t": "Sécurité alimentaire",
+      "f": [
+       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+       "16 foyers de faim aiguë, contre 13 en juin",
+       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+      ]
+     },
+     {
+      "t": "Droit de la mer",
+      "f": [
+       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+       "Cible : projet pétrolier Sea Lion, au large des Malouines",
+       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+       "Pablo Quirno juge « biaisée » la lecture britannique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-28",
+     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Arrêt de la CIJ sur les Rohingyas.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
   {
    "id": "commerce-ue-etats-unis",
    "rubrique": "Union européenne",
@@ -296,63 +491,6 @@
     {
      "d": "2026-11-26",
      "t": "La France présente ses condoléances et rappelle son attachement à la souveraineté de la Libye.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "onu",
-   "rubrique": "Organisations internationales",
-   "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres, réélection à l'OIT, Conseil de la paix pour Gaza, arrêt de la CIJ sur les Rohingyas ; la FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026 ; savoir présenter le processus de désignation et les organes de l'ONU. La sécurité alimentaire croise conflits, climat et financement de l'aide humanitaire ; l'accès humanitaire est un point d'oral classique.",
-   "carte": {
-    "centre": "ONU",
-    "branches": [
-     {
-      "t": "Succession de Guterres",
-      "f": [
-       "Mandat achevé le 31 décembre 2026",
-       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)"
-      ]
-     },
-     {
-      "t": "Autres",
-      "f": [
-       "Houngbo réélu à la tête de l'OIT",
-       "Conseil de la paix pour Gaza",
-       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-      ]
-     },
-     {
-      "t": "Sécurité alimentaire",
-      "f": [
-       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-       "16 foyers de faim aiguë, contre 13 en juin",
-       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-05",
-     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ sur les Rohingyas.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
      "v": "2026-11-28"
     }
    ]
