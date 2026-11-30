@@ -1,0 +1,180 @@
+{
+ "date": "2026-11-30",
+ "titre": "Grève dans la fonction publique le 1er décembre, le Sénat adopte la partie « recettes » du budget 2027, rappel sur le plan hiver à Paris, victoire de la droite en Espagne et frappes meurtrières en Birmanie",
+ "chapo": "Huit organisations syndicales appellent les agents publics à la grève le mardi 1er décembre, et la CGT a déposé un préavis couvrant les personnels de la Ville de Paris. Le Sénat a adopté le 29 novembre la première partie du projet de loi de finances pour 2027, après avoir allégé l'effort demandé aux collectivités. À l'international, le Parti populaire remporte les législatives espagnoles et pourrait gouverner avec Vox, tandis que des frappes aériennes de l'armée birmane ont fait des dizaines de morts civils.",
+ "chiffres": [
+  {
+   "valeur": "8",
+   "libelle": "organisations syndicales appelant à la grève dans la fonction publique le 1er décembre 2026"
+  },
+  {
+   "valeur": "194 contre 119",
+   "libelle": "vote du Sénat sur la partie « recettes » du PLF 2027, le 29 novembre"
+  },
+  {
+   "valeur": "132 + 52",
+   "libelle": "sièges du PP et de Vox au Congrès espagnol, au-dessus de la majorité absolue de 176"
+  },
+  {
+   "valeur": "116",
+   "libelle": "sièges obtenus par le PSOE de Pedro Sánchez"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Grève du 1er décembre : huit syndicats mobilisent les agents publics, la CGT couvre les personnels de la Ville de Paris",
+   "resume": "Huit organisations syndicales (CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP) appellent l'ensemble des agents publics à une journée de grève et d'action le mardi 1er décembre 2026, selon leur communiqué commun du 20 novembre. Les revendications sont d'abord salariales : revalorisation du point d'indice, suppression du jour de carence et maintien de la rémunération à 100 % en congé de maladie ordinaire. Le comité des syndicats CGT de la Ville de Paris a déposé un préavis couvrant l'ensemble des personnels de la Ville et des administrations annexes pour cette journée ; il a été reçu à la direction des ressources humaines (DRH) le 27 novembre. Ce préavis fait suite à un préavis reconductible courant du 16 au 30 novembre. Aucun appel national n'est annoncé à la SNCF ni à la RATP. Les élections professionnelles de la fonction publique se tiennent ensuite du 3 au 10 décembre.",
+   "enjeu": "Un encadrant intermédiaire doit savoir organiser la continuité du service un jour de grève, dans le respect du droit de grève. La journée précède les élections professionnelles, moment clé du dialogue social qui fixe la représentativité des syndicats dans les instances de la Ville.",
+   "sources": [
+    {
+     "nom": "Fédération CGT des services publics, novembre 2026",
+     "url": "https://www.cgtservicespublics.fr/les-luttes/actualite-des-luttes-2026/preavis-de-greve-locaux/article/75-le-comite-des-syndicats-de-la-ville-de-paris-depose-un-preavis-de-greve-pour"
+    },
+    {
+     "nom": "Mobility Center, novembre 2026",
+     "url": "https://mobilitycenter.fr/greve-1er-decembre-2026-fonction-publique-sncf-ratp-preavis-ouverts/"
+    },
+    {
+     "nom": "SGEN-CFDT Académie de Paris, novembre 2026",
+     "url": "https://paris.sgen-cfdt.fr/actu/greve-du-1er-decembre-peser-sur-les-decisions-relatives-au-budget-dont-les-lignes-se-discutent-en-ce-moment/"
+    },
+    {
+     "nom": "CGT Ville de Paris, préavis du 16 au 30 novembre 2026",
+     "url": "https://cgtvilledeparis.fr/toutes-et-tous-en-greve-et-dans-la-rue-le-17-novembre-2026-preavis-du-16-au-30-novembre/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le droit de grève est reconnu par le préambule de la Constitution de 1946 et s'exerce « dans le cadre des lois qui le réglementent ». Dans les services publics, la grève doit être précédée d'un préavis déposé par une organisation syndicale représentative au moins cinq jours francs avant son déclenchement, avec ses motifs, sa date et sa durée. La journée du 1er décembre 2026 s'inscrit dans une série de mobilisations de l'automne portant sur les rémunérations et la protection sociale des agents. Elle intervient pendant l'examen du budget 2027 au Parlement et juste avant les élections professionnelles du 3 au 10 décembre.",
+    "acteurs": [
+     "Organisations syndicales de la fonction publique : appel commun à la grève et revendications salariales",
+     "Comité des syndicats CGT de la Ville de Paris : dépôt du préavis couvrant les personnels de la Ville",
+     "Direction des ressources humaines (DRH) de la Ville : interlocutrice des syndicats, reçus le 27 novembre",
+     "Encadrants des services : organisation du service et information des usagers",
+     "Gouvernement : interlocuteur des syndicats sur le point d'indice et le jour de carence"
+    ],
+    "notions": [
+     {
+      "terme": "Préavis de grève",
+      "def": "Document déposé par un syndicat représentatif au moins cinq jours francs avant une grève dans un service public, précisant les motifs, le lieu, la date et la durée du mouvement."
+     },
+     {
+      "terme": "Jour de carence",
+      "def": "Premier jour d'un congé de maladie ordinaire qui n'est pas rémunéré pour l'agent public."
+     },
+     {
+      "terme": "Point d'indice",
+      "def": "Valeur monétaire servant de base au calcul du traitement des fonctionnaires : traitement brut = indice majoré × valeur du point."
+     },
+     {
+      "terme": "Élections professionnelles",
+      "def": "Scrutin organisé tous les quatre ans pour désigner les représentants du personnel dans les instances de dialogue social (comités sociaux, commissions administratives paritaires) et mesurer la représentativité syndicale."
+     },
+     {
+      "terme": "Retenue pour fait de grève",
+      "def": "Dans la fonction publique territoriale, la retenue pour fait de grève est proportionnelle à la durée de l'absence."
+     }
+    ],
+    "analyse": "Le jour de grève, le cadre intermédiaire recense les agents présents, adapte l'organisation et informe les usagers des éventuelles fermetures. Il respecte strictement le droit de grève : aucune pression sur les agents, aucune mention discriminatoire. Il transmet les informations nécessaires au calcul des retenues selon les consignes de la DRH. La période des élections professionnelles impose aussi une stricte neutralité de l'encadrement vis-à-vis des listes syndicales.",
+    "situation": {
+     "cas": "Secrétaire administratif en mairie d'arrondissement, vous apprenez la veille que plusieurs agents de l'accueil seront en grève le 1er décembre. Comment organisez-vous la journée ?",
+     "demarche": [
+      "Vérifier les consignes de la hiérarchie et de la DRH sur la gestion de la journée de grève",
+      "Recenser les agents présents sans exercer de pression sur les grévistes",
+      "Hiérarchiser les missions prioritaires (état civil, accueil des publics fragiles) et réorganiser les postes",
+      "Informer les usagers par affichage et sur le site de la mairie des services réduits",
+      "Faire remonter le bilan de la journée et les absences pour le traitement de la paie"
+     ]
+    },
+    "questions": [
+     "Quelles sont les règles du droit de grève dans la fonction publique territoriale ?",
+     "Comment concilier droit de grève et continuité du service public ?",
+     "Quel est le rôle des élections professionnelles dans le dialogue social ?"
+    ],
+    "themes": [
+     "T05",
+     "T13",
+     "T15"
+    ]
+   }
+  },
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du projet de loi de finances",
+   "resume": "Le Sénat a adopté le dimanche 29 novembre 2026 la première partie du projet de loi de finances (PLF) pour 2027, consacrée aux recettes, par 194 voix contre 119. Les sénateurs ont auparavant allégé l'effort demandé aux collectivités locales par rapport à la version du Gouvernement. Le Sénat examine le texte initial du Gouvernement, l'Assemblée nationale ayant rejeté cette première partie début novembre. Les crédits de la seconde partie, consacrée aux dépenses, restent à examiner. Le texte n'est pas définitif : une commission mixte paritaire et une lecture définitive pourront suivre.",
+   "enjeu": "Le montant final de l'effort des collectivités pèsera directement sur le budget primitif 2027 de la Ville de Paris, voté en décembre. Un futur SA doit connaître les étapes de la procédure budgétaire de l'État et le rôle du Sénat, représentant des collectivités territoriales.",
+   "sources": [
+    {
+     "nom": "Banque des Territoires (Localtis), novembre 2026",
+     "url": "https://www.banquedesterritoires.fr/plf-le-senat-adopte-la-partie-recettes-apres-avoir-allege-leffort-demande-aux-collectivites"
+    },
+    {
+     "nom": "La Gazette des communes, novembre 2026",
+     "url": "https://www.lagazettedescommunes.com/club-finances/finances-publiques/lois-de-finances/plf-2027-le-senat-reduit-la-facture-des-collectivites-de-3-milliards-deuros.7CGSYQOHY5BBPKKLTJEA73LDIY.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Hébergement d'urgence et plan hiver : qui fait quoi à Paris ?",
+   "resume": "Chaque hiver, la Ville de Paris met en œuvre un plan hivernal pour renforcer l'accueil des personnes sans abri, en lien avec l'État. Lors de l'hiver 2025-2026, la Ville avait par exemple ouvert un centre d'hébergement dans un ancien magasin de sport porte de Saint-Cloud (16e), du 27 novembre 2025 au 31 mars 2026. En cas de vague de froid, le dispositif « grand froid » est déclenché par la préfecture et permet l'ouverture de places supplémentaires. Selon le rapport d'orientations budgétaires 2027, la Ville vise une multiplication par quatre de ses capacités d'hébergement d'urgence, de 1 000 à 4 000 places sur la mandature, avec 50 millions d'euros de crédits supplémentaires.",
+   "enjeu": "À l'approche de l'hiver, un SA doit savoir distinguer la compétence de l'État en matière d'hébergement d'urgence et l'action volontaire de la Ville. C'est un sujet classique de cas pratique : ouverture d'un site, information des usagers, coordination avec les associations.",
+   "sources": [
+    {
+     "nom": "Ville de Paris, plan hiver",
+     "url": "https://www.paris.fr/pages/la-ville-de-paris-declenche-son-plan-d-urgence-hivernal-20058"
+    },
+    {
+     "nom": "Ville de Paris, vague de froid et hébergement d'urgence",
+     "url": "https://www.paris.fr/pages/vague-de-froid-l-hebergement-d-urgence-renforce-pour-les-sans-abri-16734"
+    },
+    {
+     "nom": "Ville de Paris, rapport d'orientations budgétaires 2027, novembre 2026",
+     "url": "https://www.paris.fr/pages/le-rapport-d-orientations-budgetaires-presente-les-priorites-de-la-ville-pour-2027-37253"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Espagne : le Parti populaire remporte les législatives et pourrait gouverner avec Vox",
+   "resume": "Les élections législatives anticipées du dimanche 29 novembre 2026 en Espagne ont été remportées par le Parti populaire (PP, droite) d'Alberto Núñez Feijóo. Selon des résultats quasi définitifs rapportés par France 24 et franceinfo, le PP obtient 132 sièges sur 350 au Congrès des députés, avec environ 32,5 % des voix. Le parti d'extrême droite Vox, dirigé par Santiago Abascal, obtient 52 sièges, soit 19 de plus qu'en 2023. Ensemble, le PP et Vox dépassent le seuil de la majorité absolue, fixé à 176 sièges. Le Parti socialiste (PSOE) du chef du Gouvernement sortant Pedro Sánchez arrive deuxième avec 116 sièges. Alberto Núñez Feijóo a estimé que les Espagnols avaient demandé « un changement radical ».",
+   "enjeu": "L'Espagne est un partenaire majeur de la France au sein de l'Union européenne. Un changement de majorité à Madrid peut modifier les équilibres au Conseil de l'UE, notamment sur les migrations, le budget européen et le climat.",
+   "sources": [
+    {
+     "nom": "France 24, 30 novembre 2026",
+     "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
+    },
+    {
+     "nom": "France 24, 29 novembre 2026",
+     "url": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats"
+    },
+    {
+     "nom": "franceinfo, 30 novembre 2026",
+     "url": "https://www.franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Birmanie : des frappes aériennes de l'armée font des dizaines de morts lors d'un mariage et sur un marché",
+   "resume": "Le week-end des 28 et 29 novembre 2026, des frappes aériennes de l'armée birmane ont touché une réception de mariage dans l'est du pays et un marché à Mrauk-U, dans l'État d'Arakan (Rakhine), à l'ouest. Selon France 24 et l'AFP, une cinquantaine de personnes ont été tuées selon les estimations hautes. Un responsable humanitaire local a fait état de 21 morts lors de la frappe sur le mariage, dont des enfants. Un journaliste de l'AFP a compté 28 corps au cimetière de Mrauk-U dimanche. Les bilans varient selon les sources et n'ont pas pu être vérifiés de manière indépendante ; l'armée n'a pas pu être jointe.",
+   "enjeu": "La Birmanie est en guerre civile depuis le coup d'État militaire de février 2021. Le sujet illustre les enjeux de protection des civils et du droit international humanitaire, notions de culture générale attendues à l'oral.",
+   "sources": [
+    {
+     "nom": "France 24, 29 novembre 2026",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261129-cinquante-personnes-tu%C3%A9es-dans-des-frappes-de-la-junte-militaire-en-birmanie"
+    },
+    {
+     "nom": "La Libre Belgique (AFP), 29 novembre 2026",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/11/29/birmanie-une-cinquantaine-de-morts-apres-des-frappes-aeriennes-VLUHHXXRDFFPTL6FGY4RT5LX6Q/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif encadrant une équipe d'accueil en mairie d'arrondissement, vous apprenez qu'une partie de vos agents sera en grève le 1er décembre, jour où un public important est attendu. Comment conciliez-vous le respect du droit de grève et la continuité du service public ?",
+ "genere": "2026-11-30T06:56:42+01:00"
+}
