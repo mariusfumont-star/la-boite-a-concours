@@ -1,0 +1,134 @@
+{
+ "date": "2026-11-30",
+ "titre": "Finances locales : une mission parlementaire propose une refonte, nouvelle lecture du budget de la Sécurité sociale et promotion interne simplifiée",
+ "chapo": "Une mission parlementaire a remis le 18 novembre au Premier ministre des propositions pour réformer en profondeur les finances locales. Après l'échec de la commission mixte paritaire du 26 novembre, le projet de loi de financement de la sécurité sociale pour 2027 repart en nouvelle lecture à l'Assemblée nationale. À partir du 1er décembre, les listes d'aptitude de promotion interne de plusieurs cadres d'emplois de catégorie A+ ne seront plus publiées au Journal officiel.",
+ "chiffres": [
+  {
+   "valeur": "3",
+   "libelle": "parlementaires chargés de la mission sur les finances locales (deux députés, une sénatrice)"
+  },
+  {
+   "valeur": "26 novembre",
+   "libelle": "échec de la commission mixte paritaire sur le budget 2027 de la Sécurité sociale"
+  },
+  {
+   "valeur": "7 décembre",
+   "libelle": "examen en séance, à l'Assemblée nationale, de la nouvelle lecture du budget de la Sécurité sociale"
+  },
+  {
+   "valeur": "1er décembre 2026",
+   "libelle": "fin de la publication au Journal officiel de certaines listes d'aptitude de promotion interne"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Une mission parlementaire veut « redonner aux collectivités les moyens de leur action »",
+   "resume": "Le 18 novembre 2026, les députés Jean-René Cazeneuve (Gers) et Christine Pirès Beaune (Puy-de-Dôme) et la sénatrice Sylvie Vermeillet (Jura) ont remis leur rapport au Premier ministre, à la ministre de l'Aménagement du territoire et de la Décentralisation et au ministre des Comptes publics. Cette mission leur avait été confiée fin avril 2026 par Sébastien Lecornu ; une note d'étape avait été rendue en juillet. Le rapport propose de faire contribuer les locataires à la taxe foncière, de réviser les bases de cette taxe et de créer une « contribution territoriale écologique » partagée entre intercommunalités et régions. Il recommande de relancer la réforme de la dotation globale de fonctionnement (DGF) et de préserver les dotations d'investissement, le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) et le fonds vert. Il préconise aussi une loi de programmation des finances publiques locales et la suppression de la double comptabilité entre collectivités et direction générale des finances publiques (DGFiP).",
+   "enjeu": "Ce rapport alimente le débat sur l'autonomie financière des collectivités, sujet classique de note et de questions en finances. Le candidat doit savoir distinguer ressources fiscales, dotations et péréquation, et connaître les grands outils cités : DGF, FCTVA, fonds de péréquation des ressources intercommunales et communales (FPIC), droits de mutation à titre onéreux (DMTO).",
+   "sources": [
+    {
+     "nom": "Banque des Territoires (Localtis), 19 novembre 2026",
+     "url": "https://www.banquedesterritoires.fr/finances-locales-les-parlementaires-en-mission-veulent-redonner-aux-collectivites-les-moyens-de"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Depuis la suppression de la taxe d'habitation sur les résidences principales, les collectivités dépendent davantage de fractions d'impôts nationaux et de dotations. Le principe d'autonomie financière est inscrit à l'article 72-2 de la Constitution depuis la révision constitutionnelle de 2003. Le Premier ministre a confié fin avril 2026 une mission à trois parlementaires ; une note d'étape sur la contribution des collectivités au redressement des comptes publics a été remise en juillet, puis le rapport final le 18 novembre 2026. Ce rapport intervient en pleine discussion du projet de loi de finances pour 2027.",
+    "acteurs": [
+     "Jean-René Cazeneuve, député du Gers : co-auteur du rapport",
+     "Christine Pirès Beaune, députée du Puy-de-Dôme : co-autrice du rapport",
+     "Sylvie Vermeillet, sénatrice du Jura : co-autrice du rapport",
+     "Sébastien Lecornu, Premier ministre : commanditaire de la mission",
+     "Communes, intercommunalités, départements et régions : premiers concernés par les propositions"
+    ],
+    "notions": [
+     {
+      "terme": "Dotation globale de fonctionnement (DGF)",
+      "def": "Principal concours financier de l'État aux collectivités, versé chaque année pour financer leur fonctionnement ; elle comprend une part forfaitaire et des parts de péréquation."
+     },
+     {
+      "terme": "Péréquation",
+      "def": "Mécanisme de redistribution visant à réduire les écarts de richesse entre collectivités. Elle est verticale (de l'État vers les collectivités) ou horizontale (entre collectivités, comme le FPIC)."
+     },
+     {
+      "terme": "Autonomie financière",
+      "def": "Principe constitutionnel selon lequel les recettes fiscales et autres ressources propres représentent une part déterminante de l'ensemble des ressources de chaque catégorie de collectivités."
+     },
+     {
+      "terme": "Taxe foncière sur les propriétés bâties",
+      "def": "Impôt local dû par les propriétaires de locaux bâtis, calculé sur la valeur locative cadastrale ; c'est aujourd'hui la principale recette fiscale des communes."
+     }
+    ],
+    "analyse": "Ces propositions ne sont pas encore des décisions : elles devront être reprises dans des lois pour s'appliquer. Si elles l'étaient, les services financiers devraient revoir leurs prévisions de recettes, notamment fiscales. Une révision des bases foncières modifierait la répartition de l'impôt entre contribuables. Une loi de programmation donnerait plus de visibilité pluriannuelle aux budgets locaux.",
+    "situation": {
+     "cas": "Rédacteur au service des finances d'une commune de Guadeloupe, vous devez préparer pour le maire une note de synthèse sur les propositions du rapport et leurs effets possibles sur le budget communal.",
+     "demarche": [
+      "Lire le rapport et les analyses de la presse spécialisée",
+      "Identifier les recettes de la commune concernées (taxe foncière, DGF, FCTVA, péréquation)",
+      "Distinguer les propositions et le droit en vigueur",
+      "Évaluer les effets possibles en ordre de grandeur, avec prudence",
+      "Rédiger une note structurée et neutre, avec des points de vigilance pour la préparation budgétaire"
+     ]
+    },
+    "questions": [
+     "Quelles sont les principales ressources d'une commune ?",
+     "Qu'est-ce que la péréquation et pourquoi est-elle nécessaire ?",
+     "Que recouvre le principe d'autonomie financière des collectivités ?"
+    ],
+    "themes": [
+     "T05",
+     "T06"
+    ]
+   }
+  },
+  {
+   "theme": "Action sanitaire et sociale",
+   "titre": "Budget 2027 de la Sécurité sociale : échec de la commission mixte paritaire, nouvelle lecture à l'Assemblée",
+   "resume": "Le 26 novembre 2026, la commission mixte paritaire (CMP), composée de sept députés et sept sénateurs, n'a pas trouvé d'accord sur le projet de loi de financement de la sécurité sociale (PLFSS) pour 2027. Les débats ont pris fin après le vote négatif des députés dès la partie recettes ; le Sénat avait adopté sa version une semaine plus tôt. Parmi les désaccords figure la mesure introduite par la majorité sénatoriale sur la réforme des retraites. Le texte repart en nouvelle lecture : examen en commission des affaires sociales de l'Assemblée nationale le lundi 30 novembre, puis en séance le 7 décembre. Le Premier ministre, Sébastien Lecornu, a pris acte de l'échec et doit recevoir les présidents des groupes parlementaires.",
+   "enjeu": "Le budget de la Sécurité sociale fixe le cadre des prestations sociales, dont certaines sont versées ou complétées par les départements et les centres communaux d'action sociale (CCAS). Le candidat doit connaître la procédure parlementaire (navette, commission mixte paritaire, nouvelle lecture, dernier mot de l'Assemblée) et ses délais constitutionnels.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 26 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+    },
+    {
+     "nom": "Union nationale des centres communaux d'action sociale (UNCCAS), 12 novembre 2026",
+     "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent"
+    }
+   ],
+   "fiche_enc": "sKlnN5Dbz+4nNHaZQ5WUVoarRvl7/AXKeAs2eWWujhxifUN/BWe2z7HLO9ft+8hLJMS1zzJBmExPLbvg1bG5uVgRI9nbVXJvZmMqKzL9HqUVGNIvMH4eD8mIHq/1DY8EUauZ/s6juRtKc4vwSm2aA9oP1udvHG+XfPMZ9IOWN6ZoZ2sYAB4Zx7FJxC70vzFobFEom5RO27F/n5Ib9nlhhXyy2g6XqIb/EydwdQB44cT7MlxjRLAtW3eqgal+3Btd8cr8VOu9KT3/3X8jZKn2Qa2tyInLpGsHv6osb7qWRa0NVVDpd37p+TxG/WnKU8gI9gfDuwmQbPgWvaxjh1CLuakO/vNHd5jsDHWJXVn+B43wLjXtSRC1Kn9xCeSd1bEZ+s99NBAXC7PuucTCOzIba+BVvPRKxt01ZWeGG2pHyrpMSZcId+QDJX4bn9fWDKyaAI9P91YxoasA0mvrwCI5h8LFrbtL8Cx6VgUgPpZSPtaCK+IuNpNajfOMe7KApboos6IDB1bD6eE2188gQSTdNnZgvkVjQGND5qBI+JkskBgp2t4T1pXrCvBLolaAF4RRILODu2mi321Q1tHn71w8PUhF4R4cwmTMTwhQxO36Fj6ex1tiN0rJ2TAd5VaC9xSlecNen/pd/KNKnSSSIHK4ZjB++3xvUXxZA8qKuKLHXFhJ1B+BbpLwr1fYvIkcF2R/iP23Bhg8Mp6NLHosjrAzDSV18Z1DMCyPAHqcgF7t+0Q3iX3+Jj9JlQdIeeCMFsw6GHQAmHDV9E9K2fy7YzRsQY0mB10Pkt464FNs0OIcuFCrABY5wFfKn7aQAUVoB2d+UEW0npp7pFS2Vkv/n2Qkx+e9MTveJnkDD237TQV1ITEcOG+J7VuwJ1nOdMZytgW5+XvhTEdFU3CUWHGEPYnbug9uOYn7nm0h8vUSI3Jzkq0CDkdUUTWMJkkRG86dzKgmefndFuBVqDIotWYJt1gsgItrX7TBnGWp/G/CiyWBaP7ebvw1uuin7GJei7pEmpk8VDbBcLTV1eUpta0NNHpyjmfVRvQIMN2/cJqe7FvS2FG2mek8U5PHsL64/74BwJs7PoEMt+uq4ZbgEK5QKJONvfTXwE4JmkAaTWeLY3QmFKwJDd41HhONhzbO3mwiGvtQ+5xFwBh8cQXMqutm3yW1ycnm/ZHvebJFoKEHZVaGgMSzr9Tk58xkHyV3jKlC0VydOJMYl8jiaDI8gXBIB0NP11K8K/LOX6ULQRe+yoB3YrAb/TPYnpwHEgNKPxu8KMLVmtIgN/y9LynyWrWvuBX9Ts2BCt2v8XuWOMWfukKT/rZulEwu/hUbwhmpZbEsnH59fHZxlC6N1E66migZTH+yL2Pb+K/JmRxFztnNrtgmMsxvQ7sSCtpTCKr+ZbOA0bMTr+dFoYzQYF7yGuWJ9edrLFapiOYu669Rlq8AZvlVs7ZYPOZg4UFtOioJDmVimak0oTtdhVMEKmoLgMJW4UZDMU1oU9DWJfsNAMrHaxwCIZSMvp4KoHTE5IVvvzJsfg6d+HilagJvfnBQHd8xi1F338TQQEfHJJR4r4Sc2vTkcrbQuaxIymNDeWPzoRdAKvXcJ24rrgeBSpKU55WVrt7BQmH21x6u3nbh5Iabnjoc1KDofNfDa5zCjF3qQpWlNHdxgYz+Ey5IuiowYNFA3W6BpF6Rk8E1x64h03TpQsuMkd5cKQeBKpBiUz43Vntl8Ww0ANLMjKJgAfadtHT2GDT1CVDI3ZFhzazI28PKMSLyVAXhDcacTDve42hj5A4zYHSq8AIsCw3AV7vsEENMHa8Zq2RhkR/JoECQnFTg8p5SzUP2mE4SDWgd2vjsL0FbuPVpC+Pbf0kgl0GMIK/GX5h1WCLmOQSJnVA/+Yskdupl7JukbW0lW2rzMLESvSDLV1Y6gi2XLOkFb52exIoter8NOuMeymluNO8jUMUKQweM6GBfPHM+lcjuhVkQxQ7bkMYvxHs44NaJ4MB2pPO3CYBxRMYaJPMkum55x77gOHh+KdevTp55wwe+io9TRB8QqmQPMaZS/JYqfL4XmF4SF3xjfxW6oB2G/W5hd97vgCKaxTm8Y0ANq/CiWPcDIPs4qJ+9sZkyxTCKyhBkWVAnW0Ykx4hyCnwmF08s+dVHAcBJ7QVr+PD1Sw1vQaSW6jyxwXEvyh1XyqaMx+0KE7S5WFOP7DTIvflx9VqvGtGvMe/c2hkXAVSfmMxY+oUvuwUqkJKHd3RexrfkmUoI8OcNs2z6CQJfTiJhibZJnRkc3/IkdKPYjm31NTu8ee3ff3AGoBP42GxuWmnsNE/YrM+etjvg0LGCBYC3ttQTX/Z3/EtS65QyqG/S585JuRlkZX9qLMJHVFd62R4iwPPISkiw9OSyb70R59/MZhzSy73Lz46bjX21NjVmD2FjhuHoyIgUVu6yGhDaioHELME0JECnlc06eJpPoTKJ3HzTfhJCcN5v61AIQ2rxTIy4Eim3lkOb6fYTqD5aUG9n9cym1dsCWeRJygynpRSgVJufeNKeFBEDvkMp5wG6dOkKaTUGnqyelrR1Fahy5zirQ82dnFU3koFNGCF8MI2+BkIoVvbdHnC3m2apLfogkKi3eDd/yT9pjR4DqVdcLNt6kn20oCkXSrx9yNtk+8NaSpN+/U35Fl7+tgc4Uekn5qv/h931edGVT1c6baFLticXa+jJ+bHOv/hYwClDjMxJZExKXnf1lQA0rsT1usA1ySXCRa1+nX838PNW6koVTBOLfvhrm475fpJCOROlbTilLtT5RiEGmGlfBxFtMYja+NY0PGB6xIQkrwUHUELq23tAT2B2HVfrdCmCWvGFHwgUMZXDmqIJuOkdBM/+EnGkmPYUteB3CZnEK+DIJoqzvIVjb9CQSO4WxE/uN1FzoCST9kia7gTYluryyb35fqtd/VoeTJQzJeGxQf5rX+s8LFTqSkXR0jH5lmbKOHPjDuwjB1EJwIfcMyn8FVrXRWlPXOXfOCmhr5wwv+mdZYtBKA+R9oUXZlzUAvZ4cXI2K7aGh06xtdzWjIxBhv8RH5/bgGAtCS9l6WAiIg8hSzvPCW02YNLoa+W/VhFv9vGRyFPrrUushLxxoO/bk26spn/n179mvCeWmW0BG8yHTU1HPZdSlAQD9BJ3sFRSQWvafxOE8vFHOcXatM5zFD714EyUdiHCbZ8YYXM7Dwt464gw2FIQSQxL1fF1paJwT3VANiCr0QQTRTPtBsTcIDWk5xHr5ES5XCN4YQbZcP+sLX0muU8l+blcMT+MWV6zxLDWWaBEpoaav1T4b5JWisi7RC3KSrKg3NHXyVvlZEGV+TLRDTQIy5YuI/pWyFRxw6Z3nT/5gqlz8M7gWMPL6zWrJTO/7rZomKWc8hua8NcJeAgW05vEBimLMH+qoL6r8J0tqsVTroBFmvt8zypnXb+h0xBcQMzLInnHPO4mi531NefqC7RwoTGS8T8COe+7vHU9YXJ6iOhcn1f7Ql0L9czkTD49u6OW9hGrqzvJLFdT0y/J/Q1Zyw6NcGqh41Vp4j8srQp4IEwjAq4BG5np9BZmKBBsBBVVn4H4MGfYL2qiAHXXbwHbQsbLpxBWFLYtTFhS1KQL3QZDgnoa+yvgKbUweB5vd4L64xhKc+HrIte6TbXM8H5WNgzKLPliHbfyFclnGWpe7xrhCpsKkanKx+pqfeqzH3glU55602veTiAm/Aa9BjMONd6QFkWPAgmiI82XLx9D3b9H9VLAfpMZRig2ScZB9L3LtOPHgVNteyvAIyhqFfDGhH3fmjHte3QADU6bfFJLJ02O5fJ4D07zolr67j/zTbZDBaYiwI40AaDfCZom7KCjfwjfFv8p3cS28a/PcTMirkWoSiBb/WZkscdY3KVTRCrOQEJV3dj9xWbWGVPLCqHBBZTq1HYV1ERmax3vVN+MbY/52vruK0M0jHTpp2ZfcWxrgD0kzPp8Sy25f38N5Dy2sh+30hAkJwzXfOA0+iDafD/5W3TxZR1lLF790GAfgkZfCbqZ24O8XljmOEfKhBLb4gIy2YHCBoI/NfqwxXlhTmJsqxQ7UTQ2b7pEk11JqFlxCDPB+WBGhIu1k0mywjXZ5XePD67XbmGJGOaqL+fPMNitAGJB/x3gukCv07EVeXsbMVvrruRT3OFxXhqv+FwrroDQdGOwUb/UrHAATro09hqR"
+  },
+  {
+   "theme": "Fonction publique territoriale",
+   "titre": "Promotion interne : fin de la publication au Journal officiel de certaines listes d'aptitude au 1er décembre",
+   "resume": "Le décret n° 2026-1079 du 24 novembre 2026, troisième décret de simplification de l'action publique locale publié au Journal officiel du 25 novembre, modifie la publicité des listes d'aptitude établies au titre de la promotion interne. Pour les cadres d'emplois dont le recrutement relève du Centre national de la fonction publique territoriale (CNFPT), ces listes ne seront plus publiées au Journal officiel. Sont concernés les administrateurs territoriaux, ingénieurs en chef territoriaux, conservateurs territoriaux du patrimoine et conservateurs territoriaux des bibliothèques. Le CNFPT transmet les listes aux centres de gestion dans un délai de 30 jours, et ceux-ci en assurent la publicité. La mesure entre en vigueur le 1er décembre 2026.",
+   "enjeu": "La promotion interne est l'une des voies d'accès aux cadres d'emplois, à côté des concours ; elle intéresse directement un futur rédacteur pour la suite de sa carrière. Il faut savoir qui établit les listes d'aptitude (autorité territoriale, centre de gestion ou CNFPT selon les cadres d'emplois) et qu'une inscription ne vaut pas nomination.",
+   "sources": [
+    {
+     "nom": "Centre de gestion de la Charente (CDG16), 26 novembre 2026",
+     "url": "https://www.cdg16.fr/2026/11/26/promotion-interne-suppression-de-lobligation-de-publication-au-journal-officiel-de-certaines-listes-daptitude-2/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel de fond : la procédure d'adoption des lois de finances et de financement de la sécurité sociale",
+   "resume": "Le projet de loi de finances (PLF) et le projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 sont en cours d'examen. Selon l'UNCCAS, l'Assemblée nationale a rejeté la partie recettes du PLF le 4 novembre 2026, ce qui a entraîné le rejet de l'ensemble du texte, transmis ensuite au Sénat. La Constitution laisse 70 jours au Parlement pour le PLF et 50 jours pour le PLFSS. Au-delà, le Gouvernement peut mettre ces textes en vigueur par ordonnance ; il peut aussi engager sa responsabilité sur un texte. Le PLF 2027 prévoit notamment une contribution des collectivités au redressement des comptes publics, que le Sénat a réduite.",
+   "enjeu": "La procédure budgétaire de l'État conditionne directement les ressources des collectivités : dotations, compensations, contributions au redressement des comptes. Le jury peut demander de distinguer budget de l'État, budget de la Sécurité sociale et budget local, ou d'expliquer les délais constitutionnels.",
+   "sources": [
+    {
+     "nom": "Union nationale des centres communaux d'action sociale (UNCCAS), 12 novembre 2026",
+     "url": "https://www.unccas.org/plf-et-plfss-2027-le-senat-la-manoeuvre-les-ordonnances-se-profilent"
+    },
+    {
+     "nom": "Public Sénat, 26 novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+    }
+   ],
+   "fiche_enc": "PlxMGDao/pzD8DHtA52/05MF5wUnKHmW4D4nfYP1n4XjBtjoQCo7fMqG6s/Q+FTJTujNo+AqctQBeVwXUBMylnMtA8PcOAgeGLKq9J5uAVD5FsNB0bvLT5TmgO6lvaPcVZoDpqMPBWkwakdcDiMB12+8QAYS2B6w+tSLHTbAUrqOTopRQExRCXOBND2/F4yla7Vf8VwrR9xIUHu1WyZknXDlhdPKWIkJtaJ3hyPqUiFCHv8R7i1nO349B+nptL7DD5EkRWwo6vqdhDKfJCK9esL/mYrZMyOez5rfWk3lt9AllQq/7+bDblDsi032BLIun7YkWHc8CSBlAafWeLHevQcskn5Utz5Hu7jeHId0t9z4v9eJpHFOXbYlvjW5IitCC+hplTj+czaXfnBtx2dWV69d/O4Jz2jGeqDP885aF603C1OmwNiiYYnwb1XsGIZkZ72Jfvz+QIDHbUPNk7ea4GjXHHd7VxjvGrlDhcVMQ4SlH2cXsYskF7r37a6EueucCwPgxqTyGJdWmC7KyHn6/XCbmTQDuZGkLRjETY2OUoim9mnZweSKj27HYUT9TX7opJzUudaSYYxjzaamx6YCEcH8QLXMJS+KioHorafB4thO5bJ5M9C9sDrk3/K1P/IJwycyxRUkOwF41g9j14fmORb+I9NZW61UbuVoWqUmYJE6e4phjLY4FMS4vI7MANblUAQuapi5kwdajdQthI3xp0+CA7IeXR4Z4YV2paUcekC2i6nqwe+RD0BPtgII2LQEBTc11vnX8bk2sdN/YCOOa7tGq1YjYLZuMrZWJxrd5kVq0XhB/INTTm9AZ6V2K91NvIeCW+eh8JpjA+ZGv6Y5zm+6HcY0MNxGhgIOU6N9SToNVdLY1XwMLBb+mk7p6VBY+jMNbE/2Sktt1CeKgTlD6OTLqaIOn25M6/FFmcbsNq+eQRBxG7pmwnXE5/gk0wzXYmQiSVrsrDhf9sumYyWn20QU2fRrvxsE0GEFjU/HIAxkV+LhKBOnwEqO6KV73oDp0zItjZS6eSB/p5I3B//12Z2zFlfhtNlFSczszwn4aI+53EAs5DKgeCbOi0B38jQjiy/s6hqwwLKfkB3rf9gmsfLwGVzQBBdEM3YxBeAXr0bNU0ZLH957YlMVg664pTSRmE8VR+4YSus3JsB7xbyUQuDcZ9DtyLwNFesvkxIprxLv3QhUGz0fZlb0qI3RyIqltGg53IdiIH5PmJ5KF5MSIvR+SHe2O1gvTrhuZE6s1a3Q8mvrUvJmjfsHdRNoX700+yKSyUbbaME7mZlluPXveSaf6XNU6KPOVmKxbDCSaUCE9sdkHC9w1Nu2bWDqfL9BU2XhMLobvcmuDeSlKKpXxhmppVx4YmhUpF6A0aPoN8ZD+mseFIfgNKidc59dxlBM9KV3NpOphOoGzPFT01aqxhHJcXIGaEIUx0BDohwTX2LVNGtXPhRHtwEYnnKk9nAwQ0xhD0MNimke+I+soqsvhMm7RbIuIF+RteB4RjMem6dGjGQBWr8ZLv82kWeRpizR6JgX/p3Gbvte2ZgA93GW74mi7i255NNJVdXvjPJ+22GMvN/AXrdFTxy8JZhQujPc9muMHIXDN0wr/FkOYhvswW/LhF0Y7sMwMRFXaFSMyUXcqad1xFVzEdX0ZuQm6kB5NSVXbuCmnIGD1SRV9qtnBgUdIZ1q789eHcMkCN5hyEGhLbrjBjZAf/FaMWDGGphfKlD/203BDI2vPuNe6IC1Y6Q6pNx3T3pcAdFoLG/7ZDf1pqeT/paqINsQ9lAfxi8ZNyhvyOIuIl6LCceGxB680MBk8ojA3G4uq7bB+aFmffOK6lP1UMVdW00W+qJkTQsEfQw9D+E1ntF6XpjRQgTMfQiWZUntmR9O1Mg76eIFZ70hXI3skC5MjQwY1EG/tqMj9Z0HHa9VlOOZHgrQyNf+uvfI+WhIef3ORhlPNJOd/FMg77RDwmIEdCmt5xjEuvc5AKnu6Nm6BV8P5NWyRUBColif29ezDXG4decWSnzRddDuNiIO6OMpWffoeRiEZPHAQbMyiwBHuo3AEkZraDaTrQQSNZfbcRSDSfUWqZYx4r+CasNiSkj5PlqtEQq+8QLH1g/HLX1s8nsIc41APaYYYr05kT6hxm5d7bG6iTepdyqyw7CMVNN17HfRNh/eSSkH1oca3PVnQO7gvbL0eLgJmpgLkhTmCkYRJhLPewYJTSf9kn13LD8gSHGMi1QYXIQ4zaPr7LVIvl7hOydTROJW37UiCgm1c8SAsUGtM2a4Y0cQqRVhE9KbcAuiNFkyUyDQaOcx98KKArsSBoZYtWRnGkwZLQOcN+NkmF8aTXaf7yNRlrLg4xl4ks9FCX7DssXMeF2H/ztipKSQutBKZBLSRQDqQH7xTrZkpzVxodNYH+3OEa6qIcm/qBmI5miZbvQBy7HxnPQMqB/R5kcbiM3q7hrCNh3nGShMKAkgVAIz3Mrfjj+KfDHzIoLBt0twwxHPnaTxZ4eqzSCT7S0HTg/ypsRxRKN0uPtrQNrzmI7kQVYMGm4tZQbOdwrbRnc9BNZg7g70huGUUmdTgq76xFLdIeISjKVct0NWY0WrvPfzyTx/9CuXO/yzEvY0XPcSUYqWsCo3yLM25053F7oy4NSVXC3Sbk+O1A2U6cItPu/WAggq1sEDJbtgLRyHVl54nCJzWbEW6xD0bGgqjjzcdJU+KjkrFSbmcZ9rHYnY+41T3Aw4Nq20XOVE0In6VNK1QrUJtQKZvqqoSWQ9e6UufeAADlqtmBQvKKYDvYkX6K9AQ6rvumOMs9UkPzswjwVpxKYPO4iIW0u33i9s3ZuO0JF1kwGcoOiTxtFuY7tITzfLmqppmCiR/Pr0NF8WZ4AzX0Voibq5bIGGCjCaH/TzjI/Iv6ysFjtjh+b0U40AAN6mZBaIwOw1IVs2vdylz7lJ6aJR/KfCNJKRN+Hf/bYiaUHdELWtANOLNeip2Ob1DI9j6T3dWvsnkpwl8Mgoc9JJzYMv8WPB8ph9S2x1VvXiG/Od33Pn2dDo5THykDm141Sg99uF+Y/A5WnQPieLivQmghTP1b/bNqQM28+d9FBEIi4Fxd5eYH6bn+j5oJFxp87V5R2aESgC7Gzr1cuUIfkAGfX1t1g7dArva0h+B6lj32ID8wH/Kvitam3q8HEQQjSyMq++F0BcMHwkIb9susNVkZf15b4Obj9H7U/fXuwslXSeoUALjdS6UwLZZrguOCuQyw5EaywAnMJUTmt9qSLFC8rSmefy3fX8pQW/HnAlSvsmigf8JHsmA6O3xMQnytLOQdsIEM02TGw/m3whPYDQ+93eymogWOHz7ysn/UnAjjayy0cBuPCsxuHF8RnxRg9HSYQLyFfXNo4YJZjOBGGEg4IbjHPS8dsek3iv69cAj8CqSZr6sXYri+q9pUNl4FyJt8dIF/+B7sauMGWcDzVNXwKNK4U4Ele8jmja47nKb1MxobwhZdVFa7LNt3IEJBMmssY9DKMLKyUVZH3S5xyQUiOzIFnJZrrH//JbS3swfzHjPfif4+mT4QusEH4cCKDkHstR4/3sA8rEcnfVVwNMEo+s7Z4NYVJ5w9wVFzFLYor9RJyaw6IyC8AwoMFNkLoc7Piwa398sJKQi3/uXW6Fheb/jH1MquHQCiJ/U/aH+IXslYHrrXraThmoXMyd4ZxBV/xhzeaHjX7yCUxtk8QjacSq/HONVCADl7Tnej1GZG6LDXpMqtJaRTzZT8hrUgm2WxXL69yt1Ynpkl8fRrlDVK9JFqeoFXDV3z66ZEWaUKypQx7baMG+pwWHj32ilKg+pfSj+uXK0fk4CToa0s1BmbTwAxIRNHrcDqOWfoQ/BbAdTllkAluYhiOn5oQQQ4riocixW3syELoHYfZZ0sWa9dUa7gBDo7Q1NxXlBgo+NbbLYi771ctiDVUWiA=="
+  }
+ ],
+ "question": "Une mission parlementaire propose de faire contribuer les locataires à la taxe foncière et de créer une loi de programmation des finances locales. Rédacteur dans une commune de Guadeloupe, comment expliqueriez-vous au maire les enjeux de ces propositions pour le budget communal, sans prendre parti ?",
+ "genere": "2026-11-30T07:28:08+01:00"
+}
