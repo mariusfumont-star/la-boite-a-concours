@@ -1,0 +1,151 @@
+{
+ "date": "2026-11-30",
+ "titre": "Salaires publics, budget 2027 au Sénat, rappel déontologique et pourparlers sur l'Ukraine",
+ "chapo": "Le gouvernement a écarté un dégel du point d'indice et retenu des mesures ciblées pour les bas de grille. Le budget 2027 poursuit son parcours parlementaire après le rejet de sa première partie à l'Assemblée. À l'international, les pourparlers d'Abou Dhabi sur l'Ukraine ont produit peu de progrès.",
+ "chiffres": [
+  {
+   "valeur": "8 points",
+   "libelle": "d'indice supplémentaires pour les premiers échelons (annonce du 13 novembre 2026)"
+  },
+  {
+   "valeur": "≈ 2,4 Md€",
+   "libelle": "coût d'une hausse de 1 % du point d'indice selon Bercy"
+  },
+  {
+   "valeur": "458 contre / 0 pour",
+   "libelle": "vote de l'Assemblée sur la première partie du PLF 2027 (4 novembre)"
+  },
+  {
+   "valeur": "≈ 8 000",
+   "libelle": "créations nettes de postes dans la fonction publique d'État prévues au PLF 2027"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Rémunérations : pas de dégel du point d'indice, mesures ciblées sur les bas de grille",
+   "resume": "Le 13 novembre 2026, le gouvernement a écarté une hausse générale du point d'indice et confirmé des mesures ciblées pour les agents les moins rémunérés. Selon Acteurs publics, il s'agit de huit points d'indice supplémentaires sur les premiers échelons, en lien avec l'évolution du Smic. Les syndicats, reçus à Matignon, sont repartis sans avancée et ont appelé à la grève le 17 novembre. La CFDT Fonctions publiques a rejoint l'appel. Selon Bercy, une hausse de 1 % du point d'indice coûterait environ 2,4 milliards d'euros. Les sources consultées ne permettent pas de dire si des négociations ont repris depuis.",
+   "enjeu": "La rémunération des fonctionnaires (traitement indiciaire, point d'indice, primes) est un classique de l'oral. Le SA doit savoir expliquer la différence entre mesure générale et mesure ciblée, et connaître le rôle du dialogue social. Il peut aussi être chargé d'informer ses agents sur ces évolutions.",
+   "sources": [
+    {
+     "nom": "Maire-info, 13 novembre 2026",
+     "url": "https://www.maire-info.com/imprimer2.php?param=31286"
+    },
+    {
+     "nom": "Acteurs publics, novembre 2026",
+     "url": "https://acteurspublics.fr/articles/fonction-publique-350-euros-daugmentation-par-an-pour-13-million-dagents-mais-pas-de-degel-du-point-dindice/"
+    },
+    {
+     "nom": "Acteurs publics, novembre 2026",
+     "url": "https://acteurspublics.fr/articles/salaires-dans-la-fonction-publique-les-syndicats-repartent-bredouille-de-leur-rencontre-avec-le-premier-ministre/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La rémunération d'un fonctionnaire repose sur le traitement indiciaire : indice majoré × valeur du point d'indice, auquel s'ajoutent indemnités et primes. La valeur du point est fixée par le pouvoir réglementaire après concertation avec les organisations syndicales. En 2026, elle est restée inchangée selon la DGAFP. Le gouvernement a choisi en novembre des mesures ciblées plutôt qu'une hausse générale.",
+    "acteurs": [
+     "Gouvernement et ministre chargé de la fonction publique : fixe la politique salariale",
+     "Organisations syndicales : négocient et peuvent appeler à la grève",
+     "DGAFP : suit les statistiques de rémunération et pilote la politique RH de l'État",
+     "Ministère des Comptes publics : évalue le coût budgétaire des mesures",
+     "Agents publics : premiers concernés, notamment en bas de grille"
+    ],
+    "notions": [
+     {
+      "terme": "Traitement indiciaire",
+      "def": "Part de la rémunération calculée à partir de l'indice majoré et de la valeur du point d'indice."
+     },
+     {
+      "terme": "Point d'indice",
+      "def": "Unité de calcul commune aux trois versants de la fonction publique ; sa revalorisation est une mesure générale."
+     },
+     {
+      "terme": "Mesure catégorielle ou ciblée",
+      "def": "Mesure qui concerne seulement certains corps, grades ou échelons."
+     }
+    ],
+    "analyse": "Pour un cadre intermédiaire, le sujet touche le climat social du service. Il faut relayer l'information fiable aux agents, rester neutre et garantir la continuité du service en cas de grève. Le SA doit aussi connaître le droit de grève et ses effets sur la paie, sans en faire un enjeu partisan.",
+    "situation": {
+     "cas": "Secrétaire administratif en préfecture, vous apprenez qu'un préavis de grève est déposé dans votre bureau des usagers. Que faites-vous ?",
+     "demarche": [
+      "Prendre connaissance du préavis et informer votre hiérarchie",
+      "Recenser les agents disponibles et les missions prioritaires",
+      "Adapter l'accueil des usagers et informer le public des délais",
+      "Maintenir le dialogue avec les agents et les représentants syndicaux",
+      "Faire un bilan après la mobilisation"
+     ]
+    },
+    "questions": [
+     "Quelle différence entre point d'indice et prime ?",
+     "Quels sont les droits d'un agent public en matière de grève ?",
+     "Comment un encadrant doit-il se comporter en période de tension sociale ?"
+    ],
+    "themes": [
+     "T07",
+     "T08",
+     "T09"
+    ]
+   }
+  },
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : l'Assemblée rejette la première partie, le Sénat poursuit l'examen",
+   "resume": "Le projet de loi de finances (PLF) pour 2027 a été présenté le 1er octobre 2026. Le 4 novembre, l'Assemblée nationale a rejeté la première partie (recettes) par 458 voix contre, aucune pour et deux abstentions, et le texte est parti au Sénat dans sa version initiale. Le Sénat a adopté le 18 novembre, en première lecture, le projet de loi de financement de la sécurité sociale par 201 voix contre 124. Selon Acteurs publics, le texte prévoit une création nette d'environ 8 000 postes dans la fonction publique d'État. La commission des finances du Sénat a par ailleurs proposé des économies, dont la forfaitisation du supplément familial de traitement. Les sources consultées ne confirment pas le résultat du vote du Sénat sur la partie recettes.",
+   "enjeu": "Le calendrier budgétaire est un grand classique : sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts. Le SA doit comprendre le lien entre budget voté, crédits de son service et recrutements. Il doit citer Parlement, gouvernement et Cour des comptes.",
+   "sources": [
+    {
+     "nom": "Euronews, 5 novembre 2026",
+     "url": "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite"
+    },
+    {
+     "nom": "Public Sénat, novembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-le-senat-adopte-un-volet-recettes-affaibli"
+    },
+    {
+     "nom": "Acteurs publics, novembre 2026",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-gouvernement-projette-la-creation-nette-de-8-000-postes-de-fonctionnaires-de-letat/"
+    },
+    {
+     "nom": "Vie-publique.fr, PLF 2027",
+     "url": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf"
+    }
+   ],
+   "fiche_enc": "/OihI+lgUssnw+JqskTbUVVzPlTZJDNkIJusAoZ+AWcUnzi7Z2pD/vJ69l4+Z7kym+9mW38FsOKD1Vb2ejQef5/D+QibtkQmtt9mbVunlomlUmSreWXc3hoB9+dyEqTVg6CqqXIYkE6jjkHZFu8MYPVExqmB36D9SOB3fo9IO/+cg1I43fooVvQe0xTSQL/UG33iRq7Vi68RVsKrq7PDrSUdCw2+/fEdMv7p2aTw+CEXD2+JOQe20zgz6kUtU7hKszmiRkgRUjsfgxULQnnCYucEHddAxARX35X5FQVYSCelHr+QWQtIWNOvsJ8dhofqxAq4mSwjiel5WTpozWGZBYp1IMztznetSpqjh1AdOTbMkn5obvpSfoZJzLHvtv6H/2bl6lTZIXUZXeTqPLDO6EkJPrxoVcevmhSbdnK/H8XAN9z9DmHnrV0POyFjWuP27QpArUkeqAWED9kJ9jBDbQ+koIw9WO+257W0H4cYtyy5rny8byZTIU5XI/VOiBl+id506TVfoGKkV5vSn1JbgX77i951ubDFXLhwb4czgzAz4WPJpkEOBS8ad+Fp+5XAIYyG2VGsa3sOdf8ZLD2wNF1fy3Mm/fEBR5py2zyOYyYxyfrzukFZ7HyfJAnSmwjDL80FuwAGDPDzUwYysZUrqPIFOkNe7bDSdLJt7Poo4sL25yHcOvm3UJDbVM+QsdvXKiChsFWvguYKqqNJ+fxnreuwcriUzc4YWsYqDLeJ6vuKA5EGvVE+hfjz5VS03me7uX3P7qZ8f5SudzheYl/ql6FAJMBTglFp3yq65DwCGEWL8ORZ5WwCVLE5eegssgtHJBKQduLRU0BABy3rwJWLkXMeVtgn6YpdR/0DlnuwtNsYF1GxKoG55XoaYzhH3M6luafyepplCKFc0btf9JztdMTmAK/+5ykQ6TcTjm4i3qZlOhJvxjgUizP3Zxb7q6VnEUiOUxJ12ymNhqm8kiLLSTvNcJCPE+A8DzK09yLJSCNUhLUouDDOSi1WVDJP1s8wwYG3Qnl6KG08bYTRMLbHsK9krIrCI+3H7+GJ8HQLgyMg3/6cExPJ4Hk0QYQzwayvegOKOIesHplKQmbTRbigbtExuuJFC6Ud4InTO9PM5uXFHFhJChQLZU+nUi9yglCgxphAyGNc7tjhNBa+HsEA1CCL2wtMjMlNar5YZagxotabJprnjSJMtcAk2BzDrfBkk378gJq89mThtC1tdqowxfeLop5znJ8Jx5unjtm1QmLGrY6D8oJRn4O+uualdFAMneSMjKUaOjCX/3vzX2iobhF/CtQKmZn4CGUX4AzNr4rmbDJFytEEdyiUp6V/WmFHOU90A3zYJqtfBNMOUxn6BAaq2oZWHqNpCuTjArOZiUvfFJtDlxmrMkuNdT7HReuqZT2jepYzekjV0VcOVU9JnqpP+ZYJ3Jx75a3HXPPdHQ0eRo1X4AZV8Ux5ljVfrY0JUi2CRDldwEqHOTQUbzdrLI9jZCzBqiu8oxcq6e6P3LbSXfin5JlgT9IO6seOKSn8Wjn4c3MVYJ9j9y56WJXWbXOoL9Q7ighFiR9vqU/eb74diSEhIZdLGAOatlhtu371sr8MlhcB3ZTCwusJSLxSGaMIUM20mIq5L892I0w7Oa5h+CNU0+pMk2EvEGnl/SD69vIyl9q41F21Dd3SSwmXqUErXSTeShuYqzVwhUgTffD8TVqkWXdquRjkG2u+BIHh8sE00CYSzBq1QQzEApmVBesCOQetb/S5Sj5hY5NS7HUKspt1mGw7ATwgUNoQL6+FdUEEigqELJ6z3mhZQvW41WmSJq9OYAm8/3hW7l7oPKyNcJIZgbKrZP/zn3AL3stEpX8FpO82R68q9xw48dLGBpmXqIsA0Q6uuz+sSDlL9O2S+wGv8vLw+kHsSYMGPBC8rZmJUcaLjW+5bFECcaKe97CFY/bm5AeqW4oWgCbLtgCs0l+yJ1ArYfHUzkwiJhpCIBPBJ1tPu1e6+Pof3gSt3VP/Rz+xFwNe/iyvsqFGuA3nzcKiCokP7ZYWK6I0e3/iuFL9zUCEzqH+gTCE2g8MtdfTt3wKXetN82DDjmxJq1NELVqDARoVeGQZsygTlfdULMKQXohW3WTFxmzQLk06gKpaDCc5P0GUWgAlMZtHFkRnv8vtVwgcYgmm4ybMcd+6/MDYRKk8G99KTt9it70OJeu70SZVun4zPwqei79rcYF4G42Es3kLGzUHpf9YrPU4FfZF4pkUwOIEsBLMK5BMt2hn+3DATDQJuv8I0jBhVWrkou1/C6H86Dh6LHV7LQr66Y+CpePYZ+bdvVis8Y7WqxNev/Z7X0DkRyNpM+B0lKPJOKkzAUrMMhO7mv3P0rqcF1+DUIGrZ1cp46K4CemLMZcaOk1B9d1j4EwlYc78ahZMelOhQZiJqmxuYuNwg9d+byyS+oo4OwevFMo8LX5pU7gTfu+MYBBxvreZuAYskmYCULjXBITnBQf6hWEn4xYbYobb3vHTqC2oQLXsFFnTu1+cCkf/jcnxLkF+zShcuvZ2LuwhGA9Cut+UnLRrenD0FXrIcXPFC+w/UemNC4SjdyNm3NdFnruvdh2LwSu0lCwAwNurqDDBm5Ay2Pqmc5vx8zeZ3sAEDApGbJWARBqiuGdbDAdwBgHQSO0cpJ4ErGHLR9p/Hsnr6kn8TInkctr0gxPqLBlItfVm8Wby+/VZseabEQ0VLTlLaaXg2pTDSc2N1ZYwVKaV5rrBKCMuWbpr+Mrf/NMzQ2QCFloHP7m3CTQa9JaQ+llJfLReGmAzsVE5ES1YDOpWlF0N6I6k8bFacIIBZsW7rzKrxmiyITMopoXBXHcWMf06/j8ZLtxibPotVgkxMjYa/mTt12bNSV0VNmKVsrekOnX4TpTWFmD4WN4XXih1"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : les droits et obligations du fonctionnaire (neutralité, discrétion, obéissance)",
+   "resume": "Ce rappel n'est pas une actualité du jour : il répond à la période de tensions sociales et budgétaires décrite ci-dessus. Le statut général des fonctionnaires fixe des droits (liberté d'opinion, droit syndical, droit de grève, protection fonctionnelle) et des obligations (dignité, impartialité, intégrité, neutralité, laïcité). Le code général de la fonction publique, entré en vigueur en 2022, rassemble ces règles. Le fonctionnaire doit se conformer aux instructions de son supérieur, sauf si l'ordre est manifestement illégal et de nature à compromettre gravement un intérêt public.",
+   "enjeu": "Les obligations déontologiques sont un sujet fréquent de l'oral. Il faut les illustrer par des exemples concrets : usager difficile, ordre contestable, expression sur les réseaux sociaux. Le jury attend des réponses nuancées et ancrées dans le service public.",
+   "sources": [
+    {
+     "nom": "Vie-publique.fr, PLF 2027 (contexte budgétaire)",
+     "url": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf"
+    }
+   ],
+   "fiche_enc": "8jSnV1ZT6vrcmIXaEyzx+Fr9GjP7Q1I9M8sEPn5u7K7pCP4OW5jELISmcH9VFrWNxDKog84C6y0cKmnXSnM3/ke6qHfkmhXIkV51vzKlCmg3xPTqhleEBVC+y+ni56/hXuf7bID/tMVF6cZhWbxhNwh0De3xfaiHXXaXOOXe/bHbyuKmZHQGHZYiz1s76FTqWpLVjzTiW2R4K3Q2Znxz70X846PX1NsWVjkVeqZLW2nzN4WU/ighd/EbQ+m2y8uE7a8g55AcY5YIdf7+XtflS+WFegpALp15MHLfGzpJqVw4hy6Doi9vSwnhWpNs6YsyIKRrJ7sjvgnz3e1J67v0KKuYzVVTVXSVpPOPjJNgxnkRJmQdxEsdDstquqWr4FdFCC3jo/3shJH2XrVQmjWLsw8AZli6iWN/qVxqxQg3CybZjNdZGS/ZBbwa38WciVsEcqgPybwknOU9xacbXsUOgnrUyIYq3yVh8cTdvcO0bLUrQDW0bBiC69IaU66G4OL3AYHmp489AExRS4+uoHfLv8N8P14BfWmM36+s8G8ouNFp8UoTTxAczrWUSwp5cSwcQUvmypO7I66rLdHGW6H74Vf5pePpfeiBCr22myxrfHIg1dJOt3dvrUBR6jUUY+3wlUX3bhDtnrV3hYwbveDvSHnqfcIg3X2ROYFN6nVCoeqRzJ/oe9wkQvUIRmnjzUJpzlJJkzzBxK1yHxjB9PKTQmQ6BRaprDTWQZRkiztoTETKjlyOMbRVPJofwuLk2sTjCKCSEwALpZJ4ErhOfo/wjNisYoCjzrIfFf2OQFJeKra+iU77LEcmiwBi3ACI5ozlpqWXUqTH+NMs64hZFtw0iAaOhFPeL9vCcAm65p+cij0NTokhO+a/70yS+QZ0reQXS9YjQpyuUKW2kN+F/+ONSL6YGXY3tMauEd770pQj8wmX48moMCMDAc0C2JOqSjKQnZEEtUrrkJ4vjwEQP6Jjda2EsexsaPu8e9VG4KbLvdory7XlJpb2a82OLX/6GI77NL998TXnVFunoyqn8wmLDTZ7J1Ssf4hpGn/5FXyKDuh665xlKFAxljMnYeih2md/QjzjPcL5eVAzYbASmVn8Yp/e8FfvI9kh/O52Pg9QD/5XWHNDfaTObEDfbgiRcbsJ4XU6K2hgYkzWTB2Q81r0EhZIcUA3Np2lo1Of0aogVp9EfYMVKCToqkc5dW7SwBg4M3rhFthrAKGpHW0yMCX5mVdhSa36NiWVrAOeEbHpft4anoEe8TazWo6y5boQWWcxbNeNSyndfyxDacsPALGtCcjpcHjiV2k8G6n4Jt6emxEwvYHOxgsnA5ogI5DkPt9fUqXRjPqqBLhVmD5+lIAm4mzv162lZg3GEJcJspvAekc5BuFAZAM/t/veS8FCk8J8S50jO0oFEnTBAddyLUrln4CXXC/AhuzyULyvuwAMznBhbde4P21VsJSk70hPOFnPDej1aEou8lX0ZU6lU3VGeL5olgHXxTq4vw/5L5Z8YzEESZfftS49xsLPja8J9VyD2mKnSpjaICXoJIf3+lEU73gND9MzZlGKlvesTQ29dJNO9rz18ekmNUm5dNUOQIo4RSneY1RdMAlVNeNt7BebVoNwN78zD+GN9EkTADS2x8HI5IyjNoHNC8G7dqbViOO2ojtaC+1r61AFREUWoL5QlxM1WStYcXkcDbiTMJlIx2scwFGxyAEnWbjzxtAYquVPu7ndfrQcYBtj9k9xbW7QPwYa23/spDFQ12xfA1vj9aptPpr46JUqTL5fe5szCVWNJCoykpaMDpu9OIet0FQQoE56GhdBJGdB128s+iG5rCDNaAwRD7ZDetqT9oyO/CV0dLbVOvK8HaBX0jf8O20/+rdmOnUj/yfY7d35EEgEZE75kpktaMo8aRg/6VkLFNItPAOSGUonA5fOikMmjktDAey4KxQpqyj+y/deTNMEieEdmdZli1lBN+2BKTxGl0XQSxCFPUXbOY3y3GxpWaRcNDwKh7GKjqoBmh5pO2OY2gjI9PiGshdmU/5zQdYLcQ73QOegAaPfGEwVMn9oEkgtzPznf4LP9ZboKXStdViGzPFlUHmS0Jw9NFA0Z7avFJIdQnljMK3lMq/H/9m2dV9/eDlCWDWHR4fqs2mk0f/KWafHWaTctVVL6ol4UY6vWFqg/R/uhDTtjTHSXQHYsAm6ed6LF+RtPwqGyS13aD3xW7BkySRBkSsfyg84QgkGWbe6njEZcqv/apsDv0m1qE22mGIa3t1s+hWLFawYrPyDlL3DEtzFiOZ3lQ7DNZXer5cIhw9opSswKkYs96rH5wFziIFKhpU26y/KlH1GjcDTTU93PByByhTbeHNbBYkBIYvM3/s7FodEGvmXJsnUGi4T/72KKgNxmQqrXfONyWtUjRlJ6o3W8mmNZNTvz2Br6m6K82gPsDvdgf9W7IgbYefhVGSEDWBpm0dlq4WgARIhh4WPI/6ElHUXsnu+H7iGe2rxl2NFFzC47vnayhQPVaJkoq2xcA9g8RftS4BaITzjGvoMCJPxHRrmQit60dYxr15CAbQh1eMk9plUVQvAOk4LYN9WpRoXsSnqCV87yZi/8x4cDGbX7qw51lvNfAU7uQMVfdrOxj5DypPJlm2sSQiKm7C0DbmUCFyxXf8WbxRY6l1t11A7UsNMHOlharVqiqmlDi5OJ1mfdtmM/VQ2o2wo2aduweHSNZl7+/1rX1Pzn/Qx++JLyqzW9alM/XqxdJ0Ewz7Yv5JJf5U3srZ7AM8r5FZ4cjuDqNIkZzu3nqHqNg8Pl4y7o9TmChH/dw=="
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : après Abou Dhabi, des pourparlers au bilan limité",
+   "resume": "Les 10 et 11 novembre 2026, la Russie et l'Ukraine ont tenu à Abou Dhabi (Émirats arabes unis) des pourparlers sous médiation américaine, premier format trilatéral depuis février. À l'issue des deux jours, la délégation ukrainienne a fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027, tout en reconnaissant que les désaccords territoriaux et sur les garanties de sécurité restent majeurs. Les deux pays se sont entendus sur un échange de prisonniers à grande échelle ; une source évoque 1 500 prisonniers de chaque côté. Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur. Une analyse de l'institut PRIO du 17 novembre conclut que ces pourparlers ont produit peu de progrès.",
+   "enjeu": "Ce dossier touche l'action de l'État par les sanctions, l'accueil des réfugiés et la sécurité énergétique. Le SA doit pouvoir présenter les faits de façon neutre et repérer les répercussions pour les services publics. L'Union européenne y joue un rôle d'acteur et de financeur.",
+   "sources": [
+    {
+     "nom": "Euronews, 10 novembre 2026",
+     "url": "https://fr.euronews.com/2026/11/10/guerre-en-ukraine-kyiv-et-moscou-montreraient-une-legere-flexibilite-territoriale-selon-wa"
+    },
+    {
+     "nom": "DHnet, 11 novembre 2026",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/11/poursuite-des-pourparlers-ukraine-russie-apres-des-changements-salues-par-zelensky-EYH4NR3SNVHRRDQCXIVJSD7HTY/"
+    },
+    {
+     "nom": "PRIO, 17 novembre 2026",
+     "url": "https://www.prio.org/comments/1933"
+    }
+   ],
+   "fiche_enc": "9J8qDyPOAxFJgHKtsb6LXE8//zhCXwNpRf+blKztfZl/ya1dAt1vAf6id8CB9M9Il/W0atprbea0S14L0d1yt5yNjjN7F6GcGR1iIHrROgtYHgDjqqZGULq7g+SHXYgOikFJJ2I7aUTv8d3cPJwFkaaVI8kUGTcFy5WJoeMsYXy926Do77pqEyiDnpNELo5w5hvvpJTHALy7KYAHV6ZuDQWocQbUC/95FA8cFvTZWfIcGci8FQzdjymUsec7V+mRr6/ac34GMhAs6Xgh+rZlpchl5sJpqhaZ3neivk269LFjYU4yHr3Rutd2KMpFhOE9KCiPGtBNmrLHmFHHDhC/784Kk9TMWN94e2L6OfeWMDnNhntwG4XTrIpIZtjmF4/2xvXgaM/8/7T5lHpcdrUBIPRitbH0Y2gud/VStnc7TYD2fvwrLynKUnabzF/G1YUlJNONOGZfe+DFdFr4nz0Haqt18N1QGCKpYUOuwKN8ZvCrNr1cbY4ji3ESYBbNmXbTUynXqAjDaYRu2L9iNE4X5BALPP6T4FvBqBruSQ6txLXkozClmzaBobx+L1JnITBkAJYeSC2l5F/VTL2SPvHgETQyUkKGUVYL2zYsy40LKOXVSWibTc4kUjFYwYofeii2jyrdcSzxd6D3D4wUswEceEQadzzKKInhzMtvwisc2OJVvRvIZ6W8mFNuRWr94McYiNgg7JeE4x2wl+8f05WMYWDjDlPXcBA+h6kB6ZS8MSpe/DD5CFEoah1tLTWinQ+1PIxtD+ASU0zGwdU+0Uwj8APRDWH8iev5F59fVnSshZI6VYuyU8rAiOIl2H54jRaM6YsmdAI6ijfY4S8d/kvquRHblCKCLJK3gFpxwVcuxuYGCDpXxiWG8t/fXh7MWbjjr/Mi30ug07TU2qeI0W10p2tQ73ylaM8GabB7MWgDLfTVRoJM197G25624yyEzwwmqxj1Xp9YYyWDLj09BiiDpC0omkXiTLUATBg7GHVaIgroRcaF6dAjXJY8B1KKUIiHuOQlrej8xRjzd8D4KUPpuXkSx7GkLELFJ5m0ZXf80Et8m7KfgEMYux1LLP09LdIQC8RzZv8nGTHo2wrW68JVisHi3hqDHR+hrsuUg2PkxvPZpHgeGGW5ZeAQlRrdxcLc6QMioHsChG26b6yWRrdWiA5qMHmGQ/PzKLsB79va6vy5phXz/VtGNh3v1BrbNLzDFOTrYBJtijl+B6n40XhEBGfGACEPn5Dzv36nmZ/eYq0ePw+kEMEkFR+H+NAO2l2DRuooIi1hTDutWhfVqmOzfcOeRmKtQKcT5TZTdHsGisg8pUBSdOVSrDI84eg3y6IICEINHVevAtyEdiETq+1qrVVsFHK570p0nVj+i5i4iPfHt3+wX1PY6X66pVliU5sW2eE8V1Mf3J/wDRNPsWQg/dEP2A95Kox+oDS22C1ANT4/0yHWb/cgKPgVEKTJoGsXVyEbw3Cwf2b/991/BU763cdl3jghtGQng0IsVQHlA9XKs2QQhh7BKKtQ0FZPs+hCKQ5uos5ZxdWV0xlz2hbMaj+CMGBrIKyOayO9Q7yGN5C4b6t7I9zLXdpkuFQDs4Z8QcfA54dJl33jfeS8F3Z0YaBQtuT/6nuYKYVvlsyVo8WLrIJGhFwdQWF0FpdnIehz9OtTKxd2npVoHMFzUBE13vBf6cgIcHX1vQPOzhGWifv9eec8AEoTV5gZ2PPF3LS7AlRjt8tjcnPESNte117WiVOlQOqUSqWTXoUNXvz9HzkjQarlrojWw7aIhj+EI08S3uq0RSzCOUamEJ9LOspxXRZkaTRSpMYWLKmgHbfggAgWT5uB89Thueoiya9OEsyo+nJC01OOyRvsVA9DIip8FPlw2oxh+KEJT5hjPb71ooxnrQkOZPw41sgrfI0wOhdSL2JWjDWuT0G3yWlFK6gZCtUkWGz7pZHcZfc7N/kAVrNmxvy0ejJlv6y9nWd4zt+M6WGEI6APM/58EW7W9WV4Xdi2eQM41fhdqtYrmy7+pjDDUhl98k46iKq2LTIrgmpYPvRpKP5GVZGquitcf1XZ9yX+8mGbzC76g0dNgtxGpy5dN2Xd+bWgcoBLwYfpr7h1syWlZSg106Ex0oks38c7PfFmpaJuj91ZajXSZk42gaG2QCnDGH9p+ScPyL+A0owx562oEk0ZDkqxpbfCAAAppQ0JFkPTX+E474ONczMRSmRswgOEiH6gzerCtaERE6Z9MNHGzcu/kVGYTWlkttNkN4e4auf/AH32s4A7JQwjTJq/bz3ThREKsuiB2uA9c5n9cSBNZ0fZ5mNqRfZvhjljyM/knJAYtIQvnt2uSpsA1ytjs0bz07IfCwQ8m8FXqwNcbqK8ey+5kZpqZCI3SUt6lrjb255mVtxKhUzhCvhrjQpoyuQXzetj17iXfEZBXl8Io2zCAP7f1mqI7zT1lsoYWLMGUyUJn9x8xWOkpTv/+FlVfHS4aDpILQkoAAgpGcBFOpEgIOu5hcfyOv119TFEeK+3pySd6pYxFebGsgYQZy2G6wo0YmSxoUExvCov/b2bhLc+CILqFZX+7NJEGToLNDxDDw7Kvavr+B8l7Ed+Pln2u2/Yuun2A/qdP8saXqg2qQzSpjK0rVuRo7AsKIkUJTOanpQ30Ts/16NlFhLBvS+RpXwbpf01cFB/R6KDRMMx626EmKfIv6qqYK+4Ge21HcDU1P5AzoE8I/qGIZc26Sx55lA+iwkGMKHi7IvOf1cLbbiyeWScM83clHStH06qULSlHFz9RVluaDA="
+  }
+ ],
+ "question": "Le budget n'est pas encore voté et un agent de votre service s'inquiète pour ses perspectives de rémunération. Que lui répondez-vous, et comment gardez-vous une position neutre ?",
+ "genere": "2026-11-30T09:00:00+01:00"
+}
