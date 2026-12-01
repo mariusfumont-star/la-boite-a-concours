@@ -1,6 +1,287 @@
 {
- "derniere_veille": "2026-11-30",
+ "derniere_veille": "2026-12-01",
  "sujets": [
+  {
+   "id": "france-etats-unis-ingerence",
+   "rubrique": "Action extérieure de la France",
+   "titre": "Relation franco-américaine et non-ingérence électorale",
+   "resume": "Emmanuel Macron demande à Donald Trump de ne pas s'ingérer dans l'élection présidentielle française de 2027, dont le premier tour est prévu le 18 avril 2027.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Principe de non-ingérence dans les affaires intérieures des États et protection des processus électoraux contre les interférences étrangères. À traiter sans prise de position partisane, sous l'angle du droit international et de la relation franco-américaine.",
+   "carte": {
+    "centre": "Non-ingérence électorale",
+    "branches": [
+     {
+      "t": "Déclaration française",
+      "f": [
+       "30 nov. : entretien d'Emmanuel Macron à Politico, consacré surtout à l'IA",
+       "Préférence pour que le président américain reste à l'écart du scrutin : « toujours mieux »",
+       "Emmanuel Macron dit n'être jamais intervenu dans la politique américaine : règle de respect mutuel"
+      ]
+     },
+     {
+      "t": "Contexte",
+      "f": [
+       "Selon France 24, Donald Trump avait présenté Marine Le Pen comme la « voix conservatrice » en France",
+       "Premier tour prévu le 18 avril 2027",
+       "Le président sortant ne peut pas se représenter"
+      ]
+     },
+     {
+      "t": "Enjeux",
+      "f": [
+       "Non-ingérence dans les affaires intérieures",
+       "Protection des élections contre les interférences étrangères",
+       "Relation transatlantique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-30",
+     "t": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française de 2027.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "sanctions-securite",
+   "rubrique": "Europe et sécurité",
+   "titre": "Sanctions contre la Russie et sécurité européenne",
+   "resume": "22e paquet de sanctions, incident en Pologne, complot au Danemark, frappes russes sur Kiev touchant des ambassades ; l'Union conclut l'exercice de crise hybride « EU Integrated Resolve 2026 ».",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales, et savoir comment la France réagit aux violations du droit diplomatique. Savoir montrer comment une crise hybride à l'étranger mobilise le réseau national (centre de crise, ambassade) et les mécanismes européens, en complémentarité avec l'OTAN.",
+   "carte": {
+    "centre": "Sanctions et sécurité",
+    "branches": [
+     {
+      "t": "22e paquet",
+      "f": [
+       "Annoncé le 23 nov.",
+       "Environ 60 banques visées, dont l'accès à SWIFT",
+       "Task force sur les cryptoactifs",
+       "Plus de 70 navires de la flotte fantôme"
+      ]
+     },
+     {
+      "t": "Menaces hybrides",
+      "f": [
+       "Incident en Pologne le 20 nov.",
+       "Complot au Danemark attribué à des services russes",
+       "Proposition danoise sur les visas Schengen"
+      ]
+     },
+     {
+      "t": "Frappes sur Kiev",
+      "f": [
+       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
+       "La France demande une réunion du Conseil de sécurité de l'ONU"
+      ]
+     },
+     {
+      "t": "Exercice EU IR26",
+      "f": [
+       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
+       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
+       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
+       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
+       "Bilan positif selon les institutions elles-mêmes"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-19",
+     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Frappes russes sur Kiev ; ambassades touchées.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Incident en Pologne.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Annonce du 22e paquet de sanctions.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "ue-legislation",
+   "rubrique": "Union européenne",
+   "titre": "Les Conseils de l'UE et les textes en cours",
+   "resume": "Accord provisoire sur le paquet réseaux, règlement méthane, format défense du Conseil Affaires générales ; engagements de Meta rendus contraignants au titre du DSA.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. Suivre aussi l'application du règlement sur les services numériques (DSA) aux grandes plateformes, sujet de friction possible avec les États-Unis.",
+   "carte": {
+    "centre": "Textes européens",
+    "branches": [
+     {
+      "t": "Paquet réseaux",
+      "f": [
+       "Accord provisoire entre Conseil et Parlement le 18 nov."
+      ]
+     },
+     {
+      "t": "Conseils",
+      "f": [
+       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
+       "Conseil Affaires générales",
+       "Cour pénale internationale : réunion de Dublin, 12 nov."
+      ]
+     },
+     {
+      "t": "Règlement méthane",
+      "f": [
+       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
+      ]
+     },
+     {
+      "t": "Services numériques (DSA)",
+      "f": [
+       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
+       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
+       "Signalements de contenus illicites séparés de ceux sur les règles internes",
+       "Délai de 4 mois pour la mise en œuvre",
+       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "Réunion de Dublin sur la Cour pénale internationale.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Conseil Affaires étrangères en format défense.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Accord provisoire sur le paquet réseaux.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-garanties",
+   "rubrique": "Europe et sécurité",
+   "titre": "Ukraine : négociations et garanties de sécurité",
+   "resume": "Pourparlers à Abou Dhabi, place des Européens contestée par le Kremlin, préparation des garanties de sécurité ; le Kremlin espère un nouveau cycle trilatéral d'ici la fin de l'année, sans date fixée.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires, place de l'Europe dans le format de négociation. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-11 nov. : réunion à Abou Dhabi",
+       "12 nov. : rencontre au Kremlin avec les émissaires américains",
+       "Échange de prisonniers annoncé",
+       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
+       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
+       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
+       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
+       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
+       "Conditions posées par Kaja Kallas à toute négociation",
+       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
+      ]
+     },
+     {
+      "t": "Garanties de sécurité",
+      "f": [
+       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
+       "Trois piliers de la réflexion",
+       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
+       "Kushner évoque des garanties de type article 5"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
+       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
+       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
+       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Début de l'exercice « Koalicja ».",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunion à Abou Dhabi.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Cinq pays désignés pour représenter l'Europe.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Coalition des volontaires réunie à Berlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
   {
    "id": "espagne-legislatives",
    "rubrique": "Union européenne",
@@ -675,88 +956,6 @@
    ]
   },
   {
-   "id": "ukraine-garanties",
-   "rubrique": "Europe et sécurité",
-   "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Pourparlers à Abou Dhabi, place des Européens contestée par le Kremlin, préparation des garanties de sécurité ; Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à Kiev.",
-   "statut": "En cours",
-   "maj": "2026-11-27",
-   "enjeu": "Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires, place de l'Europe dans le format de négociation. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-11 nov. : réunion à Abou Dhabi",
-       "12 nov. : rencontre au Kremlin avec les émissaires américains",
-       "Échange de prisonniers annoncé",
-       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
-       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc."
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
-       "Conditions posées par Kaja Kallas à toute négociation",
-       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
-      ]
-     },
-     {
-      "t": "Garanties de sécurité",
-      "f": [
-       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
-       "Trois piliers de la réflexion",
-       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
-       "Kushner évoque des garanties de type article 5"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
-       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
-       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
-       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Début de l'exercice « Koalicja ».",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunion à Abou Dhabi.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Cinq pays désignés pour représenter l'Europe.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Coalition des volontaires réunie à Berlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
    "id": "elargissement-balkans",
    "rubrique": "Union européenne",
    "titre": "Élargissement : Balkans occidentaux",
@@ -1003,61 +1202,6 @@
    ]
   },
   {
-   "id": "sanctions-securite",
-   "rubrique": "Europe et sécurité",
-   "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "22e paquet de sanctions, incident en Pologne, complot au Danemark et frappes russes sur Kiev touchant des ambassades.",
-   "statut": "En cours",
-   "maj": "2026-11-23",
-   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales, et savoir comment la France réagit aux violations du droit diplomatique.",
-   "carte": {
-    "centre": "Sanctions et sécurité",
-    "branches": [
-     {
-      "t": "22e paquet",
-      "f": [
-       "Annoncé le 23 nov.",
-       "Environ 60 banques visées, dont l'accès à SWIFT",
-       "Task force sur les cryptoactifs",
-       "Plus de 70 navires de la flotte fantôme"
-      ]
-     },
-     {
-      "t": "Menaces hybrides",
-      "f": [
-       "Incident en Pologne le 20 nov.",
-       "Complot au Danemark attribué à des services russes",
-       "Proposition danoise sur les visas Schengen"
-      ]
-     },
-     {
-      "t": "Frappes sur Kiev",
-      "f": [
-       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
-       "La France demande une réunion du Conseil de sécurité de l'ONU"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-19",
-     "t": "Frappes russes sur Kiev ; ambassades touchées.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Incident en Pologne.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Annonce du 22e paquet de sanctions.",
-     "v": "2026-11-23"
-    }
-   ]
-  },
-  {
    "id": "ue-relations-exterieures",
    "rubrique": "Union européenne",
    "titre": "Relations extérieures de l'Union européenne",
@@ -1174,57 +1318,6 @@
      "d": "2026-11-09",
      "t": "G7 des ministres des Affaires étrangères à Paris.",
      "v": "2026-11-14"
-    }
-   ]
-  },
-  {
-   "id": "ue-legislation",
-   "rubrique": "Union européenne",
-   "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Accord provisoire sur le paquet réseaux, règlement méthane, format défense du Conseil Affaires générales.",
-   "statut": "En cours",
-   "maj": "2026-11-18",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue.",
-   "carte": {
-    "centre": "Textes européens",
-    "branches": [
-     {
-      "t": "Paquet réseaux",
-      "f": [
-       "Accord provisoire entre Conseil et Parlement le 18 nov."
-      ]
-     },
-     {
-      "t": "Conseils",
-      "f": [
-       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
-       "Conseil Affaires générales",
-       "Cour pénale internationale : réunion de Dublin, 12 nov."
-      ]
-     },
-     {
-      "t": "Règlement méthane",
-      "f": [
-       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "Réunion de Dublin sur la Cour pénale internationale.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Conseil Affaires étrangères en format défense.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Accord provisoire sur le paquet réseaux.",
-     "v": "2026-11-19"
     }
    ]
   }
