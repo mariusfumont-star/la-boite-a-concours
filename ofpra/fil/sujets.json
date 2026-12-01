@@ -1,6 +1,347 @@
 {
- "derniere_veille": "2026-11-30",
+ "derniere_veille": "2026-12-01",
  "sujets": [
+  {
+   "id": "convention-ofii-ofpra-victimes-violences",
+   "rubrique": "Asile et protection",
+   "titre": "Charte OFPRA-OFII pour la protection des demandeurs d'asile victimes de violences et de traite",
+   "resume": "Signée le 25 novembre 2026 par les directeurs généraux de l'OFPRA et de l'OFII, la charte de coopération, publiée le 30 novembre, fixe quatre priorités et des engagements chiffrés : évaluation sous 72 heures des conditions matérielles d'accueil après un signalement de l'OFPRA et 400 places dédiées aux femmes victimes début 2027. Le HCR alerte parallèlement sur la fermeture, faute de financements, d'espaces sûrs pour les femmes réfugiées.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "La vulnérabilité se repère à tous les stades, de l'accueil par l'OFII à l'entretien à l'OFPRA : l'attaché doit savoir articuler les deux offices et connaître les garanties procédurales propres aux personnes vulnérables.",
+   "carte": {
+    "centre": "Charte OFPRA-OFII (25 novembre 2026)",
+    "branches": [
+     {
+      "t": "Signature",
+      "f": [
+       "Signée le 25 novembre 2026, Journée internationale pour l'élimination de la violence à l'égard des femmes",
+       "Annoncée par l'OFPRA le 9 novembre ; contenu publié par l'OFPRA le 30 novembre 2026",
+       "En présence de la directrice de l'asile de la DGEF, de la représentante du HCR en France et de l'Amicale du Nid"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Alain Espinasse, directeur général de l'OFPRA",
+       "Didier Leschi, directeur général de l'OFII",
+       "Association Amicale du Nid, DGEF et HCR présents à la signature"
+      ]
+     },
+     {
+      "t": "Quatre priorités",
+      "f": [
+       "Repérer plus tôt les vulnérabilités",
+       "Faciliter le partage d'informations entre les deux offices",
+       "Adapter les réponses aux situations",
+       "Accompagner les personnes tout au long du parcours"
+      ]
+     },
+     {
+      "t": "Engagements et cadre",
+      "f": [
+       "Après un signalement de l'OFPRA, l'OFII évalue sous 72 heures l'éligibilité aux conditions matérielles d'accueil",
+       "350 places dédiées aux femmes victimes, plus 50 places spécialisées début 2027 (400 au total)",
+       "246 places labellisées pour les personnes LGBT+ vulnérables",
+       "Au moins une session d'information réciproque par an et un bilan au moins tous les deux ans",
+       "S'inscrit dans le troisième plan national contre l'exploitation et la traite des êtres humains (2024-2027)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Un repérage de vulnérabilité en entretien doit déboucher sur un signalement utile à l'hébergement et à la sécurité",
+       "Exemple de coopération entre opérateurs de l'État au service de l'usager, à présenter à l'oral",
+       "Adapter l'entretien aux violences de genre subies au pays ou sur le parcours migratoire"
+      ]
+     },
+     {
+      "t": "Contexte international (HCR)",
+      "f": [
+       "27 novembre 2026 : rapport du HCR sur les violences de genre, pendant les 16 jours d'activisme (25 novembre - 10 décembre)",
+       "171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, 203 restants",
+       "Programmes contre les violences de genre financés à moins d'un tiers des besoins en 2025",
+       "Seules 9 % des survivantes orientées vers des services juridiques"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "L'OFPRA annonce la signature prochaine d'une convention avec l'OFII sur la protection des victimes de violences et de traite.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Date prévue de signature de la convention OFII-OFPRA au siège de l'Amicale du Nid à Paris.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Signature de la charte de coopération OFPRA-OFII par Alain Espinasse et Didier Leschi, en présence de la DGEF, du HCR et de l'Amicale du Nid.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR présente son rapport sur les violences de genre : 171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, faute de financements.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "fonction-publique-remunerations",
+   "rubrique": "Fonction publique et État",
+   "titre": "Fonction publique : point d'indice, mobilisations et élections professionnelles",
+   "resume": "Les huit organisations syndicales appellent à la grève le 1er décembre 2026 pour une revalorisation du point d'indice, gelé pour 2027 selon les annonces gouvernementales ; le Gouvernement a proposé des mesures ciblées sur les plus bas salaires. Une nouvelle rencontre est prévue le 11 décembre, juste après les élections professionnelles du 10 décembre (vote électronique du 3 au 10 décembre dans la fonction publique de l'État).",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
+   "carte": {
+    "centre": "Salaires des agents publics",
+    "branches": [
+     {
+      "t": "Mesures annoncées",
+      "f": [
+       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
+       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Revalorisation immédiate et significative du point d'indice, gelé pour 2027",
+       "Refonte des grilles et fin de leur tassement face au Smic",
+       "Égalité salariale entre femmes et hommes",
+       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
+      ]
+     },
+     {
+      "t": "Mobilisation",
+      "f": [
+       "29 septembre : 200 000 manifestants selon LCP",
+       "5 et 17 novembre : journées de mobilisation ; le 17, 220 000 à 300 000 manifestants selon des sources policières (AFP)",
+       "1er décembre : grève à l'appel de CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP"
+      ]
+     },
+     {
+      "t": "Calendrier",
+      "f": [
+       "13 novembre : syndicats reçus à Matignon, sans satisfaction",
+       "1er décembre : journée de grève dans la fonction publique",
+       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
+       "Après les élections : discussion de cinq réformes des grilles"
+      ]
+     },
+     {
+      "t": "Élections professionnelles",
+      "f": [
+       "Scrutin le 10 décembre 2026 : 5,8 millions d'agents publics appelés à voter",
+       "Fonction publique de l'État : vote électronique ouvert du 3 au 10 décembre",
+       "Le résultat fixe la représentativité des syndicats pour quatre ans",
+       "Instances concernées : comités sociaux, CAP, commissions consultatives paritaires"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir distinguer traitement et indemnité",
+       "Assurer la continuité du service les jours de grève",
+       "Connaître les instances de dialogue social qu'il animera ou consultera",
+       "Connaître les règles du droit de grève dans la fonction publique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "gaza",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Gaza : force internationale de stabilisation et cessez-le-feu fragile",
+   "resume": "Israël a signé le 29 novembre 2026 avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza, sans calendrier de déploiement. Selon l'ONU, le cessez-le-feu en vigueur depuis octobre 2025 reste fragile et la quasi-totalité des 2,1 millions d'habitants demeure déplacée.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Les demandes d'asile de Palestiniens de Gaza et de Cisjordanie posent des questions juridiques propres, notamment l'articulation avec l'assistance de l'UNRWA ; l'attaché doit suivre la situation sécuritaire et humanitaire pour apprécier les craintes et la possibilité d'un retour.",
+   "carte": {
+    "centre": "Gaza et territoires palestiniens",
+    "branches": [
+     {
+      "t": "Force internationale de stabilisation",
+      "f": [
+       "Accord sur son statut signé par Israël avec le Conseil de la paix le 29 novembre 2026",
+       "Participation du Maroc, du Kosovo et de l'Albanie ; commandement américain",
+       "Mandat issu de la résolution 2803 (2025) du Conseil de sécurité ; pas de calendrier de déploiement"
+      ]
+     },
+     {
+      "t": "Cessez-le-feu",
+      "f": [
+       "En vigueur depuis octobre 2025",
+       "Frappes israéliennes presque quotidiennes selon Rosemary DiCarlo (ONU)"
+      ]
+     },
+     {
+      "t": "Situation humanitaire",
+      "f": [
+       "Quasi-totalité des 2,1 millions d'habitants déplacés selon l'ONU",
+       "1,4 million de personnes en insécurité alimentaire aiguë",
+       "Cisjordanie : 477 attaques de colons en octobre 2026, un record depuis 2006"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Nickolay Mladenov, haut représentant du Conseil de la paix à Gaza",
+       "Rosemary DiCarlo, Secrétaire générale adjointe de l'ONU aux affaires politiques"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Articulation des demandes d'asile palestiniennes avec l'assistance de l'UNRWA",
+       "CNDA réunie en grande formation le 19 novembre 2026 sur le recours d'un Palestinien de Cisjordanie",
+       "Suivre l'évolution sécuritaire pour apprécier les craintes et la possibilité d'un retour"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Israël signe avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Devant le Conseil de sécurité, l'ONU confirme l'accord et s'inquiète d'un cessez-le-feu fragile marqué par des frappes presque quotidiennes.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "route-atlantique-canaries",
+   "rubrique": "Union européenne",
+   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
+   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, surtout à El Hierro, soit une hausse de 552 % sur un an ; c'est le mois « le plus tragique en 32 ans », avec au moins 19 morts. L'exécutif canarien demande une réunion avec la présidente de la Commission européenne.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
+   "carte": {
+    "centre": "Route atlantique vers les Canaries",
+    "branches": [
+     {
+      "t": "Chiffres de novembre 2026",
+      "f": [
+       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
+       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
+       "Au moins 19 morts selon les informations disponibles"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
+       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
+      ]
+     },
+     {
+      "t": "Réponses politiques",
+      "f": [
+       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
+       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
+       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
+       "Articuler gestion des frontières, sauvetage en mer et accès à la protection"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
@@ -80,185 +421,6 @@
      "d": "2026-12-09",
      "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "convention-ofii-ofpra-victimes-violences",
-   "rubrique": "Asile et protection",
-   "titre": "Convention OFII-OFPRA pour la protection des demandeurs d'asile victimes de violences et de traite",
-   "resume": "L'OFII et l'OFPRA ont signé en novembre 2026 une convention pour mieux repérer, signaler, mettre en sécurité et suivre les demandeurs d'asile victimes de violences sexuelles, sexistes ou de traite. Le HCR alerte parallèlement sur la fermeture, faute de financements, d'espaces sûrs pour les femmes réfugiées.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "La vulnérabilité se repère à tous les stades, de l'accueil par l'OFII à l'entretien à l'OFPRA : l'attaché doit savoir articuler les deux offices et connaître les garanties procédurales propres aux personnes vulnérables.",
-   "carte": {
-    "centre": "Convention OFII-OFPRA (25 novembre 2026)",
-    "branches": [
-     {
-      "t": "Signature",
-      "f": [
-       "Annoncée par l'OFPRA le 9 novembre 2026, prévue le mercredi 25 novembre 2026",
-       "Date choisie : Journée internationale pour l'élimination de la violence à l'égard des femmes",
-       "Lieu prévu : siège parisien de l'association Amicale du Nid"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Didier Leschi, directeur général de l'OFII",
-       "Alain Espinasse, directeur général de l'OFPRA",
-       "Annoncées : directrice de l'asile de la DGEF et représentante du HCR en France"
-      ]
-     },
-     {
-      "t": "Objectifs",
-      "f": [
-       "Renforcer la coordination entre les deux offices",
-       "Faciliter le repérage, le signalement et la mise en sécurité des victimes",
-       "Suivre les situations signalées pendant tout le parcours d'asile"
-      ]
-     },
-     {
-      "t": "Cadre",
-      "f": [
-       "S'inscrit dans le troisième plan national de lutte contre l'exploitation et la traite des êtres humains (2024-2027)",
-       "Publics visés : victimes de violences sexuelles, sexistes ou de traite"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Repérer la vulnérabilité à l'accueil (OFII) comme à l'instruction et à l'entretien (OFPRA)",
-       "Exemple de coopération interadministrative et associative à présenter à l'oral",
-       "Adapter l'entretien aux violences de genre subies au pays ou sur le parcours migratoire"
-      ]
-     },
-     {
-      "t": "Contexte international (HCR)",
-      "f": [
-       "27 novembre 2026 : rapport du HCR sur les violences de genre, pendant les 16 jours d'activisme (25 novembre - 10 décembre)",
-       "171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, 203 restants",
-       "Programmes contre les violences de genre financés à moins d'un tiers des besoins en 2025",
-       "Seules 9 % des survivantes orientées vers des services juridiques"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "L'OFPRA annonce la signature prochaine d'une convention avec l'OFII sur la protection des victimes de violences et de traite.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Date prévue de signature de la convention OFII-OFPRA au siège de l'Amicale du Nid à Paris.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR présente son rapport sur les violences de genre : 171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, faute de financements.",
-     "v": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "fonction-publique-remunerations",
-   "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : point d'indice, indice minimum et mobilisations",
-   "resume": "Le gouvernement propose de relever l'indice minimum au 1er janvier 2027 alors que le point d'indice reste gelé. Après les mobilisations des 5 et 17 novembre, les huit organisations syndicales appellent à une nouvelle journée de grève le 1er décembre 2026 ; un rendez-vous avec le Premier ministre est annoncé le 11 décembre.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et comprendre le dialogue social qui entoure ces sujets.",
-   "carte": {
-    "centre": "Salaires des agents publics",
-    "branches": [
-     {
-      "t": "Mesures annoncées",
-      "f": [
-       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
-       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "Des points d'indice ajoutés aux premiers échelons"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Hausse immédiate du point d'indice",
-       "Fin du tassement des grilles face au Smic",
-       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017",
-       "Refus d'un gel du point d'indice pour une quatrième année"
-      ]
-     },
-     {
-      "t": "Mobilisation",
-      "f": [
-       "29 septembre : 200 000 manifestants selon LCP",
-       "5 et 17 novembre : journées de mobilisation ; le 17, 220 000 à 300 000 manifestants selon des sources policières (AFP)",
-       "1er décembre : grève et rassemblements à l'appel des huit organisations syndicales",
-       "Demandes : dégel et revalorisation du point d'indice, refonte des grilles indiciaires"
-      ]
-     },
-     {
-      "t": "Calendrier",
-      "f": [
-       "13 novembre : syndicats reçus à Matignon, sans satisfaction",
-       "1er décembre : hausse du Smic et journée de grève dans la fonction publique",
-       "11 décembre : nouveau rendez-vous entre le Premier ministre et les syndicats",
-       "Mi-décembre : élections professionnelles puis discussion de cinq réformes des grilles"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir distinguer traitement et indemnité",
-       "Assurer la continuité du service les jours de grève",
-       "Rendre compte du climat social",
-       "Connaître les règles du droit de grève dans la fonction publique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-29",
-     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
-     "v": "2026-11-30"
     }
    ]
   },
