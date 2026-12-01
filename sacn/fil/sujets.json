@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-11-30",
+ "derniere_veille": "2026-12-01",
  "sujets": [
   {
    "id": "budget-2027",
    "rubrique": "Finances publiques",
    "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-   "resume": "Rejeté à l'Assemblée (première partie repoussée le 4 novembre par 458 voix contre 0), le PLF 2027 est examiné au Sénat dans sa version initiale. Le vote du Sénat sur la première partie, annoncé les 28-29 novembre, n'est pas confirmé par les sources ; vote sur l'ensemble annoncé le 9 décembre. Le rapport du Sénat relève un déficit de l'État en hausse d'environ 20 Md€. Objectif : déficit public à 5 % du PIB. Le PLFSS, adopté par le Sénat le 18 novembre, part en commission mixte paritaire. L'issue n'est pas connue.",
+   "resume": "Rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre), le PLF 2027 a été transmis au Sénat le 19 novembre. Il repose sur une croissance de 1 %, une inflation de 1,8 % et 43 Md€ de mesures de redressement. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS, adopté par le Sénat le 18 novembre, devait passer en commission mixte paritaire le 26 novembre : l'issue n'a pas pu être vérifiée.",
    "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "La procédure budgétaire (LOLF, deux parties, délais, rejet en première lecture) est un thème classique. Savoir distinguer emplois, ETP et masse salariale : les effectifs sont fixés par la loi de finances (plafond d'emplois), et le texte n'est pas définitif tant que la procédure n'est pas achevée. Distinguer une proposition de commission d'un texte adopté définitivement. Un retard budgétaire peut peser sur la gestion courante : crédits, recrutements, mesures salariales. À l'oral, savoir expliquer pourquoi un rejet à l'Assemblée n'arrête pas la navette.",
+   "maj": "2026-12-01",
+   "enjeu": "La procédure budgétaire (LOLF, deux parties, délais, rejet en première lecture) est un thème classique. Savoir distinguer emplois, ETP et masse salariale : les effectifs sont fixés par la loi de finances (plafond d'emplois), et le texte n'est pas définitif tant que la procédure n'est pas achevée. Distinguer une proposition de commission d'un texte adopté définitivement. Un retard budgétaire peut peser sur la gestion courante : crédits, recrutements, mesures salariales. À l'oral, savoir expliquer pourquoi un rejet à l'Assemblée n'arrête pas la navette. Retenir que les crédits sont votés par missions, programmes et actions.",
    "carte": {
     "centre": "Budget 2027",
     "branches": [
@@ -46,7 +46,8 @@
        "Sénat : recettes adoptées le 13 nov. (200 voix contre 110)",
        "18 nov. : texte adopté en première lecture (201 voix contre 124)",
        "Déficit visé : 12,7 Md€ en 2027, contre 21,8 Md€ en 2026",
-       "Commission mixte paritaire prévue le 26 nov."
+       "Commission mixte paritaire prévue le 26 nov.",
+       "Issue de la commission mixte paritaire du 26 nov. non vérifiée (veille du 1er déc.)"
       ]
      },
      {
@@ -66,7 +67,8 @@
        "Ne pas confondre loi de finances (État) et loi de financement de la sécurité sociale",
        "Désaccord entre les deux chambres : réunion d'une commission mixte paritaire",
        "Première partie (recettes) votée avant la seconde (dépenses)",
-       "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts"
+       "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
+       "Crédits votés par missions, programmes et actions (LOLF)"
       ]
      }
     ]
@@ -123,6 +125,11 @@
      "v": "2026-11-27"
     },
     {
+     "d": "2026-11-26",
+     "t": "Issue de la commission mixte paritaire sur le PLFSS non vérifiée à ce stade.",
+     "v": "2026-12-01"
+    },
+    {
      "d": "2026-11-28",
      "t": "Vote prévu au Sénat sur la première partie du PLF (éventuellement le 29).",
      "v": "2026-11-28"
@@ -130,6 +137,192 @@
     {
      "d": "2026-12-09",
      "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
+     "v": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "elections-professionnelles-2026",
+   "rubrique": "Fonction publique",
+   "titre": "Élections professionnelles 2026 dans la fonction publique",
+   "resume": "Les élections professionnelles de la fonction publique ont lieu le 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique est obligatoire : il se déroule du 3 au 10 décembre (clôture le 10 à 17 h, heure de Paris, selon les ministères). Le vote à l'urne ou par correspondance n'est possible que le 10 décembre. Des centres d'assistance aux électeurs sont ouverts dans les ministères.",
+   "statut": "À venir",
+   "maj": "2026-12-01",
+   "enjeu": "Le dialogue social repose sur des instances élues : la participation conditionne la représentativité des organisations syndicales. Un SA peut informer les agents de son service, faciliter leur accès au vote et doit respecter strictement la neutralité de l'administration pendant le scrutin.",
+   "carte": {
+    "centre": "Élections professionnelles 2026",
+    "branches": [
+     {
+      "t": "Calendrier",
+      "f": [
+       "Scrutin le 10 décembre 2026",
+       "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
+       "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
+       "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
+       "Horaires d'ouverture variables selon les ministères"
+      ]
+     },
+     {
+      "t": "Modalités de vote",
+      "f": [
+       "Vote électronique par internet obligatoire dans la fonction publique de l'État",
+       "Vote à l'urne ou par correspondance uniquement le 10 décembre",
+       "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Décret n° 2025-1430 du 30 décembre 2025",
+       "Harmonise les règles des élections et des instances de dialogue social"
+      ]
+     },
+     {
+      "t": "Rôle du SA",
+      "f": [
+       "Informer les agents et faciliter leur accès au vote",
+       "Respecter la neutralité de l'administration",
+       "La participation conditionne la représentativité syndicale"
+      ]
+     },
+     {
+      "t": "Liens",
+      "f": [
+       "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-07-02",
+     "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2025-12-30",
+     "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : négociations et frappes",
+   "resume": "Pourparlers à Abou Dhabi (10-11 novembre) sous médiation américaine : Kiev évoque une « bonne dynamique » vers un accord avant début 2027, mais les désaccords sur les territoires et les garanties de sécurité restent majeurs. Échange de prisonniers convenu. L'institut PRIO juge les progrès limités. Sommet Xi–Trump–Poutine à Shenzhen sans mention de l'Ukraine, Européens tenus à l'écart. L'issue n'est pas confirmée.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Exposer les positions des parties de façon neutre, distinguer faits et positions, et situer le rôle de l'Union européenne et de la France (réfugiés, énergie, sanctions, sécurité).",
+   "carte": {
+    "centre": "Ukraine",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
+       "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
+       "Les deux camps conviennent d'un vaste échange de prisonniers",
+       "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
+       "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
+       "Délégation ukrainienne conduite par Roustem Oumerov",
+       "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
+       "Moscou refuse toute pause des combats avant un accord sur le fond",
+       "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
+       "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
+       "Désaccords majeurs persistants : territoires et garanties de sécurité",
+       "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté"
+      ]
+     },
+     {
+      "t": "Sommet de Shenzhen",
+      "f": [
+       "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
+       "Environ 80 minutes, déclaration commune en quatre points",
+       "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
+       "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
+       "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
+       "Les Européens, absents, ont exprimé leur méfiance"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : l'Europe doit participer au prochain cycle de discussions",
+       "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
+       "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
+       "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "Frappes réciproques malgré les efforts diplomatiques",
+       "Peu de progrès selon les analystes après Abou Dhabi",
+       "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-09",
+     "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers à Abou Dhabi.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Annonce de la participation européenne au prochain cycle.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Réunion de la Coalition des volontaires à Berlin.",
+     "v": "2026-11-16"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
      "v": "2026-11-28"
     }
    ]
@@ -313,115 +506,6 @@
      "d": "2026-11-17",
      "t": "Grève : 2,59 % de grévistes dans la fonction publique de l'État.",
      "v": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : négociations et frappes",
-   "resume": "Pourparlers à Abou Dhabi (10-11 novembre) sous médiation américaine : Kiev évoque une « bonne dynamique » vers un accord avant début 2027, mais les désaccords sur les territoires et les garanties de sécurité restent majeurs. Échange de prisonniers convenu. L'institut PRIO juge les progrès limités. Sommet Xi–Trump–Poutine à Shenzhen sans mention de l'Ukraine, Européens tenus à l'écart. L'issue n'est pas confirmée.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Exposer les positions des parties de façon neutre, distinguer faits et positions, et situer le rôle de l'Union européenne et de la France (réfugiés, énergie, sanctions, sécurité).",
-   "carte": {
-    "centre": "Ukraine",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
-       "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
-       "Les deux camps conviennent d'un vaste échange de prisonniers",
-       "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
-       "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
-       "Délégation ukrainienne conduite par Roustem Oumerov",
-       "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
-       "Moscou refuse toute pause des combats avant un accord sur le fond",
-       "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
-       "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
-       "Désaccords majeurs persistants : territoires et garanties de sécurité",
-       "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté"
-      ]
-     },
-     {
-      "t": "Sommet de Shenzhen",
-      "f": [
-       "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
-       "Environ 80 minutes, déclaration commune en quatre points",
-       "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
-       "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : l'Europe doit participer au prochain cycle de discussions",
-       "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
-       "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
-       "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "Frappes réciproques malgré les efforts diplomatiques",
-       "Peu de progrès selon les analystes après Abou Dhabi",
-       "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-09",
-     "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers à Abou Dhabi.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Annonce de la participation européenne au prochain cycle.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Réunion de la Coalition des volontaires à Berlin.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
-     "v": "2026-11-28"
     }
    ]
   },
