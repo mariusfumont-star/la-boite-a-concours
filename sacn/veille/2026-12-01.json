@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-01",
+ "titre": "Élections professionnelles : le vote électronique s'ouvre le 3 décembre ; budget 2027 au Sénat ; Shenzhen",
+ "chapo": "Les élections professionnelles de la fonction publique se tiennent le 10 décembre 2026, avec un vote électronique obligatoire dans la fonction publique de l'État dès le 3 décembre. Le projet de loi de finances pour 2027, rejeté en première lecture à l'Assemblée le 4 novembre, a été transmis au Sénat le 19 novembre. À l'international, la « déclaration de paix » de Shenzhen entre Chine, États-Unis et Russie reste très vague et ne mentionne pas l'Ukraine.",
+ "chiffres": [
+  {
+   "valeur": "10 décembre 2026",
+   "libelle": "date des élections professionnelles dans la fonction publique"
+  },
+  {
+   "valeur": "3 au 10 décembre",
+   "libelle": "période du vote électronique dans la fonction publique de l'État"
+  },
+  {
+   "valeur": "43 Md€",
+   "libelle": "mesures de redressement prévues par le projet de loi de finances 2027"
+  },
+  {
+   "valeur": "4 points",
+   "libelle": "contenu de la déclaration de Shenzhen (ONU, énergie, immunités, nucléaire)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Élections professionnelles : vote électronique du 3 au 10 décembre 2026",
+   "resume": "Les élections professionnelles de la fonction publique ont lieu le 10 décembre 2026, date fixée par un arrêté du Premier ministre du 2 juillet 2025. Dans la fonction publique de l'État, le vote électronique par internet est obligatoire : il se déroule du 3 au 10 décembre 2026 (ouverture le 3 décembre, clôture le 10 à 17 h, heure de Paris, selon les ministères ; les horaires d'ouverture peuvent varier d'un ministère à l'autre). Le vote à l'urne ou par correspondance ne peut avoir lieu que le 10 décembre. Un décret du 30 décembre 2025 (n° 2025-1430) harmonise les règles applicables aux élections et aux instances de dialogue social. Des centres d'assistance aux électeurs sont ouverts dans les ministères jusqu'au 10 décembre.",
+   "enjeu": "Le dialogue social repose sur des instances élues : la participation conditionne la représentativité des organisations syndicales. Un SA peut être amené à informer les agents de son service, à faciliter leur accès au vote et à respecter strictement la neutralité de l'administration pendant le scrutin.",
+   "sources": [
+    {
+     "nom": "DGAFP, Les élections professionnelles 2026",
+     "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026"
+    },
+    {
+     "nom": "Banque des Territoires, Les élections professionnelles se dérouleront le 10 décembre 2026",
+     "url": "https://www.banquedesterritoires.fr/les-elections-professionnelles-se-derouleront-le-10-decembre-2026"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : un projet de loi de finances rejeté à l'Assemblée et transmis au Sénat",
+   "resume": "Le projet de loi de finances (PLF) pour 2027 a été déposé à l'Assemblée nationale le 1er octobre 2026 au nom du Premier ministre Sébastien Lecornu. Il repose sur une hypothèse de croissance de 1 % et d'inflation de 1,8 % en 2027 et prévoit 43 milliards d'euros de mesures de redressement. Le 4 novembre 2026, l'Assemblée a rejeté la première partie (recettes) ; le texte est considéré comme rejeté en première lecture. Il a été transmis au Sénat le 19 novembre 2026. L'issue de la commission mixte paritaire sur le budget de la sécurité sociale (prévue le 26 novembre) n'a pas pu être vérifiée.",
+   "enjeu": "Le budget de l'État fixe les moyens des services (emplois, crédits de fonctionnement) et se prépare dans le cadre de la loi organique relative aux lois de finances (LOLF). Un SA doit savoir que les crédits sont votés par missions, programmes et actions, et que le retard d'adoption du budget peut perturber la gestion.",
+   "sources": [
+    {
+     "nom": "Assemblée nationale, Projet de loi de finances pour 2027",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3210.html"
+    },
+    {
+     "nom": "Sénat, dossier législatif PLF 2027",
+     "url": "https://www.senat.fr/dossierleg/pjlf2027.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Shenzhen : une « déclaration de paix » en quatre points qui ne mentionne pas l'Ukraine",
+   "resume": "Les présidents Xi Jinping, Donald Trump et Vladimir Poutine ont tenu le 19 novembre 2026 à Shenzhen, en Chine, un sommet tripartite inédit. Ils ont adopté une « déclaration de paix » en quatre points (ONU, énergie, immunités, nucléaire) qui évoque la « stabilité stratégique » mais ne mentionne pas l'Ukraine. Les Européens, absents, ont exprimé leur méfiance ; le même jour, la coalition des volontaires se réunissait à Berlin. Des analyses de presse (Le Temps, SCMP) jugent le résultat vague et peu concret sur les guerres en Ukraine et en Iran.",
+   "enjeu": "Un cadre de l'État doit comprendre le contexte international qui influence l'action publique (sanctions, énergie, sécurité). Pour l'oral, il faut savoir présenter factuellement un événement, sans prise de position, et en distinguer les faits des interprétations.",
+   "sources": [
+    {
+     "nom": "Toute l'Europe, sommet de Shenzhen, novembre 2026",
+     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/donald-trump-vladimir-poutine-et-xi-jinping-s-engagent-a-maintenir-la-paix-et-la-securite-internationale-apres-un-sommet-inedit/"
+    },
+    {
+     "nom": "Al-Monitor, 19 novembre 2026",
+     "url": "https://www.al-monitor.com/originals/2026/11/trump-xi-and-putin-release-peace-declaration-unprecedented-summit"
+    },
+    {
+     "nom": "Le Temps, novembre 2026",
+     "url": "https://www.letemps.ch/en/world/xi-jinping-donald-trump-and-vladimir-putin-conclude-their-summit-in-shenzhen-by-adopting-a-peace-declaration"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif dans une préfecture, vous remarquez que plusieurs collègues ne comptent pas voter aux élections professionnelles faute de comprendre l'utilité du scrutin. Comment réagissez-vous, dans le respect de la neutralité du service ?",
+ "genere": "2026-12-01T06:51:26+01:00"
+}
