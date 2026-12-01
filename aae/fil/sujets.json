@@ -1,5 +1,5 @@
 {
- "derniere_veille": "2026-11-30",
+ "derniere_veille": "2026-12-01",
  "sujets": [
   {
    "id": "budget-education-superieur",
@@ -7,7 +7,7 @@
    "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
    "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, + 500 M€ pour l'enseignement supérieur dont 143 M€ pour les Crous) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les dépenses du 30 novembre au 9 décembre ; les annonces restent conditionnées au vote du budget.",
    "statut": "En cours",
-   "maj": "2026-11-30",
+   "maj": "2026-12-01",
    "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
    "carte": {
     "centre": "Budget éducation 2027",
@@ -58,9 +58,9 @@
      {
       "t": "Au Sénat",
       "f": [
-       "Le rapporteur LR veut une revalorisation plus forte des enseignants en milieu de carrière",
+       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
        "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
-       "Le ministre Édouard Geffray devait être auditionné par la commission de la culture le 25 nov.",
+       "Le ministre Édouard Geffray, auditionné à l'Assemblée le 21 oct., devait l'être par la commission de la culture du Sénat le 25 nov.",
        "Crédits examinés en séance pendant la seconde partie du PLF (30 nov. – 9 déc.)"
       ]
      }
@@ -116,6 +116,354 @@
      "d": "2026-11-30",
      "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
      "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "elections-professionnelles",
+   "rubrique": "Fonction publique",
+   "titre": "Élections professionnelles 2026 dans la fonction publique",
+   "resume": "Environ 5,8 millions d'agents des trois versants voteront jusqu'au 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique s'ouvre le 3 décembre à 8 h et se clôt le 10 décembre à 17 h.",
+   "statut": "À venir",
+   "maj": "2026-12-01",
+   "enjeu": "Ces élections fixent la représentativité des syndicats pour quatre ans : un attaché doit en connaître le principe, le rôle des instances de dialogue social et le vote électronique.",
+   "carte": {
+    "centre": "Élections professionnelles",
+    "branches": [
+     {
+      "t": "Les dates",
+      "f": [
+       "Vote électronique du 3 déc. (8 h) au 10 déc. 2026 (17 h) dans la fonction publique de l'État",
+       "Vote à l'urne ou par correspondance : exception, le 10 décembre",
+       "Dépôt des listes avant le 22 octobre",
+       "Dates fixées par un arrêté interministériel du 2 juillet 2025"
+      ]
+     },
+     {
+      "t": "Qui vote ?",
+      "f": [
+       "Environ 5,8 millions d'agents",
+       "Les trois versants : État, territoriale, hospitalière",
+       "Représentants élus pour quatre ans"
+      ]
+     },
+     {
+      "t": "Règles",
+      "f": [
+       "Trêve électorale pendant la campagne",
+       "Vote électronique : la règle dans la fonction publique de l'État",
+       "Territoriale et hospitalière : le vote électronique n'y est pas imposé de façon générale"
+      ]
+     },
+     {
+      "t": "Enjeux",
+      "f": [
+       "Représentativité des organisations syndicales",
+       "Composition des instances de dialogue social",
+       "Le chef de service explique les enjeux et facilite la participation de ses agents"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-07-02",
+     "t": "Un arrêté interministériel fixe les dates des élections professionnelles 2026.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Date limite de dépôt des listes.",
+     "v": "2026-10-20"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon le ministère de l'Enseignement supérieur, le vote électronique est ouvert du 3 décembre à 8 h au 10 décembre à 17 h ; le vote à l'urne ou par correspondance, dérogatoire, n'a lieu que le 10 décembre.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin.",
+     "v": "2026-10-15"
+    }
+   ]
+  },
+  {
+   "id": "remuneration-fonction-publique",
+   "rubrique": "Fonction publique",
+   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
+   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
+   "carte": {
+    "centre": "Rémunérations publiques",
+    "branches": [
+     {
+      "t": "Les décisions",
+      "f": [
+       "Gel du point d'indice en 2027 pour les trois versants, prolongé dans le PLF 2027",
+       "2 oct. : minimum de traitement relevé de six points d'indice, environ 400 000 agents sortent de l'indemnité différentielle",
+       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
+       "13 nov. : hausse du Smic répercutée aux agents publics et points d'indice supplémentaires pour les agents les moins bien rémunérés",
+       "PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État (selon Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Matignon, le 13 novembre",
+      "f": [
+       "Pas de hausse générale du point d'indice",
+       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
+       "Concertation d'un mois sur cinq chantiers (rémunérations et carrières), jusqu'à la mi-décembre environ",
+       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
+       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
+      ]
+     },
+     {
+      "t": "Les mobilisations",
+      "f": [
+       "Journée de grève et de manifestations le 5 novembre",
+       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
+       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
+       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)"
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "David Amiel, ministre chargé de la fonction publique",
+       "Sébastien Lecornu, Premier ministre",
+       "Intersyndicale de la fonction publique",
+       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
+      ]
+     },
+     {
+      "t": "Les notions",
+      "f": [
+       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
+       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
+       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
+       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
+       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
+      ]
+     },
+     {
+      "t": "Propositions du Sénat",
+      "f": [
+       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
+       "Forfaitisation du supplément familial de traitement",
+       "Temps partiel thérapeutique rémunéré à 90 %",
+       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Après Abou Dhabi (10-11 novembre) et la déclaration de Shenzhen (19 novembre), les négociations restent sans avancée ; les positions de Moscou, de Kiev et des Européens divergent, notamment sur le Donbass, et l'UE évoque un nouveau prêt de 45 Md€ à Kiev.",
+   "statut": "En cours",
+   "maj": "2026-12-01",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants entre Moscou, Kiev et les Européens, notamment sur le Donbass",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "Mi-nov. : le Kremlin n'a pas accepté les Européens ; selon Jared Kushner, pas d'accord sans eux",
+       "16 nov. : à Bruxelles, les Européens se divisent sur leur rôle ; Kaja Kallas dit ne pas avoir de grandes attentes",
+       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "La Commission propose un nouveau prêt de 45 Md€ à Kiev"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
+       "Nuit du 29 au 30 oct. : 105 drones neutralisés sur 134",
+       "Frappe à Komyshuvakha (Zaporijjia) : au moins 26 morts, bilans divergents"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
+     "v": "2026-12-01"
     }
    ]
   },
@@ -471,133 +819,6 @@
    ]
   },
   {
-   "id": "remuneration-fonction-publique",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
-   "carte": {
-    "centre": "Rémunérations publiques",
-    "branches": [
-     {
-      "t": "Les décisions",
-      "f": [
-       "Gel du point d'indice en 2027 pour les trois versants, prolongé dans le PLF 2027",
-       "2 oct. : minimum de traitement relevé de six points d'indice, environ 400 000 agents sortent de l'indemnité différentielle",
-       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
-       "13 nov. : hausse du Smic répercutée aux agents publics et points d'indice supplémentaires pour les agents les moins bien rémunérés",
-       "PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État (selon Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Matignon, le 13 novembre",
-      "f": [
-       "Pas de hausse générale du point d'indice",
-       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
-       "Concertation d'un mois sur cinq chantiers (rémunérations et carrières), jusqu'à la mi-décembre environ",
-       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
-       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
-      ]
-     },
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "Journée de grève et de manifestations le 5 novembre",
-       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
-       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)"
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "David Amiel, ministre chargé de la fonction publique",
-       "Sébastien Lecornu, Premier ministre",
-       "Intersyndicale de la fonction publique",
-       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
-      ]
-     },
-     {
-      "t": "Les notions",
-      "f": [
-       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
-       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
-       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
-       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté"
-      ]
-     },
-     {
-      "t": "Propositions du Sénat",
-      "f": [
-       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
-       "Forfaitisation du supplément familial de traitement",
-       "Temps partiel thérapeutique rémunéré à 90 %",
-       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
-     "v": "2026-11-30"
-    }
-   ]
-  },
-  {
    "id": "mouvement-lyceen",
    "rubrique": "Éducation et jeunesse",
    "titre": "Le mouvement lycéen et étudiant",
@@ -764,132 +985,6 @@
      "d": "2026-11-29",
      "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
      "v": "2026-11-29"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), les négociations se poursuivent sans accord de paix signalé ; les Européens, divisés sur leur rôle, cherchent leur place face à un Kremlin qui ne les a pas acceptés, et la Commission propose un nouveau prêt de 45 Md€ à Kiev.",
-   "statut": "En cours",
-   "maj": "2026-11-29",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le territoire",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "Mi-nov. : le Kremlin n'a pas accepté les Européens ; selon Jared Kushner, pas d'accord sans eux",
-       "16 nov. : à Bruxelles, les Européens se divisent sur leur rôle dans la négociation",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
-       "La Commission propose un nouveau prêt de 45 Md€ à Kiev"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 29 au 30 oct. : 105 drones neutralisés sur 134",
-       "Frappe à Komyshuvakha (Zaporijjia) : au moins 26 morts, bilans divergents"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
     }
    ]
   },
@@ -1639,60 +1734,6 @@
      "d": "2026-10-19",
      "t": "Restitution de la Revue stratégique de la fonction publique.",
      "v": "2026-10-28"
-    }
-   ]
-  },
-  {
-   "id": "elections-professionnelles",
-   "rubrique": "Fonction publique",
-   "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Environ 5,8 millions d'agents des trois versants voteront du 3 au 10 décembre 2026 pour désigner leurs représentants.",
-   "statut": "À venir",
-   "maj": "2026-10-23",
-   "enjeu": "Ces élections fixent la représentativité des syndicats pour quatre ans : un attaché doit en connaître le principe, le rôle des instances de dialogue social et le vote électronique.",
-   "carte": {
-    "centre": "Élections professionnelles",
-    "branches": [
-     {
-      "t": "Les dates",
-      "f": [
-       "Vote électronique du 3 au 10 décembre 2026 dans la fonction publique de l'État",
-       "Vote à l'urne ou par correspondance : exception, le 10 décembre",
-       "Dépôt des listes avant le 22 octobre"
-      ]
-     },
-     {
-      "t": "Qui vote ?",
-      "f": [
-       "Environ 5,8 millions d'agents",
-       "Les trois versants : État, territoriale, hospitalière",
-       "Représentants élus pour quatre ans"
-      ]
-     },
-     {
-      "t": "Règles",
-      "f": [
-       "Trêve électorale pendant la campagne",
-       "Vote électronique : la règle dans la fonction publique de l'État"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-22",
-     "t": "Date limite de dépôt des listes.",
-     "v": "2026-10-20"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Clôture du scrutin.",
-     "v": "2026-10-15"
     }
    ]
   }
