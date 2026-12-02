@@ -1,6 +1,267 @@
 {
- "derniere_veille": "2026-12-01",
+ "derniere_veille": "2026-12-02",
  "sujets": [
+  {
+   "id": "cop31",
+   "rubrique": "Europe et monde",
+   "titre": "COP31 à Antalya",
+   "resume": "La COP31 d'Antalya, prévue du 9 au 20 novembre et prolongée, s'est close le 22 novembre sans accord sur une déclaration commune. Selon Ouest-France, le texte omettait les énergies fossiles et l'Union européenne s'y est opposée. Le secrétaire général de l'ONU s'est dit « profondément déçu » (franceinfo).",
+   "statut": "Terminé",
+   "maj": "2026-12-02",
+   "enjeu": "Retenir le fonctionnement par consensus des COP et la position de l'Union européenne. Distinguer la présidence formelle et la conduite des négociations. À l'oral, rattacher l'actualité aux politiques nationales de transition écologique.",
+   "carte": {
+    "centre": "COP31",
+    "branches": [
+     {
+      "t": "Cadre",
+      "f": [
+       "Antalya (Turquie), du 9 au 20 novembre 2026",
+       "La Turquie accueille et préside ; l'Australie conduit les négociations",
+       "Décision finale à adopter par près de 200 pays"
+      ]
+     },
+     {
+      "t": "Points de blocage",
+      "f": [
+       "Querelle précoce sur les financements",
+       "Premier projet du 16 nov. : accélérer la sortie du charbon, du pétrole et du gaz",
+       "Projet suivant : plus aucune mention explicite du charbon, du pétrole ni du gaz",
+       "Projet du 19 nov. : plus de mention de la sortie des énergies fossiles, texte deux fois plus court",
+       "Greenpeace critique l'absence de voie claire de sortie",
+       "Les ONG dénoncent un recul qui rappelle la COP30 de Belém"
+      ]
+     },
+     {
+      "t": "Clôture",
+      "f": [
+       "Séance de clôture le 22 novembre, après des prolongations",
+       "Pas d'accord sur une déclaration commune",
+       "Texte sans les énergies fossiles, opposition de l'UE (Ouest-France)",
+       "Secrétaire général de l'ONU « profondément déçu » (franceinfo)",
+       "Conseil Environnement de l'UE prévu le 11 décembre pour faire le point"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Ouverture de la COP31 à Antalya.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Premier projet de décision de la présidence.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Nouveau projet de décision sans mention de la sortie des énergies fossiles.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Date de clôture prévue, avec un projet de décision allégé.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Clôture de la COP31 sans accord sur une déclaration commune.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Conseil Environnement de l'UE prévu pour faire le point sur la COP31.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "rupture-conventionnelle",
+   "rubrique": "Fonction publique",
+   "titre": "La rupture conventionnelle dans la fonction publique",
+   "resume": "Jusque-là expérimentale pour les fonctionnaires, la rupture conventionnelle est pérennisée pour les trois versants (État, territoriale, hospitalière) à la suite de la loi de finances pour 2026. Elle permet à l'agent et à son employeur de convenir d'un commun accord de la fin de la relation de travail. Les contractuels en CDI y avaient déjà accès.",
+   "statut": "Rappels",
+   "maj": "2026-12-02",
+   "enjeu": "À l'oral, distinguer rupture conventionnelle, démission, détachement et disponibilité, et citer le principe : accord des deux parties, procédure encadrée, indemnité. En cas pratique, orienter l'agent vers la bonne procédure et le bon interlocuteur RH sans promettre de décision.",
+   "carte": {
+    "centre": "Rupture conventionnelle",
+    "branches": [
+     {
+      "t": "Le principe",
+      "f": [
+       "Fin de la relation de travail d'un commun accord",
+       "Distincte de la démission et du licenciement"
+      ]
+     },
+     {
+      "t": "Historique",
+      "f": [
+       "Expérimentée à partir de 2020",
+       "Pérennisée à la suite de la loi de finances pour 2026",
+       "Rappel sur fonction-publique.gouv.fr le 7 août 2026"
+      ]
+     },
+     {
+      "t": "Bénéficiaires",
+      "f": [
+       "Fonctionnaires des trois versants : État, territoriale, hospitalière",
+       "Contractuels en CDI, qui y avaient déjà accès, sous une autre forme"
+      ]
+     },
+     {
+      "t": "La procédure",
+      "f": [
+       "Un entretien",
+       "Une convention",
+       "Une indemnité spécifique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2020-01-01",
+     "t": "Début de l'expérimentation de la rupture conventionnelle dans la fonction publique.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-08-07",
+     "t": "Fonction-publique.gouv.fr rappelle la pérennisation du dispositif après la loi de finances pour 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La veille relève, d'après fonction-publique.gouv.fr, la pérennisation de la rupture conventionnelle pour les fonctionnaires des trois versants.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : négociations et frappes",
+   "resume": "Pourparlers à Abou Dhabi (10-11 novembre) sous médiation américaine : Kiev évoque une « bonne dynamique » vers un accord avant début 2027. Les positions restent éloignées sur les territoires et l'OTAN. Le sommet de Shenzhen (19 novembre) ne mentionne pas l'Ukraine. Selon des médias, Zelensky a critiqué Trump pour avoir qualifié Poutine d'« ami » et demandé davantage de pression sur Moscou. L'issue n'est pas confirmée.",
+   "statut": "En cours",
+   "maj": "2026-12-02",
+   "enjeu": "Exposer les positions des parties de façon neutre, distinguer faits et positions, et situer le rôle de l'Union européenne et de la France (réfugiés, énergie, sanctions, sécurité).",
+   "carte": {
+    "centre": "Ukraine",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
+       "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
+       "Les deux camps conviennent d'un vaste échange de prisonniers",
+       "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
+       "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
+       "Délégation ukrainienne conduite par Roustem Oumerov",
+       "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
+       "Moscou refuse toute pause des combats avant un accord sur le fond",
+       "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
+       "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
+       "Désaccords majeurs persistants : territoires et garanties de sécurité",
+       "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté"
+      ]
+     },
+     {
+      "t": "Sommet de Shenzhen",
+      "f": [
+       "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
+       "Environ 80 minutes, déclaration commune en quatre points",
+       "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
+       "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
+       "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
+       "Les Européens, absents, ont exprimé leur méfiance"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : l'Europe doit participer au prochain cycle de discussions",
+       "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
+       "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
+       "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "Frappes réciproques malgré les efforts diplomatiques",
+       "Peu de progrès selon les analystes après Abou Dhabi",
+       "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès"
+      ]
+     },
+     {
+      "t": "Réaction de Kiev",
+      "f": [
+       "Zelensky critique le fait que Trump qualifie Poutine d'« ami » (selon des médias)",
+       "Il demande à Washington davantage de pression sur Moscou",
+       "Désaccords de fond : territoires et OTAN",
+       "Sommet du G20 prévu en décembre à Miami, selon les sources consultées"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-09",
+     "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers à Abou Dhabi.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Annonce de la participation européenne au prochain cycle.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Réunion de la Coalition des volontaires à Berlin.",
+     "v": "2026-11-16"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La veille rapporte que Zelensky critique le rapprochement affiché entre Trump et Poutine et demande plus de pression sur Moscou.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
   {
    "id": "budget-2027",
    "rubrique": "Finances publiques",
@@ -213,117 +474,6 @@
      "d": "2026-12-10",
      "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
      "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : négociations et frappes",
-   "resume": "Pourparlers à Abou Dhabi (10-11 novembre) sous médiation américaine : Kiev évoque une « bonne dynamique » vers un accord avant début 2027, mais les désaccords sur les territoires et les garanties de sécurité restent majeurs. Échange de prisonniers convenu. L'institut PRIO juge les progrès limités. Sommet Xi–Trump–Poutine à Shenzhen sans mention de l'Ukraine, Européens tenus à l'écart. L'issue n'est pas confirmée.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Exposer les positions des parties de façon neutre, distinguer faits et positions, et situer le rôle de l'Union européenne et de la France (réfugiés, énergie, sanctions, sécurité).",
-   "carte": {
-    "centre": "Ukraine",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
-       "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
-       "Les deux camps conviennent d'un vaste échange de prisonniers",
-       "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
-       "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
-       "Délégation ukrainienne conduite par Roustem Oumerov",
-       "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
-       "Moscou refuse toute pause des combats avant un accord sur le fond",
-       "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
-       "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
-       "Désaccords majeurs persistants : territoires et garanties de sécurité",
-       "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté"
-      ]
-     },
-     {
-      "t": "Sommet de Shenzhen",
-      "f": [
-       "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
-       "Environ 80 minutes, déclaration commune en quatre points",
-       "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
-       "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
-       "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
-       "Les Européens, absents, ont exprimé leur méfiance"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : l'Europe doit participer au prochain cycle de discussions",
-       "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
-       "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
-       "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "Frappes réciproques malgré les efforts diplomatiques",
-       "Peu de progrès selon les analystes après Abou Dhabi",
-       "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-09",
-     "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers à Abou Dhabi.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Annonce de la participation européenne au prochain cycle.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Réunion de la Coalition des volontaires à Berlin.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
-     "v": "2026-11-28"
     }
    ]
   },
@@ -592,62 +742,6 @@
    ]
   },
   {
-   "id": "rupture-conventionnelle",
-   "rubrique": "Fonction publique",
-   "titre": "La rupture conventionnelle dans la fonction publique",
-   "resume": "Expérimentée à partir de 2020, la rupture conventionnelle a été pérennisée dans la fonction publique à la suite de la loi de finances pour 2026. Elle permet à l'agent et à l'administration de mettre fin d'un commun accord à la relation de travail.",
-   "statut": "Rappels",
-   "maj": "2026-11-28",
-   "enjeu": "À l'oral, distinguer rupture conventionnelle, démission, détachement et disponibilité, et citer le principe : accord des deux parties, procédure encadrée, indemnité. En cas pratique, orienter l'agent vers la bonne procédure et le bon interlocuteur RH sans promettre de décision.",
-   "carte": {
-    "centre": "Rupture conventionnelle",
-    "branches": [
-     {
-      "t": "Le principe",
-      "f": [
-       "Fin de la relation de travail d'un commun accord",
-       "Distincte de la démission et du licenciement"
-      ]
-     },
-     {
-      "t": "Historique",
-      "f": [
-       "Expérimentée à partir de 2020",
-       "Pérennisée à la suite de la loi de finances pour 2026",
-       "Rappel sur fonction-publique.gouv.fr le 7 août 2026"
-      ]
-     },
-     {
-      "t": "Bénéficiaires",
-      "f": [
-       "Fonctionnaires",
-       "Contractuels en CDI, sous une autre forme"
-      ]
-     },
-     {
-      "t": "La procédure",
-      "f": [
-       "Un entretien",
-       "Une convention",
-       "Une indemnité spécifique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2020-01-01",
-     "t": "Début de l'expérimentation de la rupture conventionnelle dans la fonction publique.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-08-07",
-     "t": "Fonction-publique.gouv.fr rappelle la pérennisation du dispositif après la loi de finances pour 2026.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": "conseil-etat-classement",
    "rubrique": "Administration de l'État",
    "titre": "Conseil d'État : le classement ne garantit pas la nomination",
@@ -736,62 +830,6 @@
      "d": "2026-11-10",
      "t": "Déclaration conjointe à l'issue de la réunion du G7 de Paris.",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "cop31",
-   "rubrique": "Europe et monde",
-   "titre": "COP31 à Antalya",
-   "resume": "Une conférence sur le climat marquée par des désaccords sur les financements. Le projet de décision du 19 novembre ne mentionne plus la sortie des énergies fossiles ; l'issue finale n'est pas connue.",
-   "statut": "En cours",
-   "maj": "2026-11-26",
-   "enjeu": "Distinguer la présidence formelle, la conduite des négociations et le caractère consensuel des décisions d'une COP. Une décision de COP n'a pas la force d'un traité, mais oriente les engagements des États.",
-   "carte": {
-    "centre": "COP31",
-    "branches": [
-     {
-      "t": "Cadre",
-      "f": [
-       "Antalya (Turquie), du 9 au 20 novembre 2026",
-       "La Turquie accueille et préside ; l'Australie conduit les négociations",
-       "Décision finale à adopter par près de 200 pays",
-       "Issue finale non connue dans les sources consultées"
-      ]
-     },
-     {
-      "t": "Points de blocage",
-      "f": [
-       "Querelle précoce sur les financements",
-       "Premier projet du 16 nov. : accélérer la sortie du charbon, du pétrole et du gaz",
-       "Projet suivant : plus aucune mention explicite du charbon, du pétrole ni du gaz",
-       "Projet du 19 nov. : plus de mention de la sortie des énergies fossiles, texte deux fois plus court",
-       "Greenpeace critique l'absence de voie claire de sortie",
-       "Les ONG dénoncent un recul qui rappelle la COP30 de Belém"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Ouverture de la COP31 à Antalya.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Premier projet de décision de la présidence.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Nouveau projet de décision sans mention de la sortie des énergies fossiles.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Date de clôture prévue, avec un projet de décision allégé.",
-     "v": "2026-11-19"
     }
    ]
   },
