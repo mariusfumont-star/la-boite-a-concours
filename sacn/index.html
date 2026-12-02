@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Prépa SA interministériel 2027 · La Boîte à concours</title>
-<meta name="description" content="Préparation au concours commun interne de secrétaire administratif de classe normale (SACN, fonction publique de l'État), session 2027.">
+<meta name="description" content="Préparation aux concours commun externe et interne de secrétaire administratif de classe normale (SACN, fonction publique de l'État), session 2027.">
 <meta name="theme-color" content="#2a4b8d">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../icons/icon-192.png" type="image/png">
@@ -319,7 +319,7 @@ img{max-width:100%}
   <header class="mast">
     <div>
       <a class="boite" href="../">← La Boîte à concours · mes concours</a>
-      <div class="eyebrow">Concours commun interne · Fonction publique de l'État · session 2027</div>
+      <div class="eyebrow">Concours commun externe et interne · Fonction publique de l'État · session 2027</div>
       <h1>Prépa SA interministériel 2027</h1>
       <div class="credit">Créé par <strong>G. FUMONT</strong> · FMT Collaboration · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../cgv.html">CGV</a> · <a href="../confidentialite.html">Confidentialité</a></div>
       <div class="who" id="who" style="margin-top:10px"><a class="hdracct" id="hdrAcct" href="#compte">Se connecter · créer un compte</a></div>
@@ -355,6 +355,7 @@ img{max-width:100%}
         <h2>Où en êtes-vous ?</h2>
         <p class="lede">Chaque case cochée, chaque sujet traité et chaque entraînement chronométré alimente votre progression. Avec un compte, elle vous suit sur tous vos appareils.</p>
       </div>
+      <div class="sheet" style="padding:12px 18px"><div class="row" style="justify-content:space-between"><strong>Ma voie</strong><div class="seg voieseg" role="group" aria-label="Ma voie"></div></div><p class="voietxt" style="margin:6px 0 0;font-size:.88rem;color:var(--muted)"></p></div>
       <div class="grid3">
         <div class="sheet">
           <div class="label">Progression globale</div>
@@ -382,11 +383,17 @@ img{max-width:100%}
           <p style="margin:8px 0 0;font-size:.85rem;color:var(--muted)">Notes sur 20 avec la grille de l'application. Ligne pointillée : 10 sur 20.</p>
         </div>
       </div>
-      <div class="sheet prose">
-        <h3 style="font-family:var(--f-display)">Les trois clés du concours interne</h3>
+      <div class="sheet prose" data-voie="int">
+        <h3 style="font-family:var(--f-display)" data-voie="int">Les trois clés du concours interne</h3><h3 style="font-family:var(--f-display)" data-voie="ext" hidden>Les trois clés du concours externe</h3>
         <p><strong>L'oral pèse plus que l'écrit.</strong> Coefficient 4 pour l'entretien de 25 minutes, contre 3 pour le cas pratique. L'exposé de 10 minutes, appuyé sur votre dossier RAEP, et les mises en situation sont décisifs.</p>
         <p><strong>Le cas pratique suit un plan imposé.</strong> En 3 heures, sur un dossier de 20 pages au plus, il faut rédiger une note structurée en suivant les deux parties demandées, croiser les documents et proposer des mesures concrètes.</p>
         <p><strong>La connaissance de l'administration est vérifiée.</strong> Trois fonctions publiques, rôle du préfet et du recteur, périmètre des ministères, droits et devoirs, notions de RH et de finances : ce sont les questions types citées par le jury 2025.</p>
+      </div>
+      <div class="sheet prose" data-voie="ext" hidden>
+        <h3 style="font-family:var(--f-display)">Les trois clés du concours externe</h3>
+        <p><strong>Trois épreuves comptent, l'oral le plus.</strong> Cas pratique (coefficient 3), questions à réponse courte (coefficient 2) et entretien (coefficient 4) : l'oral pèse 44 % de la note finale. Une note inférieure ou égale à 5 sur 20 à une épreuve est éliminatoire.</p>
+        <p><strong>Les questions courtes se préparent par les définitions.</strong> Les questions communes portent sur les institutions, la fonction publique et les politiques publiques ; les questions d'option, sur le domaine choisi à l'inscription. Précision, exemples chiffrés et langue soignée sont valorisés.</p>
+        <p><strong>L'oral se prépare.</strong> Vingt-cinq minutes de préparation sur un texte tiré au sort, puis un exposé de dix minutes au plus et des questions. La fiche individuelle de renseignement, remise après l'admissibilité, sert de point d'appui au jury.</p>
       </div>
     </section>
 
@@ -418,9 +425,11 @@ img{max-width:100%}
     <section class="view" id="v-concours" hidden>
       <div>
         <h2>Le concours en un coup d'œil</h2>
-        <p class="lede">Concours commun interne de recrutement de secrétaires administratifs de classe normale (catégorie B), ouvert pour plusieurs ministères. Il est organisé par les rectorats, dans chaque région académique, sous l'égide du ministère de l'Éducation nationale. Deux épreuves : un cas pratique écrit, puis un entretien avec le jury.</p>
+        <p class="lede" data-voie="int">Concours commun interne de recrutement de secrétaires administratifs de classe normale (catégorie B), ouvert pour plusieurs ministères. Il est organisé par les rectorats, dans chaque région académique, sous l'égide du ministère de l'Éducation nationale. Deux épreuves : un cas pratique écrit, puis un entretien avec le jury.</p>
+        <p class="lede" data-voie="ext" hidden>Concours commun externe de recrutement de secrétaires administratifs de classe normale (catégorie B), ouvert pour plusieurs ministères et organisé par les rectorats. Trois épreuves : un cas pratique et des questions à réponse courte à l'écrit, puis un entretien avec le jury.</p>
       </div>
-      <div class="grid2">
+      <div class="sheet" style="padding:12px 18px"><div class="row" style="justify-content:space-between"><strong>Ma voie</strong><div class="seg voieseg" role="group" aria-label="Ma voie"></div></div><p class="voietxt" hidden style="margin:6px 0 0;font-size:.88rem;color:var(--muted)"></p></div>
+      <div class="grid2" data-voie="int">
         <div class="sheet">
           <div class="row" style="justify-content:space-between"><h3 style="margin:0">Admissibilité · écrit</h3><span class="pill acc">coef. 3</span></div>
           <p class="prose" style="margin:10px 0 0"><strong>Cas pratique de 3 heures</strong> avec une mise en situation, à partir d'un dossier documentaire de <strong>20 pages au plus</strong>, pouvant comporter des graphiques et des données chiffrées, sur une problématique de politiques publiques. En 2025, le sujet demandait une note au chef de bureau, en deux parties imposées, sur la transformation numérique de la fonction publique.</p>
@@ -432,14 +441,28 @@ img{max-width:100%}
           <p class="prose" style="margin:8px 0 0">Le dossier RAEP n'est pas noté, mais le jury le lit avant l'oral. Il est à remettre à la date fixée par l'arrêté d'ouverture, en général en mai, après l'admissibilité.</p>
         </div>
       </div>
+      <div class="grid2" data-voie="ext" hidden>
+        <div class="sheet">
+          <div class="row" style="justify-content:space-between"><h3 style="margin:0">Admissibilité · cas pratique</h3><span class="pill acc">coef. 3</span></div>
+          <p class="prose" style="margin:10px 0 0"><strong>Cas pratique de 3 heures</strong> avec une mise en situation, à partir d'un dossier documentaire de 20 pages au plus sur une politique publique : le même format que pour la voie interne.</p>
+          <div class="row" style="justify-content:space-between;margin-top:14px"><h3 style="margin:0">Admissibilité · questions à réponse courte</h3><span class="pill acc">coef. 2</span></div>
+          <p class="prose" style="margin:10px 0 0"><strong>Questions à réponse courte, 3 heures</strong> : des questions communes à tous les candidats (coefficient 1) et des questions dans l'option choisie à l'inscription (coefficient 1) : gestion des ressources humaines ; comptabilité et finance ; problèmes économiques et sociaux ; enjeux de la France contemporaine et de l'Union européenne.</p>
+          <p class="prose" style="margin:8px 0 0">Toute note inférieure ou égale à 5 sur 20 est éliminatoire.</p>
+        </div>
+        <div class="sheet">
+          <div class="row" style="justify-content:space-between"><h3 style="margin:0">Admission · oral</h3><span class="pill acc">coef. 4</span></div>
+          <p class="prose" style="margin:10px 0 0"><strong>25 minutes de préparation</strong> sur un court texte tiré au sort (sujet de société ou politique publique, avec une ou deux questions), puis <strong>entretien de 25 minutes</strong> : exposé de <strong>10 minutes au plus</strong>, suivi des questions du jury.</p>
+          <p class="prose" style="margin:8px 0 0">Le candidat admissible remet une <strong>fiche individuelle de renseignement</strong> (avec une photo) avant le début des épreuves d'admission. Une note inférieure ou égale à 5 sur 20 est éliminatoire.</p>
+        </div>
+      </div>
       <div class="sheet">
         <h3>Calendrier indicatif de la session 2027</h3>
-        <p style="margin:0 0 8px;font-size:.88rem;color:var(--muted)">Inscriptions annoncées du 10 février au 11 mars 2027, sous réserve de la publication des arrêtés d'ouverture. Les autres dates sont estimées à partir de la session 2025 (écrit le 9 avril, oraux du 2 au 6 juin). Vérifiez sur le site de votre académie.</p>
+        <p style="margin:0 0 8px;font-size:.88rem;color:var(--muted)">Inscriptions annoncées du 10 février au 11 mars 2027, sous réserve de la publication des arrêtés d'ouverture. Les autres dates sont estimées à partir de la session 2025 (écrit le 9 avril, oraux du 2 au 6 juin) ; pour l'externe, les deux épreuves écrites peuvent se tenir sur deux jours. Vérifiez sur le site de votre académie.</p>
         <div class="tablewrap"><table>
           <tbody id="cal"></tbody>
         </table></div>
       </div>
-      <div class="sheet">
+      <div class="sheet" data-voie="int">
         <h3>Notation</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Épreuve</th><th>Durée</th><th class="num">Coefficient</th><th class="num">Poids</th></tr></thead>
@@ -450,16 +473,34 @@ img{max-width:100%}
         </table></div>
         <p style="margin:10px 0 0;font-size:.85rem;color:var(--muted)">Chaque note est multipliée par son coefficient. Repères du rapport du jury 2025 en Normandie : 287 inscrits, 175 présents à l'écrit, 53 admissibles (barre à 13 sur 20), 17 admis sur liste principale ; moyenne de l'oral : 14,46.</p>
       </div>
+      <div class="sheet" data-voie="ext" hidden>
+        <h3>Notation</h3>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Épreuve</th><th>Durée</th><th class="num">Coefficient</th><th class="num">Poids</th></tr></thead>
+          <tbody>
+            <tr><td>Cas pratique (admissibilité)</td><td>3 h</td><td class="num">3</td><td class="num">33 %</td></tr>
+            <tr><td>Questions à réponse courte (admissibilité)</td><td>3 h</td><td class="num">2</td><td class="num">22 %</td></tr>
+            <tr class="hl"><td>Entretien avec le jury (admission)</td><td>25 min (+ 25 min de préparation)</td><td class="num">4</td><td class="num">44 %</td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin:10px 0 0;font-size:.85rem;color:var(--muted)">Repères du rapport du jury 2025 (concours externe commun) : 413 inscrits, 223 présents ; 63 admissibles (barre à 11,9 sur 20) ; moyenne à l'oral : 11,22 sur 20 ; moyennes des admissibles à l'écrit : 13,5 pour le cas pratique et pour les questions. Le jury insiste : « un oral se prépare ».</p>
+      </div>
       <div class="grid2">
-        <div class="sheet">
+        <div class="sheet" data-voie="int">
           <h3>Conditions d'accès au concours interne</h3>
           <p class="prose" style="margin:0">Être fonctionnaire ou agent public de l'État, d'une collectivité territoriale, d'un établissement public ou de la fonction publique hospitalière, ou militaire, ou agent d'une organisation internationale intergouvernementale ; justifier d'au moins <strong>4 années de services publics au 1er janvier de l'année du concours</strong> ; être en fonctions à la date de clôture des inscriptions.</p>
           <p class="prose" style="margin:10px 0 0">Inscription en ligne pendant la période d'ouverture. Les postes sont répartis par ministère (en 2025, en Normandie : Éducation nationale, Intérieur et Justice) ; les lauréats choisissent leur affectation selon leur rang.</p>
+        </div>
+        <div class="sheet" data-voie="ext" hidden>
+          <h3>Conditions d'accès au concours externe</h3>
+          <p class="prose" style="margin:0">Être titulaire d'un <strong>baccalauréat</strong> ou d'un diplôme de <strong>niveau 4</strong> au minimum, ou d'une qualification reconnue équivalente, et remplir les conditions générales d'accès à la fonction publique (nationalité, droits civiques, aptitude physique).</p>
+          <p class="prose" style="margin:10px 0 0">Inscription en ligne pendant la période d'ouverture. À l'inscription, le candidat choisit l'<strong>option</strong> des questions à réponse courte et classe, par ordre de préférence, les corps qui offrent des postes. Les épreuves se déroulent en région parisienne pour les candidats domiciliés en métropole.</p>
         </div>
         <div class="sheet">
           <h3>Sources officielles</h3>
           <div class="links" style="flex-direction:column">
             <a href="https://www.economie.gouv.fr/rejoignez-nous/secretaire-administratif-de-classe-normale-interne" target="_blank" rel="noopener">Fiche du concours interne (economie.gouv.fr)</a>
+            <a href="https://www.education.gouv.fr/concours-de-secretaire-administratif-de-classe-normale-5324" target="_blank" rel="noopener">Concours externe : page du ministère de l'Éducation nationale</a>
             <a href="https://www.economie.gouv.fr/igpde-prepa-concours/secretaire-administratif-interministeriel" target="_blank" rel="noopener">Préparation IGPDE : secrétaire administratif interministériel</a>
             <a href="https://www.ac-normandie.fr/media/44894/download" target="_blank" rel="noopener">Rapport du jury, session 2025 (académie de Normandie, PDF)</a>
             <a href="https://www.ac-dijon.fr/secretaire-administratif-classe-normale-concours-communs-interministeriels-externe-et-interne-121686" target="_blank" rel="noopener">Page du concours, académie de Dijon (dates 2027)</a>
@@ -543,7 +584,7 @@ img{max-width:100%}
       <div id="annalesList" hidden></div>
       <div>
         <h2>Sujets d'entraînement</h2>
-        <p class="lede">Dix sujets inédits au format de l'épreuve (note au chef de bureau, plan imposé en deux parties), dans plusieurs ministères et sur des thèmes variés : accueil, ressources humaines, finances, crise, sécurité numérique, conduite de projet. Chaque dossier associe des documents internes fictifs, chiffres compris, et des textes publics réels. Traitez-les en 3 heures, faites corriger votre copie dans l'onglet Entraînement, puis lisez les éléments de correction.</p>
+        <p class="lede voielede">Dix sujets inédits au format de l'épreuve (note au chef de bureau, plan imposé en deux parties), dans plusieurs ministères et sur des thèmes variés : accueil, ressources humaines, finances, crise, sécurité numérique, conduite de projet. Chaque dossier associe des documents internes fictifs, chiffres compris, et des textes publics réels. Traitez-les en 3 heures, faites corriger votre copie dans l'onglet Entraînement, puis lisez les éléments de correction. Voie externe : des sujets de questions à réponse courte, un par option, complètent les cas pratiques.</p>
       </div>
       <div id="blancsList" style="display:flex;flex-direction:column;gap:18px"></div>
     </section>
@@ -552,7 +593,7 @@ img{max-width:100%}
     <section class="view" id="v-entrainement" hidden>
       <div>
         <h2>Entraînement chronométré</h2>
-        <p class="lede">Lancez le chrono de 3 heures avec un sujet imprimé. Les phases vous indiquent où vous devriez en être. À la fin, notez votre copie avec la grille de l'application, ou faites-la corriger ci-dessous : la note rejoint votre courbe de progression.</p>
+        <p class="lede">Lancez le chrono avec un sujet imprimé (3 heures pour un cas pratique, 1 h 30 pour un sujet de huit questions courtes). Les phases vous indiquent où vous devriez en être. À la fin, notez votre copie avec la grille de l'application, ou faites-la corriger ci-dessous : la note rejoint votre courbe de progression.</p>
       </div>
       <div class="grid2">
         <div class="sheet">
@@ -631,9 +672,9 @@ img{max-width:100%}
     <section class="view" id="v-raep" hidden>
       <div>
         <h2>Dossier de reconnaissance des acquis (RAEP)</h2>
-        <p class="lede">Remplissez votre parcours au fil de l'eau. L'application met en forme votre dossier à mesure que vous écrivez et prépare les questions que le jury pourrait vous poser. Ce travail nourrit aussi votre exposé de 10 minutes.</p>
+        <p class="lede voielede">Voie externe : le RAEP n'est pas exigé ; ces rubriques servent à préparer la fiche individuelle de renseignement et votre exposé. Remplissez votre parcours au fil de l'eau. L'application met en forme votre dossier à mesure que vous écrivez et prépare les questions que le jury pourrait vous poser. Ce travail nourrit aussi votre exposé de 10 minutes.</p>
       </div>
-      <div class="banner">Le dossier RAEP est remis à la date fixée par l'arrêté d'ouverture, en général après les résultats d'admissibilité. Il n'est pas noté, mais le jury le lit avant l'oral et votre exposé s'appuie dessus. Le rapport 2025 insiste : respecter les consignes de longueur, joindre une photo récente, signer, fournir toutes les pièces. Préparez le contenu ici dès maintenant.</div>
+      <div class="banner voiebanner" data-ext="Voie externe : après l'admissibilité, vous remettez une fiche individuelle de renseignement, avec une photo, à la date fixée par le service gestionnaire ; le jury la lit avant l'entretien. Utilisez ces rubriques pour y mettre vos formations, stages, expériences et activités en valeur." >Le dossier RAEP est remis à la date fixée par l'arrêté d'ouverture, en général après les résultats d'admissibilité. Il n'est pas noté, mais le jury le lit avant l'oral et votre exposé s'appuie dessus. Le rapport 2025 insiste : respecter les consignes de longueur, joindre une photo récente, signer, fournir toutes les pièces. Préparez le contenu ici dès maintenant.</div>
       <div class="row" style="justify-content:space-between"><div class="seg" id="raepTabs" role="group" aria-label="Parties du dossier"></div><span class="pill acc" id="raepFill"></span></div>
       <div id="raepBody"></div>
       <div class="sheet"><h3>Avant de téléverser</h3><div id="ck-raep"></div></div>
@@ -643,7 +684,7 @@ img{max-width:100%}
     <section class="view" id="v-entretien" hidden>
       <div>
         <h2>Entretien avec le jury</h2>
-        <p class="lede">Vingt-cinq minutes, coefficient 4 : un exposé de dix minutes au plus sur votre expérience, à partir de votre RAEP, puis quinze minutes de questions et de mises en situation sur la fonction publique, l'administration et votre projet.</p>
+        <p class="lede">Vingt-cinq minutes, coefficient 4 : un exposé de dix minutes au plus sur votre expérience, à partir de votre RAEP (voie externe : sur le texte tiré au sort, après 25 minutes de préparation), puis quinze minutes de questions et de mises en situation sur la fonction publique, l'administration et votre projet.</p>
       </div>
       <div class="grid2">
         <div class="sheet">
@@ -677,7 +718,7 @@ img{max-width:100%}
     <section class="view" id="v-planning" hidden>
       <div>
         <h2>Planning jusqu'à l'oral</h2>
-        <p class="lede">Cinq mois de préparation jusqu'à l'écrit, estimé début avril 2027, puis le dossier RAEP et l'oral de juin. Comptez 4 à 6 heures par semaine, dont un cas pratique de 3 heures environ toutes les quatre semaines.</p>
+        <p class="lede">Cinq mois de préparation jusqu'à l'écrit, estimé début avril 2027, puis le dossier RAEP (interne) ou la fiche de renseignement (externe) et l'oral de juin. Comptez 4 à 6 heures par semaine, dont un cas pratique de 3 heures environ toutes les quatre semaines.</p>
       </div>
       <div class="sheet" id="planList"></div>
     </section>
@@ -781,6 +822,11 @@ const DATES = [
   {d:"2027-06-01T09:00:00+02:00", l:"Entretiens d'admission (estimation)"}
 ];
 
+let TOTAL_SAV=null; const PHASES_QRC = [
+  {m:10, t:"Lecture des questions", d:"Repérer les questions communes, celles de l'option et le calcul éventuel"},
+  {m:65, t:"Rédaction des réponses", d:"Une réponse précise par question, longueur du barème"},
+  {m:15, t:"Relecture", d:"Orthographe, accords, chiffres, numérotation"}
+];
 const PHASES = [
   {m:40, t:"Lecture du dossier", d:"Commande et plan imposé d'abord ; repérer chiffres, acteurs, contraintes"},
   {m:20, t:"Plan détaillé au brouillon", d:"Les deux parties imposées, sous-parties titrées, idées classées"},
@@ -874,7 +920,7 @@ function pct(n,d){ return d? Math.round(100*n/d):0; }
 function stats(){
   const ec = ECRIT.filter(x=>S.checks[x[0]]).length;
   const rv = allRev().filter(k=>S.checks[k]).length;
-  const an = BLANCS.reduce((a,x)=>a+(S.annales[x.y]?.s||0),0);
+  const an = BLANCS.filter(pourVoie).reduce((a,x)=>a+(S.annales[x.y]?.s||0),0);
   const ra = RAEP.filter(x=>S.checks[x[0]]).length;
   const qCats = ENTRETIEN ? ["generales","situations","motivation"] : [];
   const qTotal = qCats.reduce((a,c)=>a+ENTRETIEN[c].length,0);
@@ -885,9 +931,9 @@ function stats(){
   const rf = raepFill();
   let mods = [
     {k:"Méthode du cas pratique", n:ec, d:ECRIT.length},
-    {k:"Exercices de méthode", n:exDone(), d:(window.EXERCICES||[]).length},
+    {k:"Exercices de méthode", n:exDone(), d:exVis().length},
     {k:"Fiches thématiques lues", n:th, d:THEMES.length},
-    {k:"Sujets d'entraînement traités", n:an, d:BLANCS.length*3}
+    {k:"Sujets d'entraînement traités", n:an, d:BLANCS.filter(pourVoie).length*3}
   ];
   if(unlocked()) mods = mods.concat([
     {k:"Entraînements chronométrés", n:tr, d:6},
@@ -921,7 +967,7 @@ function renderDash(){
   $("#d-global").textContent=st.g+" %"; $("#d-global-bar").style.width=st.g+"%";
   $("#nav-global").textContent=st.g+" %";
   $("#nav-ecrit").textContent=st.ec+"/"+ECRIT.length;
-  $("#nav-annales").textContent=BLANCS.length? st.an+"/"+(BLANCS.length*3) : "";
+  $("#nav-annales").textContent=BLANCS.length? st.an+"/"+(BLANCS.filter(pourVoie).length*3) : "";
   $("#nav-rev").textContent=st.rv+"/"+allRev().length;
   $("#nav-plan").textContent=st.pl+"/"+PLAN.length;
   $("#nav-themes").textContent=st.th+"/"+THEMES.length;
@@ -1043,7 +1089,7 @@ function renderBlancs(){
   iaSyncSujets();
   const box=$("#blancsList"); if(!box) return; box.replaceChildren();
   const LIB = window.BLANCS_LIBRES||[];
-  const liste = unlocked()? BLANCS : LIB;
+  const liste = (unlocked()? BLANCS : LIB).filter(pourVoie);
   liste.forEach(b=>{
     const st=S.annales[b.y]||{s:0};
     const seg=el("div",{class:"seg",role:"group","aria-label":"Avancement "+b.id});
@@ -1057,15 +1103,15 @@ function renderBlancs(){
     const ac=el("ul"); b.acteurs.forEach(x=>ac.append(el("li",{text:x}))); cor.append(el("p",{class:"label",text:"Acteurs à ne pas oublier",style:"margin:12px 0 0"}), ac);
     const rt=el("tbody"); b.risques.forEach(([r,p])=>rt.append(el("tr",{}, el("td",{text:r,style:"white-space:normal"}), el("td",{text:p,style:"white-space:normal"}))));
     cor.append(el("p",{class:"label",text:"Risques et parades",style:"margin:12px 0 0"}), el("div",{class:"tablewrap"}, el("table",{}, el("thead",{}, el("tr",{}, el("th",{text:"Risque"}), el("th",{text:"Parade"}))), rt)));
-    const go=el("button",{type:"button",class:"btn",text:"Traiter en 3 heures"});
+    const go=el("button",{type:"button",class:"btn",text:b.voie==="qrc"?"Traiter en 1 h 30":"Traiter en 3 heures"});
     go.addEventListener("click",()=>{ iaSyncSujets(); $("#t-sujet").value=b.y; iaMajSujet(); history.replaceState(null,"","#entrainement"); route(); window.scrollTo({top:0}); toast("Sujet "+b.id+" sélectionné : lancez le chrono"); });
     const pr=el("button",{type:"button",class:"btn ghost",text:"Imprimer le sujet et le dossier"}); pr.addEventListener("click",()=>blancImprimer(b));
     box.append(el("article",{class:"sheet annale"},
-      el("header",{}, el("div",{}, el("span",{class:"yr",text:b.id}), el("span",{class:"pill acc",text:b.theme,style:"margin-left:10px;vertical-align:middle"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}), el("p",{class:"src",text:"Situation : "+b.date,style:"margin:2px 0 0;font-size:.85rem;color:var(--muted)"})), seg),
+      el("header",{}, el("div",{}, el("span",{class:"yr",text:b.id}), el("span",{class:"pill acc",text:b.theme,style:"margin-left:10px;vertical-align:middle"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}), el("p",{class:"src",text:(b.voie==="qrc"?"Questions à réponse courte · ":"Situation : ")+b.date,style:"margin:2px 0 0;font-size:.85rem;color:var(--muted)"})), seg),
       blancSujetEl(b), el("div",{class:"row"}, go, pr), dos, cor));
   });
   if(!unlocked()){
-    (window.BLANCS_TITRES||[]).filter(b=>!LIB.some(l=>l.id===b.id)).forEach(b=>box.append(el("div",{class:"sheet lockedcard"}, el("span",{class:"yr mono",text:b.id+" · "+b.theme,style:"color:var(--stamp);font-size:.9rem"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}))));
+    (window.BLANCS_TITRES||[]).filter(b=>!LIB.some(l=>l.id===b.id) && pourVoie(b)).forEach(b=>box.append(el("div",{class:"sheet lockedcard"}, el("span",{class:"yr mono",text:b.id+" · "+b.theme,style:"color:var(--stamp);font-size:.9rem"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}))));
     box.append(lockNote("Les autres sujets, leurs dossiers et leurs éléments de correction font partie de la version complète."));
   }
 }
@@ -1213,15 +1259,17 @@ function renderSliders(){
 }
 const evTotal = () => Math.min(20, Object.values(ev).reduce((a,b)=>a+b,0));
 
-const TOTAL=180*60*1000; let tStart=null, tElapsed=0, tInt=null;
+let TOTAL=180*60*1000; let tStart=null, tElapsed=0, tInt=null;
 const TKEY=LS+"-timer";
+function phasesNow(){ const sel=document.getElementById("t-sujet"); const bl=sel? BLANCS.concat(window.BLANCS_LIBRES||[]).find(x=>x.y===sel.value) : null; return bl && bl.voie==="qrc" ? PHASES_QRC : PHASES; }
+function majDuree(){ const q=phasesNow()===PHASES_QRC; TOTAL = (q?90:180)*60*1000; }
 function tNow(){ return tElapsed + (tStart? Date.now()-tStart : 0); }
 function tPersist(){ try{ localStorage.setItem(TKEY, JSON.stringify({tStart,tElapsed})); }catch(e){} }
 function tTick(){
   const left=Math.max(0,TOTAL-tNow()); const s=Math.floor(left/1000);
   $("#clock").textContent=Math.floor(s/3600)+":"+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
   const min=tNow()/60000; let acc=0; const box=$("#phasesLive"); box.replaceChildren();
-  PHASES.forEach(p=>{ const a=acc; acc+=p.m; const cls = min>=acc? " past" : (min>=a && (tStart||tElapsed)? " now":"");
+  phasesNow().forEach(p=>{ const a=acc; acc+=p.m; const cls = min>=acc? " past" : (min>=a && (tStart||tElapsed)? " now":"");
     box.append(el("div",{class:"phase"+cls}, el("span",{class:"mono",text:hm(a)}), el("span",{text:p.t}), el("span",{class:"mono",text:p.m+" min",style:"text-align:right"}))); });
   if(left===0 && tStart){ tElapsed=TOTAL; tStart=null; clearInterval(tInt); tInt=null; tPersist(); $("#t-start").textContent="Démarrer"; toast("Temps écoulé : posez le stylo."); }
 }
@@ -1279,11 +1327,11 @@ async function iaGetModels(){
 
 function iaSyncSujets(){
   const sel=$("#t-sujet"); if(!sel) return; const v=sel.value;
-  const want=(BLANCS.length? BLANCS : (window.BLANCS_LIBRES||[])).map(b=>b.y).join(",");
+  const want=maVoie()+(BLANCS.length? BLANCS : (window.BLANCS_LIBRES||[])).filter(pourVoie).map(b=>b.y).join(",");
   if(sel.dataset.sig===want) return;
   sel.replaceChildren();
   const L = BLANCS.length? BLANCS : (window.BLANCS_LIBRES||[]);
-  L.forEach(b=>sel.append(el("option",{value:b.y,text:"Sujet "+b.id+" · "+b.theme})));
+  L.filter(pourVoie).forEach(b=>sel.append(el("option",{value:b.y,text:"Sujet "+b.id+" · "+b.theme})));
   sel.append(el("option",{value:"autre",text:"Autre sujet (préparation, ancien sujet)"}));
   sel.dataset.sig=want;
   if([...sel.options].some(o=>o.value===v)) sel.value=v;
@@ -1291,7 +1339,7 @@ function iaSyncSujets(){
 }
 function iaSujetKey(){ return $("#t-sujet").value; }
 function iaSujetTexte(){ const s=$("#t-sujet"); return s.options[s.selectedIndex].text; }
-function iaMajSujet(){ $("#ia-sujet").textContent = iaSujetTexte(); $("#ia-consigneWrap").hidden = iaSujetKey()!=="autre"; }
+function iaMajSujet(){ majDuree(); if(typeof tTick==="function") tTick(); $("#ia-sujet").textContent = iaSujetTexte(); $("#ia-consigneWrap").hidden = iaSujetKey()!=="autre"; }
 
 function iaLireFichier(f){
   return new Promise((res,rej)=>{
@@ -1356,7 +1404,8 @@ function iaPrompt(){
     sujet = c? "Consigne du sujet fournie par le candidat :\n"+c.slice(0,6000) : "Le candidat n'a pas fourni la consigne : déduis le sujet, le destinataire et les annexes demandées de la copie elle-même, et signale dans « remarque_lecture » que la correction aurait été plus précise avec la consigne.";
   }
   const notesJson = CRIT.map(([k])=>'  "'+k+'": {"note": 0, "commentaire": ""}').join(",\n");
-  return `Tu es membre du jury du concours commun interne de secrétaire administratif de classe normale (fonction publique de l'État, catégorie B). Tu corriges l'épreuve écrite d'admissibilité : cas pratique de 3 heures avec une mise en situation, à partir d'un dossier documentaire de 20 pages au plus, pouvant comporter des graphiques et des données chiffrées, portant sur une problématique de politiques publiques. Le candidat rédige en général une note au chef de bureau, avec un timbre, un objet, une introduction et un plan apparent qui suit les parties imposées par le sujet.
+  const qrcSujet = !!(bl && bl.voie==="qrc");
+  return `Tu es membre du jury du concours commun ${qrcSujet?"externe":"interne"} de secrétaire administratif de classe normale (fonction publique de l'État, catégorie B). ${qrcSujet? "Tu corriges l'épreuve écrite d'admissibilité de questions à réponse courte : des questions communes et des questions dans une option. Le candidat répond question par question, de façon précise et brève ; la précision des définitions, des chiffres et de la langue est évaluée. Adapte les critères de la grille à ce format (la rubrique « timbre » ou « plan apparent » ne s'applique pas : mets-y la note de la qualité de la présentation, de la numérotation et de la longueur des réponses)." : "Tu corriges l'épreuve écrite d'admissibilité : cas pratique de 3 heures avec une mise en situation, à partir d'un dossier documentaire de 20 pages au plus, pouvant comporter des graphiques et des données chiffrées, portant sur une problématique de politiques publiques. Le candidat rédige en général une note au chef de bureau, avec un timbre, un objet, une introduction et un plan apparent qui suit les parties imposées par le sujet."}
 
 Les fichiers joints sont les pages manuscrites de la copie, dans l'ordre. Lis attentivement l'écriture manuscrite. Si un passage est illisible, ne l'invente pas : dis-le.
 
@@ -1534,9 +1583,26 @@ function route(){
 document.querySelectorAll("nav.tabs a").forEach(a=>a.addEventListener("click",e=>{ e.preventDefault(); history.replaceState(null,"",a.getAttribute("href")); route(); window.scrollTo({top:0}); }));
 window.addEventListener("hashchange",()=>{ route(); window.scrollTo({top:0}); });
 
+/* ---------- Voie : interne ou externe ---------- */
+const VOIES = {int:"Interne", ext:"Externe"};
+function maVoie(){ return S.voie==="ext" ? "ext" : "int"; }
+function pourVoie(b){ return !b.voie || b.voie!=="qrc" || maVoie()==="ext"; }
+function renderVoie(){
+  const v=maVoie();
+  document.querySelectorAll(".voieseg").forEach(seg=>{
+    seg.replaceChildren();
+    Object.entries(VOIES).forEach(([k,l])=>{ const b=el("button",{type:"button","aria-pressed":String(k===v),text:l}); b.addEventListener("click",()=>{ S.voie=k; if(k==="int" && exPart==="E") exPart="A"; if(k==="ext") exPart="E"; save(); }); seg.append(b); });
+  });
+  document.querySelectorAll("[data-voie]").forEach(n=>{ n.hidden = n.dataset.voie!==v; });
+  document.querySelectorAll(".voietxt").forEach(p=>{ p.hidden=false; p.textContent = v==="ext"
+    ? "Externe : cas pratique (3 h, coef. 3), questions à réponse courte (3 h, coef. 2, avec une option), puis oral de 25 minutes (coef. 4) après 25 minutes de préparation. Exercices conseillés : partie E, puis A à D."
+    : "Interne : cas pratique (3 h, coef. 3), puis oral de 25 minutes (coef. 4) avec exposé de 10 minutes sur votre RAEP."; });
+  document.querySelectorAll(".voiebanner").forEach(n=>{ if(!n.dataset.int) n.dataset.int=n.textContent; n.textContent = v==="ext" ? n.dataset.ext : n.dataset.int; });
+}
+
 function renderAll(){
   const ae=document.activeElement && document.activeElement.id;
-  renderDash(); renderVeille(); renderFil(); renderThemes(); renderEcrit(); renderEx(); renderAnnales(); renderBlancs(); renderRev(); renderRaep(); renderEntretien(); renderPlan(); renderHist(); renderIaHist(); renderAcctHeader();
+  renderVoie(); renderDash(); renderVeille(); renderFil(); renderThemes(); renderEcrit(); renderEx(); renderAnnales(); renderBlancs(); renderRev(); renderRaep(); renderEntretien(); renderPlan(); renderHist(); renderIaHist(); renderAcctHeader();
   if(ae){ const n=document.getElementById(ae); if(n && n.tagName!=="BUTTON") n.focus({preventScroll:true}); }
 }
 
@@ -1665,16 +1731,18 @@ document.addEventListener("click", e => {
 document.addEventListener("change", e => { if(e.target.id === "imp" && e.target.files[0]){ importData(e.target.files[0]); e.target.value = ""; } });
 /* ---------- Exercices de méthode ---------- */
 let exPart = "A"; const exOpen = new Set();
-function exDone(){ return (window.EXERCICES||[]).filter(e=>S.ex && S.ex[e.id] && S.ex[e.id].done).length; }
+function exVis(){ return (window.EXERCICES||[]).filter(e=>e.part!=="E" || maVoie()==="ext"); }
+function exDone(){ return exVis().filter(e=>S.ex && S.ex[e.id] && S.ex[e.id].done).length; }
 function exState(id){ S.ex = S.ex || {}; return S.ex[id] || (S.ex[id] = {}); }
 let exQuietTimer = null;
 function exQuiet(){ clearTimeout(exQuietTimer); exQuietTimer = setTimeout(()=>{ if(typeof saveQuiet==="function") saveQuiet(); else { S.maj=Date.now(); saveLocal(); } }, 600); }
 function exShuffle(n, seed){ const a=[...Array(n).keys()]; let x=0; for(const c of seed) x=(x*31+c.charCodeAt(0))>>>0; for(let i=n-1;i>0;i--){ x=(x*1103515245+12345)>>>0; const j=x%(i+1); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function renderEx(){
   const list = window.EXERCICES || [], parts = window.EX_PARTS || {};
-  const nd = exDone(); $("#nav-ex").textContent = list.length ? nd+"/"+list.length : "";
+  if(exPart==="E" && maVoie()!=="ext") exPart="A";
+  const nd = exDone(); $("#nav-ex").textContent = list.length ? nd+"/"+exVis().length : "";
   const seg = $("#exParts"); seg.replaceChildren();
-  Object.entries(parts).forEach(([k,p])=>{
+  Object.entries(parts).filter(([k])=>k!=="E" || maVoie()==="ext").forEach(([k,p])=>{
     const n = (window.EX_TITRES||list).filter(e=>e.part===k).length, d = list.filter(e=>e.part===k && S.ex && S.ex[e.id] && S.ex[e.id].done).length;
     const b = el("button",{type:"button","aria-pressed":String(k===exPart),text:k+". "+p.nom+" ("+d+"/"+n+")"});
     b.addEventListener("click",()=>{ exPart=k; renderEx(); });

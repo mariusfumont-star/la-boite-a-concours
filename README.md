@@ -5,7 +5,7 @@ Application web installable (PWA) qui regroupe les préparations aux concours de
 - `index.html` : accueil, compte unique, choix des concours et état de chaque préparation (partie gratuite, abonnement).
 - `aae/` : Prépa Attaché AAE 2027 (collections Firestore sans préfixe : `comptes`, `abonnes`, `contenu`, `config/cle`, `config/paiement`).
 - `sa-paris/` : Prépa SA Ville de Paris 2027 (préfixe `sa_`).
-- `sacn/` : Prépa SA interministériel 2027 (préfixe `sacn_`).
+- `sacn/` : Prépa SA interministériel 2027, interne et externe (préfixe `sacn_` ; contenus ajoutés dans `contenu-plus.enc`, sources `/home/claude/sacn-src/`, `construire2.js`).
 - `adjoint/` : Prépa Adjoint administratif 2027, externe et interne (préfixe `adj_` ; clé des contenus ajoutés `config/boite_admin` ; la veille est celle de `sacn/veille/`, fiches lues avec `config/adj_cle`).
 - `sae/` : Prépa Secrétaire des affaires étrangères 2028, cadre général, externe, interne et 3e concours (préfixe `sae_` ; contenus chiffrés avec `config/boite_admin` ; veille propre `sae/veille/`, fiches lues avec `config/sae_cle`).
 - `sms-paris/` : Prépa Secrétaire médico-social de la Ville de Paris 2027, externe et interne (préfixe `sms_` ; contenus chiffrés avec `config/boite_admin` ; fiches lues avec `config/sms_cle` ; Pass jusqu'au 30/06/2027). Sources : `/home/claude/sms-src/`.
