@@ -1,6 +1,227 @@
 {
- "derniere_veille": "2026-12-01",
+ "derniere_veille": "2026-12-02",
  "sujets": [
+  {
+   "id": "aide-developpement",
+   "rubrique": "Action extérieure de la France",
+   "titre": "Aide au développement : AFD et approche « Équipe Europe »",
+   "resume": "L'État et l'AFD signent leur contrat d'objectifs et de moyens 2027-2029. Le Conseil de l'UE adopte des conclusions sur la coopération au développement et l'approche « Équipe Europe ».",
+   "statut": "En cours",
+   "maj": "2026-12-02",
+   "enjeu": "Illustre la tutelle de l'État sur un opérateur, le contrôle parlementaire et la répartition des rôles entre Union et États membres dans une compétence partagée. Débat central : solidarité internationale ou instrument d'influence. À relier à la négociation du cadre financier 2028-2034.",
+   "carte": {
+    "centre": "Aide au développement",
+    "branches": [
+     {
+      "t": "Contrat État-AFD 2027-2029",
+      "f": [
+       "Signé le 1er déc. selon la presse",
+       "Approuvé par le conseil d'administration de l'AFD le 19 nov.",
+       "Selon l'AFD, pour la première fois, aucune cible de volume d'engagements ou de signatures",
+       "Le Sénat relève la disparition de cibles, dont celle de 85 % pour l'Afrique et le Proche et Moyen-Orient"
+      ]
+     },
+     {
+      "t": "Parlement et doctrine",
+      "f": [
+       "Texte transmis au Parlement le 13 juillet",
+       "7 oct. : examen en commission des affaires étrangères de l'Assemblée, rapport concluant à un avis défavorable",
+       "Selon Anadolu, Barrot veut une aide au service des intérêts diplomatiques, économiques et sécuritaires"
+      ]
+     },
+     {
+      "t": "« Équipe Europe »",
+      "f": [
+       "Coordonne Union, États membres, BEI et BERD",
+       "Évaluation stratégique 2020-2024 saluée par le Conseil",
+       "Préoccupation : engagement sélectif et limité des institutions de financement du développement des États membres",
+       "Ossature de la mise en œuvre de Global Gateway",
+       "L'APD reste une composante essentielle"
+      ]
+     },
+     {
+      "t": "Suite",
+      "f": [
+       "Selon la presse, la Commission doit revoir le fonctionnement avant le prochain cadre financier pluriannuel",
+       "Aucun financement supplémentaire annoncé"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-13",
+     "t": "Le projet de contrat d'objectifs et de moyens de l'AFD 2027-2029 est transmis au Parlement.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-10-07",
+     "t": "La commission des affaires étrangères de l'Assemblée nationale examine le contrat ; son rapport conclut à un avis défavorable.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Le conseil d'administration de l'AFD approuve le contrat d'objectifs et de moyens 2027-2029.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon la presse, l'État et l'AFD signent le contrat d'objectifs et de moyens 2027-2029.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Le Conseil de l'UE adopte des conclusions sur la coopération au développement et l'approche « Équipe Europe ».",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "rubrique": "Organisations internationales",
+   "titre": "ONU et organisations internationales",
+   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan.",
+   "statut": "En cours",
+   "maj": "2026-12-02",
+   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale.",
+   "carte": {
+    "centre": "ONU",
+    "branches": [
+     {
+      "t": "Succession de Guterres",
+      "f": [
+       "Mandat achevé le 31 décembre 2026",
+       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+       "Décomptes différents selon les sources",
+       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+      ]
+     },
+     {
+      "t": "Autres",
+      "f": [
+       "Houngbo réélu à la tête de l'OIT",
+       "Conseil de la paix pour Gaza",
+       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+      ]
+     },
+     {
+      "t": "Sécurité alimentaire",
+      "f": [
+       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+       "16 foyers de faim aiguë, contre 13 en juin",
+       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+      ]
+     },
+     {
+      "t": "Droit de la mer",
+      "f": [
+       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+       "Cible : projet pétrolier Sea Lion, au large des Malouines",
+       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+       "Pablo Quirno juge « biaisée » la lecture britannique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-28",
+     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Arrêt de la CIJ sur les Rohingyas.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "pays-baltes-frontiere-russe",
+   "rubrique": "Europe et sécurité",
+   "titre": "Pays baltes : fermeture de la frontière estono-russe",
+   "resume": "L'Estonie ferme ses points de passage routiers avec la Russie, qu'elle accuse de complots de sabotage ; Moscou dément. Jean-Noël Barrot annonce une visite dans les trois États baltes en fin de semaine.",
+   "statut": "En cours",
+   "maj": "2026-12-02",
+   "enjeu": "Cas concret de menace hybride et de réponse souveraine d'un État membre de l'Union et de l'OTAN. Permet de traiter la sécurité du flanc oriental, la solidarité européenne et les limites de l'escalade. La visite ministérielle sert de signal politique et mobilise les ambassades.",
+   "carte": {
+    "centre": "Frontière estono-russe",
+    "branches": [
+     {
+      "t": "Fermeture",
+      "f": [
+       "1er déc. : points de passage routiers fermés",
+       "Au moins six mois selon UPI, avant évaluation ; illimitée selon AP",
+       "Igor Taro, ministre de l'intérieur : des frontières ouvertes facilitent les repérages et actions clandestines"
+      ]
+     },
+     {
+      "t": "Sabotages allégués",
+      "f": [
+       "Le KAPO (sécurité intérieure) met en cause le renseignement russe",
+       "Août : incendie criminel à Tallinn contre un fabricant de véhicules militaires destinés à l'Ukraine",
+       "Novembre : tentative déjouée contre un fabricant de drones"
+      ]
+     },
+     {
+      "t": "Réaction russe",
+      "f": [
+       "Le Kremlin dément toute responsabilité",
+       "Selon la presse, la diplomatie russe juge la décision « au bord de déclencher une guerre ouverte »"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "Barrot : réponse aux sabotages, cyberattaques et désinformation attribués à Moscou",
+       "Appel à une réponse européenne commune et ferme, sans escalade",
+       "Défense de la poursuite de l'aide à l'Ukraine",
+       "Visite annoncée : Lettonie vendredi, Estonie et Lituanie samedi et dimanche",
+       "Aucune nouvelle mesure militaire annoncée"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-01",
+     "t": "L'Estonie ferme ses points de passage routiers avec la Russie.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Jean-Noël Barrot annonce sur franceinfo une visite en Lettonie, en Estonie et en Lituanie en fin de semaine.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
   {
    "id": "france-etats-unis-ingerence",
    "rubrique": "Action extérieure de la France",
@@ -396,83 +617,6 @@
     {
      "d": "2026-11-29",
      "t": "Le cabinet de sécurité israélien approuve un déploiement pilote de la FIS à Gaza, après l'avoir approuvé en juillet puis bloqué.",
-     "v": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "onu",
-   "rubrique": "Organisations internationales",
-   "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres, réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines) ; la FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026 ; savoir présenter le processus de désignation et les organes de l'ONU. La sécurité alimentaire croise conflits, climat et financement de l'aide humanitaire ; l'accès humanitaire est un point d'oral classique. Le rejet par le TIDM de la demande argentine illustre le règlement des différends de la convention sur le droit de la mer et les limites de la compétence des juridictions sur la souveraineté territoriale.",
-   "carte": {
-    "centre": "ONU",
-    "branches": [
-     {
-      "t": "Succession de Guterres",
-      "f": [
-       "Mandat achevé le 31 décembre 2026",
-       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)"
-      ]
-     },
-     {
-      "t": "Autres",
-      "f": [
-       "Houngbo réélu à la tête de l'OIT",
-       "Conseil de la paix pour Gaza",
-       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-      ]
-     },
-     {
-      "t": "Sécurité alimentaire",
-      "f": [
-       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-       "16 foyers de faim aiguë, contre 13 en juin",
-       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-      ]
-     },
-     {
-      "t": "Droit de la mer",
-      "f": [
-       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-       "Cible : projet pétrolier Sea Lion, au large des Malouines",
-       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-       "Pablo Quirno juge « biaisée » la lecture britannique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-28",
-     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ sur les Rohingyas.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
      "v": "2026-11-30"
     }
    ]
