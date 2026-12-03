@@ -703,6 +703,13 @@ img{max-width:100%}
           <div class="seg" id="gFilter" role="group" aria-label="Filtrer"></div>
           <button class="btn ghost" id="gReload" type="button">Actualiser</button>
         </div>
+        <div class="sheet" style="margin-bottom:12px"><div class="label">Créer un compte pour quelqu'un</div>
+        <div class="row" style="align-items:flex-end;gap:8px;flex-wrap:wrap">
+          <div class="field" style="flex:1 1 220px"><label for="gNewEmail">Adresse e-mail</label><input id="gNewEmail" type="email" autocomplete="off" placeholder="prenom.nom@exemple.fr"></div>
+          <div class="field"><label for="gNewAcces">Accès</label><select id="gNewAcces"><option value="aucun">Version gratuite</option><option value="illimite">Abonnement illimité</option><option value="mois">1 mois</option></select></div>
+          <button class="btn" id="gCreerBtn" type="button">Créer le compte</button>
+        </div>
+        <p id="gNewMsg" role="status" style="margin:8px 0 0;font-size:.88rem;color:var(--muted)">La personne reçoit un e-mail pour choisir son mot de passe.</p></div>
         <div class="tablewrap" style="margin-top:12px"><table><thead><tr><th>Compte</th><th>Inscription</th><th>Accès</th><th>Dernière visite</th><th class="num">Progression</th><th>Actions</th></tr></thead><tbody id="gRows"></tbody></table></div>
         <p id="gMsg" style="margin:8px 0 0;font-size:.88rem;color:var(--muted)"></p>
       </div>
@@ -2333,6 +2340,29 @@ async function gSetAcces(r, jusqu, label){
     r.abFin=jusqu; gRender(); toast(label+" : "+r.email);
   }catch(e){ toast("Échec : "+(e.code||e.message)); }
 }
+async function gCreer(){
+  const em=($("#gNewEmail").value||"").trim().toLowerCase(), acces=$("#gNewAcces").value, msg=$("#gNewMsg"), btn=$("#gCreerBtn");
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ msg.textContent="Adresse e-mail invalide."; return; }
+  btn.disabled=true; msg.textContent="Création du compte…";
+  let app2=null;
+  try{
+    app2 = firebase.apps.find(a=>a.name==="creation") || firebase.initializeApp(window.FIREBASE_CONFIG,"creation");
+    const a2=app2.auth(), buf=new Uint8Array(18); crypto.getRandomValues(buf);
+    const pw=btoa(String.fromCharCode.apply(null,buf)).replace(/[+/=]/g,"x")+"A1a!";
+    const cred=await a2.createUserWithEmailAndPassword(em,pw), uid=cred.user.uid, T=firebase.firestore.FieldValue.serverTimestamp();
+    await app2.firestore().collection("red_comptes").doc(uid).set({email:em,cree:T,vu:T});
+    await a2.sendPasswordResetEmail(em);
+    await a2.signOut();
+    if(acces==="illimite") await gSetAcces({uid,email:em,abFin:0}, ILLIMITE, "Abonnement activé");
+    else if(acces==="mois") await gSetAcces({uid,email:em,abFin:0}, Date.now()+31*DAY, "Accès d'un mois");
+    msg.textContent="Compte créé pour "+em+" : un e-mail lui permet de choisir son mot de passe.";
+    $("#gNewEmail").value=""; gLoad();
+  }catch(e){
+    msg.textContent = (e&&e.code==="auth/email-already-in-use") ? "Cette adresse a déjà un compte dans la boîte (autre préparation) : elle apparaîtra ici à sa première connexion ; utilisez « Lien mot de passe » si besoin." : "Échec : "+((e&&e.code)||(e&&e.message)||"erreur");
+    try{ if(app2) await app2.auth().signOut(); }catch(_){}
+  }
+  btn.disabled=false;
+}
 async function gReset(r){
   if(!r.email){ toast("Adresse e-mail introuvable."); return; }
   try{ await firebase.auth().sendPasswordResetEmail(r.email); toast("Lien de réinitialisation envoyé à "+r.email); }
@@ -2376,6 +2406,7 @@ function gestionOpen(){
     gInit=true;
     $("#gSearch").addEventListener("input",gRender);
     $("#gReload").addEventListener("click",gLoad);
+    $("#gCreerBtn").addEventListener("click",gCreer);
     $("#gPubBtn").addEventListener("click",()=>publierContenus(true));
     $("#gPaySave").addEventListener("click",async()=>{ const u=$("#gPay").value.trim(), pt=$("#gPortail").value.trim(), ps=$("#gPass").value.trim(); if([u,pt,ps].some(x=>x && !/^https:\/\//.test(x))){ toast("Les liens doivent commencer par https://"); return; } try{ await firebase.firestore().collection("config").doc("red_paiement").set({url:u, portail:pt, pass:ps}); PAY_URL=u||null; PORTAIL_URL=pt||null; PASS_URL=ps||null; renderAcctHeader(); toast("Liens de paiement enregistrés"); }catch(e){ toast("Échec : "+(e.code||e.message)); } });
   }
