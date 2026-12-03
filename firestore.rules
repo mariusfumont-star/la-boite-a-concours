@@ -28,7 +28,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sa_comptes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
@@ -38,7 +38,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /sacn_comptes/{uid} {
@@ -49,7 +49,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /adj_comptes/{uid} {
@@ -60,7 +60,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /sae_comptes/{uid} {
@@ -71,28 +71,33 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sa_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sacn_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /adj_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sae_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /red_comptes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
@@ -102,7 +107,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /ofpra_comptes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
@@ -112,7 +117,7 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sms_comptes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
@@ -122,36 +127,43 @@ service cloud.firestore {
       allow update: if (connecte() && request.auth.uid == uid
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['vu']))
         || gestionnaire();
-      allow delete: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sa_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sacn_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /adj_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /red_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /ofpra_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
     match /sms_abonnes/{uid} {
       allow read: if (connecte() && request.auth.uid == uid) || gestionnaire();
-      allow write: if gestionnaire();
+      allow create, update: if gestionnaire();
+      allow delete: if (connecte() && request.auth.uid == uid) || gestionnaire();
     }
 
     match /contenu/{doc} { allow read: if acces(); allow write: if gestionnaire(); }

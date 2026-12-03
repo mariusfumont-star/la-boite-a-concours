@@ -672,6 +672,19 @@ img{max-width:100%}
           <div id="accBox" style="border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:0 0 12px"></div>
           <p style="margin:0 0 10px;font-size:.82rem;color:var(--muted)">Pour vous accompagner, le gestionnaire de l'application peut consulter l'état de votre accès et votre progression. Vos données ne sont ni revendues ni transmises.</p>
           <button class="btn ghost" type="button" id="acctOutBtn">Se déconnecter</button>
+
+          <details id="delBox" style="margin-top:16px;border-top:1px solid var(--line);padding-top:12px">
+            <summary style="cursor:pointer;font-size:.88rem;color:var(--muted)">Supprimer mon compte</summary>
+            <div style="margin-top:10px;font-size:.88rem">
+              <p style="margin:0 0 8px"><strong>Cette action est définitive.</strong> Votre compte est commun à toutes les préparations de La Boîte à concours : il sera supprimé partout, avec votre progression et votre accès.</p>
+              <p style="margin:0 0 8px">Si vous avez un abonnement payant, <strong>résiliez-le d'abord</strong> : la suppression du compte n'arrête pas les prélèvements. <a id="delPortail" href="#" target="_blank" rel="noopener" hidden>Ouvrir le portail client pour résilier</a></p>
+              <div class="row" style="gap:8px;flex-wrap:wrap;align-items:flex-end">
+                <div class="field" style="flex:1 1 220px"><label for="delPass">Votre mot de passe</label><input id="delPass" type="password" autocomplete="current-password"></div>
+                <button class="btn ghost" type="button" id="delGo" style="color:var(--stamp);border-color:var(--stamp)">Supprimer définitivement mon compte</button>
+              </div>
+              <p id="delMsg" role="status" style="margin:8px 0 0;color:var(--muted)"></p>
+            </div>
+          </details>
         </div>
       </div>
       <div class="sheet" id="dataBox">
@@ -2340,6 +2353,25 @@ async function gSetAcces(r, jusqu, label){
     r.abFin=jusqu; gRender(); toast(label+" : "+r.email);
   }catch(e){ toast("Échec : "+(e.code||e.message)); }
 }
+async function compteSupprimer(){
+  const u=firebase.auth().currentUser, msg=$("#delMsg"), b=$("#delGo"), pw=$("#delPass").value;
+  if(!u || isAdmin()) return;
+  if(!pw){ msg.textContent="Saisissez votre mot de passe pour confirmer."; return; }
+  b.disabled=true; msg.textContent="Vérification…";
+  try{ await u.reauthenticateWithCredential(firebase.auth.EmailAuthProvider.credential(u.email,pw)); }
+  catch(e){ msg.textContent=(/wrong-password|invalid-credential|invalid-login/.test((e&&e.code)||""))?"Mot de passe incorrect.":"Échec : "+((e&&e.code)||"erreur"); b.disabled=false; return; }
+  msg.textContent="Suppression en cours…";
+  try{ clearTimeout(cloudTimer); cloudTimer=null; }catch(_){}
+  try{ if(fbUnsub){ fbUnsub(); fbUnsub=null; } }catch(_){}
+  fbRef=null;
+  const fs=firebase.firestore();
+  try{ const snap=await fs.collection("users").doc(u.uid).collection("data").get(); await Promise.all(snap.docs.map(d=>d.ref.delete())); }catch(_){}
+  for(const p of ["","sa_","sacn_","adj_","sae_","red_","ofpra_","sms_"]){
+    for(const c of ["comptes","abonnes"]){ try{ await fs.collection(p+c).doc(u.uid).delete(); }catch(_){} }
+  }
+  try{ await u.delete(); toast("Votre compte a été supprimé."); }
+  catch(e){ msg.textContent="Suppression impossible : "+((e&&e.code)||"erreur")+". Écrivez au gestionnaire."; b.disabled=false; }
+}
 async function gCreer(){
   const em=($("#gNewEmail").value||"").trim().toLowerCase(), acces=$("#gNewAcces").value, msg=$("#gNewMsg"), btn=$("#gCreerBtn");
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ msg.textContent="Adresse e-mail invalide."; return; }
@@ -2425,7 +2457,7 @@ function initAccount(){
     fbUser = u;
     if(fbUnsub){ fbUnsub(); fbUnsub=null; }
     fbRef = null;
-    $("#acctOut").hidden = !!u; $("#acctIn").hidden = !u;
+    $("#acctOut").hidden = !!u; $("#acctIn").hidden = !u; { const d=$("#delBox"); if(d) d.hidden = !u || isAdmin(); }
     renderAcctHeader();
     if(!u){
       if(wasMember){ cacheDrop(); location.reload(); return; }
@@ -2470,6 +2502,8 @@ function initAccount(){
     catch(err){ acctMsg(authErr(err), true); }
   });
   $("#acctOutBtn").addEventListener("click", async () => { clearTimeout(cloudTimer); cloudTimer=null; await cloudPush(); await auth.signOut(); toast("Déconnecté"); });
+  $("#delGo").addEventListener("click",compteSupprimer);
+  $("#delBox").addEventListener("toggle",()=>{ const l=$("#delPortail"); if(l && typeof PORTAIL_URL!=="undefined" && PORTAIL_URL){ l.href=PORTAIL_URL; l.hidden=false; } });
   window.addEventListener("online", () => { if(fbRef) cloudPush(); });
 }
 window.addEventListener("load", initAccount);
