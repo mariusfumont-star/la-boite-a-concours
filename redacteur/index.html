@@ -2216,9 +2216,13 @@ const AUTH_ERR = {
   "auth/wrong-password":"Adresse ou mot de passe incorrect.",
   "auth/user-not-found":"Aucun compte avec cette adresse : utilisez « Créer mon compte ».",
   "auth/too-many-requests":"Trop de tentatives. Réessayez dans quelques minutes.",
-  "auth/network-request-failed":"Pas de connexion internet."
+  "auth/network-request-failed":"Pas de connexion internet.",
+  "auth/unauthorized-domain":"Ce site n'est pas autorisé dans Firebase (domaine à ajouter).",
+  "auth/operation-not-allowed":"La connexion par e-mail est désactivée dans Firebase.",
+  "auth/missing-email":"Saisissez d'abord votre adresse e-mail.",
+  "auth/quota-exceeded":"Quota d'e-mails dépassé : réessayez plus tard."
 };
-const authErr = e => AUTH_ERR[e && e.code] || "La connexion a échoué. Réessayez.";
+const authErr = e => AUTH_ERR[e && e.code] || ("La connexion a échoué ("+((e&&e.code)||"erreur")+"). Réessayez.");
 function localMaj(){ return +S.maj || 0; }
 function applyRemote(json){
   try{ const d=JSON.parse(json); S=Object.assign(empty(), d); saveLocal(); renderAll(); }catch(e){}
@@ -2498,7 +2502,7 @@ function initAccount(){
   $("#acctReset").addEventListener("click", async () => {
     const em=$("#acctEmail").value.trim();
     if(!em){ acctMsg("Saisissez d'abord votre adresse e-mail.", true); return; }
-    try{ await auth.sendPasswordResetEmail(em); acctMsg("Un e-mail de réinitialisation vous a été envoyé."); }
+    try{ await auth.sendPasswordResetEmail(em); acctMsg("Si un compte existe avec cette adresse, un e-mail vient de partir (vérifiez aussi les courriers indésirables, expéditeur « noreply »)."); }
     catch(err){ acctMsg(authErr(err), true); }
   });
   $("#acctOutBtn").addEventListener("click", async () => { clearTimeout(cloudTimer); cloudTimer=null; await cloudPush(); await auth.signOut(); toast("Déconnecté"); });
