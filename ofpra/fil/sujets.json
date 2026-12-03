@@ -1,74 +1,25 @@
 {
- "derniere_veille": "2026-12-02",
+ "derniere_veille": "2026-12-03",
  "sujets": [
-  {
-   "id": "cjue-preuve-office-juge-asile",
-   "rubrique": "Droit et contentieux",
-   "titre": "CJUE : devoir de coopération sur les faits et plein contrôle du juge de l'asile",
-   "resume": "Le 12 novembre 2026, dans les affaires jointes C-7/25 et C-8/25, la Cour de justice de l'Union européenne a précisé le devoir de coopération dans l'établissement des faits et l'étendue du contrôle du juge de première instance saisi d'un rejet.",
-   "statut": "Terminé",
-   "maj": "2026-12-02",
-   "enjeu": "L'arrêt touche au cœur du métier : établissement des faits, crédibilité et bénéfice du doute. Les textes interprétés étant antérieurs aux règlements du Pacte, vérifier comment la solution se transpose au cadre applicable à chaque dossier.",
-   "carte": {
-    "centre": "CJUE, 12 novembre 2026",
-    "branches": [
-     {
-      "t": "Affaire",
-      "f": [
-       "Affaires jointes C-7/25 et C-8/25",
-       "Renvoi du tribunal de La Haye siégeant à Ruremonde (Pays-Bas)"
-      ]
-     },
-     {
-      "t": "Établissement des faits",
-      "f": [
-       "L'autorité doit coopérer avec le demandeur et examiner tous les éléments présentés",
-       "Déclarations suffisamment étayées : pas besoin d'autre confirmation",
-       "Il en va de même si les conditions de l'article 4, paragraphe 5, de la directive 2011/95 sont réunies"
-      ]
-     },
-     {
-      "t": "Office du juge",
-      "f": [
-       "Examen complet et « ex nunc » des faits et du droit en première instance",
-       "Contrôle non limité aux moyens soulevés",
-       "Rejet avec décision de retour : vérification d'office du respect du non-refoulement"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Maîtriser établissement des faits, crédibilité et bénéfice du doute",
-       "Vérifier la transposition au cadre issu du Pacte pour chaque dossier"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "La CJUE juge les affaires jointes C-7/25 et C-8/25 sur le devoir de coopération dans l'établissement des faits et le contrôle complet du juge de l'asile.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
   {
    "id": "fonction-publique-remunerations",
    "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : point d'indice, mobilisations et élections professionnelles",
-   "resume": "La grève du 1er décembre 2026 pour la revalorisation du point d'indice a réuni 48 000 manifestants selon le ministère de l'Intérieur (plus de 100 000 selon la CGT), en net recul. Le vote électronique aux élections professionnelles dans la fonction publique de l'État se tient du 3 au 10 décembre, avant une nouvelle rencontre prévue le 11 décembre entre le Gouvernement et les syndicats.",
+   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
+   "resume": "Le 1er décembre 2026, le Sénat a voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence ; la grève du même jour pour le point d'indice était en net recul. Le vote électronique aux élections professionnelles dans la fonction publique de l'État se tient du 3 au 10 décembre, avant une rencontre prévue le 11 entre le Gouvernement et les syndicats.",
    "statut": "En cours",
-   "maj": "2026-12-02",
+   "maj": "2026-12-03",
    "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
    "carte": {
     "centre": "Salaires des agents publics",
     "branches": [
      {
-      "t": "Mesures annoncées",
+      "t": "Annonces et calendrier salarial",
       "f": [
        "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
        "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale"
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
+       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
+       "Après les élections : discussion de cinq réformes des grilles"
       ]
      },
      {
@@ -90,12 +41,13 @@
       ]
      },
      {
-      "t": "Calendrier",
+      "t": "Budget 2027 : votes du Sénat",
       "f": [
-       "13 novembre : syndicats reçus à Matignon, sans satisfaction",
-       "1er décembre : journée de grève dans la fonction publique",
-       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
-       "Après les élections : discussion de cinq réformes des grilles"
+       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
+       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
+       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
+       "Délai de carence porté d'un à trois jours (112 millions d'euros attendus) ; temps partiel thérapeutique moins rémunéré",
+       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis"
       ]
      },
      {
@@ -113,7 +65,8 @@
        "Savoir distinguer traitement et indemnité",
        "Assurer la continuité du service les jours de grève",
        "Connaître les instances de dialogue social qu'il animera ou consultera",
-       "Connaître les règles du droit de grève dans la fonction publique"
+       "Connaître les règles du droit de grève dans la fonction publique",
+       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
       ]
      }
     ]
@@ -170,6 +123,11 @@
      "v": "2026-12-02"
     },
     {
+     "d": "2026-12-01",
+     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
+     "v": "2026-12-03"
+    },
+    {
      "d": "2026-12-03",
      "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
      "v": "2026-12-01"
@@ -183,6 +141,405 @@
      "d": "2026-12-11",
      "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
      "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le Conseil « Justice et affaires intérieures » se réunit le 3 décembre 2026 à Bruxelles pour chercher un accord politique sur la réserve de solidarité 2027, dont le résultat n'était pas connu au moment de la veille. Pour 2026, selon Euronews, moins de 9 000 relocalisations ont été promises et 1 283 transferts attendus, sur 21 000 relocalisations ou efforts équivalents retenus par le Conseil.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : le Conseil « Justice et affaires intérieures » cherche un accord politique sur la réserve 2027",
+       "À fixer : taille de la réserve, contribution de chaque État et déductions éventuelles",
+       "Sous pression migratoire, donc bénéficiaires : Espagne, Italie, Grèce et Chypre",
+       "« Situation migratoire importante » (Agence Europe) : Autriche, Bulgarie, Croatie, Estonie, Pologne, Tchéquie",
+       "Environ 30 000 relocalisations attendues, soit le seuil minimal (source diplomatique citée par Agence Europe)"
+      ]
+     },
+     {
+      "t": "Outils de solidarité",
+      "f": [
+       "Relocalisations de demandeurs d'asile entre États membres",
+       "Contributions financières",
+       "« Compensation de responsabilité », sans transfert physique"
+      ]
+     },
+     {
+      "t": "Objectifs du règlement",
+      "f": [
+       "Minimum annuel de 30 000 relocalisations",
+       "Minimum annuel de 600 millions d'euros de contributions financières",
+       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
+       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
+       "Savoir présenter avantages et limites de la solidarité flexible",
+       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "route-atlantique-canaries",
+   "rubrique": "Union européenne",
+   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
+   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, une hausse de 552 % sur un an. Le 2 décembre, un nouveau drame est annoncé : après la dérive d'une pirogue partie du Sénégal et arrivée en Mauritanie, l'OIM compte 176 survivants et redoute plus de 100 victimes.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
+   "carte": {
+    "centre": "Route atlantique vers les Canaries",
+    "branches": [
+     {
+      "t": "Chiffres de novembre 2026",
+      "f": [
+       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
+       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
+       "Au moins 19 morts selon les informations disponibles"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
+       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
+      ]
+     },
+     {
+      "t": "Pirogue partie de Bargny",
+      "f": [
+       "Départ le 19 novembre de Bargny, près de Dakar, avec environ 395 personnes à bord, vers les Canaries",
+       "Arrivée en détresse à Nouadhibou (Mauritanie), vivres et eau épuisés en quelques jours",
+       "176 survivants et plus de 100 victimes redoutées selon l'OIM ; plus de 220 disparus selon les autorités locales",
+       "Plus de 450 décès et disparitions sur la route depuis le début de l'année (OIM), bilan jugé sous-évalué",
+       "L'OIM demande plus de sauvetage, la lutte contre les passeurs et des voies sûres et régulières"
+      ]
+     },
+     {
+      "t": "Réponses politiques",
+      "f": [
+       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
+       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
+       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
+       "Articuler gestion des frontières, sauvetage en mer et accès à la protection",
+       "Seul un examen individuel distingue les besoins de protection ; attribuer les bilans provisoires à leur source"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils ; dans l'État du Nil-Bleu, l'OIM compte plus de 257 000 déplacés au 25 novembre 2026, contre environ 120 000 à la mi-octobre. La CNDA a par ailleurs reconnu en mai 2026 la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit",
+      "f": [
+       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
+       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
+       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu",
+       "État du Nil-Bleu : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre (OIM)"
+      ]
+     },
+     {
+      "t": "Bilan civil et frappes",
+      "f": [
+       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
+       "Plus de 1 630 tués par des drones, soit près des trois quarts",
+       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées",
+       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
+       "Frappes sur Nyala, capitale du Darfour du Sud, près de locaux humanitaires"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Déplacements au Kordofan",
+      "f": [
+       "Plus de 383 000 déplacés au Kordofan entre octobre 2025 et octobre 2026 (OIM)",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés, 21 épisodes au Kordofan occidental",
+       "Près de 12 720 personnes parties de la seule localité d'Abu Zabad",
+       "70 % des ménages interrogés au Kordofan occidental ont des besoins de protection",
+       "Départs vers le Kordofan du Nord, le Nil Blanc et Khartoum"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones au profit des FSR, ce qu'Addis-Abeba dément",
+       "Fermeture mutuelle d'un consulat et expulsion de diplomates entre les deux pays"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "Suivre l'extension des combats à de nouvelles régions (Nil-Bleu) et l'échec des médiations, région par région",
+       "Déplacements répétés : absence d'alternative de protection interne fiable",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "yemen",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Yémen : reprise des combats, faim et déplacements massifs",
+   "resume": "Selon l'ONU, l'accalmie relative qui avait suivi la trêve de 2022 s'est effondrée : plus de 380 000 personnes ont été déplacées depuis août 2026 et plus de 18 millions sont en insécurité alimentaire aiguë. Le Conseil de sécurité s'est réuni sur la situation le 2 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Une dégradation rapide impose d'actualiser l'information sur le pays d'origine avant de décider, de raisonner par région et par profil, et de distinguer la crise humanitaire des risques ouvrant droit à une protection.",
+   "carte": {
+    "centre": "Yémen",
+    "branches": [
+     {
+      "t": "Contexte",
+      "f": [
+       "Effondrement de l'accalmie relative qui avait suivi la trêve de 2022 (ONU Info)",
+       "Reprise des combats, crise économique et baisse de l'aide",
+       "2 décembre 2026 : réunion du Conseil de sécurité des Nations unies"
+      ]
+     },
+     {
+      "t": "Crise humanitaire",
+      "f": [
+       "Plus de 380 000 déplacés depuis août, dont près de la moitié sont des enfants (OCHA)",
+       "Plus de 18 millions de personnes en insécurité alimentaire aiguë, dont 5,5 millions en urgence",
+       "Gouvernorat de Taëz : plus de 800 000 personnes privées d'aide régulière"
+      ]
+     },
+     {
+      "t": "Aide et personnel de l'ONU",
+      "f": [
+       "Plan d'aide de l'année financé à moins d'un quart des 2 milliards de dollars nécessaires",
+       "70 agents de l'ONU toujours détenus arbitrairement par les autorités houthies de fait"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Actualiser l'information sur le pays d'origine avant de décider",
+       "Raisonner par région et par profil",
+       "Distinguer crise humanitaire et risques ouvrant droit à une protection"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-02",
+     "t": "Réuni sur le Yémen, le Conseil de sécurité est alerté sur la reprise des combats ; l'OCHA recense plus de 380 000 déplacés depuis août.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "cjue-preuve-office-juge-asile",
+   "rubrique": "Droit et contentieux",
+   "titre": "CJUE : devoir de coopération sur les faits et plein contrôle du juge de l'asile",
+   "resume": "Le 12 novembre 2026, dans les affaires jointes C-7/25 et C-8/25, la Cour de justice de l'Union européenne a précisé le devoir de coopération dans l'établissement des faits et l'étendue du contrôle du juge de première instance saisi d'un rejet.",
+   "statut": "Terminé",
+   "maj": "2026-12-02",
+   "enjeu": "L'arrêt touche au cœur du métier : établissement des faits, crédibilité et bénéfice du doute. Les textes interprétés étant antérieurs aux règlements du Pacte, vérifier comment la solution se transpose au cadre applicable à chaque dossier.",
+   "carte": {
+    "centre": "CJUE, 12 novembre 2026",
+    "branches": [
+     {
+      "t": "Affaire",
+      "f": [
+       "Affaires jointes C-7/25 et C-8/25",
+       "Renvoi du tribunal de La Haye siégeant à Ruremonde (Pays-Bas)"
+      ]
+     },
+     {
+      "t": "Établissement des faits",
+      "f": [
+       "L'autorité doit coopérer avec le demandeur et examiner tous les éléments présentés",
+       "Déclarations suffisamment étayées : pas besoin d'autre confirmation",
+       "Il en va de même si les conditions de l'article 4, paragraphe 5, de la directive 2011/95 sont réunies"
+      ]
+     },
+     {
+      "t": "Office du juge",
+      "f": [
+       "Examen complet et « ex nunc » des faits et du droit en première instance",
+       "Contrôle non limité aux moyens soulevés",
+       "Rejet avec décision de retour : vérification d'office du respect du non-refoulement"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Maîtriser établissement des faits, crédibilité et bénéfice du doute",
+       "Vérifier la transposition au cadre issu du Pacte pour chaque dossier"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "La CJUE juge les affaires jointes C-7/25 et C-8/25 sur le devoir de coopération dans l'établissement des faits et le contrôle complet du juge de l'asile.",
+     "v": "2026-12-02"
     }
    ]
   },
@@ -234,105 +591,6 @@
     {
      "d": "2026-12-01",
      "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le Conseil « Affaires intérieures » doit se prononcer le 3 décembre 2026 sur la réserve annuelle de solidarité 2027. Pour 2026, selon Euronews, moins de 9 000 relocalisations ont été promises et 1 283 transferts attendus, sur 21 000 relocalisations ou efforts équivalents retenus par le Conseil.",
-   "statut": "En cours",
-   "maj": "2026-12-02",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : deux décisions d'exécution sur la réserve 2027 prévues pour accord politique",
-       "Sous pression migratoire, donc bénéficiaires : Espagne, Italie, Grèce et Chypre",
-       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
-       "Rapport annuel sur l'asile et la migration également à l'ordre du jour"
-      ]
-     },
-     {
-      "t": "Outils de solidarité",
-      "f": [
-       "Relocalisations de demandeurs d'asile entre États membres",
-       "Contributions financières",
-       "« Compensation de responsabilité », sans transfert physique"
-      ]
-     },
-     {
-      "t": "Objectifs du règlement",
-      "f": [
-       "Minimum annuel de 30 000 relocalisations",
-       "Minimum annuel de 600 millions d'euros de contributions financières",
-       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
-       "Savoir présenter avantages et limites de la solidarité flexible"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
      "v": "2026-12-02"
     }
    ]
@@ -495,62 +753,6 @@
    ]
   },
   {
-   "id": "route-atlantique-canaries",
-   "rubrique": "Union européenne",
-   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
-   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, surtout à El Hierro, soit une hausse de 552 % sur un an ; c'est le mois « le plus tragique en 32 ans », avec au moins 19 morts. L'exécutif canarien demande une réunion avec la présidente de la Commission européenne.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
-   "carte": {
-    "centre": "Route atlantique vers les Canaries",
-    "branches": [
-     {
-      "t": "Chiffres de novembre 2026",
-      "f": [
-       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
-       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
-       "Au moins 19 morts selon les informations disponibles"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
-       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
-      ]
-     },
-     {
-      "t": "Réponses politiques",
-      "f": [
-       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
-       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
-       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
-       "Articuler gestion des frontières, sauvetage en mer et accès à la protection"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-29",
-     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
-     "v": "2026-12-01"
-    }
-   ]
-  },
-  {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
@@ -629,107 +831,6 @@
      "d": "2026-12-09",
      "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils (au moins 2 230 tués entre janvier et fin octobre 2026 selon l'ONU) ; fin novembre 2026, le gouvernement lié à l'armée rejette une médiation éthiopienne et les combats s'étendent dans l'État du Nil-Bleu. Selon l'OIM, plus de 383 000 personnes ont été déplacées au Kordofan entre octobre 2025 et octobre 2026, et plus de 15 000 de plus en novembre.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan connaît des violences généralisées, une extension des combats au Kordofan et des frappes sur les infrastructures civiles, à apprécier pour la protection subsidiaire et le risque de violence aveugle.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit",
-      "f": [
-       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
-       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
-       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu"
-      ]
-     },
-     {
-      "t": "Bilan civil 2026",
-      "f": [
-       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
-       "Plus de 1 630 tués par des drones, soit près des trois quarts",
-       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées"
-      ]
-     },
-     {
-      "t": "Frappes récentes",
-      "f": [
-       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
-       "Frappes sur Nyala, capitale du Darfour du Sud, près de locaux humanitaires"
-      ]
-     },
-     {
-      "t": "Déplacements au Kordofan",
-      "f": [
-       "Plus de 383 000 déplacés au Kordofan entre octobre 2025 et octobre 2026 (OIM)",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés, 21 épisodes au Kordofan occidental",
-       "Près de 12 720 personnes parties de la seule localité d'Abu Zabad",
-       "70 % des ménages interrogés au Kordofan occidental ont des besoins de protection",
-       "Départs vers le Kordofan du Nord, le Nil Blanc et Khartoum"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones au profit des FSR, ce qu'Addis-Abeba dément",
-       "Fermeture mutuelle d'un consulat et expulsion de diplomates entre les deux pays"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "Suivre l'extension des combats à de nouvelles régions (Nil-Bleu) et l'échec des médiations, région par région",
-       "Déplacements répétés : absence d'alternative de protection interne fiable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
     }
    ]
   },
