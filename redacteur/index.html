@@ -2335,7 +2335,7 @@ async function gSetAcces(r, jusqu, label){
 }
 async function gReset(r){
   if(!r.email){ toast("Adresse e-mail introuvable."); return; }
-  try{ await auth.sendPasswordResetEmail(r.email); toast("Lien de réinitialisation envoyé à "+r.email); }
+  try{ await firebase.auth().sendPasswordResetEmail(r.email); toast("Lien de réinitialisation envoyé à "+r.email); }
   catch(e){ toast("Envoi impossible ("+((e&&e.code)||"erreur")+")."); }
 }
 function gRender(){
