@@ -1000,7 +1000,15 @@ function blancSujetEl(b, avecPoints){
     el("div",{class:"label",text:"Documents annexes à produire",style:"margin-top:10px"}), ann);
   return w;
 }
-function blancDocEl(d, imprim){
+function blancDocTelecharger(b,d){
+  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const corps=d.fictif ? esc(d.texte).replace(/\n/g,"<br>") : "<ul>"+(d.points||[]).map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>"+(d.url?"<p>"+esc(d.url)+"</p>":"");
+  const html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>'+esc(d.titre)+'</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;line-height:1.4}h1{font-size:14pt}.src{color:#555;font-size:10pt}</style></head><body><p class="src">Sujet '+esc(b.id)+' · '+esc(b.titre)+'</p><h1>Document '+d.n+' – '+esc(d.titre)+'</h1><p class="src">'+esc(d.source||"")+'</p><p>'+corps+'</p></body></html>';
+  const blob=new Blob(["\ufeff"+html],{type:"application/msword"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=b.id+"-document-"+d.n+".doc";
+  document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+function blancDocEl(d, imprim, b){
   const t=el("div",{class:imprim?"doc":"bdoc"});
   t.append(el("div",{}, el("span",{class:"bn",text:"Document "+d.n}), el("strong",{text:d.titre}), d.fictif? el("span",{class:"fict",text:"Fictif"}) : ""));
   t.append(el("p",{class:"src",text:d.source}));
@@ -1009,6 +1017,7 @@ function blancDocEl(d, imprim){
     if(d.url) t.append(imprim? el("p",{class:"src",text:d.url}) : el("a",{href:d.url,target:"_blank",rel:"noopener",text:"Ouvrir le document officiel",style:"font-size:.9rem"}));
     const ul=el("ul"); d.points.forEach(x=>ul.append(el("li",{text:x}))); t.append(el("p",{class:"src",text:"Ce qu'il faut en retenir :",style:"margin-top:6px"}), ul);
   }
+  if(!imprim && b){ const x=el("button",{type:"button",class:"btn ghost",text:"Télécharger ce document",style:"margin:6px 0 0;font-size:.82rem;padding:4px 10px"}); x.addEventListener("click",()=>blancDocTelecharger(b,d)); t.append(x); }
   return t;
 }
 function blancImprimer(b){
@@ -1030,7 +1039,7 @@ function renderBlancs(){
     const seg=el("div",{class:"seg",role:"group","aria-label":"Avancement "+b.id});
     ANN_STATUS.forEach((l,i)=>{ const x=el("button",{type:"button","aria-pressed":String(st.s===i),text:l}); x.addEventListener("click",()=>{ S.annales[b.y]=Object.assign({},S.annales[b.y],{s:i}); save(); }); seg.append(x); });
     const dos=el("details",{class:"sub"}, el("summary",{text:"Dossier documentaire ("+b.dossier.length+" documents)"}));
-    b.dossier.forEach(d=>dos.append(blancDocEl(d,false)));
+    b.dossier.forEach(d=>dos.append(blancDocEl(d,false,b)));
     const cor=el("details",{class:"sub"}, el("summary",{text:"Éléments de correction (à lire après avoir traité le sujet)"}));
     b.attendus.forEach(([h,items])=>{ cor.append(el("p",{class:"label",text:h,style:"margin:10px 0 0"})); const ul=el("ul"); items.forEach(i=>ul.append(el("li",{text:i}))); cor.append(ul); });
     const pl=el("div",{class:"prose",style:"border:1px solid var(--line);border-radius:var(--r);padding:8px 14px;margin-top:4px"}); b.plan.forEach(x=>pl.append(el("p",{text:x,style:"margin:3px 0"+(/^\s*[A-H]\./.test(x)?";padding-left:18px":";font-weight:600")})));
