@@ -2333,6 +2333,11 @@ async function gSetAcces(r, jusqu, label){
     r.abFin=jusqu; gRender(); toast(label+" : "+r.email);
   }catch(e){ toast("Échec : "+(e.code||e.message)); }
 }
+async function gReset(r){
+  if(!r.email){ toast("Adresse e-mail introuvable."); return; }
+  try{ await auth.sendPasswordResetEmail(r.email); toast("Lien de réinitialisation envoyé à "+r.email); }
+  catch(e){ toast("Envoi impossible ("+((e&&e.code)||"erreur")+")."); }
+}
 function gRender(){
   const now=Date.now(), rows=G.rows;
   const cnt={tous:rows.length, essai:0, abonne:0, expire:0};
@@ -2349,6 +2354,7 @@ function gRender(){
   vis.forEach(r=>{
     const s=gStatut(r), acts=el("div",{class:"row",style:"gap:6px;flex-wrap:wrap"});
     const mk=(t,fn,ghost)=>{ const b=el("button",{type:"button",class:"btn"+(ghost?" ghost":""),style:"padding:3px 9px;font-size:.8rem",text:t}); b.addEventListener("click",fn); acts.append(b); };
+    mk("Lien mot de passe",()=>gReset(r),true);
     if(s.k!=="admin"){
       if(s.k!=="abonne" || r.abFin<ILLIMITE-DAY) mk("Activer l'abonnement",()=>gSetAcces(r, ILLIMITE, "Abonnement activé"));
       if(!(s.k==="abonne" && r.abFin>=ILLIMITE-DAY)) mk("+1 mois",()=>gSetAcces(r, Math.max(now, r.abFin)+31*DAY, "Accès prolongé d'un mois"), true);
