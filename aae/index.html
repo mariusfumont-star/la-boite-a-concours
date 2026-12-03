@@ -835,6 +835,7 @@ const ANN_STATUS = ["À faire","Dossier lu","Traité en 4 h","Corrigé et compar
 
 let REV = [];
 let BLANCS = [];
+function blancsDispo(){ const L=window.BLANCS_LIBRES||[]; return unlocked()? BLANCS.concat(L.filter(l=>!BLANCS.some(b=>b.y===l.y))) : L; }
 
 const RAEP = [
   ["r1","Télécharger le modèle de dossier dans Cyclades","Rubrique « Les formulaires ». Tout dossier non conforme au modèle entraîne l'élimination."],
@@ -1078,11 +1079,10 @@ function renderBlancs(){
   iaSyncSujets();
   const box=$("#blancsList"); if(!box) return; box.replaceChildren();
   if(!unlocked()){
-    (window.BLANCS_TITRES||[]).forEach(b=>box.append(el("div",{class:"sheet lockedcard"}, el("span",{class:"yr mono",text:b.id+" · "+b.theme,style:"color:var(--stamp);font-size:.9rem"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}))));
+    (window.BLANCS_TITRES||[]).filter(b=>!(window.BLANCS_LIBRES||[]).some(l=>l.id===b.id)).forEach(b=>box.append(el("div",{class:"sheet lockedcard"}, el("span",{class:"yr mono",text:b.id+" · "+b.theme,style:"color:var(--stamp);font-size:.9rem"}), el("h3",{text:b.titre,style:"margin:4px 0 0"}))));
     box.append(lockNote("Les sujets blancs, leurs dossiers et leurs éléments de correction sont réservés aux candidats inscrits."));
-    return;
   }
-  BLANCS.forEach(b=>{
+  blancsDispo().forEach(b=>{
     const st=S.annales[b.y]||{s:0};
     const seg=el("div",{class:"seg",role:"group","aria-label":"Avancement "+b.id});
     ANN_STATUS.forEach((l,i)=>{ const x=el("button",{type:"button","aria-pressed":String(st.s===i),text:l}); x.addEventListener("click",()=>{ S.annales[b.y]=Object.assign({},S.annales[b.y],{s:i}); save(); }); seg.append(x); });
@@ -1312,12 +1312,12 @@ async function iaGetModels(){
 
 function iaSyncSujets(){
   const sel=$("#t-sujet"); if(!sel) return; const v=sel.value;
-  const want=ANNALES.map(a=>a.y).sort().reverse().join(",")+"|"+BLANCS.map(b=>b.y).join(",");
+  const want=ANNALES.map(a=>a.y).sort().reverse().join(",")+"|"+blancsDispo().map(b=>b.y).join(",");
   if(sel.dataset.sig===want) return;
   sel.replaceChildren();
   const COURT={"2026":"Plan Avenir","2025":"Territoires éducatifs ruraux","2024":"Réforme de la voie professionnelle"};
   ANNALES.slice().sort((a,b)=>b.y.localeCompare(a.y)).forEach(a=>sel.append(el("option",{value:a.y,text:a.y+" · "+(COURT[a.y]||a.titre.slice(0,60))})));
-  if(BLANCS.length){ const g=el("optgroup",{label:"Sujets blancs"}); BLANCS.forEach(b=>g.append(el("option",{value:b.y,text:"Sujet blanc "+b.id+" · "+b.theme}))); sel.append(g); }
+  if(blancsDispo().length){ const g=el("optgroup",{label:"Sujets blancs"}); blancsDispo().forEach(b=>g.append(el("option",{value:b.y,text:"Sujet blanc "+b.id+" · "+b.theme}))); sel.append(g); }
   sel.append(el("option",{value:"autre",text:"Autre sujet (prépa, sujet blanc extérieur)"}));
   sel.dataset.sig=want;
   if([...sel.options].some(o=>o.value===v)) sel.value=v;
@@ -1366,7 +1366,7 @@ function iaThumbs(){
 }
 
 function iaPrompt(){
-  const key=iaSujetKey(), a=ANNALES.find(x=>x.y===key), bl=BLANCS.find(x=>x.y===key);
+  const key=iaSujetKey(), a=ANNALES.find(x=>x.y===key), bl=blancsDispo().find(x=>x.y===key);
   const bareme = CRIT.map(([k,l,m])=>"- "+k+" : "+l+" (sur "+String(m).replace(".",",")+")").join("\n");
   let sujet;
   if(bl){
