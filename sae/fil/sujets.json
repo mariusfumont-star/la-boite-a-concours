@@ -1,6 +1,299 @@
 {
- "derniere_veille": "2026-12-02",
+ "derniere_veille": "2026-12-03",
  "sujets": [
+  {
+   "id": "chine-coree-du-nord",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Chine et Corée du Nord : le rapprochement",
+   "resume": "Kim Jong-un effectue du 1er au 3 décembre une visite d'État en Chine, la première d'un dirigeant nord-coréen depuis 1982. Xi Jinping évoque d'« importants accords », sans en préciser la substance.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "La relation sino-nord-coréenne est un paramètre central de la sécurité en Asie du Nord-Est et du régime de non-prolifération. À relier à l'intérêt de la France, puissance de l'Indo-Pacifique et membre permanent du Conseil de sécurité.",
+   "carte": {
+    "centre": "Chine et Corée du Nord",
+    "branches": [
+     {
+      "t": "Visite d'État",
+      "f": [
+       "1er-3 déc. : Kim Jong-un en Chine",
+       "Première visite d'État d'un dirigeant nord-coréen depuis 1982",
+       "Accueil à Pékin : 21 coups de canon et honneurs militaires"
+      ]
+     },
+     {
+      "t": "Annonces",
+      "f": [
+       "2 déc. : « d'importants accords » selon Xi Jinping",
+       "Échanges de haut niveau et coopération pratique (CCTV)",
+       "Substance non précisée",
+       "Soutien inchangé de Pékin, selon la diplomatie chinoise"
+      ]
+     },
+     {
+      "t": "Enjeux",
+      "f": [
+       "Suite de la visite de Xi Jinping en Corée du Nord en juin 2026",
+       "Sécurité en Asie du Nord-Est",
+       "Non-prolifération"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-01",
+     "t": "Début de la visite d'État de Kim Jong-un en Chine.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Xi Jinping déclare être parvenu à « d'importants accords » avec Kim Jong-un.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "migration-asile-schengen",
+   "rubrique": "Union européenne",
+   "titre": "Migration, asile et Schengen",
+   "resume": "Les ministres de l'Intérieur des Vingt-Sept se réunissent à Bruxelles le 3 décembre, sous présidence irlandaise. À l'agenda : bilan du pacte sur la migration et l'asile, pool de solidarité 2027, politique des visas envers la Russie et réadmission avec le Bangladesh.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Le pool de solidarité est la pièce centrale du pacte sur la migration et l'asile, à connaître pour l'épreuve de questions européennes. La politique des visas Schengen est appliquée chaque jour par les services de visas des consulats.",
+   "carte": {
+    "centre": "Migration et Schengen",
+    "branches": [
+     {
+      "t": "Conseil JAI",
+      "f": [
+       "3 déc. : ministres de l'Intérieur",
+       "4 déc. : volet Justice",
+       "Présidence irlandaise"
+      ]
+     },
+     {
+      "t": "Pacte migration et asile",
+      "f": [
+       "Bilan de la mise en œuvre",
+       "Accord politique visé sur le pool annuel de solidarité 2027",
+       "Second acte : dérogation possible aux contributions pour les États confrontés à une situation migratoire importante"
+      ]
+     },
+     {
+      "t": "Visas et réadmission",
+      "f": [
+       "État de l'espace Schengen en discussion",
+       "Échange sur la politique des visas envers la Russie",
+       "Coopération avec le Bangladesh en matière de réadmission"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE se réunissent à Bruxelles, avec à l'agenda le pool de solidarité 2027 et les visas pour les Russes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Volet Justice du Conseil Justice et affaires intérieures prévu.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "sanctions-securite",
+   "rubrique": "Europe et sécurité",
+   "titre": "Sanctions contre la Russie et sécurité européenne",
+   "resume": "Le 2 décembre, des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France dénonce le « choix de l'escalade ». Paris accueille le 4 décembre une conférence ministérielle contre la flotte fantôme russe. En toile de fond : 22e paquet de sanctions et menaces hybrides.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre : sécurité des agents, plan de sécurité, lien avec la communauté française. La flotte fantôme mêle sanctions, droit de la mer et sécurité maritime. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
+   "carte": {
+    "centre": "Sanctions et sécurité",
+    "branches": [
+     {
+      "t": "22e paquet",
+      "f": [
+       "Annoncé le 23 nov.",
+       "Environ 60 banques visées, dont l'accès à SWIFT",
+       "Task force sur les cryptoactifs",
+       "Plus de 70 navires de la flotte fantôme"
+      ]
+     },
+     {
+      "t": "Menaces hybrides",
+      "f": [
+       "Incident en Pologne le 20 nov.",
+       "Complot au Danemark attribué à des services russes",
+       "Proposition danoise sur les visas Schengen"
+      ]
+     },
+     {
+      "t": "Frappes sur Kiev",
+      "f": [
+       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
+       "La France demande une réunion du Conseil de sécurité de l'ONU",
+       "2 déc. : au moins 24 morts en Ukraine, dont dix à Kiev et six dans une gare routière de Kharkiv",
+       "Ambassade d'Allemagne : façade endommagée par un drone",
+       "La veille, résidence de l'ambassadeur britannique touchée par des éclats (Washington Post)",
+       "Quai d'Orsay : en ciblant les quartiers des ambassades, « la Russie fait le choix de l'escalade »"
+      ]
+     },
+     {
+      "t": "Exercice EU IR26",
+      "f": [
+       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
+       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
+       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
+       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
+       "Bilan positif selon les institutions elles-mêmes"
+      ]
+     },
+     {
+      "t": "Flotte fantôme",
+      "f": [
+       "4 déc. : conférence ministérielle à Paris",
+       "Organisée avec le Royaume-Uni, à la demande du Président, selon Jean-Noël Barrot (Reuters)",
+       "Participation attendue de Catherine Vautrin, ministre des Armées (franceinfo)",
+       "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
+       "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
+       "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-19",
+     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le porte-parole du Quai d'Orsay annonce une conférence ministérielle à Paris contre la flotte fantôme russe.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Frappes russes sur Kiev ; ambassades touchées.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Incident en Pologne.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Annonce du 22e paquet de sanctions.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France condamne.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "ue-legislation",
+   "rubrique": "Union européenne",
+   "titre": "Les Conseils de l'UE et les textes en cours",
+   "resume": "Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification » sans consentement. Aussi : engagements de Meta rendus contraignants au titre du DSA, accord provisoire sur le paquet réseaux, règlement méthane.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. La régulation numérique fondée sur les risques (règlement sur l'IA, DSA) est promue par l'Union comme norme internationale (« effet Bruxelles »). Utile pour la diplomatie numérique et la lutte contre les violences faites aux femmes. Sujet de friction possible avec les États-Unis.",
+   "carte": {
+    "centre": "Textes européens",
+    "branches": [
+     {
+      "t": "Paquet réseaux",
+      "f": [
+       "Accord provisoire entre Conseil et Parlement le 18 nov."
+      ]
+     },
+     {
+      "t": "Conseils",
+      "f": [
+       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
+       "Conseil Affaires générales",
+       "Cour pénale internationale : réunion de Dublin, 12 nov."
+      ]
+     },
+     {
+      "t": "Règlement méthane",
+      "f": [
+       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
+      ]
+     },
+     {
+      "t": "Services numériques (DSA)",
+      "f": [
+       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
+       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
+       "Signalements de contenus illicites séparés de ceux sur les règles internes",
+       "Délai de 4 mois pour la mise en œuvre",
+       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
+      ]
+     },
+     {
+      "t": "Règlement sur l'IA",
+      "f": [
+       "2 déc. : interdiction des systèmes de « nudification » applicable",
+       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
+       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
+       "Contrôle : autorités nationales et Bureau européen de l'IA",
+       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
+       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "Réunion de Dublin sur la Cour pénale internationale.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Conseil Affaires étrangères en format défense.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Accord provisoire sur le paquet réseaux.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
+     "v": "2026-12-03"
+    }
+   ]
+  },
   {
    "id": "aide-developpement",
    "rubrique": "Action extérieure de la France",
@@ -263,152 +556,6 @@
     {
      "d": "2026-11-30",
      "t": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française de 2027.",
-     "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "sanctions-securite",
-   "rubrique": "Europe et sécurité",
-   "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "22e paquet de sanctions, incident en Pologne, complot au Danemark, frappes russes sur Kiev touchant des ambassades ; l'Union conclut l'exercice de crise hybride « EU Integrated Resolve 2026 ».",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales, et savoir comment la France réagit aux violations du droit diplomatique. Savoir montrer comment une crise hybride à l'étranger mobilise le réseau national (centre de crise, ambassade) et les mécanismes européens, en complémentarité avec l'OTAN.",
-   "carte": {
-    "centre": "Sanctions et sécurité",
-    "branches": [
-     {
-      "t": "22e paquet",
-      "f": [
-       "Annoncé le 23 nov.",
-       "Environ 60 banques visées, dont l'accès à SWIFT",
-       "Task force sur les cryptoactifs",
-       "Plus de 70 navires de la flotte fantôme"
-      ]
-     },
-     {
-      "t": "Menaces hybrides",
-      "f": [
-       "Incident en Pologne le 20 nov.",
-       "Complot au Danemark attribué à des services russes",
-       "Proposition danoise sur les visas Schengen"
-      ]
-     },
-     {
-      "t": "Frappes sur Kiev",
-      "f": [
-       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
-       "La France demande une réunion du Conseil de sécurité de l'ONU"
-      ]
-     },
-     {
-      "t": "Exercice EU IR26",
-      "f": [
-       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
-       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
-       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
-       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
-       "Bilan positif selon les institutions elles-mêmes"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-19",
-     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Frappes russes sur Kiev ; ambassades touchées.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Incident en Pologne.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Annonce du 22e paquet de sanctions.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "ue-legislation",
-   "rubrique": "Union européenne",
-   "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Accord provisoire sur le paquet réseaux, règlement méthane, format défense du Conseil Affaires générales ; engagements de Meta rendus contraignants au titre du DSA.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. Suivre aussi l'application du règlement sur les services numériques (DSA) aux grandes plateformes, sujet de friction possible avec les États-Unis.",
-   "carte": {
-    "centre": "Textes européens",
-    "branches": [
-     {
-      "t": "Paquet réseaux",
-      "f": [
-       "Accord provisoire entre Conseil et Parlement le 18 nov."
-      ]
-     },
-     {
-      "t": "Conseils",
-      "f": [
-       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
-       "Conseil Affaires générales",
-       "Cour pénale internationale : réunion de Dublin, 12 nov."
-      ]
-     },
-     {
-      "t": "Règlement méthane",
-      "f": [
-       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
-      ]
-     },
-     {
-      "t": "Services numériques (DSA)",
-      "f": [
-       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
-       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
-       "Signalements de contenus illicites séparés de ceux sur les règles internes",
-       "Délai de 4 mois pour la mise en œuvre",
-       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "Réunion de Dublin sur la Cour pénale internationale.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Conseil Affaires étrangères en format défense.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Accord provisoire sur le paquet réseaux.",
-     "v": "2026-11-19"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
      "v": "2026-12-01"
     }
    ]
