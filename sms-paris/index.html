@@ -270,6 +270,8 @@ details.sub li{margin-bottom:4px}
   #blancPrint,#blancPrint *{visibility:visible}
   #blancPrint{display:block!important;position:absolute;left:0;top:0;width:100%;font-family:var(--f-body);color:#000}
   #blancPrint .doc{break-inside:avoid-page;margin-top:14px}
+  body.pblanc>*:not(#blancPrint){display:none!important}
+  body.pblanc #blancPrint{position:static}
 }
 #blancPrint{display:none}
 .bdoc{border-top:1px solid var(--line);padding:10px 0}
