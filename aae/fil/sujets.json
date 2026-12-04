@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-03",
+ "derniere_veille": "2026-12-04",
  "sujets": [
   {
    "id": "budget-education-superieur",
    "rubrique": "Éducation et jeunesse",
    "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, mission à 90,75 Md€, et + 500 M€ pour l'enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les crédits depuis le 30 novembre, vote d'ensemble prévu le 9 décembre ; les annonces restent conditionnées au vote du budget.",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, mission à 90,75 Md€, et + 500 M€ pour l'enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les crédits depuis le 30 novembre, vote d'ensemble prévu le 9 décembre ; au 4 décembre, le vote en séance sur la mission Enseignement scolaire n'est pas confirmé.",
    "statut": "En cours",
-   "maj": "2026-12-03",
+   "maj": "2026-12-04",
    "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
    "carte": {
     "centre": "Budget éducation 2027",
@@ -53,8 +53,8 @@
        "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
        "Le budget doit être adopté pour préserver le repas à 1 €, selon le ministre",
        "Note de commission ≠ vote : suppression du programme 191 et frais d'inscription modulés selon les revenus évoqués",
-       "Justification avancée : la baisse démographique des effectifs d'élèves",
-       "Commissions : elles rendent des rapports et avis ; le vote des crédits se joue ensuite en séance publique"
+       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
+       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
       ]
      },
      {
@@ -62,7 +62,7 @@
       "f": [
        "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
        "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
-       "Édouard Geffray auditionné à l'Assemblée le 21 oct. ; audition prévue le 25 nov. par la commission de la culture du Sénat",
+       "2 déc. : examen prévu en commission de la culture du rapport pour avis de Catherine Belrhiti ; vote en séance non confirmé",
        "Séance sur la 2de partie du PLF (30 nov. – 9 déc.) ; résultat du vote sur la mission Recherche et supérieur non établi",
        "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
       ]
@@ -139,6 +139,11 @@
      "d": "2026-12-01",
      "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
      "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
+     "v": "2026-12-04"
     }
    ]
   },
@@ -146,9 +151,9 @@
    "id": "elections-professionnelles",
    "rubrique": "Fonction publique",
    "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Environ 5,8 millions d'agents des trois versants votent du 3 au 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique est ouvert depuis le 3 décembre et se clôt le 10 décembre à 17 h (heure de Paris).",
+   "resume": "Environ 5,8 millions d'agents des trois versants votent du 3 au 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique, ouvert depuis le 3 décembre à 8 h, se clôt le 10 décembre à 17 h (heure de Paris).",
    "statut": "En cours",
-   "maj": "2026-12-03",
+   "maj": "2026-12-04",
    "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
    "carte": {
     "centre": "Élections professionnelles",
@@ -168,7 +173,8 @@
       "f": [
        "Environ 5,8 millions d'agents",
        "Les trois versants : État, territoriale, hospitalière",
-       "Représentants élus pour quatre ans"
+       "Représentants élus pour quatre ans",
+       "Éducation nationale, Supérieur, Jeunesse et Sports : titulaires, stagiaires, contractuels et maîtres du privé sous contrat"
       ]
      },
      {
@@ -178,6 +184,14 @@
        "Vote électronique : la règle dans la fonction publique de l'État",
        "Territoriale et hospitalière : le vote électronique n'y est pas imposé de façon générale",
        "Pas de second tour, quel que soit le taux de participation"
+      ]
+     },
+     {
+      "t": "Comment voter",
+      "f": [
+       "Vote en ligne 24 h sur 24, depuis un ordinateur, une tablette ou un smartphone (ministères de l'Éducation et du Supérieur)",
+       "Code de vote à récupérer sur l'ENSAP, puis connexion à l'espace électeur",
+       "Selon le ministère, émargement et suffrage sont cryptés et séparés : on ne peut pas les relier"
       ]
      },
      {
@@ -221,6 +235,106 @@
      "d": "2026-12-10",
      "t": "Clôture du scrutin.",
      "v": "2026-10-15"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le vote en ligne se poursuit jusqu'au 10 décembre à 17 h ; dans les ministères chargés de l'Éducation, du Supérieur et de la Jeunesse, les agents récupèrent leur code de vote sur l'ENSAP.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "union-europeenne",
+   "rubrique": "Europe et monde",
+   "titre": "Union européenne : énergie, commerce et budget",
+   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre et débat sur les avoirs russes gelés.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif) et la compétence commerciale de l'Union, des questions fréquentes à l'oral.",
+   "carte": {
+    "centre": "Union européenne",
+    "branches": [
+     {
+      "t": "Conseil européen (15-16 oct.)",
+      "f": [
+       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
+       "Soutien à l'Ukraine",
+       "Budget de l'Union et élargissement à l'ordre du jour"
+      ]
+     },
+     {
+      "t": "Commerce",
+      "f": [
+       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
+       "Hausse annuelle prévue de 6 %",
+       "Négociation menée par le commissaire Maroš Šefčovič"
+      ]
+     },
+     {
+      "t": "Énergie",
+      "f": [
+       "Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
+       "Première livraison annoncée : 2,25 millions de barils en octobre"
+      ]
+     },
+     {
+      "t": "Ukraine et sécurité",
+      "f": [
+       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
+       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
+      ]
+     },
+     {
+      "t": "Prêt à l'Ukraine",
+      "f": [
+       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
+       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
+       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
+       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27"
+      ]
+     },
+     {
+      "t": "Avoirs russes gelés",
+      "f": [
+       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
+       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
+       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
+       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
+       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-12",
+     "t": "Accord UE-Chine sur les hybrides.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
+     "v": "2026-10-13"
+    },
+    {
+     "d": "2026-10-16",
+     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
+     "v": "2026-12-04"
     }
    ]
   },
@@ -1111,86 +1225,6 @@
     {
      "d": "2026-11-19",
      "t": "La CIJ juge, par neuf voix contre six selon la presse, que la Birmanie a commis un génocide contre les Rohingyas.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "union-europeenne",
-   "rubrique": "Europe et monde",
-   "titre": "Union européenne : énergie, commerce et budget",
-   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et, le 18 novembre, la proposition d'un nouveau prêt de 45 Md€ à l'Ukraine.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif) et la compétence commerciale de l'Union, des questions fréquentes à l'oral.",
-   "carte": {
-    "centre": "Union européenne",
-    "branches": [
-     {
-      "t": "Conseil européen (15-16 oct.)",
-      "f": [
-       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
-       "Soutien à l'Ukraine",
-       "Budget de l'Union et élargissement à l'ordre du jour"
-      ]
-     },
-     {
-      "t": "Commerce",
-      "f": [
-       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
-       "Hausse annuelle prévue de 6 %",
-       "Négociation menée par le commissaire Maroš Šefčovič"
-      ]
-     },
-     {
-      "t": "Énergie",
-      "f": [
-       "Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
-       "Première livraison annoncée : 2,25 millions de barils en octobre"
-      ]
-     },
-     {
-      "t": "Ukraine et sécurité",
-      "f": [
-       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
-       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
-      ]
-     },
-     {
-      "t": "Prêt à l'Ukraine",
-      "f": [
-       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
-       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
-       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
-       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-12",
-     "t": "Accord UE-Chine sur les hybrides.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
-     "v": "2026-10-13"
-    },
-    {
-     "d": "2026-10-16",
-     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
      "v": "2026-11-28"
     }
    ]
