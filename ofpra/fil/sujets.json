@@ -1,5 +1,5 @@
 {
- "derniere_veille": "2026-12-03",
+ "derniere_veille": "2026-12-04",
  "sujets": [
   {
    "id": "fonction-publique-remunerations",
@@ -7,7 +7,7 @@
    "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
    "resume": "Le 1er décembre 2026, le Sénat a voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence ; la grève du même jour pour le point d'indice était en net recul. Le vote électronique aux élections professionnelles dans la fonction publique de l'État se tient du 3 au 10 décembre, avant une rencontre prévue le 11 entre le Gouvernement et les syndicats.",
    "statut": "En cours",
-   "maj": "2026-12-03",
+   "maj": "2026-12-04",
    "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
    "carte": {
     "centre": "Salaires des agents publics",
@@ -54,9 +54,10 @@
       "t": "Élections professionnelles",
       "f": [
        "Fonction publique de l'État : vote électronique du 3 au 10 décembre 2026",
-       "Environ 5,8 millions d'agents publics appelés à voter",
-       "Près de 20 000 instances renouvelées pour quatre ans",
-       "Instances concernées : comités sociaux, CAP, commissions consultatives paritaires"
+       "Environ 5,8 millions d'agents des trois versants appelés à voter",
+       "Près de 20 000 instances mises en place pour quatre ans",
+       "Instances concernées : comités sociaux, CAP, commissions consultatives paritaires",
+       "Participation en 2022 : 43,7 %, en recul de plus de six points (Acteurs publics)"
       ]
      },
      {
@@ -64,7 +65,7 @@
       "f": [
        "Savoir distinguer traitement et indemnité",
        "Assurer la continuité du service les jours de grève",
-       "Connaître les instances de dialogue social qu'il animera ou consultera",
+       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
        "Connaître les règles du droit de grève dans la fonction publique",
        "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
       ]
@@ -133,6 +134,11 @@
      "v": "2026-12-01"
     },
     {
+     "d": "2026-12-03",
+     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
+     "v": "2026-12-04"
+    },
+    {
      "d": "2026-12-10",
      "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
      "v": "2026-12-01"
@@ -145,12 +151,79 @@
    ]
   },
   {
+   "id": "hcr-financement",
+   "rubrique": "Asile et protection",
+   "titre": "HCR : appel 2027, promesses de dons et écarts de financement",
+   "resume": "Le 1er décembre 2026 à Genève, la conférence d'annonce de contributions a réuni 1,587 milliard de dollars de promesses pour 2027, un record qui reste loin de l'appel global de 7,1 milliards lancé le 27 novembre (environ 22 %, selon les informations reprises par Urgent News).",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
+   "carte": {
+    "centre": "Financement du HCR",
+    "branches": [
+     {
+      "t": "Appels",
+      "f": [
+       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
+       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
+      ]
+     },
+     {
+      "t": "Promesses pour 2027",
+      "f": [
+       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
+       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
+       "Gouvernements contributeurs : 31, contre 22 auparavant",
+       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
+       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
+      ]
+     },
+     {
+      "t": "Déplacements forcés",
+      "f": [
+       "117,8 millions de personnes déplacées de force fin 2025",
+       "Record de 123,2 millions fin 2024",
+       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
+      ]
+     },
+     {
+      "t": "Effets de la baisse",
+      "f": [
+       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
+       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
+       "Risque de départs accrus depuis les pays de premier asile",
+       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
+       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
    "id": "pacte-migration-asile",
    "rubrique": "Union européenne",
    "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le Conseil « Justice et affaires intérieures » se réunit le 3 décembre 2026 à Bruxelles pour chercher un accord politique sur la réserve de solidarité 2027, dont le résultat n'était pas connu au moment de la veille. Pour 2026, selon Euronews, moins de 9 000 relocalisations ont été promises et 1 283 transferts attendus, sur 21 000 relocalisations ou efforts équivalents retenus par le Conseil.",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros. Les décisions doivent encore être adoptées formellement par le Conseil d'ici la fin de l'année ; environ 62 % de la référence serait couverte par les premières contributions.",
    "statut": "En cours",
-   "maj": "2026-12-03",
+   "maj": "2026-12-04",
    "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
    "carte": {
     "centre": "Pacte sur la migration et l'asile",
@@ -158,27 +231,27 @@
      {
       "t": "Solidarité 2027",
       "f": [
-       "3 décembre : le Conseil « Justice et affaires intérieures » cherche un accord politique sur la réserve 2027",
-       "À fixer : taille de la réserve, contribution de chaque État et déductions éventuelles",
-       "Sous pression migratoire, donc bénéficiaires : Espagne, Italie, Grèce et Chypre",
-       "« Situation migratoire importante » (Agence Europe) : Autriche, Bulgarie, Croatie, Estonie, Pologne, Tchéquie",
-       "Environ 30 000 relocalisations attendues, soit le seuil minimal (source diplomatique citée par Agence Europe)"
+       "3 décembre : accord politique à Bruxelles ; référence de 30 000 relocalisations ou 600 millions d'euros",
+       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
+       "Déduction totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie ; partielle pour la Bulgarie",
+       "Reste à faire : adoption formelle des décisions par le Conseil d'ici la fin de l'année"
       ]
      },
      {
-      "t": "Outils de solidarité",
+      "t": "Outils et seuils",
       "f": [
-       "Relocalisations de demandeurs d'asile entre États membres",
-       "Contributions financières",
-       "« Compensation de responsabilité », sans transfert physique"
-      ]
-     },
-     {
-      "t": "Objectifs du règlement",
-      "f": [
-       "Minimum annuel de 30 000 relocalisations",
-       "Minimum annuel de 600 millions d'euros de contributions financières",
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
        "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+      ]
+     },
+     {
+      "t": "Premiers engagements 2027",
+      "f": [
+       "10 732 relocalisations (tableau de la présidence irlandaise, cité par l'Agence Europe)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France",
+       "Ces chiffres peuvent inclure d'autres formes d'appui",
+       "Avec les autres contributions, environ 62 % de la référence serait couverte"
       ]
      },
      {
@@ -248,6 +321,196 @@
      "d": "2026-12-03",
      "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
      "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pays-origine-surs-bangladesh",
+   "rubrique": "Droit et contentieux",
+   "titre": "Pays d'origine sûrs de l'UE et retours : le cas du Bangladesh",
+   "resume": "Le Bangladesh figure sur la liste commune des pays d'origine sûrs de l'UE, ce qui permet une procédure accélérée sans supprimer l'examen individuel. Selon l'Agence Europe, les ministres de l'Intérieur devaient aussi discuter le 3 décembre 2026 de la réadmission, en particulier vers ce pays.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "Il faut séparer la réadmission, qui relève de la politique des retours, de l'examen de la demande, qui relève de l'OFPRA. L'inscription d'un pays sur une liste ne préjuge jamais de la décision individuelle.",
+   "carte": {
+    "centre": "Bangladesh et pays d'origine sûrs",
+    "branches": [
+     {
+      "t": "Liste commune de l'UE",
+      "f": [
+       "Pays cités par Touteleurope : Bangladesh, Colombie, Égypte, Inde, Kosovo, Maroc et Tunisie",
+       "Les demandes concernées peuvent suivre une procédure accélérée"
+      ]
+     },
+     {
+      "t": "Garanties maintenues",
+      "f": [
+       "Droit de demander l'asile",
+       "Examen individuel de chaque demande",
+       "Principe de non-refoulement"
+      ]
+     },
+     {
+      "t": "Réadmission",
+      "f": [
+       "Au menu des ministres de l'Intérieur le 3 décembre 2026 (Agence Europe)",
+       "Taux de retour vers le Bangladesh : 18,6 % au premier semestre 2026",
+       "Objectif annoncé : définir des incitations pour renforcer la coopération avec Dacca"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Ne jamais rejeter une demande au seul motif que le pays figure sur la liste",
+       "Distinguer politique des retours et examen de la demande d'asile par l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE devaient discuter de la réadmission des personnes en situation irrégulière, en particulier vers le Bangladesh, selon l'Agence Europe.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Début décembre 2026, une frappe présumée de drone a touché une résidence de personnels humanitaires à Nyala, les Émirats arabes unis ont quitté le groupe de médiation « Quad » et l'ONU a alerté sur la famine, avec plus de 19 millions de personnes en insécurité alimentaire aiguë.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
+       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
+       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu",
+       "État du Nil-Bleu : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre (OIM)",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)"
+      ]
+     },
+     {
+      "t": "Bilan civil et frappes",
+      "f": [
+       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
+       "Plus de 1 630 tués par des drones, soit près des trois quarts",
+       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées",
+       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
+       "2 décembre : à Nyala, résidence de personnels de l'ONU et d'ONG touchée, plusieurs blessés (Arab News)"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Déplacements au Kordofan",
+      "f": [
+       "Plus de 383 000 déplacés au Kordofan entre octobre 2025 et octobre 2026 (OIM)",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés, 21 épisodes au Kordofan occidental",
+       "Près de 12 720 personnes parties de la seule localité d'Abu Zabad",
+       "70 % des ménages interrogés au Kordofan occidental ont des besoins de protection",
+       "Départs vers le Kordofan du Nord, le Nil Blanc et Khartoum"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
+       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Déplacements répétés : absence d'alternative de protection interne fiable",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
     }
    ]
   },
@@ -320,123 +583,6 @@
      "d": "2026-12-02",
      "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
      "v": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils ; dans l'État du Nil-Bleu, l'OIM compte plus de 257 000 déplacés au 25 novembre 2026, contre environ 120 000 à la mi-octobre. La CNDA a par ailleurs reconnu en mai 2026 la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-   "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit",
-      "f": [
-       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
-       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
-       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu",
-       "État du Nil-Bleu : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre (OIM)"
-      ]
-     },
-     {
-      "t": "Bilan civil et frappes",
-      "f": [
-       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
-       "Plus de 1 630 tués par des drones, soit près des trois quarts",
-       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées",
-       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
-       "Frappes sur Nyala, capitale du Darfour du Sud, près de locaux humanitaires"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Déplacements au Kordofan",
-      "f": [
-       "Plus de 383 000 déplacés au Kordofan entre octobre 2025 et octobre 2026 (OIM)",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés, 21 épisodes au Kordofan occidental",
-       "Près de 12 720 personnes parties de la seule localité d'Abu Zabad",
-       "70 % des ménages interrogés au Kordofan occidental ont des besoins de protection",
-       "Départs vers le Kordofan du Nord, le Nil Blanc et Khartoum"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones au profit des FSR, ce qu'Addis-Abeba dément",
-       "Fermeture mutuelle d'un consulat et expulsion de diplomates entre les deux pays"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "Suivre l'extension des combats à de nouvelles régions (Nil-Bleu) et l'échec des médiations, région par région",
-       "Déplacements répétés : absence d'alternative de protection interne fiable",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
     }
    ]
   },
@@ -1041,57 +1187,6 @@
     {
      "d": "2026-11-26",
      "t": "La CNDA met en ligne la décision n° 26006340 C au titre de son actualité jurisprudentielle.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "hcr-financement",
-   "rubrique": "Asile et protection",
-   "titre": "HCR : appel 2027 et baisse des financements humanitaires",
-   "resume": "Le HCR a lancé le 27 novembre 2026 un appel global de 7,1 milliards de dollars pour 2027, après n'avoir obtenu que 2,9 des 8,5 milliards demandés en 2026.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
-   "carte": {
-    "centre": "Financement du HCR",
-    "branches": [
-     {
-      "t": "Appels",
-      "f": [
-       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
-       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
-      ]
-     },
-     {
-      "t": "Déplacements forcés",
-      "f": [
-       "117,8 millions de personnes déplacées de force fin 2025",
-       "Record de 123,2 millions fin 2024",
-       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
-      ]
-     },
-     {
-      "t": "Effets de la baisse",
-      "f": [
-       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
-       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
-       "Risque de départs accrus depuis les pays de premier asile",
-       "Le HCR, partenaire de l'OFPRA pour la réinstallation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
      "v": "2026-11-28"
     }
    ]
