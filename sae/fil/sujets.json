@@ -1,65 +1,14 @@
 {
- "derniere_veille": "2026-12-03",
+ "derniere_veille": "2026-12-04",
  "sujets": [
-  {
-   "id": "chine-coree-du-nord",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Chine et Corée du Nord : le rapprochement",
-   "resume": "Kim Jong-un effectue du 1er au 3 décembre une visite d'État en Chine, la première d'un dirigeant nord-coréen depuis 1982. Xi Jinping évoque d'« importants accords », sans en préciser la substance.",
-   "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "La relation sino-nord-coréenne est un paramètre central de la sécurité en Asie du Nord-Est et du régime de non-prolifération. À relier à l'intérêt de la France, puissance de l'Indo-Pacifique et membre permanent du Conseil de sécurité.",
-   "carte": {
-    "centre": "Chine et Corée du Nord",
-    "branches": [
-     {
-      "t": "Visite d'État",
-      "f": [
-       "1er-3 déc. : Kim Jong-un en Chine",
-       "Première visite d'État d'un dirigeant nord-coréen depuis 1982",
-       "Accueil à Pékin : 21 coups de canon et honneurs militaires"
-      ]
-     },
-     {
-      "t": "Annonces",
-      "f": [
-       "2 déc. : « d'importants accords » selon Xi Jinping",
-       "Échanges de haut niveau et coopération pratique (CCTV)",
-       "Substance non précisée",
-       "Soutien inchangé de Pékin, selon la diplomatie chinoise"
-      ]
-     },
-     {
-      "t": "Enjeux",
-      "f": [
-       "Suite de la visite de Xi Jinping en Corée du Nord en juin 2026",
-       "Sécurité en Asie du Nord-Est",
-       "Non-prolifération"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-01",
-     "t": "Début de la visite d'État de Kim Jong-un en Chine.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Xi Jinping déclare être parvenu à « d'importants accords » avec Kim Jong-un.",
-     "v": "2026-12-03"
-    }
-   ]
-  },
   {
    "id": "migration-asile-schengen",
    "rubrique": "Union européenne",
    "titre": "Migration, asile et Schengen",
-   "resume": "Les ministres de l'Intérieur des Vingt-Sept se réunissent à Bruxelles le 3 décembre, sous présidence irlandaise. À l'agenda : bilan du pacte sur la migration et l'asile, pool de solidarité 2027, politique des visas envers la Russie et réadmission avec le Bangladesh.",
+   "resume": "Le 3 décembre, les ministres de l'Intérieur de l'UE dégagent un accord politique sur le pool de solidarité 2027 : une référence de 30 000 relocalisations ou 600 millions d'euros de contributions financières. La plupart des États choisissent de payer. Les décisions formelles sont attendues plus tard en décembre, pour une application début 2027.",
    "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Le pool de solidarité est la pièce centrale du pacte sur la migration et l'asile, à connaître pour l'épreuve de questions européennes. La politique des visas Schengen est appliquée chaque jour par les services de visas des consulats.",
+   "maj": "2026-12-04",
+   "enjeu": "Première application complète de la « solidarité obligatoire mais flexible » prévue par le pacte adopté en 2024. À connaître pour l'épreuve de questions européennes : choix entre relocalisation, contribution financière et soutien opérationnel, rôle du Conseil et de la Commission dans le cycle annuel. La politique des visas Schengen est appliquée chaque jour par les services de visas des consulats.",
    "carte": {
     "centre": "Migration et Schengen",
     "branches": [
@@ -72,10 +21,21 @@
       ]
      },
      {
+      "t": "Pool de solidarité 2027",
+      "f": [
+       "3 déc. : accord politique au Conseil JAI",
+       "Référence : 30 000 relocalisations ou 600 M€",
+       "20 000 € par personne non relocalisée",
+       "Bénéficiaires sans contribution : Chypre, Grèce, Italie, Espagne",
+       "Exemptés pour 2027, selon la presse spécialisée : notamment Autriche, Croatie, Tchéquie, Estonie, Pologne",
+       "France, Allemagne et Roumanie s'engagent à accueillir des demandeurs d'asile",
+       "Décisions formelles attendues en décembre"
+      ]
+     },
+     {
       "t": "Pacte migration et asile",
       "f": [
        "Bilan de la mise en œuvre",
-       "Accord politique visé sur le pool annuel de solidarité 2027",
        "Second acte : dérogation possible aux contributions pour les États confrontés à une situation migratoire importante"
       ]
      },
@@ -96,6 +56,11 @@
      "v": "2026-12-03"
     },
     {
+     "d": "2026-12-03",
+     "t": "Le Conseil JAI dégage un accord politique sur le pool de solidarité 2027 : 30 000 relocalisations de référence ou 600 millions d'euros de contributions.",
+     "v": "2026-12-04"
+    },
+    {
      "d": "2026-12-04",
      "t": "Volet Justice du Conseil Justice et affaires intérieures prévu.",
      "v": "2026-12-03"
@@ -106,10 +71,10 @@
    "id": "sanctions-securite",
    "rubrique": "Europe et sécurité",
    "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "Le 2 décembre, des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France dénonce le « choix de l'escalade ». Paris accueille le 4 décembre une conférence ministérielle contre la flotte fantôme russe. En toile de fond : 22e paquet de sanctions et menaces hybrides.",
+   "resume": "Le 4 décembre, la France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays et d'organisations internationales, dont Kaja Kallas. La France plaide pour l'adoption rapide du 22e paquet de sanctions. Le 2 décembre, des frappes russes ont fait au moins 24 morts en Ukraine et endommagé l'ambassade d'Allemagne à Kiev.",
    "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre : sécurité des agents, plan de sécurité, lien avec la communauté française. La flotte fantôme mêle sanctions, droit de la mer et sécurité maritime. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
+   "maj": "2026-12-04",
+   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
    "carte": {
     "centre": "Sanctions et sécurité",
     "branches": [
@@ -119,7 +84,8 @@
        "Annoncé le 23 nov.",
        "Environ 60 banques visées, dont l'accès à SWIFT",
        "Task force sur les cryptoactifs",
-       "Plus de 70 navires de la flotte fantôme"
+       "Plus de 70 navires de la flotte fantôme",
+       "4 déc. : la France plaide pour son adoption rapide"
       ]
      },
      {
@@ -154,9 +120,12 @@
      {
       "t": "Flotte fantôme",
       "f": [
-       "4 déc. : conférence ministérielle à Paris",
-       "Organisée avec le Royaume-Uni, à la demande du Président, selon Jean-Noël Barrot (Reuters)",
-       "Participation attendue de Catherine Vautrin, ministre des Armées (franceinfo)",
+       "4 déc. : conférence ministérielle à Paris, coprésidée par la France et le Royaume-Uni",
+       "Côté français : Jean-Noël Barrot et Catherine Vautrin, avec leurs homologues britanniques",
+       "Environ 40 pays et des organisations internationales ; présence de Kaja Kallas",
+       "Objectifs : coordonner les inspections, presser les États du pavillon de radier les navires suspects, renchérir l'exploitation de la flotte",
+       "Quelque 650 navires sanctionnés, selon le porte-parole du Quai d'Orsay",
+       "Initiative annoncée en juillet par le Président de la République, à une réunion de la coalition des volontaires",
        "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
        "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
        "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
@@ -208,6 +177,216 @@
     {
      "d": "2026-12-04",
      "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-garanties",
+   "rubrique": "Europe et sécurité",
+   "titre": "Ukraine : négociations et garanties de sécurité",
+   "resume": "Le 3 décembre à Washington, les conseillers à la sécurité nationale français, allemand et britannique rencontrent les émissaires américains Steve Witkoff et Jared Kushner. Selon Steve Witkoff, Washington a fait savoir à Moscou que les Européens devaient être associés aux discussions sur l'architecture de sécurité européenne. Aucune date n'est fixée pour un nouveau cycle de négociations, indique la Commission.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-11 nov. : réunion à Abou Dhabi",
+       "12 nov. : rencontre au Kremlin avec les émissaires américains",
+       "Échange de prisonniers annoncé",
+       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
+       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
+       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
+       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
+       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
+      ]
+     },
+     {
+      "t": "Consultations de Washington",
+      "f": [
+       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
+       "Witkoff : réunion productive",
+       "Kushner : échanges « très constructifs »",
+       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
+       "4 déc. : entretien prévu avec Marco Rubio",
+       "Commission, 3 déc. : aucune date pour un nouveau cycle"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
+       "Conditions posées par Kaja Kallas à toute négociation",
+       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
+      ]
+     },
+     {
+      "t": "Garanties de sécurité",
+      "f": [
+       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
+       "Trois piliers de la réflexion",
+       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
+       "Kushner évoque des garanties de type article 5"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
+       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
+       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
+       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Début de l'exercice « Koalicja ».",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunion à Abou Dhabi.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Cinq pays désignés pour représenter l'Europe.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Coalition des volontaires réunie à Berlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "venezuela-transition",
+   "rubrique": "Action extérieure de la France",
+   "titre": "Venezuela : transition politique et retour de l'opposition",
+   "resume": "Edmundo González Urrutia, candidat de l'opposition à la présidentielle de 2024, rentre à Caracas dans la nuit du 3 au 4 décembre après deux ans d'exil en Espagne. Il réaffirme sa victoire à ce scrutin, attribué à Nicolás Maduro par le Conseil national électoral. Le gouvernement intérimaire de Delcy Rodríguez n'a pas fixé de date pour de nouvelles élections.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "Le dossier mêle transition politique, légitimité électorale et rôle des puissances extérieures. Il rappelle l'importance de la protection consulaire dans un contexte instable et des liens entre l'Union, l'Espagne et l'Amérique latine.",
+   "carte": {
+    "centre": "Venezuela",
+    "branches": [
+     {
+      "t": "Retour de l'opposition",
+      "f": [
+       "Arrivée de Madrid par vol commercial",
+       "Accueil à Maiquetía par María Corina Machado et des partisans réclamant des élections",
+       "Départ en exil après un mandat d'arrêt ; la presse ne précise pas s'il est levé"
+      ]
+     },
+     {
+      "t": "Légitimité électorale",
+      "f": [
+       "Présidentielle de 2024 : victoire revendiquée par González Urrutia",
+       "Résultat attribué à Nicolás Maduro par le Conseil national électoral"
+      ]
+     },
+     {
+      "t": "Pouvoir en place",
+      "f": [
+       "Gouvernement intérimaire dirigé par Delcy Rodríguez",
+       "Aucune date pour de nouvelles élections"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "Retour d'Edmundo González Urrutia à Caracas (nuit du 3 au 4 décembre), après deux ans d'exil en Espagne.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "chine-coree-du-nord",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Chine et Corée du Nord : le rapprochement",
+   "resume": "Kim Jong-un effectue du 1er au 3 décembre une visite d'État en Chine, la première d'un dirigeant nord-coréen depuis 1982. Xi Jinping évoque d'« importants accords », sans en préciser la substance.",
+   "statut": "En cours",
+   "maj": "2026-12-03",
+   "enjeu": "La relation sino-nord-coréenne est un paramètre central de la sécurité en Asie du Nord-Est et du régime de non-prolifération. À relier à l'intérêt de la France, puissance de l'Indo-Pacifique et membre permanent du Conseil de sécurité.",
+   "carte": {
+    "centre": "Chine et Corée du Nord",
+    "branches": [
+     {
+      "t": "Visite d'État",
+      "f": [
+       "1er-3 déc. : Kim Jong-un en Chine",
+       "Première visite d'État d'un dirigeant nord-coréen depuis 1982",
+       "Accueil à Pékin : 21 coups de canon et honneurs militaires"
+      ]
+     },
+     {
+      "t": "Annonces",
+      "f": [
+       "2 déc. : « d'importants accords » selon Xi Jinping",
+       "Échanges de haut niveau et coopération pratique (CCTV)",
+       "Substance non précisée",
+       "Soutien inchangé de Pékin, selon la diplomatie chinoise"
+      ]
+     },
+     {
+      "t": "Enjeux",
+      "f": [
+       "Suite de la visite de Xi Jinping en Corée du Nord en juin 2026",
+       "Sécurité en Asie du Nord-Est",
+       "Non-prolifération"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-01",
+     "t": "Début de la visite d'État de Kim Jong-un en Chine.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Xi Jinping déclare être parvenu à « d'importants accords » avec Kim Jong-un.",
      "v": "2026-12-03"
     }
    ]
@@ -556,96 +735,6 @@
     {
      "d": "2026-11-30",
      "t": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans l'élection présidentielle française de 2027.",
-     "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-garanties",
-   "rubrique": "Europe et sécurité",
-   "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Pourparlers à Abou Dhabi, place des Européens contestée par le Kremlin, préparation des garanties de sécurité ; le Kremlin espère un nouveau cycle trilatéral d'ici la fin de l'année, sans date fixée.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires, place de l'Europe dans le format de négociation. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-11 nov. : réunion à Abou Dhabi",
-       "12 nov. : rencontre au Kremlin avec les émissaires américains",
-       "Échange de prisonniers annoncé",
-       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
-       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
-       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
-       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
-       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
-       "Conditions posées par Kaja Kallas à toute négociation",
-       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
-      ]
-     },
-     {
-      "t": "Garanties de sécurité",
-      "f": [
-       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
-       "Trois piliers de la réflexion",
-       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
-       "Kushner évoque des garanties de type article 5"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
-       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
-       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
-       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Début de l'exercice « Koalicja ».",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunion à Abou Dhabi.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Cinq pays désignés pour représenter l'Europe.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Coalition des volontaires réunie à Berlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
      "v": "2026-12-01"
     }
    ]
