@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-03",
+ "derniere_veille": "2026-12-04",
  "sujets": [
   {
    "id": "budget-2027",
    "rubrique": "Finances publiques",
    "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-   "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le Sénat l'a reçu le 19 novembre et a ouvert la discussion générale le 20. Le texte repose sur une croissance de 1 % et une inflation de 1,8 %. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; l'issue de la commission mixte paritaire prévue le 26 n'a pas été vérifiée.",
+   "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le texte vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; l'issue de la commission mixte paritaire prévue le 26 n'a pas été vérifiée.",
    "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "La procédure budgétaire (LOLF, deux parties, délais, rejet en première lecture) est un thème classique. Savoir distinguer emplois, ETP et masse salariale : les effectifs sont fixés par la loi de finances (plafond d'emplois), et le texte n'est pas définitif tant que la procédure n'est pas achevée. Distinguer une proposition de commission d'un texte adopté définitivement. Un retard budgétaire peut peser sur la gestion courante : crédits, recrutements, mesures salariales. À l'oral, savoir expliquer pourquoi un rejet à l'Assemblée n'arrête pas la navette. Retenir que les crédits sont votés par missions, programmes et actions.",
+   "maj": "2026-12-04",
+   "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
    "carte": {
     "centre": "Budget 2027",
     "branches": [
@@ -18,17 +18,19 @@
        "Enregistré à l'Assemblée le 1er octobre 2026 (n° 3210)",
        "4 nov. : première partie (recettes) rejetée par 458 voix contre, aucune pour, 2 abstentions",
        "Texte considéré comme rejeté en première lecture : le Sénat examine la version initiale du Gouvernement",
-       "Séance au Sénat prévue à partir du 20 novembre",
        "19 nov. : texte transmis au Sénat",
        "Hypothèses : croissance de 1 %, inflation de 1,8 %",
        "43 Md€ de mesures (Vie-publique)",
        "Rapport de Christine Lavarde (Sénat) : plus fort déficit de l'État depuis 2023, en hausse d'environ 20 Md€ par rapport à 2026",
-       "Vote sur la première partie au Sénat annoncé les 28-29 nov.",
        "Vote sur l'ensemble du texte au Sénat annoncé le 9 déc. ; calendrier parlementaire jusqu'au 17 déc.",
        "Objectif : déficit public à 5 % du PIB en 2027",
-       "Résultat du vote du Sénat sur la partie recettes non confirmé (veille du 30 nov.)",
        "1er oct. : texte déposé à l'Assemblée et présenté en Conseil des ministres",
-       "20 nov. : discussion générale ouverte au Sénat"
+       "20 nov. : discussion générale ouverte au Sénat",
+       "29 nov. : le Sénat adopte la partie recettes (194 voix contre 119)",
+       "Demi-part fiscale rétablie pour les mères isolées",
+       "Fiscalité des donations familiales allégée temporairement (6 % dans la limite de 100 000 €)",
+       "Selon Legifiscal, la version du Sénat porterait le déficit à 5,1 % du PIB",
+       "Une semaine de discussions entre le Premier ministre Sébastien Lecornu et les parlementaires a suivi"
       ]
      },
      {
@@ -143,9 +145,195 @@
      "v": "2026-11-28"
     },
     {
+     "d": "2026-11-29",
+     "t": "Le Sénat adopte la première partie (recettes) du PLF 2027 par 194 voix contre 119.",
+     "v": "2026-12-04"
+    },
+    {
      "d": "2026-12-09",
      "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
      "v": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "conseil-europeen",
+   "rubrique": "Europe et monde",
+   "titre": "Conseil européen : sommets de l'automne 2026",
+   "resume": "Selon l'Élysée, Emmanuel Macron a participé les 26 et 27 novembre 2026 à un Conseil européen extraordinaire à Bruxelles. La réunion a débuté par un sommet de la zone euro sur la situation économique de l'Union. Ses résultats détaillés n'ont pas été confirmés.",
+   "statut": "Terminé",
+   "maj": "2026-12-04",
+   "enjeu": "Comprendre le rôle du Conseil européen (orientations politiques) et son lien avec l'action de l'État : fonds européens, PAC, règles budgétaires. À l'oral, distinguer Conseil européen, Conseil de l'Union européenne et Commission.",
+   "carte": {
+    "centre": "Conseil européen",
+    "branches": [
+     {
+      "t": "Sommet des 26-27 novembre",
+      "f": [
+       "Conseil européen extraordinaire à Bruxelles",
+       "Ouverture par un sommet de la zone euro",
+       "Situation économique de l'Union et déséquilibres macroéconomiques mondiaux",
+       "Priorités budgétaires de l'Union, dont le maintien du financement de la PAC",
+       "Résultats détaillés non confirmés"
+      ]
+     },
+     {
+      "t": "Repères",
+      "f": [
+       "Le Conseil européen fixe les orientations politiques",
+       "Ne pas le confondre avec le Conseil de l'Union européenne ni avec la Commission",
+       "Sommet précédent : 15 et 16 octobre 2026"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-15",
+     "t": "Conseil européen des 15 et 16 octobre 2026.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Ouverture à Bruxelles d'un Conseil européen extraordinaire (26 et 27 novembre), avec la participation d'Emmanuel Macron.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "dgafp-reorganisation",
+   "rubrique": "Fonction publique",
+   "titre": "DGAFP : un rôle de DRH de l'État renforcé",
+   "resume": "Un décret du 27 novembre 2026, publié au Journal officiel le 1er décembre, fait évoluer l'organisation de la Direction générale de l'administration et de la fonction publique (DGAFP). Il renforce son rôle de direction des ressources humaines (DRH) de l'État à compter du 1er janvier 2027.",
+   "statut": "À venir",
+   "maj": "2026-12-04",
+   "enjeu": "Connaître le rôle de la DGAFP : pilotage interministériel de la politique RH de l'État, statut général et dialogue social. Au cas pratique, distinguer ce qui relève de la DGAFP (cadre commun) et de la DRH du ministère (gestion locale).",
+   "carte": {
+    "centre": "DGAFP",
+    "branches": [
+     {
+      "t": "La réforme",
+      "f": [
+       "Décret du 27 novembre 2026, publié au Journal officiel le 1er décembre",
+       "Application à compter du 1er janvier 2027",
+       "Rôle de DRH de l'État renforcé grâce à de nouveaux leviers"
+      ]
+     },
+     {
+      "t": "Positionnement",
+      "f": [
+       "Son responsable, Boris Melmoux-Eude, la présente comme la « maison commune » de toute la fonction publique",
+       "Annonce faite pendant la période des élections professionnelles (3 au 10 décembre 2026)"
+      ]
+     },
+     {
+      "t": "Repères",
+      "f": [
+       "DGAFP : cadre commun, statut général, dialogue social",
+       "DRH du ministère : gestion locale"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Un décret fait évoluer l'organisation de la DGAFP et renforce son rôle de DRH de l'État.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Publication du décret au Journal officiel.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur prévue de la nouvelle organisation de la DGAFP.",
+     "v": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "etat-prefectures",
+   "rubrique": "Administration de l'État",
+   "titre": "Préfectures, État local et numérique",
+   "resume": "Titres de séjour en attente, réforme de l'action territoriale de l'État (le préfet devient délégué territorial des opérateurs de l'État), projet de décret transformant la DITP en direction des services publics, projet de loi cybersécurité.",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. À l'oral, savoir expliquer qui dirige les services déconcentrés et pourquoi la coordination locale sert la cohérence et la proximité. Distinguer un projet de décret d'un texte publié au Journal officiel.",
+   "carte": {
+    "centre": "État local et préfectures",
+    "branches": [
+     {
+      "t": "Titres de séjour",
+      "f": [
+       "930 000 dossiers en attente en avril 2026, délai moyen de 117 jours",
+       "Objectif du plan de printemps : 55 jours",
+       "500 vacataires en préfecture, reconduction possible en 2027",
+       "Automatisation du renouvellement des attestations provisoires"
+      ]
+     },
+     {
+      "t": "Action territoriale de l'État",
+      "f": [
+       "Réforme présentée à Chartres le 8 juillet 2025, trois décrets du 31 juillet 2025",
+       "Le préfet renforcé comme chef de l'action de l'État dans le département",
+       "Le préfet devient délégué territorial des opérateurs de l'État",
+       "Le préfet coordonne au niveau local les services de l'État et les opérateurs",
+       "Il est associé à la nomination des chefs de services de l'État dans le département et la région",
+       "Les projets d'implantation de services publics de l'État sont soumis à son avis",
+       "Règles précisées par des décrets et une circulaire",
+       "Projet de loi sur l'État local déposé au Sénat le 20 mai 2026",
+       "France Simplification : 520 dossiers de préfets, 423 réponses"
+      ]
+     },
+     {
+      "t": "Transformation publique",
+      "f": [
+       "Projet de décret : la DITP deviendrait la direction des services publics, au périmètre élargi",
+       "Le réseau France Services reste piloté par l'ANCT",
+       "Pierre Bouillon, ancien directeur du programme France services, préfigure la future direction",
+       "Annonce d'une autorité numérique de l'État, ARIANE, rattachée au Premier ministre",
+       "Publication du décret au Journal officiel non confirmée à ce jour",
+       "Délégué interministériel rattaché au Premier ministre",
+       "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations"
+      ]
+     },
+     {
+      "t": "Cybersécurité",
+      "f": [
+       "Projet de loi Résilience : transpose NIS 2 et la directive REC, adapte DORA",
+       "Secteurs soumis : de 6 à 18, soit près de 15 000 entités",
+       "Régions, départements et communes de plus de 30 000 habitants concernés"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-07-08",
+     "t": "Réforme de l'action territoriale de l'État présentée à Chartres : le préfet devient délégué territorial des opérateurs.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Le ministre de l'Intérieur présente la résorption des titres de séjour comme une priorité.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "L'Assemblée commence l'examen du projet de loi Résilience.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "La future direction de la transformation publique est confirmée.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Un projet de décret prévoit de transformer la DITP en direction des services publics.",
+     "v": "2026-11-27"
     }
    ]
   },
@@ -757,88 +945,6 @@
      "d": "2026-11-17",
      "t": "Grève : 2,59 % de grévistes dans la fonction publique de l'État.",
      "v": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "id": "etat-prefectures",
-   "rubrique": "Administration de l'État",
-   "titre": "Préfectures, État local et numérique",
-   "resume": "Titres de séjour en attente, réforme de l'action territoriale de l'État (le préfet devient délégué territorial des opérateurs de l'État), projet de décret transformant la DITP en direction des services publics, projet de loi cybersécurité.",
-   "statut": "En cours",
-   "maj": "2026-11-29",
-   "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. Distinguer un projet de décret d'un texte publié au Journal officiel.",
-   "carte": {
-    "centre": "État local et préfectures",
-    "branches": [
-     {
-      "t": "Titres de séjour",
-      "f": [
-       "930 000 dossiers en attente en avril 2026, délai moyen de 117 jours",
-       "Objectif du plan de printemps : 55 jours",
-       "500 vacataires en préfecture, reconduction possible en 2027",
-       "Automatisation du renouvellement des attestations provisoires"
-      ]
-     },
-     {
-      "t": "Action territoriale de l'État",
-      "f": [
-       "Réforme présentée à Chartres le 8 juillet 2025, trois décrets du 31 juillet 2025",
-       "Le préfet renforcé comme chef de l'action de l'État dans le département",
-       "Le préfet devient délégué territorial des opérateurs de l'État",
-       "Les projets d'implantation de services publics de l'État sont soumis à son avis",
-       "Règles précisées par des décrets et une circulaire",
-       "Projet de loi sur l'État local déposé au Sénat le 20 mai 2026",
-       "France Simplification : 520 dossiers de préfets, 423 réponses"
-      ]
-     },
-     {
-      "t": "Transformation publique",
-      "f": [
-       "Projet de décret : la DITP deviendrait la direction des services publics, au périmètre élargi",
-       "Le réseau France Services reste piloté par l'ANCT",
-       "Pierre Bouillon, ancien directeur du programme France services, préfigure la future direction",
-       "Annonce d'une autorité numérique de l'État, ARIANE, rattachée au Premier ministre",
-       "Publication du décret au Journal officiel non confirmée à ce jour",
-       "Délégué interministériel rattaché au Premier ministre",
-       "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations"
-      ]
-     },
-     {
-      "t": "Cybersécurité",
-      "f": [
-       "Projet de loi Résilience : transpose NIS 2 et la directive REC, adapte DORA",
-       "Secteurs soumis : de 6 à 18, soit près de 15 000 entités",
-       "Régions, départements et communes de plus de 30 000 habitants concernés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2025-07-08",
-     "t": "Réforme de l'action territoriale de l'État présentée à Chartres : le préfet devient délégué territorial des opérateurs.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-02",
-     "t": "Le ministre de l'Intérieur présente la résorption des titres de séjour comme une priorité.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "L'Assemblée commence l'examen du projet de loi Résilience.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "La future direction de la transformation publique est confirmée.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Un projet de décret prévoit de transformer la DITP en direction des services publics.",
-     "v": "2026-11-27"
     }
    ]
   },
