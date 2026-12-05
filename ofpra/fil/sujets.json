@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-04",
+ "derniere_veille": "2026-12-05",
  "sujets": [
   {
    "id": "fonction-publique-remunerations",
    "rubrique": "Fonction publique et État",
    "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
-   "resume": "Le 1er décembre 2026, le Sénat a voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence ; la grève du même jour pour le point d'indice était en net recul. Le vote électronique aux élections professionnelles dans la fonction publique de l'État se tient du 3 au 10 décembre, avant une rencontre prévue le 11 entre le Gouvernement et les syndicats.",
+   "resume": "Le vote aux élections professionnelles de la fonction publique, ouvert le 3 décembre 2026 jusqu'au 10, a démarré avec une participation interministérielle supérieure à celle de 2022 ; le Premier ministre doit recevoir les syndicats le 11. Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
    "statut": "En cours",
-   "maj": "2026-12-04",
+   "maj": "2026-12-05",
    "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
    "carte": {
     "centre": "Salaires des agents publics",
@@ -53,11 +53,11 @@
      {
       "t": "Élections professionnelles",
       "f": [
-       "Fonction publique de l'État : vote électronique du 3 au 10 décembre 2026",
+       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
        "Environ 5,8 millions d'agents des trois versants appelés à voter",
-       "Près de 20 000 instances mises en place pour quatre ans",
-       "Instances concernées : comités sociaux, CAP, commissions consultatives paritaires",
-       "Participation en 2022 : 43,7 %, en recul de plus de six points (Acteurs publics)"
+       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
+       "3 décembre à 17 h : participation interministérielle de 9,6 %, contre 7,1 % en 2022",
+       "Participation 2022 : 43,7 % (Acteurs publics) ; 44,9 % dans la fonction publique de l'État (AFP)"
       ]
      },
      {
@@ -139,6 +139,11 @@
      "v": "2026-12-04"
     },
     {
+     "d": "2026-12-03",
+     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
+     "v": "2026-12-05"
+    },
+    {
      "d": "2026-12-10",
      "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
      "v": "2026-12-01"
@@ -151,69 +156,151 @@
    ]
   },
   {
-   "id": "hcr-financement",
-   "rubrique": "Asile et protection",
-   "titre": "HCR : appel 2027, promesses de dons et écarts de financement",
-   "resume": "Le 1er décembre 2026 à Genève, la conférence d'annonce de contributions a réuni 1,587 milliard de dollars de promesses pour 2027, un record qui reste loin de l'appel global de 7,1 milliards lancé le 27 novembre (environ 22 %, selon les informations reprises par Urgent News).",
+   "id": "haiti",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Haïti : record de déplacés internes et retours forcés massifs",
+   "resume": "Le 1er décembre 2026, l'OIM a annoncé un record de près de 1,5 million de déplacés internes en Haïti, où la violence des gangs continue de déraciner la population ; plus de 283 000 Haïtiens ont été renvoyés de force depuis janvier.",
    "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
+   "maj": "2026-12-05",
+   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
    "carte": {
-    "centre": "Financement du HCR",
+    "centre": "Haïti",
     "branches": [
      {
-      "t": "Appels",
+      "t": "Déplacements",
       "f": [
-       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
-       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
+       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
+       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
+       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
       ]
      },
      {
-      "t": "Promesses pour 2027",
+      "t": "Facteurs de crise",
       "f": [
-       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
-       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
-       "Gouvernements contributeurs : 31, contre 22 auparavant",
-       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
-       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
+       "Violence des gangs",
+       "Déclin économique et instabilité politique",
+       "Catastrophes naturelles répétées"
       ]
      },
      {
-      "t": "Déplacements forcés",
+      "t": "Retours forcés",
       "f": [
-       "117,8 millions de personnes déplacées de force fin 2025",
-       "Record de 123,2 millions fin 2024",
-       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
+       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
+       "Presque tous depuis la République dominicaine",
+       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
       ]
      },
      {
-      "t": "Effets de la baisse",
+      "t": "Jurisprudence CNDA",
       "f": [
-       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
-       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
+       "31 juillet 2026 (n° 25020168) : rejet du recours d'un Haïtien originaire de Saint-Louis-du-Sud",
+       "Zone de retour fixée selon le centre des intérêts, malgré un séjour à Port-au-Prince",
+       "Violence dans cette région jugée sans intensité exceptionnelle ; pas d'exposition particulière établie",
+       "Trajet examiné (CE, Stanikzai, 16 octobre 2017) : liaison aérienne Cap-Haïtien – Les Cayes"
       ]
      },
      {
-      "t": "Pour l'attaché",
+      "t": "Pour l'instruction",
       "f": [
-       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
-       "Risque de départs accrus depuis les pays de premier asile",
-       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
-       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
+       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
+       "Dater et localiser l'information sur le pays d'origine",
+       "Ordre : zone de retour, niveau de violence, éléments personnels, sécurité du trajet",
+       "Ne pas confondre examen du trajet de retour et alternative de protection interne"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-11-27",
-     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
-     "v": "2026-11-28"
+     "d": "2026-07-31",
+     "t": "La CNDA rejette le recours d'un ressortissant haïtien originaire de Saint-Louis-du-Sud, après avoir déterminé la zone de retour, évalué la violence puis examiné le trajet pour la rejoindre (n° 25020168).",
+     "v": "2026-12-05"
     },
     {
      "d": "2026-12-01",
-     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
-     "v": "2026-12-04"
+     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "hubs-de-retour-rwanda",
+   "rubrique": "Union européenne",
+   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
+   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union, avec des renvois prévus en 2027 ; Chypre se dit prête à les rejoindre. Aucun accord n'était signé lors de la présentation.",
+   "statut": "À venir",
+   "maj": "2026-12-05",
+   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
+   "carte": {
+    "centre": "Hub de retour au Rwanda",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
+       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
+       "La France ne participe pas au projet",
+       "Renvois prévus en 2027 par les cinq États ; Chypre se dit prête à les rejoindre"
+      ]
+     },
+     {
+      "t": "Public visé",
+      "f": [
+       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
+       "Non renvoyables dans leur pays d'origine",
+       "Mineurs exclus",
+       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
+       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
+       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
+      ]
+     },
+     {
+      "t": "Critiques",
+      "f": [
+       "Une coalition de 47 ONG demande l'abandon du projet",
+       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
+      ]
+     },
+     {
+      "t": "Notions à ne pas confondre",
+      "f": [
+       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
+       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
+       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
+       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
+       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
+       "Rappeler le principe de non-refoulement"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-16",
+     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Danemark, l'Autriche, l'Allemagne, les Pays-Bas et la Grèce prévoient des renvois vers un centre de retour au Rwanda en 2027 ; Chypre se dit prête à les rejoindre.",
+     "v": "2026-12-05"
     }
    ]
   },
@@ -221,9 +308,9 @@
    "id": "pacte-migration-asile",
    "rubrique": "Union européenne",
    "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros. Les décisions doivent encore être adoptées formellement par le Conseil d'ici la fin de l'année ; environ 62 % de la référence serait couverte par les premières contributions.",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-04",
+   "maj": "2026-12-05",
    "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
    "carte": {
     "centre": "Pacte sur la migration et l'asile",
@@ -231,10 +318,11 @@
      {
       "t": "Solidarité 2027",
       "f": [
-       "3 décembre : accord politique à Bruxelles ; référence de 30 000 relocalisations ou 600 millions d'euros",
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
        "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
-       "Déduction totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie ; partielle pour la Bulgarie",
-       "Reste à faire : adoption formelle des décisions par le Conseil d'ici la fin de l'année"
+       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
+       "La Bulgarie ne doit que dix relocalisations",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
       ]
      },
      {
@@ -248,8 +336,9 @@
      {
       "t": "Premiers engagements 2027",
       "f": [
-       "10 732 relocalisations (tableau de la présidence irlandaise, cité par l'Agence Europe)",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France",
+       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
+       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
        "Ces chiffres peuvent inclure d'autres formes d'appui",
        "Avec les autres contributions, environ 62 % de la référence serait couverte"
       ]
@@ -325,6 +414,212 @@
     {
      "d": "2026-12-03",
      "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "rdc",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "RDC : tueries de civils attribuées aux ADF dans l'est",
+   "resume": "Dans un rapport du 2 décembre 2026, Human Rights Watch impute aux Forces démocratiques alliées (ADF) des exécutions de civils et des enlèvements au Nord-Kivu et en Ituri, dans des zones aussi frappées par Ebola.",
+   "statut": "En cours",
+   "maj": "2026-12-05",
+   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir.",
+   "carte": {
+    "centre": "Est de la RDC",
+    "branches": [
+     {
+      "t": "Acteur et exactions",
+      "f": [
+       "ADF : groupe affilié à l'organisation État islamique",
+       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
+       "HRW qualifie ces actes de crimes de guerre"
+      ]
+     },
+     {
+      "t": "Bilans",
+      "f": [
+       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
+       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
+       "OMS sur Cantine : 66 civils tués, dont trois soignants"
+      ]
+     },
+     {
+      "t": "Contexte sanitaire",
+      "f": [
+       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
+       "Les violences entravent la riposte à l'épidémie"
+      ]
+     },
+     {
+      "t": "Protection",
+      "f": [
+       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
+       "HRW demande une protection renforcée des civils et une enquête impartiale"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Situer précisément les faits : acteurs et zones distincts",
+       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel.",
+   "statut": "En cours",
+   "maj": "2026-12-05",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "hcr-financement",
+   "rubrique": "Asile et protection",
+   "titre": "HCR : appel 2027, promesses de dons et écarts de financement",
+   "resume": "Le 1er décembre 2026 à Genève, la conférence d'annonce de contributions a réuni 1,587 milliard de dollars de promesses pour 2027, un record qui reste loin de l'appel global de 7,1 milliards lancé le 27 novembre (environ 22 %, selon les informations reprises par Urgent News).",
+   "statut": "En cours",
+   "maj": "2026-12-04",
+   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
+   "carte": {
+    "centre": "Financement du HCR",
+    "branches": [
+     {
+      "t": "Appels",
+      "f": [
+       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
+       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
+      ]
+     },
+     {
+      "t": "Promesses pour 2027",
+      "f": [
+       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
+       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
+       "Gouvernements contributeurs : 31, contre 22 auparavant",
+       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
+       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
+      ]
+     },
+     {
+      "t": "Déplacements forcés",
+      "f": [
+       "117,8 millions de personnes déplacées de force fin 2025",
+       "Record de 123,2 millions fin 2024",
+       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
+      ]
+     },
+     {
+      "t": "Effets de la baisse",
+      "f": [
+       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
+       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
+       "Risque de départs accrus depuis les pays de premier asile",
+       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
+       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
      "v": "2026-12-04"
     }
    ]
@@ -690,58 +985,6 @@
    ]
   },
   {
-   "id": "haiti",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Haïti : record de déplacés internes et retours forcés massifs",
-   "resume": "Le 1er décembre 2026, l'OIM a annoncé un record de près de 1,5 million de déplacés internes en Haïti, où la violence des gangs continue de déraciner la population ; plus de 283 000 Haïtiens ont été renvoyés de force depuis janvier.",
-   "statut": "En cours",
-   "maj": "2026-12-02",
-   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
-   "carte": {
-    "centre": "Haïti",
-    "branches": [
-     {
-      "t": "Déplacements",
-      "f": [
-       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
-       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
-       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
-      ]
-     },
-     {
-      "t": "Facteurs de crise",
-      "f": [
-       "Violence des gangs",
-       "Déclin économique et instabilité politique",
-       "Catastrophes naturelles répétées"
-      ]
-     },
-     {
-      "t": "Retours forcés",
-      "f": [
-       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
-       "Presque tous depuis la République dominicaine",
-       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
-       "Dater et localiser l'information sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
    "id": "convention-ofii-ofpra-victimes-violences",
    "rubrique": "Asile et protection",
    "titre": "Charte OFPRA-OFII pour la protection des demandeurs d'asile victimes de violences et de traite",
@@ -977,81 +1220,6 @@
      "d": "2026-12-09",
      "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "hubs-de-retour-rwanda",
-   "rubrique": "Union européenne",
-   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
-   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union pour des déboutés ne pouvant être renvoyés dans leur pays d'origine. Aucun accord n'est encore signé ; selon Brussels Signal, un projet pilote d'une centaine de personnes est envisagé en 2027.",
-   "statut": "À venir",
-   "maj": "2026-11-29",
-   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
-   "carte": {
-    "centre": "Hub de retour au Rwanda",
-    "branches": [
-     {
-      "t": "Le projet",
-      "f": [
-       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
-       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
-       "La France ne participe pas au projet"
-      ]
-     },
-     {
-      "t": "Public visé",
-      "f": [
-       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
-       "Non renvoyables dans leur pays d'origine",
-       "Mineurs exclus",
-       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
-      ]
-     },
-     {
-      "t": "Cadre juridique",
-      "f": [
-       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
-       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
-       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
-      ]
-     },
-     {
-      "t": "Critiques",
-      "f": [
-       "Une coalition de 47 ONG demande l'abandon du projet",
-       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
-      ]
-     },
-     {
-      "t": "Notions à ne pas confondre",
-      "f": [
-       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
-       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
-       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
-       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
-       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
-       "Rappeler le principe de non-refoulement"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-16",
-     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
-     "v": "2026-11-29"
     }
    ]
   },
