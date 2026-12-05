@@ -87,6 +87,23 @@ h2{font-stretch:80%;font-weight:800;font-size:1.6rem;margin:28px 0 4px;letter-sp
 .carte .btn{background:var(--c)}
 .carte .btn.sec{background:transparent;color:var(--c);border-color:var(--line)}
 
+
+/* Accès rapide */
+.rapide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0 4px}
+@media (max-width:700px){.rapide{grid-template-columns:minmax(0,1fr)}}
+.rapide a,.rapide button{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--sheet);border:1px solid var(--line);border-left:6px solid var(--kraft);border-radius:var(--r);padding:14px 16px;text-decoration:none;color:var(--ink);cursor:pointer;font:inherit}
+.rapide b{font-stretch:82%;font-weight:800;font-size:1.1rem}
+.rapide span{font-size:.88rem;color:var(--muted);font-family:var(--f-body)}
+.rapide em{font-style:normal;font-weight:700;color:var(--accent);font-size:.9rem}
+.rapide a:hover,.rapide button:hover{border-color:var(--kraft)}
+.tablewrap{overflow-x:auto;background:var(--sheet);border:1px solid var(--line);border-radius:var(--r)}
+.formules{width:100%;border-collapse:collapse;font-size:.93rem;min-width:520px}
+.formules th,.formules td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.formules th{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.formules tr:last-child td{border-bottom:0}
+.formules td:first-child{font-weight:700}
+.formules .pt{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:8px}
+
 /* Étapes */
 .etapes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:e}
 @media (max-width:820px){.etapes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -134,10 +151,23 @@ footer strong{color:var(--ink);letter-spacing:.06em}
     </ul>
   </section>
 
+
+  <nav class="rapide" aria-label="Accès rapide">
+    <a href="#concours"><b>Les concours</b><span>Vous voulez voir la liste des concours ?</span><em>Cliquez ici →</em></a>
+    <a href="#formules"><b>Les formules</b><span>Vous voulez voir les formules et les tarifs ?</span><em>Cliquez ici →</em></a>
+    <button type="button" id="rapideInscrire"><b>S'inscrire gratuitement</b><span>Un compte suffit, sans carte bancaire.</span><em>Cliquez ici →</em></button>
+  </nav>
+
   <section id="concours">
     <h2>Choisissez votre concours</h2>
     <p class="sous" id="sousConcours">Chaque préparation a sa partie gratuite, ouverte à tous. L'abonnement débloque tout le reste, concours par concours.</p>
     <div class="cartes" id="cartes"></div>
+  </section>
+
+  <section id="formules">
+    <h2>Les formules</h2>
+    <p class="sous">Chaque concours a sa propre formule. La partie gratuite est ouverte à tous, sans carte bancaire.</p>
+    <div class="tablewrap"><table class="formules"><thead><tr><th>Concours</th><th>Mensuel, sans engagement</th><th>Pass session</th><th>Valable jusqu'au</th></tr></thead><tbody id="formulesBody"></tbody></table></div>
   </section>
 
   <section>
@@ -267,6 +297,16 @@ function etatDe(x){
   return {k:"none", t:"Pas encore ouverte · partie gratuite disponible", cls:""};
 }
 
+function renderFormules(){
+  const b = $("#formulesBody"); if(!b) return; b.textContent = "";
+  for(const x of CONCOURS){
+    const tr = el("tr",{style:"--c:"+x.c});
+    const t0 = el("td"); t0.append(el("span",{class:"pt"}), document.createTextNode(x.nom));
+    tr.append(t0, el("td",{text:x.prix+" par mois"}), el("td",{text:x.pass}), el("td",{text:x.passFin}));
+    b.append(tr);
+  }
+}
+renderFormules();
 function renderCartes(){
   const box = $("#cartes"); box.textContent = "";
   for(const x of CONCOURS){
@@ -300,7 +340,7 @@ function renderCompte(){
   if(fbUser){ btn.textContent = innerWidth < 520 ? "Mon compte" : (fbUser.email || "Mon compte"); btn.classList.add("on"); }
   else { btn.textContent = "Se connecter"; btn.classList.remove("on"); }
   $("#formCompte").hidden = !!fbUser || HORS_LIGNE; $("#connecte").hidden = !fbUser;
-  $("#heroCompte").hidden = !!fbUser;
+  $("#heroCompte").hidden = !!fbUser; $("#rapideInscrire").hidden = !!fbUser;
   $("#sousConcours").textContent = fbUser
     ? "Ouvrez une préparation pour découvrir sa partie gratuite, puis abonnez-vous à celles qui vous servent : chaque concours a son propre abonnement."
     : "Chaque préparation a sa partie gratuite, ouverte à tous. L'abonnement débloque tout le reste, concours par concours.";
@@ -361,6 +401,7 @@ function allerCompte(creer){
 }
 $("#acctBtn").addEventListener("click", ()=>allerCompte(false));
 $("#heroCompte").addEventListener("click", ()=>allerCompte(true));
+$("#rapideInscrire").addEventListener("click", ()=>allerCompte(true));
 
 function initFirebase(){
   if(!(window.firebase && window.FIREBASE_CONFIG)){ HORS_LIGNE = true; $("#horsLigne").hidden=false; render(); return; }
