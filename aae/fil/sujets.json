@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-04",
+ "derniere_veille": "2026-12-05",
  "sujets": [
   {
    "id": "budget-education-superieur",
    "rubrique": "Éducation et jeunesse",
    "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, mission à 90,75 Md€, et + 500 M€ pour l'enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les crédits depuis le 30 novembre, vote d'ensemble prévu le 9 décembre ; au 4 décembre, le vote en séance sur la mission Enseignement scolaire n'est pas confirmé.",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, mission à 90,75 Md€ ; environ + 500 M€ pour la mission Recherche et enseignement supérieur, à 31,8 Md€ selon le ministère, 32 Md€ selon le Sénat) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les crédits depuis le 30 novembre, vote d'ensemble prévu le 9 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-04",
+   "maj": "2026-12-05",
    "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
    "carte": {
     "centre": "Budget éducation 2027",
@@ -25,11 +25,11 @@
      {
       "t": "Enseignement supérieur",
       "f": [
-       "+ 500 M€ en 2027 par rapport à 2026 (annonce de Philippe Baptiste), enveloppe menacée si le PLF n'est pas voté",
-       "Repas à 1 € dans les Crous financé en année pleine (143 M€), avec 600 emplois supplémentaires dans les Crous",
+       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
+       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
        "Enseignement supérieur et recherche : 29,5 Md€ selon L'Étudiant",
-       "Sénat : ANR stabilisée, + 300 M€ pour la recherche (5 nov.) ; avis de S. Piednoir et B. Gosselin déposés le 19 nov.",
-       "Repas à 1 € généralisé à tous les étudiants depuis mai 2026, « victime de son succès » : 143 M€ pour les Crous"
+       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
+       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire"
       ]
      },
      {
@@ -51,8 +51,8 @@
       "t": "Lire le budget",
       "f": [
        "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
-       "Le budget doit être adopté pour préserver le repas à 1 €, selon le ministre",
-       "Note de commission ≠ vote : suppression du programme 191 et frais d'inscription modulés selon les revenus évoqués",
+       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
+       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
        "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
        "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
       ]
@@ -144,6 +144,55 @@
      "d": "2026-12-02",
      "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
      "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "concours-general-colleges",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Concours général des collèges : première édition",
+   "resume": "Le ministre de l'Éducation nationale, Édouard Geffray, a annoncé au printemps 2026 un concours général des collèges pour 2026-2027, destiné aux élèves de 3e. Les épreuves sont prévues en janvier et février 2027 d'après les informations publiées.",
+   "statut": "À venir",
+   "maj": "2026-12-05",
+   "enjeu": "Connaître les dispositifs de reconnaissance du mérite au collège ; leur mise en œuvre repose sur les rectorats et les établissements, avec un enjeu d'égalité d'accès entre territoires.",
+   "carte": {
+    "centre": "Concours général des collèges",
+    "branches": [
+     {
+      "t": "Le dispositif",
+      "f": [
+       "Création annoncée par le ministre Édouard Geffray au printemps 2026",
+       "Première édition pendant l'année scolaire 2026-2027",
+       "S'adresse aux élèves de 3e"
+      ]
+     },
+     {
+      "t": "Le calendrier",
+      "f": [
+       "Inscriptions ouvertes à l'automne 2026",
+       "Épreuves prévues en janvier et février 2027, d'après les informations publiées"
+      ]
+     },
+     {
+      "t": "Les enjeux",
+      "f": [
+       "Valorisation de l'excellence scolaire au collège",
+       "Mise en œuvre par les rectorats et les établissements",
+       "Égalité d'accès entre territoires"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-05",
+     "t": "La première session du concours général des collèges, annoncé au printemps 2026 pour les élèves de 3e, approche : épreuves prévues en janvier et février 2027.",
+     "v": "2026-12-05"
     }
    ]
   },
@@ -151,9 +200,9 @@
    "id": "elections-professionnelles",
    "rubrique": "Fonction publique",
    "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Environ 5,8 millions d'agents des trois versants votent du 3 au 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique, ouvert depuis le 3 décembre à 8 h, se clôt le 10 décembre à 17 h (heure de Paris).",
+   "resume": "Environ 5,8 millions d'agents des trois versants votent jusqu'au 10 décembre 2026. Dans la fonction publique de l'État, le vote électronique, ouvert le 3 décembre (à 8 h ou 9 h selon les veilles), se clôt le 10 décembre à 17 h (heure de Paris) ; résultats attendus à partir du 11.",
    "statut": "En cours",
-   "maj": "2026-12-04",
+   "maj": "2026-12-05",
    "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
    "carte": {
     "centre": "Élections professionnelles",
@@ -161,11 +210,11 @@
      {
       "t": "Les dates",
       "f": [
-       "Vote électronique du 3 déc. (8 h) au 10 déc. 2026 (17 h) dans la fonction publique de l'État",
+       "Vote électronique du 3 déc. (9 h selon la veille du 5 déc., 8 h selon de précédentes) au 10 déc. à 17 h, fonction publique de l'État",
        "Vote à l'urne : dérogatoire, uniquement le 10 décembre",
        "Dépôt des listes avant le 22 octobre",
        "Dates fixées par un arrêté interministériel du 2 juillet 2025",
-       "Résultats attendus à partir du 11 décembre pour l'enseignement supérieur"
+       "Résultats et répartition des sièges attendus à partir du 11 décembre"
       ]
      },
      {
@@ -198,8 +247,8 @@
       "t": "Enjeux",
       "f": [
        "Représentativité des organisations syndicales",
-       "Désignation des représentants du personnel dans les instances de dialogue social",
-       "Poids sur les négociations salariales à venir et le fonctionnement des comités sociaux",
+       "Composition des instances de dialogue social, notamment les comités sociaux d'administration",
+       "Le résultat conditionne la négociation sur les rémunérations et les carrières",
        "Le chef de service explique les enjeux et facilite la participation de ses agents"
       ]
      }
@@ -240,6 +289,172 @@
      "d": "2026-12-04",
      "t": "Le vote en ligne se poursuit jusqu'au 10 décembre à 17 h ; dans les ministères chargés de l'Éducation, du Supérieur et de la Jeunesse, les agents récupèrent leur code de vote sur l'ENSAP.",
      "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le vote électronique se poursuit jusqu'au 10 décembre à 17 h ; les résultats et la répartition des sièges sont attendus à partir du 11 décembre, aucun taux de participation n'étant disponible dans les sources consultées.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Dans la nuit du 1er décembre, la Russie a mené une frappe massive sur Kyiv et d'autres villes.",
+   "statut": "En cours",
+   "maj": "2026-12-05",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
+       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
+       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
+       "Mark Rutte, secrétaire général de l'OTAN, juge « très difficile » de dire si la paix est plus proche"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "Mi-nov. : le Kremlin n'a pas accepté les Européens ; selon Jared Kushner, pas d'accord sans eux",
+       "16 nov. : à Bruxelles, les Européens se divisent sur leur rôle ; Kaja Kallas dit ne pas avoir de grandes attentes",
+       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "La Commission propose un nouveau prêt de 45 Md€ à Kiev"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
+       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
+       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
+       "2 déc. : frappe russe sur Kharkiv, au moins six morts selon les sources citées",
+       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
+     "v": "2026-12-05"
     }
    ]
   },
@@ -674,161 +889,6 @@
      "d": "2026-12-09",
      "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 1er décembre, le Kremlin a salué l'ouverture de Giorgia Meloni à des négociations, sans lui donner blanc-seing.",
-   "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
-       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
-       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
-       "Mark Rutte, secrétaire général de l'OTAN, juge « très difficile » de dire si la paix est plus proche"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "Mi-nov. : le Kremlin n'a pas accepté les Européens ; selon Jared Kushner, pas d'accord sans eux",
-       "16 nov. : à Bruxelles, les Européens se divisent sur leur rôle ; Kaja Kallas dit ne pas avoir de grandes attentes",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
-       "La Commission propose un nouveau prêt de 45 Md€ à Kiev"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 29 au 30 oct. : 105 drones neutralisés sur 134",
-       "Frappe à Komyshuvakha (Zaporijjia) : au moins 26 morts, bilans divergents",
-       "2 déc. : frappe russe sur Kharkiv, au moins six morts selon les sources citées"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
-     "v": "2026-12-03"
     }
    ]
   },
