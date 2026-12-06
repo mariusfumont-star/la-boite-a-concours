@@ -1,6 +1,474 @@
 {
- "derniere_veille": "2026-12-05",
+ "derniere_veille": "2026-12-06",
  "sujets": [
+  {
+   "id": "droit-international-humanitaire",
+   "rubrique": "Organisations internationales",
+   "titre": "Initiative mondiale pour le droit international humanitaire",
+   "resume": "Jean-Noël Barrot se rend en Jordanie le 7 décembre pour la conférence de haut niveau sur le respect du droit international humanitaire, à l'invitation du roi Abdallah II. Elle conclut l'Initiative mondiale lancée en septembre 2024 par la Jordanie, le Brésil, la Chine, la France, le Kazakhstan et l'Afrique du Sud, avec le CICR. 118 États l'ont rejointe (déclaration de septembre 2026). Une déclaration politique est attendue.",
+   "statut": "À venir",
+   "maj": "2026-12-06",
+   "enjeu": "Illustre une diplomatie française attachée au droit international et à des coalitions dépassant les clivages habituels. Savoir expliquer ce qu'est le droit international humanitaire, le rôle du CICR et la différence entre engagement politique et obligation conventionnelle.",
+   "carte": {
+    "centre": "Droit international humanitaire",
+    "branches": [
+     {
+      "t": "Initiative mondiale",
+      "f": [
+       "Lancée en septembre 2024",
+       "Cofondateurs : Jordanie, Brésil, Chine, France, Kazakhstan, Afrique du Sud",
+       "Partenariat avec le CICR",
+       "118 États ralliés (déclaration de septembre 2026)"
+      ]
+     },
+     {
+      "t": "Conférence du 7 décembre",
+      "f": [
+       "Lieu : Jordanie, à l'invitation du roi Abdallah II",
+       "Participation de Jean-Noël Barrot",
+       "Déclaration politique attendue"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2024-09-01",
+     "t": "Lancement de l'Initiative mondiale en faveur du droit international humanitaire (mois de septembre ; jour non précisé).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Conférence de haut niveau en Jordanie, avec Jean-Noël Barrot.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "marche-carbone-innovation",
+   "rubrique": "Climat et environnement",
+   "titre": "Marché carbone de l'UE et Fonds d'innovation",
+   "resume": "La Commission a ouvert début décembre les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€ issus des enchères de quotas du système d'échange de quotas d'émission (SEQE). Le 11 décembre, les ministres de l'environnement chercheront un accord sur la réforme du marché carbone, selon Toute l'Europe. La présidence irlandaise du Conseil conduit ces travaux jusqu'au 31 décembre.",
+   "statut": "À venir",
+   "maj": "2026-12-06",
+   "enjeu": "Le SEQE est l'instrument central de la politique climatique de l'Union et un exemple de ressource qui finance des politiques européennes. Connaître son fonctionnement, la procédure législative ordinaire et le rôle des présidences tournantes.",
+   "carte": {
+    "centre": "Marché carbone",
+    "branches": [
+     {
+      "t": "Fonds d'innovation 2026",
+      "f": [
+       "Appels ouverts début décembre",
+       "Budget : 5,2 Md€, issus des enchères de quotas du SEQE",
+       "Environ 3,3 Md€ pour les technologies « zéro émission nette »",
+       "1,5 Md€ pour des enchères sur l'hydrogène et la chaleur industrielle",
+       "400 M€ pour les PME"
+      ]
+     },
+     {
+      "t": "Réforme du SEQE",
+      "f": [
+       "11 déc. : Conseil Environnement à Bruxelles, accord recherché",
+       "Présidence irlandaise du Conseil jusqu'au 31 déc."
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-06",
+     "t": "La Commission a ouvert les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Les ministres de l'environnement chercheront un accord sur la réforme du marché carbone.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "sanctions-securite",
+   "rubrique": "Europe et sécurité",
+   "titre": "Sanctions contre la Russie et sécurité européenne",
+   "resume": "Le 4 décembre, la France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays et d'organisations internationales, dont Kaja Kallas. La France plaide pour l'adoption rapide du 22e paquet de sanctions. Le 2 décembre, des frappes russes ont fait au moins 24 morts en Ukraine et endommagé l'ambassade d'Allemagne à Kiev.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
+   "carte": {
+    "centre": "Sanctions et sécurité",
+    "branches": [
+     {
+      "t": "22e paquet",
+      "f": [
+       "Annoncé le 23 nov.",
+       "Environ 60 banques visées, dont l'accès à SWIFT",
+       "Task force sur les cryptoactifs",
+       "Plus de 70 navires de la flotte fantôme",
+       "4 déc. : la France plaide pour son adoption rapide"
+      ]
+     },
+     {
+      "t": "Menaces hybrides",
+      "f": [
+       "Incident en Pologne le 20 nov.",
+       "Complot au Danemark attribué à des services russes",
+       "Proposition danoise sur les visas Schengen"
+      ]
+     },
+     {
+      "t": "Frappes sur Kiev",
+      "f": [
+       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
+       "La France demande une réunion du Conseil de sécurité de l'ONU",
+       "2 déc. : au moins 24 morts en Ukraine, dont dix à Kiev et six dans une gare routière de Kharkiv",
+       "Ambassade d'Allemagne : façade endommagée par un drone",
+       "La veille, résidence de l'ambassadeur britannique touchée par des éclats (Washington Post)",
+       "Quai d'Orsay : en ciblant les quartiers des ambassades, « la Russie fait le choix de l'escalade »"
+      ]
+     },
+     {
+      "t": "Exercice EU IR26",
+      "f": [
+       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
+       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
+       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
+       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
+       "Bilan positif selon les institutions elles-mêmes"
+      ]
+     },
+     {
+      "t": "Flotte fantôme",
+      "f": [
+       "4 déc. : conférence ministérielle à Paris, coprésidée par la France et le Royaume-Uni",
+       "Côté français : Jean-Noël Barrot et Catherine Vautrin, avec leurs homologues britanniques",
+       "Environ 40 pays et des organisations internationales ; présence de Kaja Kallas",
+       "Objectifs : coordonner les inspections, presser les États du pavillon de radier les navires suspects, renchérir l'exploitation de la flotte",
+       "Quelque 650 navires sanctionnés, selon le porte-parole du Quai d'Orsay",
+       "Initiative annoncée en juillet par le Président de la République, à une réunion de la coalition des volontaires",
+       "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
+       "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
+       "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
+      ]
+     },
+     {
+      "t": "Calendrier des sanctions",
+      "f": [
+       "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-19",
+     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le porte-parole du Quai d'Orsay annonce une conférence ministérielle à Paris contre la flotte fantôme russe.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Frappes russes sur Kiev ; ambassades touchées.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Incident en Pologne.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Annonce du 22e paquet de sanctions.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France condamne.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "ue-legislation",
+   "rubrique": "Union européenne",
+   "titre": "Les Conseils de l'UE et les textes en cours",
+   "resume": "Semaine chargée avant le Conseil européen des 17 et 18 décembre : passeport de sécurité sociale (7 déc.), budgets nationaux 2027 à l'Eurogroupe (10 déc.), Conseil Environnement (11 déc.), Conseil Affaires générales (15 déc.). Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification » ; engagements de Meta rendus contraignants au titre du DSA.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. La régulation numérique fondée sur les risques (règlement sur l'IA, DSA) est promue par l'Union comme norme internationale (« effet Bruxelles »). Utile pour la diplomatie numérique et la lutte contre les violences faites aux femmes. Sujet de friction possible avec les États-Unis.",
+   "carte": {
+    "centre": "Textes européens",
+    "branches": [
+     {
+      "t": "Paquet réseaux",
+      "f": [
+       "Accord provisoire entre Conseil et Parlement le 18 nov."
+      ]
+     },
+     {
+      "t": "Conseils",
+      "f": [
+       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
+       "Conseil Affaires générales",
+       "Cour pénale internationale : réunion de Dublin, 12 nov."
+      ]
+     },
+     {
+      "t": "Règlement méthane",
+      "f": [
+       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
+      ]
+     },
+     {
+      "t": "Services numériques (DSA)",
+      "f": [
+       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
+       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
+       "Signalements de contenus illicites séparés de ceux sur les règles internes",
+       "Délai de 4 mois pour la mise en œuvre",
+       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
+      ]
+     },
+     {
+      "t": "Règlement sur l'IA",
+      "f": [
+       "2 déc. : interdiction des systèmes de « nudification » applicable",
+       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
+       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
+       "Contrôle : autorités nationales et Bureau européen de l'IA",
+       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
+       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
+      ]
+     },
+     {
+      "t": "Semaine du 7 au 13 décembre",
+      "f": [
+       "7 déc. : ministres de l'emploi, position commune sur le passeport de sécurité sociale (ESSPASS)",
+       "10 déc. : Eurogroupe, projets de budgets nationaux 2027 de la zone euro",
+       "11 déc. : Conseil Affaires économiques et financières ; Conseil Environnement",
+       "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
+       "17-18 déc. : Conseil européen à Bruxelles"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "Réunion de Dublin sur la Cour pénale internationale.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Conseil Affaires étrangères en format défense.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Accord provisoire sur le paquet réseaux.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "L'Eurogroupe examine les projets de budgets nationaux 2027 des États de la zone euro.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Conseil Affaires économiques et financières.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-garanties",
+   "rubrique": "Europe et sécurité",
+   "titre": "Ukraine : négociations et garanties de sécurité",
+   "resume": "Le 4 décembre, après une visioconférence avec Steve Witkoff et Jared Kushner, l'Ukraine, l'E5 (France, Allemagne, Italie, Pologne, Royaume-Uni), l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation. Ils proposent une première étape au niveau des envoyés, avec Ukraine, Russie, États-Unis et Européens, sans date ni lieu. Le Kremlin juge « problématique » une participation européenne. Les États-Unis ne sont pas signataires de la déclaration.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-11 nov. : réunion à Abou Dhabi",
+       "12 nov. : rencontre au Kremlin avec les émissaires américains",
+       "Échange de prisonniers annoncé",
+       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
+       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
+       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
+       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
+       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
+      ]
+     },
+     {
+      "t": "Consultations de Washington",
+      "f": [
+       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
+       "Witkoff : réunion productive",
+       "Kushner : échanges « très constructifs »",
+       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
+       "4 déc. : entretien prévu avec Marco Rubio",
+       "Commission, 3 déc. : aucune date pour un nouveau cycle"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
+       "Conditions posées par Kaja Kallas à toute négociation",
+       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
+      ]
+     },
+     {
+      "t": "Garanties de sécurité",
+      "f": [
+       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
+       "Trois piliers de la réflexion",
+       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
+       "Kushner évoque des garanties de type article 5"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
+       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
+       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
+       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
+      ]
+     },
+     {
+      "t": "Appel du 4 décembre",
+      "f": [
+       "Visioconférence avec Witkoff et Kushner, puis déclaration commune",
+       "Signataires : Ukraine, E5, Union européenne, OTAN ; pas les États-Unis",
+       "Russie appelée à s'engager « sans plus tarder »",
+       "Première étape proposée : réunion des envoyés (Ukraine, Russie, États-Unis, Européens)",
+       "Ni date ni lieu fixés",
+       "Kushner : session hebdomadaire de coordination, notamment sur les garanties de sécurité",
+       "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
+       "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Début de l'exercice « Koalicja ».",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunion à Abou Dhabi.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Cinq pays désignés pour représenter l'Europe.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Coalition des volontaires réunie à Berlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'Ukraine, l'E5, l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation ; le Kremlin juge « problématique » la participation européenne.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
+     "v": "2026-12-05"
+    }
+   ]
+  },
   {
    "id": "accord-ue-inde",
    "rubrique": "Union européenne",
@@ -292,128 +760,6 @@
    ]
   },
   {
-   "id": "ukraine-garanties",
-   "rubrique": "Europe et sécurité",
-   "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Le 3 décembre à Washington, les conseillers à la sécurité nationale français, allemand et britannique rencontrent les émissaires américains Steve Witkoff et Jared Kushner. Selon Steve Witkoff, Washington a fait savoir à Moscou que les Européens devaient être associés aux discussions sur l'architecture de sécurité européenne. Aucune date n'est fixée pour un nouveau cycle de négociations, indique la Commission. L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-11 nov. : réunion à Abou Dhabi",
-       "12 nov. : rencontre au Kremlin avec les émissaires américains",
-       "Échange de prisonniers annoncé",
-       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
-       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
-       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
-       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
-       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
-      ]
-     },
-     {
-      "t": "Consultations de Washington",
-      "f": [
-       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
-       "Witkoff : réunion productive",
-       "Kushner : échanges « très constructifs »",
-       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
-       "4 déc. : entretien prévu avec Marco Rubio",
-       "Commission, 3 déc. : aucune date pour un nouveau cycle"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
-       "Conditions posées par Kaja Kallas à toute négociation",
-       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
-      ]
-     },
-     {
-      "t": "Garanties de sécurité",
-      "f": [
-       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
-       "Trois piliers de la réflexion",
-       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
-       "Kushner évoque des garanties de type article 5"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
-       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
-       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
-       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Début de l'exercice « Koalicja ».",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunion à Abou Dhabi.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Cinq pays désignés pour représenter l'Europe.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Coalition des volontaires réunie à Berlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
-     "v": "2026-12-05"
-    }
-   ]
-  },
-  {
    "id": "migration-asile-schengen",
    "rubrique": "Union européenne",
    "titre": "Migration, asile et Schengen",
@@ -476,125 +822,6 @@
      "d": "2026-12-04",
      "t": "Volet Justice du Conseil Justice et affaires intérieures prévu.",
      "v": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "sanctions-securite",
-   "rubrique": "Europe et sécurité",
-   "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "Le 4 décembre, la France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays et d'organisations internationales, dont Kaja Kallas. La France plaide pour l'adoption rapide du 22e paquet de sanctions. Le 2 décembre, des frappes russes ont fait au moins 24 morts en Ukraine et endommagé l'ambassade d'Allemagne à Kiev.",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
-   "carte": {
-    "centre": "Sanctions et sécurité",
-    "branches": [
-     {
-      "t": "22e paquet",
-      "f": [
-       "Annoncé le 23 nov.",
-       "Environ 60 banques visées, dont l'accès à SWIFT",
-       "Task force sur les cryptoactifs",
-       "Plus de 70 navires de la flotte fantôme",
-       "4 déc. : la France plaide pour son adoption rapide"
-      ]
-     },
-     {
-      "t": "Menaces hybrides",
-      "f": [
-       "Incident en Pologne le 20 nov.",
-       "Complot au Danemark attribué à des services russes",
-       "Proposition danoise sur les visas Schengen"
-      ]
-     },
-     {
-      "t": "Frappes sur Kiev",
-      "f": [
-       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
-       "La France demande une réunion du Conseil de sécurité de l'ONU",
-       "2 déc. : au moins 24 morts en Ukraine, dont dix à Kiev et six dans une gare routière de Kharkiv",
-       "Ambassade d'Allemagne : façade endommagée par un drone",
-       "La veille, résidence de l'ambassadeur britannique touchée par des éclats (Washington Post)",
-       "Quai d'Orsay : en ciblant les quartiers des ambassades, « la Russie fait le choix de l'escalade »"
-      ]
-     },
-     {
-      "t": "Exercice EU IR26",
-      "f": [
-       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
-       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
-       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
-       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
-       "Bilan positif selon les institutions elles-mêmes"
-      ]
-     },
-     {
-      "t": "Flotte fantôme",
-      "f": [
-       "4 déc. : conférence ministérielle à Paris, coprésidée par la France et le Royaume-Uni",
-       "Côté français : Jean-Noël Barrot et Catherine Vautrin, avec leurs homologues britanniques",
-       "Environ 40 pays et des organisations internationales ; présence de Kaja Kallas",
-       "Objectifs : coordonner les inspections, presser les États du pavillon de radier les navires suspects, renchérir l'exploitation de la flotte",
-       "Quelque 650 navires sanctionnés, selon le porte-parole du Quai d'Orsay",
-       "Initiative annoncée en juillet par le Président de la République, à une réunion de la coalition des volontaires",
-       "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
-       "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
-       "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-19",
-     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le porte-parole du Quai d'Orsay annonce une conférence ministérielle à Paris contre la flotte fantôme russe.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Frappes russes sur Kiev ; ambassades touchées.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Incident en Pologne.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Annonce du 22e paquet de sanctions.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France condamne.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "La France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays.",
-     "v": "2026-12-04"
     }
    ]
   },
@@ -688,88 +915,6 @@
     {
      "d": "2026-12-02",
      "t": "Xi Jinping déclare être parvenu à « d'importants accords » avec Kim Jong-un.",
-     "v": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "ue-legislation",
-   "rubrique": "Union européenne",
-   "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification » sans consentement. Aussi : engagements de Meta rendus contraignants au titre du DSA, accord provisoire sur le paquet réseaux, règlement méthane.",
-   "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. La régulation numérique fondée sur les risques (règlement sur l'IA, DSA) est promue par l'Union comme norme internationale (« effet Bruxelles »). Utile pour la diplomatie numérique et la lutte contre les violences faites aux femmes. Sujet de friction possible avec les États-Unis.",
-   "carte": {
-    "centre": "Textes européens",
-    "branches": [
-     {
-      "t": "Paquet réseaux",
-      "f": [
-       "Accord provisoire entre Conseil et Parlement le 18 nov."
-      ]
-     },
-     {
-      "t": "Conseils",
-      "f": [
-       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
-       "Conseil Affaires générales",
-       "Cour pénale internationale : réunion de Dublin, 12 nov."
-      ]
-     },
-     {
-      "t": "Règlement méthane",
-      "f": [
-       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
-      ]
-     },
-     {
-      "t": "Services numériques (DSA)",
-      "f": [
-       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
-       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
-       "Signalements de contenus illicites séparés de ceux sur les règles internes",
-       "Délai de 4 mois pour la mise en œuvre",
-       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
-      ]
-     },
-     {
-      "t": "Règlement sur l'IA",
-      "f": [
-       "2 déc. : interdiction des systèmes de « nudification » applicable",
-       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
-       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
-       "Contrôle : autorités nationales et Bureau européen de l'IA",
-       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
-       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "Réunion de Dublin sur la Cour pénale internationale.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Conseil Affaires étrangères en format défense.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Accord provisoire sur le paquet réseaux.",
-     "v": "2026-11-19"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
      "v": "2026-12-03"
     }
    ]
