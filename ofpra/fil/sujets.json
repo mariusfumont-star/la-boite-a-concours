@@ -1,6 +1,353 @@
 {
- "derniere_veille": "2026-12-05",
+ "derniere_veille": "2026-12-06",
  "sujets": [
+  {
+   "id": "budget-2027-mission-immigration-asile-integration",
+   "rubrique": "Finances publiques",
+   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
+   "resume": "Le rapport spécial du Sénat (19 novembre 2026) relève des crédits de la mission « Immigration, asile et intégration » en baisse de 2 % en crédits de paiement et une dotation de l'OFPRA en recul. Le 2 décembre, le Sénat a adopté par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA. La mission devait être examinée le 5 décembre ; le vote d'ensemble est annoncé le 9 décembre, avant une commission mixte paritaire.",
+   "statut": "À venir",
+   "maj": "2026-12-06",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
+   "carte": {
+    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
+    "branches": [
+     {
+      "t": "Calendrier au Sénat",
+      "f": [
+       "Examen en séance publique le samedi 5 décembre 2026, durée prévisionnelle maximale de deux heures",
+       "Dépôt des amendements au plus tard le mercredi 2 décembre à 11 heures",
+       "Explications de vote et scrutin public sur l'ensemble du PLF le mercredi 9 décembre à 16 h 30",
+       "Calendrier prévisionnel : dimanche 6 décembre réservé aux missions non achevées"
+      ]
+     },
+     {
+      "t": "Rapport spécial du Sénat",
+      "f": [
+       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
+       "Crédits de paiement de la mission en baisse de 2 %",
+       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
+       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
+      ]
+     },
+     {
+      "t": "Amendement sur la justice administrative",
+      "f": [
+       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) un amendement retirant 15 M€ aux juridictions administratives, dont la CNDA",
+       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
+       "Objectif affiché : pousser la CNDA à généraliser le juge unique",
+       "Un amendement de 79 M€ sur le programme « Immigration et asile » était attendu le 5 décembre ; son sort n'a pas été vérifié"
+      ]
+     },
+     {
+      "t": "Contenu",
+      "f": [
+       "Programme 303 « Immigration et asile »",
+       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
+       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
+       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
+       "Relier les moyens votés aux délais d'instruction",
+       "Articuler moyens, activité et performance (indicateurs du programme 303)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "cnda-recours-delais-budget",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : recours des demandeurs, délais de jugement et moyens",
+   "resume": "Après un rejet de l'OFPRA, le demandeur peut saisir la CNDA dans un délai d'un mois. Selon NosParlementaires, les délais moyens atteignent 6 mois et 9 jours en procédure normale, pour 5 mois prévus par la loi, alors que le Sénat a voté le 2 décembre 2026 une coupe de 15 M€ à la justice administrative.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "Le budget conditionne la capacité de la CNDA à juger dans les délais, donc la durée de la procédure et le droit au recours effectif. Savoir présenter le rôle de la CNDA par rapport à l'OFPRA ; la qualité de la motivation des décisions de l'Office influe sur le contentieux.",
+   "carte": {
+    "centre": "CNDA : recours et délais",
+    "branches": [
+     {
+      "t": "Le recours",
+      "f": [
+       "Saisine possible après rejet de l'OFPRA",
+       "Délai de recours d'un mois à compter de la notification",
+       "Juridiction administrative spécialisée basée à Montreuil"
+      ]
+     },
+     {
+      "t": "Office du juge",
+      "f": [
+       "Plein contentieux : réexamen de la demande",
+       "Peut annuler la décision, accorder le statut de réfugié ou la protection subsidiaire",
+       "Formation collégiale ou juge unique"
+      ]
+     },
+     {
+      "t": "Délais et formations",
+      "f": [
+       "6 mois et 9 jours en moyenne en procédure normale, pour 5 mois prévus (NosParlementaires)",
+       "27 % des décisions de 2025 prises par un juge unique (même source)"
+      ]
+     },
+     {
+      "t": "Budget 2027",
+      "f": [
+       "Amendement de 15 M€ adopté par le Sénat le 2 décembre, visant à généraliser le juge unique",
+       "Gouvernement défavorable ; sort final dépendant de la suite de la procédure budgétaire",
+       "Voir le sujet Budget 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte un amendement retirant 15 M€ à la justice administrative, dont la CNDA.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "route-atlantique-canaries",
+   "rubrique": "Union européenne",
+   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
+   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, une hausse de 552 % sur un an. Le 2 décembre, un nouveau drame est annoncé : après la dérive d'une pirogue partie du Sénégal et arrivée en Mauritanie, l'OIM compte 176 survivants et redoute plus de 100 victimes. Le 5 décembre, plus de 400 personnes sont arrivées en huit embarcations (six à El Hierro, deux à Lanzarote), après 729 arrivées à El Hierro la veille (Euronews).",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
+   "carte": {
+    "centre": "Route atlantique vers les Canaries",
+    "branches": [
+     {
+      "t": "Chiffres de novembre 2026",
+      "f": [
+       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
+       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
+       "Au moins 19 morts selon les informations disponibles",
+       "5 décembre : plus de 400 arrivées en huit embarcations ; 729 à El Hierro la veille (Euronews)",
+       "Selon la veille du 6 décembre, le gouvernement canarien recense 15 581 arrivées, +522 % sur un an, contre 17 788 sur toute l'année 2025 ; la période couverte et le taux (552 % cité plus haut) divergent selon les sources"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
+       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
+      ]
+     },
+     {
+      "t": "Pirogue partie de Bargny",
+      "f": [
+       "Départ le 19 novembre de Bargny, près de Dakar, avec environ 395 personnes à bord, vers les Canaries",
+       "Arrivée en détresse à Nouadhibou (Mauritanie), vivres et eau épuisés en quelques jours",
+       "176 survivants et plus de 100 victimes redoutées selon l'OIM ; plus de 220 disparus selon les autorités locales",
+       "Plus de 450 décès et disparitions sur la route depuis le début de l'année (OIM), bilan jugé sous-évalué",
+       "Le 5 décembre, le président Bassirou Diomaye Faye se rend à Bargny ; le bilan reste incertain (voir le sujet Sénégal)"
+      ]
+     },
+     {
+      "t": "Réponses politiques",
+      "f": [
+       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
+       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
+       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
+       "Articuler gestion des frontières, sauvetage en mer et accès à la protection",
+       "Seul un examen individuel distingue les besoins de protection ; attribuer les bilans provisoires à leur source"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "729 personnes arrivent à El Hierro en une journée (Euronews).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Plus de 400 migrants arrivent aux Canaries en huit embarcations : six à El Hierro, deux à Lanzarote.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "route-manche-royaume-uni",
+   "rubrique": "Union européenne",
+   "titre": "Manche : reprise des traversées vers le Royaume-Uni",
+   "resume": "Le 5 décembre 2026, 303 personnes ont traversé la Manche en quatre embarcations, selon le Home Office, premier passage en près de trois semaines. 24 286 personnes ont rejoint le Royaume-Uni par cette voie depuis janvier, soit 38 % de moins qu'un an plus tôt.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "La Manche et l'Atlantique connaissent des évolutions inverses, ce qui nourrit le débat sur la solidarité européenne. Citer la source et la période de chaque chiffre et ne pas additionner des données de nature différente (arrivées, demandes d'asile, décisions).",
+   "carte": {
+    "centre": "Traversées de la Manche",
+    "branches": [
+     {
+      "t": "Chiffres",
+      "f": [
+       "303 personnes en quatre embarcations le 5 décembre 2026 (Home Office)",
+       "Premier passage en près de trois semaines",
+       "24 286 arrivées depuis janvier, 38 % de moins qu'un an plus tôt"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "Une fillette est décédée après un incident dans la Manche le matin du 5 décembre"
+      ]
+     },
+     {
+      "t": "Comparaison des routes",
+      "f": [
+       "Baisse sur la Manche, forte hausse sur la route atlantique vers les Canaries",
+       "Voir le sujet Route atlantique"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer arrivées, demandes d'asile et décisions",
+       "Toujours indiquer la source et la période d'un chiffre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-05",
+     "t": "303 personnes traversent la Manche en quatre embarcations, premier passage en près de trois semaines (Home Office).",
+     "v": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "senegal-pirogue-rapatriements-dakhla",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Sénégal : pirogue disparue et rapatriement depuis Dakhla",
+   "resume": "Le 5 décembre 2026, le président Bassirou Diomaye Faye s'est rendu à Bargny, d'où une pirogue était partie le 19 novembre vers l'Espagne ; le bilan reste incertain. Le Sénégal annonce le rapatriement d'environ 2 800 ressortissants établis à Dakhla (Maroc), avec onze rotations aériennes à partir du 7 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-06",
+   "enjeu": "Le Sénégal n'est pas un pays d'origine majeur de l'asile en France, mais l'épisode montre le lien entre départs irréguliers, drames en mer et coopération entre États d'origine et de transit. Un départ migratoire ne vaut pas demande de protection : chaque demande s'apprécie individuellement.",
+   "carte": {
+    "centre": "Sénégal : départs irréguliers et rapatriements",
+    "branches": [
+     {
+      "t": "Pirogue de Bargny",
+      "f": [
+       "Départ le 19 novembre vers l'Espagne",
+       "Selon la municipalité, accostage en Mauritanie après épuisement des provisions",
+       "Plus de cent personnes présumées mortes ; un autre chiffre, plus bas, est aussi cité, bilan incertain"
+      ]
+     },
+     {
+      "t": "Visite présidentielle",
+      "f": [
+       "5 décembre : Bassirou Diomaye Faye se rend à Bargny"
+      ]
+     },
+     {
+      "t": "Rapatriements depuis Dakhla",
+      "f": [
+       "Une trentaine de migrants malades, blessés ou mineurs non accompagnés arrivent à Dakar le 5 décembre",
+       "Environ 2 800 ressortissants en bonne santé à rapatrier (Senego)",
+       "Onze rotations aériennes mises à disposition par le Maroc à partir du 7 décembre"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Coopération entre pays d'origine et de transit",
+       "Éviter les généralisations : examen individuel de chaque demande",
+       "Voir le sujet Route atlantique"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-19",
+     "t": "Départ d'une pirogue de Bargny vers l'Espagne.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le président Faye se rend à Bargny ; une trentaine de migrants rapatriés de Dakhla arrivent à Dakar.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Début annoncé des onze rotations aériennes pour rapatrier environ 2 800 Sénégalais de Dakhla.",
+     "v": "2026-12-06"
+    }
+   ]
+  },
   {
    "id": "fonction-publique-remunerations",
    "rubrique": "Fonction publique et État",
@@ -810,78 +1157,6 @@
    ]
   },
   {
-   "id": "route-atlantique-canaries",
-   "rubrique": "Union européenne",
-   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
-   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, une hausse de 552 % sur un an. Le 2 décembre, un nouveau drame est annoncé : après la dérive d'une pirogue partie du Sénégal et arrivée en Mauritanie, l'OIM compte 176 survivants et redoute plus de 100 victimes.",
-   "statut": "En cours",
-   "maj": "2026-12-03",
-   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
-   "carte": {
-    "centre": "Route atlantique vers les Canaries",
-    "branches": [
-     {
-      "t": "Chiffres de novembre 2026",
-      "f": [
-       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
-       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
-       "Au moins 19 morts selon les informations disponibles"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
-       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
-      ]
-     },
-     {
-      "t": "Pirogue partie de Bargny",
-      "f": [
-       "Départ le 19 novembre de Bargny, près de Dakar, avec environ 395 personnes à bord, vers les Canaries",
-       "Arrivée en détresse à Nouadhibou (Mauritanie), vivres et eau épuisés en quelques jours",
-       "176 survivants et plus de 100 victimes redoutées selon l'OIM ; plus de 220 disparus selon les autorités locales",
-       "Plus de 450 décès et disparitions sur la route depuis le début de l'année (OIM), bilan jugé sous-évalué",
-       "L'OIM demande plus de sauvetage, la lutte contre les passeurs et des voies sûres et régulières"
-      ]
-     },
-     {
-      "t": "Réponses politiques",
-      "f": [
-       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
-       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
-       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
-       "Articuler gestion des frontières, sauvetage en mer et accès à la protection",
-       "Seul un examen individuel distingue les besoins de protection ; attribuer les bilans provisoires à leur source"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-29",
-     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
-     "v": "2026-12-03"
-    }
-   ]
-  },
-  {
    "id": "yemen",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Yémen : reprise des combats, faim et déplacements massifs",
@@ -1138,88 +1413,6 @@
      "d": "2026-11-30",
      "t": "Devant le Conseil de sécurité, l'ONU confirme l'accord et s'inquiète d'un cessez-le-feu fragile marqué par des frappes presque quotidiennes.",
      "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "budget-2027-mission-immigration-asile-integration",
-   "rubrique": "Finances publiques",
-   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le rapport spécial du Sénat (19 novembre 2026) relève des crédits de la mission « Immigration, asile et intégration » en baisse de 2 % en crédits de paiement, une dotation de l'OFPRA en recul dans un contexte de gel des effectifs et des délais d'instruction encore élevés. La mission doit être examinée en séance publique le 5 décembre 2026, avant un vote sur l'ensemble du PLF le 9 décembre.",
-   "statut": "À venir",
-   "maj": "2026-11-30",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
-   "carte": {
-    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
-    "branches": [
-     {
-      "t": "Calendrier au Sénat",
-      "f": [
-       "Examen en séance publique le samedi 5 décembre 2026, durée prévisionnelle maximale de deux heures",
-       "Dépôt des amendements au plus tard le mercredi 2 décembre à 11 heures",
-       "Explications de vote et scrutin public sur l'ensemble du PLF le mercredi 9 décembre à 16 h 30",
-       "Calendrier prévisionnel : dimanche 6 décembre réservé aux missions non achevées"
-      ]
-     },
-     {
-      "t": "Rapport spécial du Sénat",
-      "f": [
-       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
-       "Crédits de paiement de la mission en baisse de 2 %",
-       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
-       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
-      ]
-     },
-     {
-      "t": "Contenu",
-      "f": [
-       "Programme 303 « Immigration et asile »",
-       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
-       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
-       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
-       "Relier les moyens votés aux délais d'instruction",
-       "Articuler moyens, activité et performance (indicateurs du programme 303)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
-     "v": "2026-11-27"
     }
    ]
   },
