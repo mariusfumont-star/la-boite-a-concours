@@ -1,1213 +1,1286 @@
 {
- "derniere_veille": "2026-12-05",
- "sujets": [
-  {
-   "id": "budget-2027",
-   "rubrique": "Finances publiques",
-   "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-   "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
-   "carte": {
-    "centre": "Budget 2027",
-    "branches": [
-     {
-      "t": "Le PLF (État)",
-      "f": [
-       "Enregistré à l'Assemblée le 1er octobre 2026 (n° 3210)",
-       "4 nov. : première partie (recettes) rejetée par 458 voix contre, aucune pour, 2 abstentions",
-       "Texte considéré comme rejeté en première lecture : le Sénat examine la version initiale du Gouvernement",
-       "19 nov. : texte transmis au Sénat",
-       "Hypothèses : croissance de 1 %, inflation de 1,8 %",
-       "43 Md€ de mesures (Vie-publique)",
-       "Rapport de Christine Lavarde (Sénat) : plus fort déficit de l'État depuis 2023, en hausse d'environ 20 Md€ par rapport à 2026",
-       "Vote sur l'ensemble du texte au Sénat annoncé le 9 déc. ; calendrier parlementaire jusqu'au 17 déc.",
-       "Objectif : déficit public à 5 % du PIB en 2027",
-       "1er oct. : texte déposé à l'Assemblée et présenté en Conseil des ministres",
-       "20 nov. : discussion générale ouverte au Sénat",
-       "29 nov. : le Sénat adopte la partie recettes (194 voix contre 119)",
-       "Demi-part fiscale rétablie pour les mères isolées",
-       "Fiscalité des donations familiales allégée temporairement (6 % dans la limite de 100 000 €)",
-       "Selon Legifiscal, la version du Sénat porterait le déficit à 5,1 % du PIB",
-       "Une semaine de discussions entre le Premier ministre Sébastien Lecornu et les parlementaires a suivi",
-       "Déficit de l'État estimé à 156,4 Md€ en 2027, soit 19,2 Md€ de plus qu'en 2026",
-       "Cause principale de la hausse : la charge de la dette",
-       "Première partie adoptée au Sénat : elle comprend l'article 4 sur la fiscalité des donations familiales"
+  "derniere_veille": "2026-12-06",
+  "sujets": [
+    {
+      "id": "deconcentration-decentralisation",
+      "rubrique": "Collectivités et société",
+      "titre": "Déconcentration et décentralisation : ne pas confondre",
+      "resume": "La déconcentration confie des pouvoirs de décision à des agents de l'État situés localement, comme le préfet, qui restent sous l'autorité hiérarchique de l'État. La décentralisation transfère des compétences à des collectivités territoriales dotées de la personnalité juridique et d'organes élus. L'actualité sur la réforme de l'État local, recentrée sur les préfets, illustre le versant déconcentration.",
+      "statut": "Rappels",
+      "maj": "2026-12-06",
+      "enjeu": "Distinguer les deux notions est un classique de l'oral. Un SA doit savoir dire quel acteur décide et sous quel contrôle.",
+      "carte": {
+        "centre": "Déconcentration et décentralisation",
+        "branches": [
+          {
+            "t": "Déconcentration",
+            "f": [
+              "Pouvoirs de décision confiés à des agents de l'État au niveau local",
+              "Exemple : le préfet",
+              "Autorité hiérarchique de l'État maintenue"
+            ]
+          },
+          {
+            "t": "Décentralisation",
+            "f": [
+              "Compétences transférées à des collectivités territoriales",
+              "Personnalité juridique propre",
+              "Organes élus"
+            ]
+          },
+          {
+            "t": "Actualité",
+            "f": [
+              "Réforme de l'État local recentrée sur les préfets : versant déconcentration"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-06",
+          "t": "Rappel de la distinction entre déconcentration et décentralisation, en lien avec la réforme de l'État local.",
+          "v": "2026-12-06"
+        }
       ]
-     },
-     {
-      "t": "Effectifs de l'État",
-      "f": [
-       "Création nette de 8 025 ETP dans la fonction publique d'État, hors opérateurs (Acteurs publics)",
-       "« Réinternalisation numérique » : des agents plutôt que des prestataires",
-       "Point d'indice gelé en 2027",
-       "Commission des finances du Sénat : forfaitisation du supplément familial de traitement (amendement d'Albéric de Montgolfier)",
-       "Réduction de la rémunération du temps partiel thérapeutique : 100 M€ d'économie attendue"
+    },
+    {
+      "id": "dgafp-reorganisation",
+      "rubrique": "Fonction publique",
+      "titre": "DGAFP : un nouveau décret fixe ses missions et son organisation",
+      "resume": "Un décret du 27 novembre 2026, publié au Journal officiel le 1er décembre, redéfinit les missions et l'organisation de la DGAFP. Il entre en vigueur le 1er janvier 2027. La DGAFP reste placée sous l'autorité du Premier ministre et du ministre chargé de la fonction publique. Elle sera composée de deux services : la direction de la fonction publique et la direction des ressources humaines de l'État. Son rapport d'activité 2025 est publié. Lors d'un rendez-vous salarial, le ministre a annoncé une amélioration des taux de promotion en catégories C et B avec effet au 1er janvier 2027.",
+      "statut": "À venir",
+      "maj": "2026-12-06",
+      "enjeu": "Un SA doit savoir que la DGAFP pilote la politique RH commune à l'État et que la fonction RH de l'État est désormais identifiée dans son organisation. Au cas pratique comme à l'oral, on peut relier ce sujet aux promotions de C en B et à la carrière.",
+      "carte": {
+        "centre": "DGAFP",
+        "branches": [
+          {
+            "t": "La réforme",
+            "f": [
+              "Décret du 27 novembre 2026, publié au Journal officiel le 1er décembre",
+              "Application à compter du 1er janvier 2027",
+              "Rôle de DRH de l'État renforcé grâce à de nouveaux leviers",
+              "Deux services : direction de la fonction publique et direction des ressources humaines de l'État",
+              "DGAFP placée sous l'autorité du Premier ministre et du ministre chargé de la fonction publique"
+            ]
+          },
+          {
+            "t": "Positionnement",
+            "f": [
+              "Son responsable, Boris Melmoux-Eude, la présente comme la « maison commune » de toute la fonction publique",
+              "Annonce faite pendant la période des élections professionnelles (3 au 10 décembre 2026)"
+            ]
+          },
+          {
+            "t": "Repères",
+            "f": [
+              "DGAFP : cadre commun, statut général, dialogue social",
+              "DRH du ministère : gestion locale"
+            ]
+          },
+          {
+            "t": "Carrière et promotions",
+            "f": [
+              "Rendez-vous salarial : amélioration annoncée des taux de promotion en catégories C et B",
+              "Effet au 1er janvier 2027",
+              "Rapport d'activité 2025 de la DGAFP publié"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-27",
+          "t": "Un décret fait évoluer l'organisation de la DGAFP et renforce son rôle de DRH de l'État.",
+          "v": "2026-12-04"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "Publication du décret au Journal officiel.",
+          "v": "2026-12-04"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Publication d'analyses du décret : deux services, direction de la fonction publique et DRH de l'État.",
+          "v": "2026-12-06"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Entrée en vigueur prévue de la nouvelle organisation de la DGAFP.",
+          "v": "2026-12-04"
+        }
       ]
-     },
-     {
-      "t": "Le PLFSS (Sécurité sociale)",
-      "f": [
-       "Rejeté par l'Assemblée le 23 octobre",
-       "Sénat : recettes adoptées le 13 nov. (200 voix contre 110)",
-       "18 nov. : texte adopté en première lecture (201 voix contre 124)",
-       "Déficit visé : 12,7 Md€ en 2027, contre 21,8 Md€ en 2026",
-       "Commission mixte paritaire prévue le 26 nov.",
-       "Issue de la commission mixte paritaire du 26 nov. non vérifiée (veille du 1er déc.)",
-       "Accord entre les deux chambres jugé peu probable avant la commission mixte paritaire (source consultée)",
-       "Il fixe les objectifs de dépenses et de recettes de la protection sociale (santé, retraites, famille)"
+    },
+    {
+      "id": "etat-prefectures",
+      "rubrique": "Administration de l'État",
+      "titre": "Préfectures, État local et numérique",
+      "resume": "Réforme de l'État local : l'Assemblée nationale lui a donné un premier feu vert (Acteurs publics, 2 décembre), après le retrait du volet Ademe, le texte étant recentré sur le préfet. Titres de séjour en attente, projet de décret transformant la DITP en direction des services publics, projet de loi cybersécurité.",
+      "statut": "En cours",
+      "maj": "2026-12-06",
+      "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. À l'oral, savoir expliquer qui dirige les services déconcentrés et pourquoi la coordination locale sert la cohérence et la proximité. Distinguer un projet de décret d'un texte publié au Journal officiel.",
+      "carte": {
+        "centre": "État local et préfectures",
+        "branches": [
+          {
+            "t": "Titres de séjour",
+            "f": [
+              "930 000 dossiers en attente en avril 2026, délai moyen de 117 jours",
+              "Objectif du plan de printemps : 55 jours",
+              "500 vacataires en préfecture, reconduction possible en 2027",
+              "Automatisation du renouvellement des attestations provisoires"
+            ]
+          },
+          {
+            "t": "Action territoriale de l'État",
+            "f": [
+              "Réforme présentée à Chartres le 8 juillet 2025, trois décrets du 31 juillet 2025",
+              "Le préfet renforcé comme chef de l'action de l'État dans le département",
+              "Le préfet devient délégué territorial des opérateurs de l'État",
+              "Le préfet coordonne au niveau local les services de l'État et les opérateurs",
+              "Il est associé à la nomination des chefs de services de l'État dans le département et la région",
+              "Les projets d'implantation de services publics de l'État sont soumis à son avis",
+              "Règles précisées par des décrets et une circulaire",
+              "Projet de loi sur l'État local déposé au Sénat le 20 mai 2026",
+              "France Simplification : 520 dossiers de préfets, 423 réponses",
+              "2 déc. (Acteurs publics) : premier feu vert de l'Assemblée au projet de loi, recentré sur le préfet",
+              "Volet Ademe retiré : le Conseil d'État avait jugé la mise à disposition d'office des agents non justifiée par l'intérêt général (97 % relèvent du droit privé)",
+              "Projet de loi « visant à renforcer l'État local » enregistré au Sénat le 20 mai 2026 en procédure accélérée"
+            ]
+          },
+          {
+            "t": "Transformation publique",
+            "f": [
+              "Projet de décret : la DITP deviendrait la direction des services publics, au périmètre élargi",
+              "Le réseau France Services reste piloté par l'ANCT",
+              "Pierre Bouillon, ancien directeur du programme France services, préfigure la future direction",
+              "Annonce d'une autorité numérique de l'État, ARIANE, rattachée au Premier ministre",
+              "Publication du décret au Journal officiel non confirmée à ce jour",
+              "Délégué interministériel rattaché au Premier ministre",
+              "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations"
+            ]
+          },
+          {
+            "t": "Cybersécurité",
+            "f": [
+              "Projet de loi Résilience : transpose NIS 2 et la directive REC, adapte DORA",
+              "Secteurs soumis : de 6 à 18, soit près de 15 000 entités",
+              "Régions, départements et communes de plus de 30 000 habitants concernés"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2025-07-08",
+          "t": "Réforme de l'action territoriale de l'État présentée à Chartres : le préfet devient délégué territorial des opérateurs.",
+          "v": "2026-11-29"
+        },
+        {
+          "d": "2026-11-02",
+          "t": "Le ministre de l'Intérieur présente la résorption des titres de séjour comme une priorité.",
+          "v": "2026-11-13"
+        },
+        {
+          "d": "2026-11-09",
+          "t": "L'Assemblée commence l'examen du projet de loi Résilience.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "La future direction de la transformation publique est confirmée.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "Un projet de décret prévoit de transformer la DITP en direction des services publics.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "Premier feu vert de l'Assemblée nationale à la réforme de l'État local, recentrée sur les préfets après le retrait du volet Ademe.",
+          "v": "2026-12-06"
+        }
       ]
-     },
-     {
-      "t": "Pistes d'économies",
-      "f": [
-       "Cour des comptes (9 nov.) : 18 mesures, de 32 à 38 Md€ dès 2027",
-       "Parmi elles : gel des avancements (3,9 Md€) et non-revalorisation de prestations sociales hors minima (4,8 Md€)",
-       "Selon la Cour, 11 à 14 Md€ figurent déjà dans le projet de budget"
+    },
+    {
+      "id": "ukraine-negociations",
+      "rubrique": "Europe et monde",
+      "titre": "Guerre en Ukraine : négociations et frappes",
+      "resume": "Dans la nuit du 1er décembre, la Russie a mené une frappe massive contre Kyiv et d'autres villes ukrainiennes, avec au moins six morts et des dizaines de blessés selon Euronews. Les discussions continuent en parallèle : Jared Kushner a évoqué des « discussions très positives » avec la partie ukrainienne, et Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité. En novembre, des pourparlers sous médiation américaine s'étaient tenus à Abou Dhabi. Aucune source consultée par la veille du 3 décembre ne faisait état d'un accord.",
+      "statut": "En cours",
+      "maj": "2026-12-06",
+      "enjeu": "Présenter les faits de façon neutre et factuelle. Citer les effets du conflit pour la France : énergie, réfugiés, sanctions, soutien européen. Un SA doit mesurer les conséquences possibles sur l'action des administrations, par exemple l'accueil des déplacés ukrainiens.",
+      "carte": {
+        "centre": "Ukraine",
+        "branches": [
+          {
+            "t": "Négociations",
+            "f": [
+              "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
+              "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
+              "Les deux camps conviennent d'un vaste échange de prisonniers",
+              "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
+              "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
+              "Délégation ukrainienne conduite par Roustem Oumerov",
+              "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
+              "Moscou refuse toute pause des combats avant un accord sur le fond",
+              "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
+              "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
+              "Désaccords majeurs persistants : territoires et garanties de sécurité",
+              "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté",
+              "Reprise des pourparlers après plus de huit mois d'interruption",
+              "Derniers cycles directs : seulement des échanges de prisonniers et de corps de militaires",
+              "Aucun accord signalé par les sources consultées (veille du 3 déc.)",
+              "Jared Kushner évoque des « discussions très positives » avec la partie ukrainienne",
+              "Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité"
+            ]
+          },
+          {
+            "t": "Sommet de Shenzhen",
+            "f": [
+              "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
+              "Environ 80 minutes, déclaration commune en quatre points",
+              "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
+              "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
+              "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
+              "Les Européens, absents, ont exprimé leur méfiance",
+              "Sommet de Shenzhen : « déclaration de paix » adoptée selon Noovo ; Jean-Noël Barrot : « ces trois dirigeants ne s'entendent sur rien »"
+            ]
+          },
+          {
+            "t": "Les Européens",
+            "f": [
+              "13 nov. : l'Europe doit participer au prochain cycle de discussions",
+              "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
+              "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
+              "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur",
+              "À Abou Dhabi, rencontres séparées avec les délégations ukrainienne et américaine",
+              "Volodymyr Zelensky salue la perspective d'une association des Européens",
+              "Réunion des dirigeants de l'UE prévue le 18 déc. ; objet précis de la décision non établi",
+              "19 nov. à Berlin : Friedrich Merz indique que l'Europe compte « bientôt » participer aux négociations"
+            ]
+          },
+          {
+            "t": "Sur le terrain",
+            "f": [
+              "Frappes réciproques malgré les efforts diplomatiques",
+              "Peu de progrès selon les analystes après Abou Dhabi",
+              "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès",
+              "17 nov. : selon Euronews, la Russie temporise quand l'Europe et les États-Unis poussent à des pourparlers directs",
+              "Nuit du 1er déc. : frappe russe massive sur Kyiv et d'autres villes",
+              "Au moins six morts et des dizaines de blessés (Euronews)",
+              "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones"
+            ]
+          },
+          {
+            "t": "Réaction de Kiev",
+            "f": [
+              "Zelensky critique le fait que Trump qualifie Poutine d'« ami » (selon des médias)",
+              "Il demande à Washington davantage de pression sur Moscou",
+              "Désaccords de fond : territoires et OTAN",
+              "Sommet du G20 prévu en décembre à Miami, selon les sources consultées"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-05-09",
+          "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "Ouverture des pourparlers à Abou Dhabi.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-11",
+          "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-12",
+          "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-12",
+          "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Annonce de la participation européenne au prochain cycle.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "Selon Euronews, la Russie temporise face à la demande de pourparlers directs de l'Europe et des États-Unis.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Réunion de la Coalition des volontaires à Berlin.",
+          "v": "2026-11-16"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "À Berlin, Merz indique que l'Europe compte bientôt participer aux négociations ; Barrot juge que les trois dirigeants de Shenzhen ne s'entendent sur rien.",
+          "v": "2026-12-06"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "Frappe russe massive sur Kyiv et d'autres villes : au moins six morts selon Euronews.",
+          "v": "2026-12-05"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "La veille rapporte que Zelensky critique le rapprochement affiché entre Trump et Poutine et demande plus de pression sur Moscou.",
+          "v": "2026-12-02"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Réunion prévue des dirigeants de l'Union européenne.",
+          "v": "2026-12-05"
+        }
       ]
-     },
-     {
-      "t": "Rappels de procédure",
-      "f": [
-       "Dépôt du PLF au plus tard le premier mardi d'octobre (LOLF)",
-       "Deux parties : recettes et équilibre, puis dépenses",
-       "Le recours à l'article 49.3 est évoqué dans les sources",
-       "Ne pas confondre loi de finances (État) et loi de financement de la sécurité sociale",
-       "Désaccord entre les deux chambres : réunion d'une commission mixte paritaire",
-       "Première partie (recettes) votée avant la seconde (dépenses)",
-       "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
-       "Crédits votés par missions, programmes et actions (LOLF)",
-       "Étapes : dépôt, lecture dans chaque assemblée, commission mixte paritaire, promulgation avant la fin de l'année",
-       "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément"
+    },
+    {
+      "id": "budget-2027",
+      "rubrique": "Finances publiques",
+      "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
+      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée.",
+      "statut": "En cours",
+      "maj": "2026-12-05",
+      "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
+      "carte": {
+        "centre": "Budget 2027",
+        "branches": [
+          {
+            "t": "Le PLF (État)",
+            "f": [
+              "Enregistré à l'Assemblée le 1er octobre 2026 (n° 3210)",
+              "4 nov. : première partie (recettes) rejetée par 458 voix contre, aucune pour, 2 abstentions",
+              "Texte considéré comme rejeté en première lecture : le Sénat examine la version initiale du Gouvernement",
+              "19 nov. : texte transmis au Sénat",
+              "Hypothèses : croissance de 1 %, inflation de 1,8 %",
+              "43 Md€ de mesures (Vie-publique)",
+              "Rapport de Christine Lavarde (Sénat) : plus fort déficit de l'État depuis 2023, en hausse d'environ 20 Md€ par rapport à 2026",
+              "Vote sur l'ensemble du texte au Sénat annoncé le 9 déc. ; calendrier parlementaire jusqu'au 17 déc.",
+              "Objectif : déficit public à 5 % du PIB en 2027",
+              "1er oct. : texte déposé à l'Assemblée et présenté en Conseil des ministres",
+              "20 nov. : discussion générale ouverte au Sénat",
+              "29 nov. : le Sénat adopte la partie recettes (194 voix contre 119)",
+              "Demi-part fiscale rétablie pour les mères isolées",
+              "Fiscalité des donations familiales allégée temporairement (6 % dans la limite de 100 000 €)",
+              "Selon Legifiscal, la version du Sénat porterait le déficit à 5,1 % du PIB",
+              "Une semaine de discussions entre le Premier ministre Sébastien Lecornu et les parlementaires a suivi",
+              "Déficit de l'État estimé à 156,4 Md€ en 2027, soit 19,2 Md€ de plus qu'en 2026",
+              "Cause principale de la hausse : la charge de la dette",
+              "Première partie adoptée au Sénat : elle comprend l'article 4 sur la fiscalité des donations familiales"
+            ]
+          },
+          {
+            "t": "Effectifs de l'État",
+            "f": [
+              "Création nette de 8 025 ETP dans la fonction publique d'État, hors opérateurs (Acteurs publics)",
+              "« Réinternalisation numérique » : des agents plutôt que des prestataires",
+              "Point d'indice gelé en 2027",
+              "Commission des finances du Sénat : forfaitisation du supplément familial de traitement (amendement d'Albéric de Montgolfier)",
+              "Réduction de la rémunération du temps partiel thérapeutique : 100 M€ d'économie attendue"
+            ]
+          },
+          {
+            "t": "Le PLFSS (Sécurité sociale)",
+            "f": [
+              "Rejeté par l'Assemblée le 23 octobre",
+              "Sénat : recettes adoptées le 13 nov. (200 voix contre 110)",
+              "18 nov. : texte adopté en première lecture (201 voix contre 124)",
+              "Déficit visé : 12,7 Md€ en 2027, contre 21,8 Md€ en 2026",
+              "Commission mixte paritaire prévue le 26 nov.",
+              "Issue de la commission mixte paritaire du 26 nov. non vérifiée (veille du 1er déc.)",
+              "Accord entre les deux chambres jugé peu probable avant la commission mixte paritaire (source consultée)",
+              "Il fixe les objectifs de dépenses et de recettes de la protection sociale (santé, retraites, famille)"
+            ]
+          },
+          {
+            "t": "Pistes d'économies",
+            "f": [
+              "Cour des comptes (9 nov.) : 18 mesures, de 32 à 38 Md€ dès 2027",
+              "Parmi elles : gel des avancements (3,9 Md€) et non-revalorisation de prestations sociales hors minima (4,8 Md€)",
+              "Selon la Cour, 11 à 14 Md€ figurent déjà dans le projet de budget"
+            ]
+          },
+          {
+            "t": "Rappels de procédure",
+            "f": [
+              "Dépôt du PLF au plus tard le premier mardi d'octobre (LOLF)",
+              "Deux parties : recettes et équilibre, puis dépenses",
+              "Le recours à l'article 49.3 est évoqué dans les sources",
+              "Ne pas confondre loi de finances (État) et loi de financement de la sécurité sociale",
+              "Désaccord entre les deux chambres : réunion d'une commission mixte paritaire",
+              "Première partie (recettes) votée avant la seconde (dépenses)",
+              "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
+              "Crédits votés par missions, programmes et actions (LOLF)",
+              "Étapes : dépôt, lecture dans chaque assemblée, commission mixte paritaire, promulgation avant la fin de l'année",
+              "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-10-01",
+          "t": "Présentation du PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2026-10-23",
+          "t": "L'Assemblée rejette le PLFSS 2027.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-04",
+          "t": "L'Assemblée rejette la première partie du PLF : le texte part au Sénat.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-09",
+          "t": "La Cour des comptes publie 18 mesures de rétablissement des finances publiques.",
+          "v": "2026-11-13"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Le Sénat adopte les recettes du PLFSS.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "La commission des finances du Sénat propose de forfaitiser le SFT et de réduire la rémunération du temps partiel thérapeutique.",
+          "v": "2026-11-26"
+        },
+        {
+          "d": "2026-11-18",
+          "t": "Le Sénat adopte le PLFSS en première lecture (201 voix contre 124).",
+          "v": "2026-11-23"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Le PLF 2027 est transmis au Sénat.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Début prévu de l'examen du PLF au Sénat.",
+          "v": "2026-11-19"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Ouverture de la discussion générale sur le PLF 2027 au Sénat.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Commission mixte paritaire prévue sur le PLFSS 2027.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Issue de la commission mixte paritaire sur le PLFSS non vérifiée à ce stade.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Vote prévu au Sénat sur la première partie du PLF (éventuellement le 29).",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-29",
+          "t": "Le Sénat adopte la première partie (recettes) du PLF 2027 par 194 voix contre 119.",
+          "v": "2026-12-04"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
+          "v": "2026-11-28"
+        }
       ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Présentation du PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État.",
-     "v": "2026-11-25"
     },
     {
-     "d": "2026-10-23",
-     "t": "L'Assemblée rejette le PLFSS 2027.",
-     "v": "2026-11-14"
+      "id": "elections-professionnelles-2026",
+      "rubrique": "Fonction publique",
+      "titre": "Élections professionnelles 2026 dans la fonction publique",
+      "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre.",
+      "statut": "En cours",
+      "maj": "2026-12-05",
+      "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
+      "carte": {
+        "centre": "Élections professionnelles 2026",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "Scrutin le 10 décembre 2026",
+              "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
+              "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
+              "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
+              "Horaires d'ouverture variables selon les ministères",
+              "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
+              "Résultats publiés à partir du 11 décembre",
+              "Répartition des sièges publiée avec les résultats, à partir du 11 décembre"
+            ]
+          },
+          {
+            "t": "Modalités de vote",
+            "f": [
+              "Vote électronique par internet obligatoire dans la fonction publique de l'État",
+              "Vote à l'urne ou par correspondance uniquement le 10 décembre",
+              "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
+              "Vote à l'urne ou par correspondance possible seulement par dérogation",
+              "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre"
+            ]
+          },
+          {
+            "t": "Cadre juridique",
+            "f": [
+              "Décret n° 2025-1430 du 30 décembre 2025",
+              "Harmonise les règles des élections et des instances de dialogue social"
+            ]
+          },
+          {
+            "t": "Rôle du SA",
+            "f": [
+              "Informer les agents et faciliter leur accès au vote",
+              "Respecter la neutralité de l'administration",
+              "La participation conditionne la représentativité syndicale",
+              "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote"
+            ]
+          },
+          {
+            "t": "Liens",
+            "f": [
+              "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
+            ]
+          },
+          {
+            "t": "Chiffres",
+            "f": [
+              "Trois versants concernés : État, territoriale, hospitalière",
+              "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
+              "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2025-07-02",
+          "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2025-12-30",
+          "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-09-28",
+          "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-11",
+          "t": "Publication des résultats à partir de cette date.",
+          "v": "2026-12-03"
+        }
+      ]
     },
     {
-     "d": "2026-11-04",
-     "t": "L'Assemblée rejette la première partie du PLF : le texte part au Sénat.",
-     "v": "2026-11-12"
+      "id": "conseil-europeen",
+      "rubrique": "Europe et monde",
+      "titre": "Conseil européen : sommets de l'automne 2026",
+      "resume": "Selon l'Élysée, Emmanuel Macron a participé les 26 et 27 novembre 2026 à un Conseil européen extraordinaire à Bruxelles. La réunion a débuté par un sommet de la zone euro sur la situation économique de l'Union. Ses résultats détaillés n'ont pas été confirmés.",
+      "statut": "Terminé",
+      "maj": "2026-12-04",
+      "enjeu": "Comprendre le rôle du Conseil européen (orientations politiques) et son lien avec l'action de l'État : fonds européens, PAC, règles budgétaires. À l'oral, distinguer Conseil européen, Conseil de l'Union européenne et Commission.",
+      "carte": {
+        "centre": "Conseil européen",
+        "branches": [
+          {
+            "t": "Sommet des 26-27 novembre",
+            "f": [
+              "Conseil européen extraordinaire à Bruxelles",
+              "Ouverture par un sommet de la zone euro",
+              "Situation économique de l'Union et déséquilibres macroéconomiques mondiaux",
+              "Priorités budgétaires de l'Union, dont le maintien du financement de la PAC",
+              "Résultats détaillés non confirmés"
+            ]
+          },
+          {
+            "t": "Repères",
+            "f": [
+              "Le Conseil européen fixe les orientations politiques",
+              "Ne pas le confondre avec le Conseil de l'Union européenne ni avec la Commission",
+              "Sommet précédent : 15 et 16 octobre 2026"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-10-15",
+          "t": "Conseil européen des 15 et 16 octobre 2026.",
+          "v": "2026-12-04"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Ouverture à Bruxelles d'un Conseil européen extraordinaire (26 et 27 novembre), avec la participation d'Emmanuel Macron.",
+          "v": "2026-12-04"
+        }
+      ]
     },
     {
-     "d": "2026-11-09",
-     "t": "La Cour des comptes publie 18 mesures de rétablissement des finances publiques.",
-     "v": "2026-11-13"
+      "id": "droit-de-greve-agents-publics",
+      "rubrique": "Droit administratif",
+      "titre": "Droit de grève des agents publics : le contrôle du juge",
+      "resume": "Par une décision du 18 novembre 2026, le Conseil d'État a annulé partiellement une note de service du 5 juillet 2024 relative aux douanes. L'interdiction du droit de grève à tous les agents de la surveillance au niveau « urgence attentat » est jugée disproportionnée. Des limites restent possibles pour certaines missions de sécurité.",
+      "statut": "Terminé",
+      "maj": "2026-12-03",
+      "enjeu": "Le droit de grève est reconnu aux agents publics, mais peut être limité pour assurer la continuité du service public. Le juge contrôle que la limite est proportionnée et justifiée par les nécessités du service. Bon exemple de contrôle de proportionnalité à citer à l'oral.",
+      "carte": {
+        "centre": "Droit de grève",
+        "branches": [
+          {
+            "t": "La décision",
+            "f": [
+              "Conseil d'État, 18 novembre 2026",
+              "Note de service du 5 juillet 2024 relative aux douanes",
+              "Annulation partielle de la note"
+            ]
+          },
+          {
+            "t": "Ce qui est censuré",
+            "f": [
+              "Interdiction de la grève à la totalité des agents de la surveillance des douanes",
+              "Niveau concerné : « urgence attentat »",
+              "Interdiction générale jugée disproportionnée"
+            ]
+          },
+          {
+            "t": "Ce qui reste possible",
+            "f": [
+              "Limiter la grève pour certaines missions de sécurité"
+            ]
+          },
+          {
+            "t": "À retenir",
+            "f": [
+              "Droit de grève reconnu aux agents publics",
+              "Conciliation avec la continuité du service public",
+              "Contrôle de proportionnalité par le juge"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2024-07-05",
+          "t": "Note de service relative aux douanes, ensuite contestée sur le droit de grève.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-18",
+          "t": "Le Conseil d'État annule l'interdiction générale de la grève pour les agents de la surveillance des douanes au niveau « urgence attentat ».",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-25",
+          "t": "Acteurs publics publie l'information sur la décision.",
+          "v": "2026-12-03"
+        }
+      ]
     },
     {
-     "d": "2026-11-13",
-     "t": "Le Sénat adopte les recettes du PLFSS.",
-     "v": "2026-11-20"
+      "id": "cop31",
+      "rubrique": "Europe et monde",
+      "titre": "COP31 à Antalya",
+      "resume": "La COP31 d'Antalya, prévue du 9 au 20 novembre et prolongée, s'est close le 22 novembre sans accord sur une déclaration commune. Selon Ouest-France, le texte omettait les énergies fossiles et l'Union européenne s'y est opposée. Le secrétaire général de l'ONU s'est dit « profondément déçu » (franceinfo).",
+      "statut": "Terminé",
+      "maj": "2026-12-02",
+      "enjeu": "Retenir le fonctionnement par consensus des COP et la position de l'Union européenne. Distinguer la présidence formelle et la conduite des négociations. À l'oral, rattacher l'actualité aux politiques nationales de transition écologique.",
+      "carte": {
+        "centre": "COP31",
+        "branches": [
+          {
+            "t": "Cadre",
+            "f": [
+              "Antalya (Turquie), du 9 au 20 novembre 2026",
+              "La Turquie accueille et préside ; l'Australie conduit les négociations",
+              "Décision finale à adopter par près de 200 pays"
+            ]
+          },
+          {
+            "t": "Points de blocage",
+            "f": [
+              "Querelle précoce sur les financements",
+              "Premier projet du 16 nov. : accélérer la sortie du charbon, du pétrole et du gaz",
+              "Projet suivant : plus aucune mention explicite du charbon, du pétrole ni du gaz",
+              "Projet du 19 nov. : plus de mention de la sortie des énergies fossiles, texte deux fois plus court",
+              "Greenpeace critique l'absence de voie claire de sortie",
+              "Les ONG dénoncent un recul qui rappelle la COP30 de Belém"
+            ]
+          },
+          {
+            "t": "Clôture",
+            "f": [
+              "Séance de clôture le 22 novembre, après des prolongations",
+              "Pas d'accord sur une déclaration commune",
+              "Texte sans les énergies fossiles, opposition de l'UE (Ouest-France)",
+              "Secrétaire général de l'ONU « profondément déçu » (franceinfo)",
+              "Conseil Environnement de l'UE prévu le 11 décembre pour faire le point"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-09",
+          "t": "Ouverture de la COP31 à Antalya.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-16",
+          "t": "Premier projet de décision de la présidence.",
+          "v": "2026-11-22"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Nouveau projet de décision sans mention de la sortie des énergies fossiles.",
+          "v": "2026-11-26"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Date de clôture prévue, avec un projet de décision allégé.",
+          "v": "2026-11-19"
+        },
+        {
+          "d": "2026-11-22",
+          "t": "Clôture de la COP31 sans accord sur une déclaration commune.",
+          "v": "2026-12-02"
+        },
+        {
+          "d": "2026-12-11",
+          "t": "Conseil Environnement de l'UE prévu pour faire le point sur la COP31.",
+          "v": "2026-12-02"
+        }
+      ]
     },
     {
-     "d": "2026-11-13",
-     "t": "La commission des finances du Sénat propose de forfaitiser le SFT et de réduire la rémunération du temps partiel thérapeutique.",
-     "v": "2026-11-26"
+      "id": "rupture-conventionnelle",
+      "rubrique": "Fonction publique",
+      "titre": "La rupture conventionnelle dans la fonction publique",
+      "resume": "Jusque-là expérimentale pour les fonctionnaires, la rupture conventionnelle est pérennisée pour les trois versants (État, territoriale, hospitalière) à la suite de la loi de finances pour 2026. Elle permet à l'agent et à son employeur de convenir d'un commun accord de la fin de la relation de travail. Les contractuels en CDI y avaient déjà accès.",
+      "statut": "Rappels",
+      "maj": "2026-12-02",
+      "enjeu": "À l'oral, distinguer rupture conventionnelle, démission, détachement et disponibilité, et citer le principe : accord des deux parties, procédure encadrée, indemnité. En cas pratique, orienter l'agent vers la bonne procédure et le bon interlocuteur RH sans promettre de décision.",
+      "carte": {
+        "centre": "Rupture conventionnelle",
+        "branches": [
+          {
+            "t": "Le principe",
+            "f": [
+              "Fin de la relation de travail d'un commun accord",
+              "Distincte de la démission et du licenciement"
+            ]
+          },
+          {
+            "t": "Historique",
+            "f": [
+              "Expérimentée à partir de 2020",
+              "Pérennisée à la suite de la loi de finances pour 2026",
+              "Rappel sur fonction-publique.gouv.fr le 7 août 2026"
+            ]
+          },
+          {
+            "t": "Bénéficiaires",
+            "f": [
+              "Fonctionnaires des trois versants : État, territoriale, hospitalière",
+              "Contractuels en CDI, qui y avaient déjà accès, sous une autre forme"
+            ]
+          },
+          {
+            "t": "La procédure",
+            "f": [
+              "Un entretien",
+              "Une convention",
+              "Une indemnité spécifique"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2020-01-01",
+          "t": "Début de l'expérimentation de la rupture conventionnelle dans la fonction publique.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-08-07",
+          "t": "Fonction-publique.gouv.fr rappelle la pérennisation du dispositif après la loi de finances pour 2026.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "La veille relève, d'après fonction-publique.gouv.fr, la pérennisation de la rupture conventionnelle pour les fonctionnaires des trois versants.",
+          "v": "2026-12-02"
+        }
+      ]
     },
     {
-     "d": "2026-11-18",
-     "t": "Le Sénat adopte le PLFSS en première lecture (201 voix contre 124).",
-     "v": "2026-11-23"
+      "id": "deontologie-neutralite",
+      "rubrique": "Fonction publique",
+      "titre": "Déontologie, neutralité et intégrité des agents publics",
+      "resume": "Circulaire sur la période électorale, projet de décret sur les activités pour une entité étrangère, réforme de la HATVP. Rappel des droits et obligations du fonctionnaire en période de tensions sociales et budgétaires.",
+      "statut": "En cours",
+      "maj": "2026-11-30",
+      "enjeu": "Neutralité, devoir de réserve, conflits d'intérêts : ces notions déontologiques sont attendues à l'oral, avec des situations concrètes.",
+      "carte": {
+        "centre": "Déontologie des agents",
+        "branches": [
+          {
+            "t": "Période électorale",
+            "f": [
+              "Circulaire de la DGAFP du 6 novembre 2026",
+              "Règles applicables aux agents publics civils en période électorale ou titulaires d'un mandat électif",
+              "Elle actualise les règles avant la présidentielle de 2027"
+            ]
+          },
+          {
+            "t": "Ingérences étrangères",
+            "f": [
+              "Projet de décret examiné par le CCFP le 4 novembre",
+              "Contrôle des activités exercées pour une entité étrangère",
+              "S'inscrit dans la loi du 25 juillet 2024 ; texte non encore publié"
+            ]
+          },
+          {
+            "t": "HATVP",
+            "f": [
+              "Deux projets de loi (ordinaire et organique) : elle deviendrait la Haute Autorité pour l'intégrité publique",
+              "Astreinte administrative annoncée à 500 € par jour pour défaut de déclaration",
+              "Ils portent aussi sur le lobbying et le pantouflage ; examen d'abord au Sénat"
+            ]
+          },
+          {
+            "t": "Autres repères",
+            "f": [
+              "Rupture conventionnelle pérennisée pour les trois versants",
+              "Parcours de formation à la transition écologique de tous les agents : trois modules"
+            ]
+          },
+          {
+            "t": "Droits et obligations (rappel)",
+            "f": [
+              "Droits : liberté d'opinion, droit syndical, droit de grève, protection fonctionnelle",
+              "Obligations : dignité, impartialité, intégrité, neutralité, laïcité",
+              "Règles rassemblées dans le code général de la fonction publique (2022)",
+              "Obéissance hiérarchique, sauf ordre manifestement illégal et de nature à compromettre gravement un intérêt public",
+              "À l'oral : illustrer par des cas concrets (usager difficile, ordre contestable, réseaux sociaux)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-04",
+          "t": "Le CCFP examine le projet de décret sur les activités pour entité étrangère.",
+          "v": "2026-11-13"
+        },
+        {
+          "d": "2026-11-06",
+          "t": "Circulaire de la DGAFP sur les règles applicables avant la présidentielle de 2027.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "Conseil des ministres : deux projets de loi sur la HATVP.",
+          "v": "2026-11-15"
+        }
+      ]
     },
     {
-     "d": "2026-11-19",
-     "t": "Le PLF 2027 est transmis au Sénat.",
-     "v": "2026-11-27"
+      "id": "remunerations-greves",
+      "rubrique": "Fonction publique",
+      "titre": "Salaires et grèves dans la fonction publique",
+      "resume": "Point d'indice gelé pour 2027. Le 13 novembre, le gouvernement a écarté un dégel et retenu une mesure ciblée : 8 points d'indice supplémentaires sur les premiers échelons, en lien avec le Smic. La grève du 17 novembre a moins mobilisé que celle du 5 (2,59 % contre près de 10 % dans la fonction publique de l'État). Concertation d'un mois ; rendez-vous le 11 décembre. Une reprise des négociations n'est pas confirmée.",
+      "statut": "En cours",
+      "maj": "2026-11-30",
+      "enjeu": "Un SA doit connaître le droit de grève des agents publics et la conciliation avec la continuité du service. À l'oral, savoir expliquer la rémunération : traitement indiciaire (indice × valeur du point), primes, supplément familial ; distinguer mesure générale (point d'indice) et mesure ciblée (indice minimum). À l'oral, citer des chiffres contradictoires (ministère, syndicats) en précisant leur source.",
+      "carte": {
+        "centre": "Salaires et grèves",
+        "branches": [
+          {
+            "t": "Les mobilisations",
+            "f": [
+              "5 nov. : environ 10 % de grévistes dans la fonction publique de l'État (9,89 % à la mi-journée), 4,60 % dans la territoriale",
+              "17 nov. : 2,59 % de grévistes dans la fonction publique de l'État et 1,96 % dans la territoriale, selon le ministère",
+              "Toutes les fédérations appellent à la mobilisation le 17 nov. après l'adhésion de la CFDT",
+              "17 nov. : 146 000 manifestants selon le ministère de l'Intérieur, 500 000 selon la CGT",
+              "Revendication centrale : le dégel du point d'indice",
+              "Taux de grévistes calculé par l'administration à partir des déclarations des services ; les chiffres syndicaux peuvent différer"
+            ]
+          },
+          {
+            "t": "Matignon, 13 novembre",
+            "f": [
+              "Rencontre avec les huit organisations représentatives",
+              "Discussion d'un mois sur cinq chantiers : urgence pour les bas salaires et réforme des grilles indiciaires",
+              "Nouveau rendez-vous le 11 décembre, au lendemain des élections professionnelles",
+              "Les syndicats repartent sans avancée sur les salaires ; la CFDT rejoint ensuite le mouvement",
+              "Mesure ciblée : 8 points d'indice supplémentaires sur les premiers échelons, en lien avec l'évolution du Smic (Acteurs publics)"
+            ]
+          },
+          {
+            "t": "Le point d'indice",
+            "f": [
+              "Gel confirmé pour 2027, inscrit dans le PLF",
+              "L'intersyndicale demande le dégel, puis l'indexation sur les prix",
+              "Cour des comptes : gel des avancements en 2027 (3,9 Md€), une des 18 mesures proposées",
+              "Coût d'une hausse de 1 % du point d'indice : 2,4 Md€ (Acteurs publics)",
+              "13 nov. : le gouvernement écarte une hausse générale du point d'indice"
+            ]
+          },
+          {
+            "t": "Indice minimum",
+            "f": [
+              "2 oct. : David Amiel propose de relever l'indice minimum au 1er janvier 2027",
+              "Environ 400 000 agents publics auraient un salaire de base supérieur au Smic, selon le gouvernement",
+              "Les syndicats jugent la mesure insuffisante",
+              "Environ 200 000 manifestants à l'appel de l'intersyndicale"
+            ]
+          },
+          {
+            "t": "Dans le PLF 2027",
+            "f": [
+              "Création nette d'environ 8 000 postes dans la fonction publique de l'État (Acteurs publics)",
+              "Article 73 : protection fonctionnelle étendue aux agents devant les juridictions financières",
+              "Article 75 : prépare la réforme du financement des retraites des fonctionnaires",
+              "Sénat : forfaitisation du supplément familial de traitement et réduction de la rémunération en temps partiel thérapeutique"
+            ]
+          },
+          {
+            "t": "Règles à connaître",
+            "f": [
+              "Droit de grève reconnu par le Préambule de la Constitution de 1946",
+              "Il est concilié avec la continuité du service public",
+              "Fonction publique de l'État : préavis syndical nécessaire",
+              "Certains agents peuvent être requis pour assurer la continuité du service",
+              "Retenue sur traitement pour les jours de grève"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-10-02",
+          "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2026-11-04",
+          "t": "Le Conseil commun de la fonction publique aborde la question des retraites.",
+          "v": "2026-11-18"
+        },
+        {
+          "d": "2026-11-05",
+          "t": "Journée de grève : près de 10 % de grévistes dans la fonction publique de l'État.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Matignon ouvre une concertation d'un mois ; rendez-vous le 11 décembre.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "La commission des finances du Sénat ajoute deux mesures sur les agents publics au PLF.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Le gouvernement écarte un dégel du point d'indice et retient 8 points d'indice supplémentaires pour les premiers échelons.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "Grève : 2,59 % de grévistes dans la fonction publique de l'État.",
+          "v": "2026-11-19"
+        }
+      ]
     },
     {
-     "d": "2026-11-20",
-     "t": "Début prévu de l'examen du PLF au Sénat.",
-     "v": "2026-11-19"
+      "id": "conseil-etat-classement",
+      "rubrique": "Administration de l'État",
+      "titre": "Conseil d'État : le classement ne garantit pas la nomination",
+      "resume": "Décision du 3 novembre 2026 : un candidat classé premier à un poste universitaire peut ne pas être nommé.",
+      "statut": "Terminé",
+      "maj": "2026-11-27",
+      "enjeu": "Un classement ou une liste d'aptitude ne crée pas un droit à nomination : l'administration reste liée à l'existence d'un emploi à pourvoir.",
+      "carte": {
+        "centre": "Classement et nomination",
+        "branches": [
+          {
+            "t": "La décision",
+            "f": [
+              "Conseil d'État, 3 novembre 2026, mentionnée aux tables du recueil Lebon",
+              "Recours d'un maître de conférences classé premier pour un poste de professeur à Lyon",
+              "Recours rejeté"
+            ]
+          },
+          {
+            "t": "Le raisonnement",
+            "f": [
+              "Le classement établi par l'établissement ne suffit pas à garantir la nomination",
+              "Aucun emploi n'avait été attribué à l'université Lyon 1 pour ce poste",
+              "La proposition du ministre ne peut porter que sur un poste régulièrement alloué à l'établissement"
+            ]
+          },
+          {
+            "t": "Pour le métier",
+            "f": [
+              "Un classement n'ouvre pas, en soi, un droit à nomination",
+              "Sécuriser chaque étape du recrutement et conserver les justificatifs",
+              "Illustration du contrôle du juge sur les recrutements publics"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-03",
+          "t": "Décision du Conseil d'État sur le classement d'un candidat à un poste de professeur.",
+          "v": "2026-11-17"
+        }
+      ]
     },
     {
-     "d": "2026-11-20",
-     "t": "Ouverture de la discussion générale sur le PLF 2027 au Sénat.",
-     "v": "2026-12-03"
+      "id": "g7-presidence-francaise",
+      "rubrique": "Europe et monde",
+      "titre": "Présidence française du G7 en 2026",
+      "resume": "La France préside le G7 en 2026. Les ministres des Affaires étrangères se sont réunis à Paris les 9 et 10 novembre et ont publié une déclaration conjointe, malgré des désaccords entre Américains et Européens. Une autre réunion ministérielle est prévue à Marseille.",
+      "statut": "En cours",
+      "maj": "2026-11-27",
+      "enjeu": "Savoir expliquer en deux phrases ce qu'est le G7 et ce que fait la présidence : organiser les réunions et porter des déclarations communes. Présenter le contexte international de façon neutre.",
+      "carte": {
+        "centre": "G7 2026",
+        "branches": [
+          {
+            "t": "La présidence française",
+            "f": [
+              "La France préside le G7 en 2026",
+              "Elle organise réunions et déclarations communes"
+            ]
+          },
+          {
+            "t": "Réunion de Paris",
+            "f": [
+              "Ministres des Affaires étrangères, 9 et 10 nov. 2026",
+              "Déclaration conjointe publiée (Élysée)",
+              "Ton conciliant malgré les désaccords entre Américains et Européens (Le360)"
+            ]
+          },
+          {
+            "t": "À venir",
+            "f": [
+              "Autre réunion ministérielle prévue à Marseille en novembre, date non précisée"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-09",
+          "t": "Ouverture à Paris de la réunion des ministres des Affaires étrangères du G7.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "Déclaration conjointe à l'issue de la réunion du G7 de Paris.",
+          "v": "2026-11-27"
+        }
+      ]
     },
     {
-     "d": "2026-11-26",
-     "t": "Commission mixte paritaire prévue sur le PLFSS 2027.",
-     "v": "2026-11-27"
+      "id": "justice-crises-internationales",
+      "rubrique": "Europe et monde",
+      "titre": "Justice internationale et crises humanitaires",
+      "resume": "La CIJ juge que la Birmanie a commis un génocide contre les Rohingyas ; l'ONU alerte sur le Soudan ; sommet UE-Royaume-Uni.",
+      "statut": "Terminé",
+      "maj": "2026-11-26",
+      "enjeu": "La CIJ, juridiction de l'ONU, tranche des différends entre États : un arrêt sur le génocide est un repère de culture générale internationale.",
+      "carte": {
+        "centre": "Justice et crises",
+        "branches": [
+          {
+            "t": "Rohingyas devant la CIJ",
+            "f": [
+              "19 nov. 2026 : la Birmanie a commis un génocide, par neuf voix contre six",
+              "Selon les médias, première fois que la Cour juge qu'un État a commis un génocide",
+              "Affaire introduite par la Gambie en 2019 sur le fondement de la Convention de 1948",
+              "Violences dans le nord de l'État de Rakhine",
+              "La Cour s'était déclarée compétente en juillet 2022",
+              "Arrêts obligatoires pour les États parties, sans mécanisme d'exécution propre"
+            ]
+          },
+          {
+            "t": "Soudan",
+            "f": [
+              "Guerre depuis avril 2023",
+              "Environ 15,4 millions de personnes ont un besoin urgent d'abris et de biens de première nécessité",
+              "Financement humanitaire jugé insuffisant"
+            ]
+          },
+          {
+            "t": "UE-Royaume-Uni",
+            "f": [
+              "Deuxième sommet à Bruxelles le 20 novembre 2026",
+              "Avec António Costa, Ursula von der Leyen et le Premier ministre britannique Andy Burnham"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-03",
+          "t": "La CIJ annonce son arrêt pour le 19 novembre.",
+          "v": "2026-11-15"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Arrêt de la CIJ : génocide contre les Rohingyas.",
+          "v": "2026-11-22"
+        }
+      ]
     },
     {
-     "d": "2026-11-26",
-     "t": "Issue de la commission mixte paritaire sur le PLFSS non vérifiée à ce stade.",
-     "v": "2026-12-01"
+      "id": "cybersecurite-etat",
+      "rubrique": "Administration de l'État",
+      "titre": "Cybersécurité de l'État",
+      "resume": "Après des cyberattaques contre l'État, 200 M€ ont été débloqués en urgence ; chaque ministère devrait consacrer au moins 5 % de son budget numérique à la cybersécurité dès 2027.",
+      "statut": "En cours",
+      "maj": "2026-11-25",
+      "enjeu": "La sécurité des données est un sujet de cas pratique fréquent. Connaître les bons réflexes (mots de passe, signalement d'incident), le rôle du RSSI et le lien avec la protection des données des usagers (RGPD).",
+      "carte": {
+        "centre": "Cybersécurité de l'État",
+        "branches": [
+          {
+            "t": "Moyens",
+            "f": [
+              "200 M€ débloqués en urgence après les cyberattaques",
+              "Au moins 5 % du budget numérique de chaque ministère dès 2027",
+              "Nouvelle gouvernance numérique annoncée"
+            ]
+          },
+          {
+            "t": "Gouvernance",
+            "f": [
+              "Après l'attaque contre la DGFiP, le RSSI est rattaché directement à la direction générale",
+              "L'IGF et le CGE doivent évaluer la maturité cyber des ministères économiques et financiers"
+            ]
+          },
+          {
+            "t": "Législation",
+            "f": [
+              "Un projet de loi sur la cybersécurité attend son examen au Parlement"
+            ]
+          },
+          {
+            "t": "Réflexes de l'agent",
+            "f": [
+              "Ne pas ouvrir de courriel suspect",
+              "Signaler tout incident",
+              "Protéger les données des usagers (RGPD)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-25",
+          "t": "Annonce de 200 M€ d'urgence et d'un seuil de 5 % du budget numérique pour la cybersécurité dès 2027.",
+          "v": "2026-11-25"
+        }
+      ]
     },
     {
-     "d": "2026-11-28",
-     "t": "Vote prévu au Sénat sur la première partie du PLF (éventuellement le 29).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Le Sénat adopte la première partie (recettes) du PLF 2027 par 194 voix contre 119.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
-     "v": "2026-11-28"
+      "id": "vie-chere-collectivites",
+      "rubrique": "Administration de l'État",
+      "titre": "Vie chère et congrès des maires",
+      "resume": "Cinquième week-end de manifestations contre la vie chère ; le 108e Congrès des maires s'ouvre le 24 novembre.",
+      "statut": "En cours",
+      "maj": "2026-11-15",
+      "enjeu": "Savoir situer les collectivités dans l'actualité : le Congrès de l'AMF est un rendez-vous institutionnel entre élus locaux et Gouvernement.",
+      "carte": {
+        "centre": "Vie chère et maires",
+        "branches": [
+          {
+            "t": "Acte V contre la vie chère",
+            "f": [
+              "Samedi 14 novembre, cinquième week-end consécutif",
+              "106 000 manifestants selon l'Intérieur, 219 interpellations",
+              "Appel d'une coordination de « gilets jaunes » et d'organisations de jeunesse"
+            ]
+          },
+          {
+            "t": "Congrès des maires",
+            "f": [
+              "108e congrès de l'AMF, du 24 au 26 novembre, Porte de Versailles",
+              "Premier congrès du mandat issu des élections de mars 2026",
+              "Thème : « Regagnons nos libertés »"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-14",
+          "t": "Cinquième week-end de manifestations contre la vie chère.",
+          "v": "2026-11-15"
+        },
+        {
+          "d": "2026-11-24",
+          "t": "Ouverture du 108e Congrès des maires.",
+          "v": "2026-11-15"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "elections-professionnelles-2026",
-   "rubrique": "Fonction publique",
-   "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
-   "carte": {
-    "centre": "Élections professionnelles 2026",
-    "branches": [
-     {
-      "t": "Calendrier",
-      "f": [
-       "Scrutin le 10 décembre 2026",
-       "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
-       "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
-       "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
-       "Horaires d'ouverture variables selon les ministères",
-       "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
-       "Résultats publiés à partir du 11 décembre",
-       "Répartition des sièges publiée avec les résultats, à partir du 11 décembre"
-      ]
-     },
-     {
-      "t": "Modalités de vote",
-      "f": [
-       "Vote électronique par internet obligatoire dans la fonction publique de l'État",
-       "Vote à l'urne ou par correspondance uniquement le 10 décembre",
-       "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
-       "Vote à l'urne ou par correspondance possible seulement par dérogation",
-       "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre"
-      ]
-     },
-     {
-      "t": "Cadre juridique",
-      "f": [
-       "Décret n° 2025-1430 du 30 décembre 2025",
-       "Harmonise les règles des élections et des instances de dialogue social"
-      ]
-     },
-     {
-      "t": "Rôle du SA",
-      "f": [
-       "Informer les agents et faciliter leur accès au vote",
-       "Respecter la neutralité de l'administration",
-       "La participation conditionne la représentativité syndicale",
-       "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote"
-      ]
-     },
-     {
-      "t": "Liens",
-      "f": [
-       "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
-      ]
-     },
-     {
-      "t": "Chiffres",
-      "f": [
-       "Trois versants concernés : État, territoriale, hospitalière",
-       "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
-       "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2025-07-02",
-     "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2025-12-30",
-     "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-09-28",
-     "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Publication des résultats à partir de cette date.",
-     "v": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : négociations et frappes",
-   "resume": "Dans la nuit du 1er décembre, la Russie a mené une frappe massive contre Kyiv et d'autres villes ukrainiennes, avec au moins six morts et des dizaines de blessés selon Euronews. Les discussions continuent en parallèle : Jared Kushner a évoqué des « discussions très positives » avec la partie ukrainienne, et Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité. En novembre, des pourparlers sous médiation américaine s'étaient tenus à Abou Dhabi. Aucune source consultée par la veille du 3 décembre ne faisait état d'un accord.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Présenter les faits de façon neutre et factuelle. Citer les effets du conflit pour la France : énergie, réfugiés, sanctions, soutien européen. Un SA doit mesurer les conséquences possibles sur l'action des administrations, par exemple l'accueil des déplacés ukrainiens.",
-   "carte": {
-    "centre": "Ukraine",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
-       "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
-       "Les deux camps conviennent d'un vaste échange de prisonniers",
-       "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
-       "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
-       "Délégation ukrainienne conduite par Roustem Oumerov",
-       "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
-       "Moscou refuse toute pause des combats avant un accord sur le fond",
-       "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
-       "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
-       "Désaccords majeurs persistants : territoires et garanties de sécurité",
-       "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté",
-       "Reprise des pourparlers après plus de huit mois d'interruption",
-       "Derniers cycles directs : seulement des échanges de prisonniers et de corps de militaires",
-       "Aucun accord signalé par les sources consultées (veille du 3 déc.)",
-       "Jared Kushner évoque des « discussions très positives » avec la partie ukrainienne",
-       "Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité"
-      ]
-     },
-     {
-      "t": "Sommet de Shenzhen",
-      "f": [
-       "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
-       "Environ 80 minutes, déclaration commune en quatre points",
-       "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
-       "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
-       "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
-       "Les Européens, absents, ont exprimé leur méfiance"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : l'Europe doit participer au prochain cycle de discussions",
-       "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
-       "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
-       "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur",
-       "À Abou Dhabi, rencontres séparées avec les délégations ukrainienne et américaine",
-       "Volodymyr Zelensky salue la perspective d'une association des Européens",
-       "Réunion des dirigeants de l'UE prévue le 18 déc. ; objet précis de la décision non établi"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "Frappes réciproques malgré les efforts diplomatiques",
-       "Peu de progrès selon les analystes après Abou Dhabi",
-       "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès",
-       "17 nov. : selon Euronews, la Russie temporise quand l'Europe et les États-Unis poussent à des pourparlers directs",
-       "Nuit du 1er déc. : frappe russe massive sur Kyiv et d'autres villes",
-       "Au moins six morts et des dizaines de blessés (Euronews)",
-       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones"
-      ]
-     },
-     {
-      "t": "Réaction de Kiev",
-      "f": [
-       "Zelensky critique le fait que Trump qualifie Poutine d'« ami » (selon des médias)",
-       "Il demande à Washington davantage de pression sur Moscou",
-       "Désaccords de fond : territoires et OTAN",
-       "Sommet du G20 prévu en décembre à Miami, selon les sources consultées"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-09",
-     "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers à Abou Dhabi.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Annonce de la participation européenne au prochain cycle.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Selon Euronews, la Russie temporise face à la demande de pourparlers directs de l'Europe et des États-Unis.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Réunion de la Coalition des volontaires à Berlin.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Frappe russe massive sur Kyiv et d'autres villes : au moins six morts selon Euronews.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "La veille rapporte que Zelensky critique le rapprochement affiché entre Trump et Poutine et demande plus de pression sur Moscou.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Réunion prévue des dirigeants de l'Union européenne.",
-     "v": "2026-12-05"
-    }
-   ]
-  },
-  {
-   "id": "conseil-europeen",
-   "rubrique": "Europe et monde",
-   "titre": "Conseil européen : sommets de l'automne 2026",
-   "resume": "Selon l'Élysée, Emmanuel Macron a participé les 26 et 27 novembre 2026 à un Conseil européen extraordinaire à Bruxelles. La réunion a débuté par un sommet de la zone euro sur la situation économique de l'Union. Ses résultats détaillés n'ont pas été confirmés.",
-   "statut": "Terminé",
-   "maj": "2026-12-04",
-   "enjeu": "Comprendre le rôle du Conseil européen (orientations politiques) et son lien avec l'action de l'État : fonds européens, PAC, règles budgétaires. À l'oral, distinguer Conseil européen, Conseil de l'Union européenne et Commission.",
-   "carte": {
-    "centre": "Conseil européen",
-    "branches": [
-     {
-      "t": "Sommet des 26-27 novembre",
-      "f": [
-       "Conseil européen extraordinaire à Bruxelles",
-       "Ouverture par un sommet de la zone euro",
-       "Situation économique de l'Union et déséquilibres macroéconomiques mondiaux",
-       "Priorités budgétaires de l'Union, dont le maintien du financement de la PAC",
-       "Résultats détaillés non confirmés"
-      ]
-     },
-     {
-      "t": "Repères",
-      "f": [
-       "Le Conseil européen fixe les orientations politiques",
-       "Ne pas le confondre avec le Conseil de l'Union européenne ni avec la Commission",
-       "Sommet précédent : 15 et 16 octobre 2026"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-15",
-     "t": "Conseil européen des 15 et 16 octobre 2026.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Ouverture à Bruxelles d'un Conseil européen extraordinaire (26 et 27 novembre), avec la participation d'Emmanuel Macron.",
-     "v": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "id": "dgafp-reorganisation",
-   "rubrique": "Fonction publique",
-   "titre": "DGAFP : un rôle de DRH de l'État renforcé",
-   "resume": "Un décret du 27 novembre 2026, publié au Journal officiel le 1er décembre, fait évoluer l'organisation de la Direction générale de l'administration et de la fonction publique (DGAFP). Il renforce son rôle de direction des ressources humaines (DRH) de l'État à compter du 1er janvier 2027.",
-   "statut": "À venir",
-   "maj": "2026-12-04",
-   "enjeu": "Connaître le rôle de la DGAFP : pilotage interministériel de la politique RH de l'État, statut général et dialogue social. Au cas pratique, distinguer ce qui relève de la DGAFP (cadre commun) et de la DRH du ministère (gestion locale).",
-   "carte": {
-    "centre": "DGAFP",
-    "branches": [
-     {
-      "t": "La réforme",
-      "f": [
-       "Décret du 27 novembre 2026, publié au Journal officiel le 1er décembre",
-       "Application à compter du 1er janvier 2027",
-       "Rôle de DRH de l'État renforcé grâce à de nouveaux leviers"
-      ]
-     },
-     {
-      "t": "Positionnement",
-      "f": [
-       "Son responsable, Boris Melmoux-Eude, la présente comme la « maison commune » de toute la fonction publique",
-       "Annonce faite pendant la période des élections professionnelles (3 au 10 décembre 2026)"
-      ]
-     },
-     {
-      "t": "Repères",
-      "f": [
-       "DGAFP : cadre commun, statut général, dialogue social",
-       "DRH du ministère : gestion locale"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Un décret fait évoluer l'organisation de la DGAFP et renforce son rôle de DRH de l'État.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Publication du décret au Journal officiel.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2027-01-01",
-     "t": "Entrée en vigueur prévue de la nouvelle organisation de la DGAFP.",
-     "v": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "id": "etat-prefectures",
-   "rubrique": "Administration de l'État",
-   "titre": "Préfectures, État local et numérique",
-   "resume": "Titres de séjour en attente, réforme de l'action territoriale de l'État (le préfet devient délégué territorial des opérateurs de l'État), projet de décret transformant la DITP en direction des services publics, projet de loi cybersécurité.",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. À l'oral, savoir expliquer qui dirige les services déconcentrés et pourquoi la coordination locale sert la cohérence et la proximité. Distinguer un projet de décret d'un texte publié au Journal officiel.",
-   "carte": {
-    "centre": "État local et préfectures",
-    "branches": [
-     {
-      "t": "Titres de séjour",
-      "f": [
-       "930 000 dossiers en attente en avril 2026, délai moyen de 117 jours",
-       "Objectif du plan de printemps : 55 jours",
-       "500 vacataires en préfecture, reconduction possible en 2027",
-       "Automatisation du renouvellement des attestations provisoires"
-      ]
-     },
-     {
-      "t": "Action territoriale de l'État",
-      "f": [
-       "Réforme présentée à Chartres le 8 juillet 2025, trois décrets du 31 juillet 2025",
-       "Le préfet renforcé comme chef de l'action de l'État dans le département",
-       "Le préfet devient délégué territorial des opérateurs de l'État",
-       "Le préfet coordonne au niveau local les services de l'État et les opérateurs",
-       "Il est associé à la nomination des chefs de services de l'État dans le département et la région",
-       "Les projets d'implantation de services publics de l'État sont soumis à son avis",
-       "Règles précisées par des décrets et une circulaire",
-       "Projet de loi sur l'État local déposé au Sénat le 20 mai 2026",
-       "France Simplification : 520 dossiers de préfets, 423 réponses"
-      ]
-     },
-     {
-      "t": "Transformation publique",
-      "f": [
-       "Projet de décret : la DITP deviendrait la direction des services publics, au périmètre élargi",
-       "Le réseau France Services reste piloté par l'ANCT",
-       "Pierre Bouillon, ancien directeur du programme France services, préfigure la future direction",
-       "Annonce d'une autorité numérique de l'État, ARIANE, rattachée au Premier ministre",
-       "Publication du décret au Journal officiel non confirmée à ce jour",
-       "Délégué interministériel rattaché au Premier ministre",
-       "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations"
-      ]
-     },
-     {
-      "t": "Cybersécurité",
-      "f": [
-       "Projet de loi Résilience : transpose NIS 2 et la directive REC, adapte DORA",
-       "Secteurs soumis : de 6 à 18, soit près de 15 000 entités",
-       "Régions, départements et communes de plus de 30 000 habitants concernés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2025-07-08",
-     "t": "Réforme de l'action territoriale de l'État présentée à Chartres : le préfet devient délégué territorial des opérateurs.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-02",
-     "t": "Le ministre de l'Intérieur présente la résorption des titres de séjour comme une priorité.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "L'Assemblée commence l'examen du projet de loi Résilience.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "La future direction de la transformation publique est confirmée.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Un projet de décret prévoit de transformer la DITP en direction des services publics.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "droit-de-greve-agents-publics",
-   "rubrique": "Droit administratif",
-   "titre": "Droit de grève des agents publics : le contrôle du juge",
-   "resume": "Par une décision du 18 novembre 2026, le Conseil d'État a annulé partiellement une note de service du 5 juillet 2024 relative aux douanes. L'interdiction du droit de grève à tous les agents de la surveillance au niveau « urgence attentat » est jugée disproportionnée. Des limites restent possibles pour certaines missions de sécurité.",
-   "statut": "Terminé",
-   "maj": "2026-12-03",
-   "enjeu": "Le droit de grève est reconnu aux agents publics, mais peut être limité pour assurer la continuité du service public. Le juge contrôle que la limite est proportionnée et justifiée par les nécessités du service. Bon exemple de contrôle de proportionnalité à citer à l'oral.",
-   "carte": {
-    "centre": "Droit de grève",
-    "branches": [
-     {
-      "t": "La décision",
-      "f": [
-       "Conseil d'État, 18 novembre 2026",
-       "Note de service du 5 juillet 2024 relative aux douanes",
-       "Annulation partielle de la note"
-      ]
-     },
-     {
-      "t": "Ce qui est censuré",
-      "f": [
-       "Interdiction de la grève à la totalité des agents de la surveillance des douanes",
-       "Niveau concerné : « urgence attentat »",
-       "Interdiction générale jugée disproportionnée"
-      ]
-     },
-     {
-      "t": "Ce qui reste possible",
-      "f": [
-       "Limiter la grève pour certaines missions de sécurité"
-      ]
-     },
-     {
-      "t": "À retenir",
-      "f": [
-       "Droit de grève reconnu aux agents publics",
-       "Conciliation avec la continuité du service public",
-       "Contrôle de proportionnalité par le juge"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2024-07-05",
-     "t": "Note de service relative aux douanes, ensuite contestée sur le droit de grève.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le Conseil d'État annule l'interdiction générale de la grève pour les agents de la surveillance des douanes au niveau « urgence attentat ».",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Acteurs publics publie l'information sur la décision.",
-     "v": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "cop31",
-   "rubrique": "Europe et monde",
-   "titre": "COP31 à Antalya",
-   "resume": "La COP31 d'Antalya, prévue du 9 au 20 novembre et prolongée, s'est close le 22 novembre sans accord sur une déclaration commune. Selon Ouest-France, le texte omettait les énergies fossiles et l'Union européenne s'y est opposée. Le secrétaire général de l'ONU s'est dit « profondément déçu » (franceinfo).",
-   "statut": "Terminé",
-   "maj": "2026-12-02",
-   "enjeu": "Retenir le fonctionnement par consensus des COP et la position de l'Union européenne. Distinguer la présidence formelle et la conduite des négociations. À l'oral, rattacher l'actualité aux politiques nationales de transition écologique.",
-   "carte": {
-    "centre": "COP31",
-    "branches": [
-     {
-      "t": "Cadre",
-      "f": [
-       "Antalya (Turquie), du 9 au 20 novembre 2026",
-       "La Turquie accueille et préside ; l'Australie conduit les négociations",
-       "Décision finale à adopter par près de 200 pays"
-      ]
-     },
-     {
-      "t": "Points de blocage",
-      "f": [
-       "Querelle précoce sur les financements",
-       "Premier projet du 16 nov. : accélérer la sortie du charbon, du pétrole et du gaz",
-       "Projet suivant : plus aucune mention explicite du charbon, du pétrole ni du gaz",
-       "Projet du 19 nov. : plus de mention de la sortie des énergies fossiles, texte deux fois plus court",
-       "Greenpeace critique l'absence de voie claire de sortie",
-       "Les ONG dénoncent un recul qui rappelle la COP30 de Belém"
-      ]
-     },
-     {
-      "t": "Clôture",
-      "f": [
-       "Séance de clôture le 22 novembre, après des prolongations",
-       "Pas d'accord sur une déclaration commune",
-       "Texte sans les énergies fossiles, opposition de l'UE (Ouest-France)",
-       "Secrétaire général de l'ONU « profondément déçu » (franceinfo)",
-       "Conseil Environnement de l'UE prévu le 11 décembre pour faire le point"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Ouverture de la COP31 à Antalya.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Premier projet de décision de la présidence.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Nouveau projet de décision sans mention de la sortie des énergies fossiles.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Date de clôture prévue, avec un projet de décision allégé.",
-     "v": "2026-11-19"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Clôture de la COP31 sans accord sur une déclaration commune.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Conseil Environnement de l'UE prévu pour faire le point sur la COP31.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "rupture-conventionnelle",
-   "rubrique": "Fonction publique",
-   "titre": "La rupture conventionnelle dans la fonction publique",
-   "resume": "Jusque-là expérimentale pour les fonctionnaires, la rupture conventionnelle est pérennisée pour les trois versants (État, territoriale, hospitalière) à la suite de la loi de finances pour 2026. Elle permet à l'agent et à son employeur de convenir d'un commun accord de la fin de la relation de travail. Les contractuels en CDI y avaient déjà accès.",
-   "statut": "Rappels",
-   "maj": "2026-12-02",
-   "enjeu": "À l'oral, distinguer rupture conventionnelle, démission, détachement et disponibilité, et citer le principe : accord des deux parties, procédure encadrée, indemnité. En cas pratique, orienter l'agent vers la bonne procédure et le bon interlocuteur RH sans promettre de décision.",
-   "carte": {
-    "centre": "Rupture conventionnelle",
-    "branches": [
-     {
-      "t": "Le principe",
-      "f": [
-       "Fin de la relation de travail d'un commun accord",
-       "Distincte de la démission et du licenciement"
-      ]
-     },
-     {
-      "t": "Historique",
-      "f": [
-       "Expérimentée à partir de 2020",
-       "Pérennisée à la suite de la loi de finances pour 2026",
-       "Rappel sur fonction-publique.gouv.fr le 7 août 2026"
-      ]
-     },
-     {
-      "t": "Bénéficiaires",
-      "f": [
-       "Fonctionnaires des trois versants : État, territoriale, hospitalière",
-       "Contractuels en CDI, qui y avaient déjà accès, sous une autre forme"
-      ]
-     },
-     {
-      "t": "La procédure",
-      "f": [
-       "Un entretien",
-       "Une convention",
-       "Une indemnité spécifique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2020-01-01",
-     "t": "Début de l'expérimentation de la rupture conventionnelle dans la fonction publique.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-08-07",
-     "t": "Fonction-publique.gouv.fr rappelle la pérennisation du dispositif après la loi de finances pour 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "La veille relève, d'après fonction-publique.gouv.fr, la pérennisation de la rupture conventionnelle pour les fonctionnaires des trois versants.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "deontologie-neutralite",
-   "rubrique": "Fonction publique",
-   "titre": "Déontologie, neutralité et intégrité des agents publics",
-   "resume": "Circulaire sur la période électorale, projet de décret sur les activités pour une entité étrangère, réforme de la HATVP. Rappel des droits et obligations du fonctionnaire en période de tensions sociales et budgétaires.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Neutralité, devoir de réserve, conflits d'intérêts : ces notions déontologiques sont attendues à l'oral, avec des situations concrètes.",
-   "carte": {
-    "centre": "Déontologie des agents",
-    "branches": [
-     {
-      "t": "Période électorale",
-      "f": [
-       "Circulaire de la DGAFP du 6 novembre 2026",
-       "Règles applicables aux agents publics civils en période électorale ou titulaires d'un mandat électif",
-       "Elle actualise les règles avant la présidentielle de 2027"
-      ]
-     },
-     {
-      "t": "Ingérences étrangères",
-      "f": [
-       "Projet de décret examiné par le CCFP le 4 novembre",
-       "Contrôle des activités exercées pour une entité étrangère",
-       "S'inscrit dans la loi du 25 juillet 2024 ; texte non encore publié"
-      ]
-     },
-     {
-      "t": "HATVP",
-      "f": [
-       "Deux projets de loi (ordinaire et organique) : elle deviendrait la Haute Autorité pour l'intégrité publique",
-       "Astreinte administrative annoncée à 500 € par jour pour défaut de déclaration",
-       "Ils portent aussi sur le lobbying et le pantouflage ; examen d'abord au Sénat"
-      ]
-     },
-     {
-      "t": "Autres repères",
-      "f": [
-       "Rupture conventionnelle pérennisée pour les trois versants",
-       "Parcours de formation à la transition écologique de tous les agents : trois modules"
-      ]
-     },
-     {
-      "t": "Droits et obligations (rappel)",
-      "f": [
-       "Droits : liberté d'opinion, droit syndical, droit de grève, protection fonctionnelle",
-       "Obligations : dignité, impartialité, intégrité, neutralité, laïcité",
-       "Règles rassemblées dans le code général de la fonction publique (2022)",
-       "Obéissance hiérarchique, sauf ordre manifestement illégal et de nature à compromettre gravement un intérêt public",
-       "À l'oral : illustrer par des cas concrets (usager difficile, ordre contestable, réseaux sociaux)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-04",
-     "t": "Le CCFP examine le projet de décret sur les activités pour entité étrangère.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Circulaire de la DGAFP sur les règles applicables avant la présidentielle de 2027.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Conseil des ministres : deux projets de loi sur la HATVP.",
-     "v": "2026-11-15"
-    }
-   ]
-  },
-  {
-   "id": "remunerations-greves",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires et grèves dans la fonction publique",
-   "resume": "Point d'indice gelé pour 2027. Le 13 novembre, le gouvernement a écarté un dégel et retenu une mesure ciblée : 8 points d'indice supplémentaires sur les premiers échelons, en lien avec le Smic. La grève du 17 novembre a moins mobilisé que celle du 5 (2,59 % contre près de 10 % dans la fonction publique de l'État). Concertation d'un mois ; rendez-vous le 11 décembre. Une reprise des négociations n'est pas confirmée.",
-   "statut": "En cours",
-   "maj": "2026-11-30",
-   "enjeu": "Un SA doit connaître le droit de grève des agents publics et la conciliation avec la continuité du service. À l'oral, savoir expliquer la rémunération : traitement indiciaire (indice × valeur du point), primes, supplément familial ; distinguer mesure générale (point d'indice) et mesure ciblée (indice minimum). À l'oral, citer des chiffres contradictoires (ministère, syndicats) en précisant leur source.",
-   "carte": {
-    "centre": "Salaires et grèves",
-    "branches": [
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "5 nov. : environ 10 % de grévistes dans la fonction publique de l'État (9,89 % à la mi-journée), 4,60 % dans la territoriale",
-       "17 nov. : 2,59 % de grévistes dans la fonction publique de l'État et 1,96 % dans la territoriale, selon le ministère",
-       "Toutes les fédérations appellent à la mobilisation le 17 nov. après l'adhésion de la CFDT",
-       "17 nov. : 146 000 manifestants selon le ministère de l'Intérieur, 500 000 selon la CGT",
-       "Revendication centrale : le dégel du point d'indice",
-       "Taux de grévistes calculé par l'administration à partir des déclarations des services ; les chiffres syndicaux peuvent différer"
-      ]
-     },
-     {
-      "t": "Matignon, 13 novembre",
-      "f": [
-       "Rencontre avec les huit organisations représentatives",
-       "Discussion d'un mois sur cinq chantiers : urgence pour les bas salaires et réforme des grilles indiciaires",
-       "Nouveau rendez-vous le 11 décembre, au lendemain des élections professionnelles",
-       "Les syndicats repartent sans avancée sur les salaires ; la CFDT rejoint ensuite le mouvement",
-       "Mesure ciblée : 8 points d'indice supplémentaires sur les premiers échelons, en lien avec l'évolution du Smic (Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Le point d'indice",
-      "f": [
-       "Gel confirmé pour 2027, inscrit dans le PLF",
-       "L'intersyndicale demande le dégel, puis l'indexation sur les prix",
-       "Cour des comptes : gel des avancements en 2027 (3,9 Md€), une des 18 mesures proposées",
-       "Coût d'une hausse de 1 % du point d'indice : 2,4 Md€ (Acteurs publics)",
-       "13 nov. : le gouvernement écarte une hausse générale du point d'indice"
-      ]
-     },
-     {
-      "t": "Indice minimum",
-      "f": [
-       "2 oct. : David Amiel propose de relever l'indice minimum au 1er janvier 2027",
-       "Environ 400 000 agents publics auraient un salaire de base supérieur au Smic, selon le gouvernement",
-       "Les syndicats jugent la mesure insuffisante",
-       "Environ 200 000 manifestants à l'appel de l'intersyndicale"
-      ]
-     },
-     {
-      "t": "Dans le PLF 2027",
-      "f": [
-       "Création nette d'environ 8 000 postes dans la fonction publique de l'État (Acteurs publics)",
-       "Article 73 : protection fonctionnelle étendue aux agents devant les juridictions financières",
-       "Article 75 : prépare la réforme du financement des retraites des fonctionnaires",
-       "Sénat : forfaitisation du supplément familial de traitement et réduction de la rémunération en temps partiel thérapeutique"
-      ]
-     },
-     {
-      "t": "Règles à connaître",
-      "f": [
-       "Droit de grève reconnu par le Préambule de la Constitution de 1946",
-       "Il est concilié avec la continuité du service public",
-       "Fonction publique de l'État : préavis syndical nécessaire",
-       "Certains agents peuvent être requis pour assurer la continuité du service",
-       "Retenue sur traitement pour les jours de grève"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "Le Conseil commun de la fonction publique aborde la question des retraites.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de grève : près de 10 % de grévistes dans la fonction publique de l'État.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Matignon ouvre une concertation d'un mois ; rendez-vous le 11 décembre.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "La commission des finances du Sénat ajoute deux mesures sur les agents publics au PLF.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le gouvernement écarte un dégel du point d'indice et retient 8 points d'indice supplémentaires pour les premiers échelons.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève : 2,59 % de grévistes dans la fonction publique de l'État.",
-     "v": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "id": "conseil-etat-classement",
-   "rubrique": "Administration de l'État",
-   "titre": "Conseil d'État : le classement ne garantit pas la nomination",
-   "resume": "Décision du 3 novembre 2026 : un candidat classé premier à un poste universitaire peut ne pas être nommé.",
-   "statut": "Terminé",
-   "maj": "2026-11-27",
-   "enjeu": "Un classement ou une liste d'aptitude ne crée pas un droit à nomination : l'administration reste liée à l'existence d'un emploi à pourvoir.",
-   "carte": {
-    "centre": "Classement et nomination",
-    "branches": [
-     {
-      "t": "La décision",
-      "f": [
-       "Conseil d'État, 3 novembre 2026, mentionnée aux tables du recueil Lebon",
-       "Recours d'un maître de conférences classé premier pour un poste de professeur à Lyon",
-       "Recours rejeté"
-      ]
-     },
-     {
-      "t": "Le raisonnement",
-      "f": [
-       "Le classement établi par l'établissement ne suffit pas à garantir la nomination",
-       "Aucun emploi n'avait été attribué à l'université Lyon 1 pour ce poste",
-       "La proposition du ministre ne peut porter que sur un poste régulièrement alloué à l'établissement"
-      ]
-     },
-     {
-      "t": "Pour le métier",
-      "f": [
-       "Un classement n'ouvre pas, en soi, un droit à nomination",
-       "Sécuriser chaque étape du recrutement et conserver les justificatifs",
-       "Illustration du contrôle du juge sur les recrutements publics"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-03",
-     "t": "Décision du Conseil d'État sur le classement d'un candidat à un poste de professeur.",
-     "v": "2026-11-17"
-    }
-   ]
-  },
-  {
-   "id": "g7-presidence-francaise",
-   "rubrique": "Europe et monde",
-   "titre": "Présidence française du G7 en 2026",
-   "resume": "La France préside le G7 en 2026. Les ministres des Affaires étrangères se sont réunis à Paris les 9 et 10 novembre et ont publié une déclaration conjointe, malgré des désaccords entre Américains et Européens. Une autre réunion ministérielle est prévue à Marseille.",
-   "statut": "En cours",
-   "maj": "2026-11-27",
-   "enjeu": "Savoir expliquer en deux phrases ce qu'est le G7 et ce que fait la présidence : organiser les réunions et porter des déclarations communes. Présenter le contexte international de façon neutre.",
-   "carte": {
-    "centre": "G7 2026",
-    "branches": [
-     {
-      "t": "La présidence française",
-      "f": [
-       "La France préside le G7 en 2026",
-       "Elle organise réunions et déclarations communes"
-      ]
-     },
-     {
-      "t": "Réunion de Paris",
-      "f": [
-       "Ministres des Affaires étrangères, 9 et 10 nov. 2026",
-       "Déclaration conjointe publiée (Élysée)",
-       "Ton conciliant malgré les désaccords entre Américains et Européens (Le360)"
-      ]
-     },
-     {
-      "t": "À venir",
-      "f": [
-       "Autre réunion ministérielle prévue à Marseille en novembre, date non précisée"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Ouverture à Paris de la réunion des ministres des Affaires étrangères du G7.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Déclaration conjointe à l'issue de la réunion du G7 de Paris.",
-     "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "justice-crises-internationales",
-   "rubrique": "Europe et monde",
-   "titre": "Justice internationale et crises humanitaires",
-   "resume": "La CIJ juge que la Birmanie a commis un génocide contre les Rohingyas ; l'ONU alerte sur le Soudan ; sommet UE-Royaume-Uni.",
-   "statut": "Terminé",
-   "maj": "2026-11-26",
-   "enjeu": "La CIJ, juridiction de l'ONU, tranche des différends entre États : un arrêt sur le génocide est un repère de culture générale internationale.",
-   "carte": {
-    "centre": "Justice et crises",
-    "branches": [
-     {
-      "t": "Rohingyas devant la CIJ",
-      "f": [
-       "19 nov. 2026 : la Birmanie a commis un génocide, par neuf voix contre six",
-       "Selon les médias, première fois que la Cour juge qu'un État a commis un génocide",
-       "Affaire introduite par la Gambie en 2019 sur le fondement de la Convention de 1948",
-       "Violences dans le nord de l'État de Rakhine",
-       "La Cour s'était déclarée compétente en juillet 2022",
-       "Arrêts obligatoires pour les États parties, sans mécanisme d'exécution propre"
-      ]
-     },
-     {
-      "t": "Soudan",
-      "f": [
-       "Guerre depuis avril 2023",
-       "Environ 15,4 millions de personnes ont un besoin urgent d'abris et de biens de première nécessité",
-       "Financement humanitaire jugé insuffisant"
-      ]
-     },
-     {
-      "t": "UE-Royaume-Uni",
-      "f": [
-       "Deuxième sommet à Bruxelles le 20 novembre 2026",
-       "Avec António Costa, Ursula von der Leyen et le Premier ministre britannique Andy Burnham"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-03",
-     "t": "La CIJ annonce son arrêt pour le 19 novembre.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ : génocide contre les Rohingyas.",
-     "v": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "id": "cybersecurite-etat",
-   "rubrique": "Administration de l'État",
-   "titre": "Cybersécurité de l'État",
-   "resume": "Après des cyberattaques contre l'État, 200 M€ ont été débloqués en urgence ; chaque ministère devrait consacrer au moins 5 % de son budget numérique à la cybersécurité dès 2027.",
-   "statut": "En cours",
-   "maj": "2026-11-25",
-   "enjeu": "La sécurité des données est un sujet de cas pratique fréquent. Connaître les bons réflexes (mots de passe, signalement d'incident), le rôle du RSSI et le lien avec la protection des données des usagers (RGPD).",
-   "carte": {
-    "centre": "Cybersécurité de l'État",
-    "branches": [
-     {
-      "t": "Moyens",
-      "f": [
-       "200 M€ débloqués en urgence après les cyberattaques",
-       "Au moins 5 % du budget numérique de chaque ministère dès 2027",
-       "Nouvelle gouvernance numérique annoncée"
-      ]
-     },
-     {
-      "t": "Gouvernance",
-      "f": [
-       "Après l'attaque contre la DGFiP, le RSSI est rattaché directement à la direction générale",
-       "L'IGF et le CGE doivent évaluer la maturité cyber des ministères économiques et financiers"
-      ]
-     },
-     {
-      "t": "Législation",
-      "f": [
-       "Un projet de loi sur la cybersécurité attend son examen au Parlement"
-      ]
-     },
-     {
-      "t": "Réflexes de l'agent",
-      "f": [
-       "Ne pas ouvrir de courriel suspect",
-       "Signaler tout incident",
-       "Protéger les données des usagers (RGPD)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-25",
-     "t": "Annonce de 200 M€ d'urgence et d'un seuil de 5 % du budget numérique pour la cybersécurité dès 2027.",
-     "v": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "id": "vie-chere-collectivites",
-   "rubrique": "Administration de l'État",
-   "titre": "Vie chère et congrès des maires",
-   "resume": "Cinquième week-end de manifestations contre la vie chère ; le 108e Congrès des maires s'ouvre le 24 novembre.",
-   "statut": "En cours",
-   "maj": "2026-11-15",
-   "enjeu": "Savoir situer les collectivités dans l'actualité : le Congrès de l'AMF est un rendez-vous institutionnel entre élus locaux et Gouvernement.",
-   "carte": {
-    "centre": "Vie chère et maires",
-    "branches": [
-     {
-      "t": "Acte V contre la vie chère",
-      "f": [
-       "Samedi 14 novembre, cinquième week-end consécutif",
-       "106 000 manifestants selon l'Intérieur, 219 interpellations",
-       "Appel d'une coordination de « gilets jaunes » et d'organisations de jeunesse"
-      ]
-     },
-     {
-      "t": "Congrès des maires",
-      "f": [
-       "108e congrès de l'AMF, du 24 au 26 novembre, Porte de Versailles",
-       "Premier congrès du mandat issu des élections de mars 2026",
-       "Thème : « Regagnons nos libertés »"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-14",
-     "t": "Cinquième week-end de manifestations contre la vie chère.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Ouverture du 108e Congrès des maires.",
-     "v": "2026-11-15"
-    }
-   ]
-  }
- ]
+  ]
 }
