@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-07",
+ "titre": "Élections professionnelles jeudi, réforme de l'État local à l'Assemblée, rappel sur le budget 2027 et crises internationales",
+ "chapo": "Les élections professionnelles des trois versants de la fonction publique se tiennent jeudi 10 décembre 2026, avec un vote électronique ouvert depuis le 3 décembre. Le même jour, l'Assemblée nationale doit examiner en séance un texte sur l'efficacité de l'État au niveau local, qui renforce le rôle du préfet. À l'international, les frappes russes sur Kiev et l'épidémie d'Ebola en République démocratique du Congo dominent l'actualité du week-end.",
+ "chiffres": [
+  {
+   "valeur": "5,8 millions",
+   "libelle": "agents publics appelés à voter le 10 décembre 2026 selon le ministère de la fonction publique"
+  },
+  {
+   "valeur": "3 au 10 décembre",
+   "libelle": "période des opérations de vote électronique dans la fonction publique de l'État"
+  },
+  {
+   "valeur": "n° 3210",
+   "libelle": "numéro du projet de loi de finances pour 2027, enregistré à l'Assemblée nationale le 1er octobre 2026"
+  },
+  {
+   "valeur": "8 morts",
+   "libelle": "bilan minimal des frappes russes sur Kiev le 6 décembre selon franceinfo"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Élections professionnelles : le scrutin a lieu jeudi 10 décembre dans les trois versants",
+   "resume": "Les élections professionnelles de la fonction publique se tiennent le jeudi 10 décembre 2026 dans les trois versants : État, territoriale et hospitalière. Le ministère annonce 5,8 millions d'agents appelés à voter. Dans la fonction publique de l'État, le vote se fait surtout par internet, avec des opérations de vote électronique du 3 au 10 décembre 2026. Le vote à l'urne ne peut se tenir que le 10 décembre. Les mandats des représentants dans les conseils supérieurs, dont le conseil commun de la fonction publique, sont aussi renouvelés. Les règles sont harmonisées entre les trois versants par le décret n° 2025-1430 du 30 décembre 2025.",
+   "enjeu": "Un futur SA doit savoir que ces élections déterminent la représentativité des organisations syndicales et donc leur poids dans le dialogue social. Au cas pratique, on peut vous demander d'informer les agents d'un service et de garantir leur accès au vote.",
+   "sources": [
+    {
+     "nom": "fonction-publique.gouv.fr, Les élections professionnelles 2026 (consulté le 7 décembre 2026)",
+     "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026"
+    },
+    {
+     "nom": "service-public.gouv.fr, Représentants du personnel (consulté le 7 décembre 2026)",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19155"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La date du 10 décembre 2026 a été fixée pour renouveler les instances de représentation du personnel dans les trois versants de la fonction publique. Le décret n° 2025-1430 du 30 décembre 2025 harmonise les règles applicables à ce scrutin. Dans la fonction publique de l'État, le vote électronique est la modalité principale. Le scrutin se tient dans un contexte social marqué, selon des organisations syndicales, par des revendications salariales.",
+    "acteurs": [
+     "Ministère chargé de la fonction publique et DGAFP : organisation et information sur le scrutin",
+     "Organisations syndicales : présentent les listes et candidats",
+     "Agents publics : électeurs",
+     "Services RH des administrations : listes électorales, information des agents",
+     "Conseil commun de la fonction publique : instance dont les représentants sont renouvelés"
+    ],
+    "notions": [
+     {
+      "terme": "Représentativité syndicale",
+      "def": "Poids d'une organisation syndicale, mesuré par les résultats aux élections, qui conditionne sa participation à la négociation."
+     },
+     {
+      "terme": "Comité social d'administration (CSA)",
+      "def": "Instance de dialogue social de la fonction publique de l'État, compétente sur l'organisation et le fonctionnement des services."
+     },
+     {
+      "terme": "Vote électronique",
+      "def": "Vote par internet sur une période déterminée, qui complète ou remplace le vote à l'urne."
+     }
+    ],
+    "analyse": "Pour un cadre intermédiaire, ce scrutin implique d'informer les agents, de faciliter leur participation et de rester neutre. Le calendrier du vote électronique impose de vérifier que chaque agent, y compris en télétravail ou en congé, a reçu ses identifiants. Les résultats influenceront les relations entre l'administration et les syndicats pour les années suivantes.",
+    "situation": {
+     "cas": "Secrétaire administratif en préfecture, vous constatez que plusieurs agents de votre bureau n'ont pas reçu leurs identifiants de vote.",
+     "demarche": [
+      "Identifier les agents concernés et vérifier leur inscription sur la liste électorale",
+      "Alerter sans délai le service RH ou le bureau du scrutin",
+      "Informer les agents des modalités de rattrapage prévues",
+      "Rester neutre et ne pas influencer le vote",
+      "Rendre compte à votre chef de bureau"
+     ]
+    },
+    "questions": [
+     "À quoi servent les élections professionnelles ?",
+     "Quel est le rôle d'un encadrant le jour du scrutin ?",
+     "Que signifie la notion de représentativité syndicale ?"
+    ],
+    "themes": [
+     "T09",
+     "T07",
+     "T15"
+    ]
+   }
+  },
+  {
+   "theme": "Administration de l'État",
+   "titre": "Efficacité de l'État au niveau local : un texte examiné en séance à l'Assemblée le 10 décembre",
+   "resume": "Selon la presse spécialisée, la commission des lois de l'Assemblée nationale a adopté le 1er décembre 2026 une proposition de loi de la députée Blandine Brocard sur l'efficacité de l'État au niveau local. Le texte reprend le régime d'un projet de loi retiré en juin. Son examen en séance est prévu le 10 décembre. Il renforce le rôle du préfet, notamment comme délégué territorial des agences de l'État, disposition que le Conseil d'État avait validée dans un avis du 7 mai 2026. Le 10 juillet 2026, le Conseil d'État avait aussi rejeté le recours d'un syndicat contre le décret confiant aux préfets la gestion de certains actes RH des agents de l'administration territoriale de l'État.",
+   "enjeu": "Un SA en préfecture ou en service déconcentré est directement concerné par le renforcement de l'autorité du préfet. À l'oral, il faut savoir expliquer simplement le rôle du préfet et la différence entre déconcentration et décentralisation.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, Réforme de l'État local, premier feu vert à l'Assemblée (consulté le 7 décembre 2026)",
+     "url": "https://acteurspublics.fr/articles/recentree-sur-les-prefets-apres-le-retrait-du-volet-ademe-la-reforme-de-letat-local-obtient-un-premier-feu-vert-a-lassemblee/"
+    },
+    {
+     "nom": "Acteurs publics, La justice valide le transfert de la gestion RH aux préfectures (consulté le 7 décembre 2026)",
+     "url": "https://acteurspublics.fr/articles/la-justice-valide-le-transfert-de-la-gestion-rh-des-services-deconcentres-aux-prefectures/"
+    },
+    {
+     "nom": "Vie publique, Action territoriale de l'État : le préfet voit son autorité renforcée (consulté le 7 décembre 2026)",
+     "url": "https://www.vie-publique.fr/en-bref/299535-action-territoriale-de-letat-le-prefet-voit-son-autorite-renforcee"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Budget : où en est le projet de loi de finances pour 2027 ?",
+   "resume": "Le projet de loi de finances (PLF) pour 2027 a été enregistré à l'Assemblée nationale le 1er octobre 2026 sous le numéro 3210, au nom du Premier ministre Sébastien Lecornu. Une commission mixte paritaire (CMP) s'est réunie le 20 novembre 2026 au Sénat, mais elle portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Aucune CMP sur le PLF 2027 n'est confirmée à ce jour dans les sources consultées. Pour mémoire, la CMP du budget 2026 avait eu lieu le 19 décembre 2025.",
+   "enjeu": "Il faut savoir distinguer loi de finances initiale et loi de finances de fin de gestion, et expliquer le rôle de la CMP. Le budget conditionne les moyens de tous les services de l'État.",
+   "sources": [
+    {
+     "nom": "Assemblée nationale, Projet de loi de finances pour 2027, n° 3210 (consulté le 7 décembre 2026)",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3210.html"
+    },
+    {
+     "nom": "Sénat, Projet de loi de finances de fin de gestion pour 2026 (consulté le 7 décembre 2026)",
+     "url": "https://www.senat.fr/leg/pjl26-187.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : nouvelles frappes russes sur Kiev, sur fond de tensions autour de Kaliningrad",
+   "resume": "Selon franceinfo, des frappes russes sur Kiev ont fait au moins huit morts le 6 décembre 2026. Le même jour, le chef de la diplomatie française a déclaré depuis la Lituanie que les Européens n'ont pas l'intention d'isoler l'exclave russe de Kaliningrad ni d'ambition territoriale sur le continent. Les résultats de recherche consultés ne permettent pas de confirmer l'état des négociations de paix en cours. Ces informations proviennent de pages de direct et de revues de presse et peuvent évoluer.",
+   "enjeu": "Un SA doit pouvoir situer la position de la France et de l'Union européenne face au conflit en Ukraine. Les répercussions touchent l'énergie, l'accueil des réfugiés et la sécurité des administrations.",
+   "sources": [
+    {
+     "nom": "franceinfo, Monde, actualité du 6 décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/"
+    },
+    {
+     "nom": "Euronews, L'info du jour, 6 décembre 2026",
+     "url": "https://fr.euronews.com/video/2026/12/06/linfo-du-jour-6-decembre-2026-soir"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "République démocratique du Congo : l'OMS alerte sur l'épidémie d'Ebola",
+   "resume": "L'Organisation mondiale de la santé (OMS) a averti que la violence en République démocratique du Congo rend presque impossible la lutte contre l'épidémie d'Ebola, selon la revue de l'actualité franceinfo du 6 décembre 2026. Les sources consultées ne donnent pas ici de bilan chiffré vérifié. Il s'agit d'un enjeu de santé mondiale mêlant insécurité, accès aux soins et risque de propagation.",
+   "enjeu": "La santé mondiale illustre le lien entre sécurité et action humanitaire. Un SA peut être interrogé sur le rôle des organisations internationales et sur les dispositifs de veille sanitaire en France.",
+   "sources": [
+    {
+     "nom": "franceinfo, Monde, actualité du 6 décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes secrétaire administratif en préfecture. À trois jours des élections professionnelles, un agent vous dit ne pas avoir reçu ses identifiants de vote électronique. Que faites-vous, et quelle est votre posture en tant qu'encadrant ?",
+ "genere": "2026-12-07T15:30:00+01:00"
+}
