@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-07",
+ "titre": "Budget 2027 au Sénat, élections professionnelles du 10 décembre, régie de l'eau en Guadeloupe et RSA : les points à retenir",
+ "chapo": "Le Sénat a réduit l'effort demandé aux collectivités dans le budget 2027, mais le Gouvernement maintient son niveau initial et le débat se poursuit. Les agents publics, dont ceux de la fonction publique territoriale, achèvent le 10 décembre leurs élections professionnelles. En Guadeloupe, la régie Archipel'Eau doit reprendre l'exploitation du service de l'eau au 1er janvier 2027.",
+ "chiffres": [
+  {
+   "valeur": "5,5 Md€",
+   "libelle": "effort demandé aux collectivités par le Gouvernement dans le budget 2027 (Localtis, 30/11/2026)"
+  },
+  {
+   "valeur": "un peu plus de 2 Md€",
+   "libelle": "effort retenu par le Sénat dans sa version du volet recettes"
+  },
+  {
+   "valeur": "5,8 millions",
+   "libelle": "agents publics appelés à voter aux élections professionnelles (tous versants)"
+  },
+  {
+   "valeur": "18,5 %",
+   "libelle": "participation interministérielle au 4 décembre 2026, contre 14,7 % en 2022"
+  },
+  {
+   "valeur": "1er janvier 2027",
+   "libelle": "démarrage annoncé de la régie Archipel'Eau en Guadeloupe"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 : le Sénat divise par plus de deux l'effort demandé aux collectivités",
+   "resume": "Le 29 novembre 2026, le Sénat a adopté le volet « recettes » du projet de loi de finances pour 2027, par 194 voix contre 119. Le Gouvernement demande 5,5 milliards d'euros d'effort aux collectivités ; le Sénat le ramène à un peu plus de 2 milliards. La baisse du remboursement de la TVA sur les investissements (FCTVA), qui devait rapporter 2,1 milliards d'euros à l'État, est supprimée. La contribution progressive à l'effort budgétaire (CPEB) passe de 2,5 à 1,5 milliard d'euros et concernerait environ 4 000 communes au lieu de 14 000. Le 2 décembre, le Sénat a aussi adopté les crédits de la mission « Relations avec les collectivités territoriales » : 4,1 milliards d'euros, soit 333 millions de plus qu'en 2026. Le rapporteur Stéphane Sautarel juge cette hausse « trompeuse ». Le ministre des Comptes publics maintient 5,5 milliards d'euros.",
+   "enjeu": "Retenez les mécanismes : FCTVA (fonds de compensation de la TVA), prélèvements sur recettes et dotations. Pour la note ou les questions de finances locales, expliquez que le budget de l'État conditionne les marges d'investissement des collectivités. Soyez prêt à présenter les positions du Gouvernement et du Sénat de façon neutre.",
+   "sources": [
+    {
+     "nom": "Banque des Territoires (Localtis), 30/11/2026",
+     "url": "https://www.banquedesterritoires.fr/budget-2027-le-senat-divise-par-plus-de-deux-leffort-demande-aux-collectivites"
+    },
+    {
+     "nom": "Public Sénat, 02/12/2026",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-le-senat-adopte-des-credits-en-hausse-de-333-millions-deuros-pour-les-collectivites-territoriales-une-dynamique-trompeuse-alerte-le-rapporteur"
+    },
+    {
+     "nom": "Banque des Territoires (Localtis), 30/09/2026",
+     "url": "https://www.banquedesterritoires.fr/budget-2027-les-collectivites-appelees-un-effort-de-54-milliards-deuros"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque automne, le Parlement examine le projet de loi de finances, qui fixe les recettes et les dépenses de l'État et les concours financiers aux collectivités. Le projet 2027 a été présenté en conseil des ministres le 1er octobre 2026 et prévoit un effort de 5,4 à 5,5 milliards d'euros pour les collectivités selon les sources. Il remplaçait le Dilico (dispositif de lissage conjoncturel des recettes fiscales) par la CPEB. Le Sénat a modifié ces mesures fin novembre 2026. Le texte doit encore franchir les étapes de la navette parlementaire, avec un éventuel recours à l'article 49.3 de la Constitution.",
+    "acteurs": [
+     "Gouvernement (ministre des Comptes publics) : propose l'effort et défend l'objectif de déficit",
+     "Sénat : amende le texte et réduit l'effort demandé",
+     "Comité des finances locales : instance de concertation sur les finances locales",
+     "Associations d'élus : alertent sur l'investissement local",
+     "Collectivités : subissent les prélèvements et ajustent leurs budgets"
+    ],
+    "notions": [
+     {
+      "terme": "FCTVA",
+      "def": "Fonds de compensation pour la TVA : remboursement forfaitaire par l'État d'une partie de la TVA payée par les collectivités sur leurs dépenses d'investissement."
+     },
+     {
+      "terme": "Loi de finances",
+      "def": "Loi qui détermine pour un an les ressources et les charges de l'État ; elle encadre aussi les dotations versées aux collectivités."
+     },
+     {
+      "terme": "Autonomie financière",
+      "def": "Principe constitutionnel selon lequel les recettes propres des collectivités représentent une part déterminante de leurs ressources."
+     }
+    ],
+    "analyse": "Un prélèvement ou une baisse de compensation réduit l'épargne brute des collectivités, donc leur capacité à investir. Les services financiers doivent alors simuler plusieurs scénarios de budget primitif. Les usagers peuvent en ressentir les effets sur les projets d'équipement. Le résultat final dépendra de l'issue de la navette parlementaire.",
+    "situation": {
+     "cas": "Rédacteur au service des finances d'une commune de Guadeloupe, vous devez informer la direction de l'impact possible du budget de l'État sur le budget primitif 2027.",
+     "demarche": [
+      "Identifier dans le texte en cours les mesures qui touchent la commune (FCTVA, CPEB, dotations)",
+      "Chiffrer l'impact selon plusieurs hypothèses à partir des données du dernier compte administratif",
+      "Rédiger une note courte et neutre présentant les scénarios",
+      "Proposer un calendrier de mise à jour dès l'adoption définitive de la loi"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que le FCTVA et pourquoi est-il important pour l'investissement local ?",
+     "Comment la loi de finances influence-t-elle le budget d'une commune ?",
+     "Que se passe-t-il si la loi de finances n'est pas adoptée avant le 31 décembre ?"
+    ],
+    "themes": [
+     "T05",
+     "T06"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique territoriale",
+   "titre": "Élections professionnelles : le scrutin s'achève le 10 décembre 2026",
+   "resume": "Les élections professionnelles de la fonction publique se terminent le 10 décembre 2026. Environ 5,8 millions d'agents publics, tous versants confondus, sont appelés à voter. Dans la fonction publique d'État, le vote électronique se déroule du 3 au 10 décembre. Dans la fonction publique territoriale, chaque employeur choisit le ou les modes de vote (urne, correspondance, électronique), le vote électronique devant durer entre 72 heures et 8 jours et s'achever le 10 décembre. La participation interministérielle atteignait 18,5 % le 4 décembre, contre 14,7 % en 2022. Près de 20 000 instances seront installées pour 4 ans.",
+   "enjeu": "Pour l'oral, sachez ce que sont le comité social, les commissions administratives paritaires (CAP) et les commissions consultatives paritaires (CCP), et pourquoi le dialogue social compte dans une collectivité. Un rédacteur peut aussi être électeur, voire candidat, et doit respecter la neutralité du service public pendant le scrutin.",
+   "sources": [
+    {
+     "nom": "Direction générale de l'administration et de la fonction publique, mise à jour du 05/12/2026",
+     "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026"
+    }
+   ],
+   "fiche_enc": "9/637WIWG525nM+vjhjBTryQV/UdwncMLFCO/bkKHpEzFF3IlMuWWvUvLz7yPBQmfEmJE4DXdUe+Twm2IX+6D/UyKoo+v7SjslQC3zKgbyKv1PslhoL+13d2TEBzmj7YyQ+fE6bmhYZ0jwFyaVh87ivjWVWnx0PwGTw7xW9wFQwDBdaL8x+OYjhsjhhwMcOhoWeZDEunJYdcVSF+PCtq7bm/Yikw2du5Nh1vQmbtGd41Cn/JlSm6Kj/s4fFknNiJPebVPZ5ZD9+mTOSotp/8VySWG1XREB3FjHrMB70Ytyj7f8n2BQVn97BNQ53iy8z0YVZ8m5oy4CsG/21rguWvS+QZ2aY7xMQZLo76jugUIjJJWtq2iRiCP0HlWx4XCEaJs1We7Lktp7SNlyiy85jR5+UMWXIN3151EOiwWvgSO26bWL+eZiVb4O7K3RhW1+fp1oYv8qxxYL1cAQ09mlPfFKsISBflXO+bpbaxWzgaUXogIuIOEJGdmfAKh8xx5CrQleh3UP4cVx1PmA/PT5R+mLZGyzk+cPGb9zwQqt6ZElg94xNRPBgyTZNW1zOnmuDmJSCS7IWeZezsh9j13wxlNcnADA7aOD8OXI4ce3kYOImwnTEmpaWcyG+UrSKgp4v0cA8pR8yoMdGMO37N2g73sXMrSlJQ+XSHzksXSYL7Bmoe6GN5MColQyu2jKJtFo6DhSxPq9BV4rYw/5YMv/amHyALw0NEVw1MuqE1mPlrqCe0YMUpggCUtnpHgwwQvsHeEAP5jgTUJN1B2P7S9dYk9CWbIezWXyCP7FejvcP/PtOQ1mVHpzjBE8rFRbNyolkiQxdRjVkRXJl/1w8SJ+MzOKcuAewMUVlpGdfnLt+6qrytkn/oxjHkCQ22+RxjT66xCv/gabv5kG+x6dobn85gE0NeXJgoTwSmqpZBvtBeGdsq7tbBgbyK+138NljHMhnXKibrBmy+jMTtYGZZYNfi8jiqnU60+GS1O2hqWUFzHWbWcakNsUtEjY3fnD5PBa7cX5/ycYEqWQyKVfX28ZV1OtlGq8BpGR8fA0h6Iz9H25uwiF3H2nvd058VO1M5liidf6Vjok9TNNJvoGrq39YIXlnj+M7jsZZjYibgfjIIl/jhXKIPUzwVddx8mVZJZqJELr32TUjumMp7YCxb79Dl6oFp2z5lM+AepoYrPQq/b3PkL8upKcsETfCvaihHxQZOWPEVCSPE6CBvHNuR5z0MZE/3zzJp1bNgtYpa5uhbPKoSTBW8P1bqKr3miRbsHrEjLBTPdIE5QO8jUzerlwhzDcWQY9MAK7gz4IXwaIiLoyzBf/njAKxUcaw6dat71fPwsp41Qh4tELWDbBRJBNIZ5kQueHnVyAZ786295Smxw6vC+4AFTkmx/9ot9Iw8Z+4OUq2PIGsCSJXGGBbysKbTaFv2x55Glp4NK10KrnOVtl6j9TaODF918uFxXO/QUgErgoxu/Wa6FhLeyzTG3Epgj3XiilW3m10oO8QhEX5f4Ewvg5cGRV/VCu8sun+lB4wGtV678k3fS4wBlPAFOvl5n4crTbRVGcG1OMV1iHrqpElwRX3gXIEh709crVfFprmL29UFNyp3Bjc5UoygrXCkU+80QQxOtMt832evisEDj35owua27A4msAFc3StBbyhS3eFqYJ9dhAwYiAIdwJOX6GdlmXUerlSc2N6zKKS9YxZKa0u3Lak0HIGBFunABgDS9FrisSFxIRSu2Wfg7Y9uNR+gx7vZ6xh8BxRmkQluODsPNBsCoN9jAQYCkmrGFnHEQAo9iOO639a7pjzYXjDKBNCjM3tikvaNsIKPKtIxuR8gZyMg0Zr2m+Hct7tGe37psPIJyxEWI7aigswRCFSyxmKzNjvebxSyoFSCZiApLWn6lYlyMCdsls7pGniWCxlAzDnPrRg8efJKQPVY/Xfgn3nbOUSR13Tn+gcbcIy1ArIchrYpCSRIWDJgQnK2K04+L9OTBuKdkkEuYFkK+LlUUMpM/RA4UZ5V6iZhFCvp+Dw2hyVhdNkJQQqQBCB+TNl14xQYYI89gv8lxULVbFp2jTx7B44KnHVrJw7KfJf4BwrsDbTsbncaKcT+M+wwZQE9P61NOtZzmbchU8wcQo52Ck7a0ovTcMsTW7WX0ZAe36/vT2zo1d86TyJN+Y2x9Wk0qIEtAYvqcqIfiqbV+Zw5sxq1sbJwr6BPn6KLcn3QjJ9fQMk0blCqSS0DoNqQ7xAQurw995GURz1dyU7BKsCm5ScVplUBtRx07kyIoegfNPKv/iO1aOj3ETEZ3MVjHc6D84Ube41f5rLnDmIOOgH5hMmhUy6rWowoywfqDZ9VmDK+zdoL4HN8/353vJCGxpTG+5cLzu50hu1okR0GNZGUFjHWkhycJ2BkywuyLH2wqxfEFl8WbF8Im9p1q6nE+6OVdLrFynSLgUuyEMMGIOsiswsytnXMGn/b0aU0Vs5tlutPV/168pG0MLH6sizgJGujuW5J4gc+WHWAIxSJVUUuS0m1KUuaoGKFxqbpo2l4Xhfep7og8exekqJUH5zxy6J51W+3xKT7btg4rE02QFK59bLpkxfiVUU1dDLQ3qMH0blKGJzTgac1De44hiOJX7x77oH5kbxVMI1CRdds1QTmuzKXjYXjNQLnZ89cexCa8w5MJSDww/owrVm9ds10H4m5YYu4G59f/Ac7CalHdJ3vj1C7Y52r48RQOdVym3koeSPn1vUZ+XUyh9jpSXfHgkgbCR7I22IVaKYM6ElndJnQYBerSy7fGn2Wayk/2B6qqKWt4buiNCjc1qf9DrqEvo1ram84iweExFs6EJwr0/kAc9zyxzPOIHR3gSy0l0b7qwWqYaLG+3n2FgiOUiXagMM3qj8qfHE7OSQa/zHxoSWitaqBcPUsx0L9dp/CpQME+QdlHLuTFPmp6mLK9PZwW7Y0SmeuOMmgZ/7p04e8yxSfb7fQGe/JT9qlP6nLYADP4Nmu7+jYi2k+Tc+8tEAEJhdkWcv1I/uZufctUNnXLCjZeOSADV/zcdo6dpzJ07UB5aaKhKk/ctUpJ3e6DHc1Ml262AGkDNWnYlY48Ak94yUq0o0v7XOxYbMxzqxi9+6zT2pVpG8zxoYa/oVsrTQxPAd4PbQz7xDeZo0G"
+  },
+  {
+   "theme": "Guadeloupe et outre-mer",
+   "titre": "Eau en Guadeloupe : la régie Archipel'Eau doit démarrer au 1er janvier 2027",
+   "resume": "La régie Archipel'Eau, bras opérationnel du Syndicat mixte de gestion de l'eau et de l'assainissement de la Guadeloupe (SMGEAG), doit démarrer le 1er janvier 2027. Sa présidente, Sylvie Gustave-dit-Duflo, a été élue le 5 août 2026 et son directeur est en fonction depuis le 1er septembre. La régie exploitera le service : facturation, relation clientèle, petits travaux et réparations de fuites. Le SMGEAG reste l'autorité organisatrice. Lors de la présentation du rapport annuel 2025, son président Henri Yacou a estimé à environ 2 milliards d'euros le renouvellement complet des réseaux. Un rapport de la chambre régionale des comptes, publié début février 2026, jugeait le modèle économique non viable, les usagers payant bien en dessous du coût réel.",
+   "enjeu": "Ce sujet illustre la distinction entre autorité organisatrice et exploitant d'un service public local, thème classique des questions de droit public et de finances locales. Retenez le rôle du contrôle des chambres régionales des comptes et la question de l'équilibre financier d'un service public industriel et commercial.",
+   "sources": [
+    {
+     "nom": "RCI Guadeloupe, 07/08/2026",
+     "url": "https://rci.fm/guadeloupe/infos/Societe/Regie-ArchipelEau-un-service-de-qualite-pour-les-usagers-promet-sa-presidente"
+    },
+    {
+     "nom": "RCI Guadeloupe, 25/09/2026",
+     "url": "https://rci.fm/guadeloupe/infos/Societe/Le-SMGEAG-presente-son-rapport-annuel-2025"
+    },
+    {
+     "nom": "RCI Guadeloupe, 03/02/2026",
+     "url": "https://rci.fm/guadeloupe/infos/Environnement/La-chambre-regionale-des-comptes-etrille-la-gestion-de-lassainissement-des-eaux"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel de fond : le RSA, une dépense sociale majeure des départements",
+   "resume": "Le revenu de solidarité active (RSA) est versé et financé en grande partie par les départements, qui réclament depuis plusieurs années une meilleure compensation par l'État. Fin 2025, le Parlement a prolongé jusqu'en 2031 l'expérimentation de recentralisation du financement du RSA dans trois départements : la Seine-Saint-Denis, l'Ariège et les Pyrénées-Orientales. Dans ce cadre, l'État prend en charge la dépense à hauteur de la moyenne des trois dernières années de référence et prélève une part des recettes du département, qui doit renforcer ses politiques d'insertion. Le Premier ministre s'était engagé en décembre 2025 à créer un groupe de travail État-départements sur le financement du RSA.",
+   "enjeu": "Retenez que l'action sociale est la compétence de chef de file du département et que le RSA pèse lourd dans ses dépenses. Pour une question de finances locales ou d'action sociale, soyez capable d'expliquer l'écart entre dépense et compensation et l'objet de l'expérimentation.",
+   "sources": [
+    {
+     "nom": "Banque des Territoires (Localtis), 18/12/2025",
+     "url": "https://www.banquedesterritoires.fr/rsa-recentralise-derriere-le-soutien-des-senateurs-des-departements-qui-nen-peuvent-plus"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Rédacteur au service des finances d'une commune de Guadeloupe, la direction vous demande de préparer une note sur les conséquences possibles du budget 2027 de l'État pour votre collectivité. Comment procédez-vous et quelles précautions prenez-vous, sachant que le texte n'est pas encore définitif ?",
+ "genere": "2026-12-07T15:00:24+01:00"
+}
