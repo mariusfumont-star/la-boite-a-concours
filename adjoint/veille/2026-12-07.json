@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-07",
+ "titre": "Fonctionnaires : ce qu'en pensent les Français ; lycéens et étudiants : le Premier ministre fait de nouvelles annonces ; rappel sur l'accueil téléphonique ; Gambie : Adama Barrow réélu",
+ "chapo": "Un sondage montre que 44 % des Français veulent garder le même nombre de fonctionnaires. Après plusieurs semaines de mobilisation des jeunes, le Premier ministre Sébastien Lecornu présente ce lundi de nouvelles mesures pour les lycéens et les étudiants. En Gambie, en Afrique de l'Ouest, le président Adama Barrow a été réélu pour un troisième mandat.",
+ "chiffres": [
+  {
+   "valeur": "44 %",
+   "libelle": "des Français souhaitent que le nombre de fonctionnaires reste stable (sondage Elabe pour Les Echos)"
+  },
+  {
+   "valeur": "20 000",
+   "libelle": "places supplémentaires après le bac déjà promises par le Gouvernement à partir de 2027"
+  },
+  {
+   "valeur": "41 %",
+   "libelle": "des contacts avec 25 grands services publics passent par le téléphone (DITP, chiffres 2024)"
+  },
+  {
+   "valeur": "39,3 %",
+   "libelle": "des voix pour Adama Barrow à l'élection présidentielle en Gambie"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Sondage : 44 % des Français veulent garder le même nombre de fonctionnaires",
+   "resume": "L'institut Elabe a publié pour le journal Les Echos un sondage sur « les Français et la fonction publique », présenté par Acteurs publics le 4 décembre 2026. À la question de l'évolution du nombre de fonctionnaires dans les cinq prochaines années, 44 % des personnes interrogées veulent un maintien, 37 % une baisse et 19 % une hausse. Les plus âgés sont plus favorables à une baisse : 47 % des 50 ans et plus, contre 19 % des 18-34 ans. Par ailleurs, 71 % des sondés seraient favorables à rapprocher le statut des fonctionnaires de celui des salariés du privé. Enfin, 61 % souhaitent une rémunération davantage liée au mérite, contre 37 % qui préfèrent le système actuel du point d'indice et des primes.",
+   "enjeu": "Ce sondage arrive alors que le Sénat discute du budget 2027 et de mesures d'économies sur les effectifs de l'État. À l'oral, le jury peut demander au candidat ce qu'il pense de l'image des fonctionnaires : il faut répondre de façon nuancée, en rappelant les valeurs du service public. Mots à connaître : statut, point d'indice, prime, effectifs, sondage.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, 4 décembre 2026",
+     "url": "https://acteurspublics.fr/articles/44-des-francais-preferent-voir-le-nombre-de-fonctionnaires-rester-stable/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La place des fonctionnaires revient souvent dans le débat public, surtout au moment du vote du budget. En décembre 2026, le Parlement examine le projet de loi de finances pour 2027, avec des propositions d'économies sur les effectifs de l'État. Le sondage Elabe pour Les Echos, présenté le 4 décembre 2026, mesure l'opinion des Français sur le nombre de fonctionnaires, leur statut et leur rémunération.",
+    "acteurs": [
+     "Elabe : institut de sondage qui a réalisé l'enquête",
+     "Les Echos : journal économique qui a commandé le sondage",
+     "Parlement (Assemblée nationale et Sénat) : vote le budget de l'État, donc les moyens et les emplois des administrations",
+     "Agents publics : fonctionnaires et contractuels qui assurent les missions de service public"
+    ],
+    "notions": [
+     {
+      "terme": "Statut général des fonctionnaires",
+      "def": "Ensemble des règles qui fixent les droits et les obligations des fonctionnaires. Elles sont aujourd'hui réunies dans le code général de la fonction publique."
+     },
+     {
+      "terme": "Point d'indice",
+      "def": "Valeur en euros qui sert à calculer le traitement de base d'un fonctionnaire. Le traitement est égal à l'indice de l'agent multiplié par la valeur du point."
+     },
+     {
+      "terme": "Concours",
+      "def": "Mode normal de recrutement des fonctionnaires. Il garantit l'égal accès de tous aux emplois publics, selon le mérite."
+     },
+     {
+      "terme": "Sondage d'opinion",
+      "def": "Enquête menée auprès d'un échantillon de personnes pour connaître l'avis de la population. Il donne une tendance, pas une certitude."
+     }
+    ],
+    "analyse": "Ce sondage ne change rien directement pour les agents : seule une loi ou un décret peut modifier le statut ou les effectifs. Il montre cependant que l'opinion est partagée, et que la majorité ne veut pas de baisse du nombre de fonctionnaires. Pour un adjoint administratif, c'est un rappel : la qualité de l'accueil et du service rendu contribue à l'image de toute l'administration. Il faut rester neutre sur ces débats, notamment devant le public.",
+    "situation": {
+     "cas": "Adjoint administratif à l'accueil d'une sous-préfecture, un usager qui attend depuis longtemps vous dit, agacé : « De toute façon, il y a trop de fonctionnaires et ils ne servent à rien ! »",
+     "demarche": [
+      "Rester calme et courtois, sans répondre sur le terrain politique",
+      "Reconnaître son attente : « Je comprends que l'attente soit longue, je m'en excuse »",
+      "Recentrer sur sa demande : « Que puis-je faire pour vous aujourd'hui ? »",
+      "Traiter la demande ou l'orienter vers le bon service, en indiquant un délai réaliste",
+      "Si la tension monte, prévenir son responsable selon la procédure du service"
+     ]
+    },
+    "questions": [
+     "Selon vous, pourquoi les Français sont-ils attachés au service public ?",
+     "Qu'est-ce que le principe de neutralité impose à un agent public ?",
+     "Comment un adjoint administratif peut-il améliorer l'image de son administration ?"
+    ],
+    "themes": []
+   }
+  },
+  {
+   "theme": "Vie quotidienne",
+   "titre": "Lycéens et étudiants : Sébastien Lecornu présente de nouvelles mesures ce lundi",
+   "resume": "Le Premier ministre Sébastien Lecornu présente ce lundi 7 décembre 2026, à Matignon, de nouvelles mesures pour les lycéens et les étudiants. Depuis la mi-septembre, un mouvement de protestation est parti des lycées : au plus fort, début octobre, plus de 1 000 lycées et jusqu'à 40 % des établissements du supérieur ont été perturbés. Le Gouvernement a déjà promis 20 000 places supplémentaires après le bac à partir de 2027, dont 10 000 en BTS (brevet de technicien supérieur), et le remplacement de Parcoursup par un nouveau système d'admission à partir de 2028. Il a aussi annoncé des classes de seconde limitées à 28 élèves et l'indexation des bourses du Crous sur l'inflation à partir de la rentrée 2027. Dans un entretien au Figaro le 1er décembre, le Premier ministre s'est dit prêt à « aller plus loin », notamment sur les bourses des étudiants des classes moyennes.",
+   "enjeu": "Ce sujet touche à l'éducation, aux bourses et au dialogue entre le Gouvernement et la jeunesse : il peut nourrir une question de culture générale à l'oral. Un adjoint administratif en rectorat, en université ou en Crous peut recevoir des appels de familles qui veulent savoir ce qui change. Mots à connaître : Parcoursup, bourse sur critères sociaux, indexation, inflation.",
+   "sources": [
+    {
+     "nom": "L'Express Éducation, 4 décembre 2026",
+     "url": "https://lexpress-education.com/actualites/sebastien-lecornu-annonces-lundi-7-decembre-etudiants/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : le téléphone reste le premier moyen de contacter les services publics",
+   "resume": "Une étude de la direction interministérielle de la transformation publique (DITP), publiée en 2026, analyse la façon dont les Français contactent 25 grands services publics nationaux. En 2024, ces services ont reçu 259 millions de sollicitations, soit 4,3 en moyenne par personne de plus de 15 ans. Le téléphone arrive en tête avec 41 % des contacts, devant le numérique (34 %) et l'accueil physique (18 %). Les préfectures ont reçu environ 17,9 millions d'appels, autant que France Travail. Le taux de décroché est passé de 77,6 % à 81,8 % entre 2023 et 2025, alors que l'objectif du Gouvernement est de 85 %.",
+   "enjeu": "La gestion du téléphone fait partie de l'épreuve orale de mise en situation professionnelle. Il faut connaître les règles de base : se présenter, écouter, reformuler, prendre un message complet. Mots à connaître : taux de décroché, accueil multicanal, France Services.",
+   "sources": [
+    {
+     "nom": "Localtis – Banque des Territoires, 2 octobre 2026",
+     "url": "https://www.banquedesterritoires.fr/acces-aux-services-publics-le-telephone-reste-le-reflexe-ndeg-1-malgre-la-progression-du-numerique"
+    },
+    {
+     "nom": "Maire-info, 22 septembre 2026",
+     "url": "https://www.maire-info.com//acces-aux-services-publics-le-telephone-reste-le-canal-privilegie-l'accueil-physique-resiste-avec-les-espaces-france-services-article2-31096"
+    }
+   ],
+   "fiche_enc": "Vxo9Uylk4w+ZjD0fpvySI4NkM26wSIaFdpbo0AnQaOEz6/jqpi0CQjK6Tbr8TjccxujeVWVBu+0bdx0BsJ+I+vK1hAQwMsk8HlsimGkwum7dsqKyftpAdWjnvDeeWDaD9+2zJbJI9/oJXqw5a4S9cmewY0TCXitHvQ0Rol3FMDpGexOfxtN7zbye4Cvb2OGbufLCaIQXD8huipVsvKdbN9r2S0toyxGLYW0Y8kb4P5+OmaFVVmVBK80sDxKoVMa5mU63OGKJLjGLeu/UC69Aky/dvli2SS0fa98O5IXSDmIiOMHcy5UL7UoRUsw78zHE92uQuJKD6oV10nEQE4ropMvZJag2I/TmC2fldbMOCKKCMImGbKysapkFZdS6sv5p630XPyhamQHkeGs84jyQbSMObqpLbWKvWBinxzUh42s0MOZWkGubhvcCyXu30PD4zASKQL9vl6/TFwt0KgUuz6jcrIiUUW3/yWiQVyQVzHf4NsdRxq4TZ331w0b5gL/T7jCNEXvVoomRr5FKlqUzKKN1XvyWsTEBkieBSjuqJ47JfnSl4nnETIG91SwlRJwmz5GpXF0bedOod/lG3bUsEwPJE+99TcLJfEk/+0buMZdw0eHEPr1BduVLojh+P8pJUaiypXC6wCfGOdX0GvZnnvFG32fnfIlbWeHlXPHv82hkObo55yjiQ4o766Macx0C9k2Ubu5vMH0GXY29AM1aUSKWK6M6T0yI1HgUDts/rf0ybo4OEffEBZmkzEyr+1ht1A6Ow5dLoM9IqpfMGtap97s/ySOkJ4Y3HyrB6M/YCBrm2dT3URcgYTTAApeZB0oY8C7ytvyJlbbVt/SBmUsdg58PGuZ9R102OLATEpHYn2Oc3Mlz30wBLA7867sjULCSJjwnKWOsN5nEaoOXjPXciFCMOPw8FZOUTKtNHrnXT0AI0vH+vX+gKpxOQovASIUQxfdpx9oh9GVp5R7rSFj+kVI3IEMryf7j++sZUAbp+592h8L3qZPjXiklSmihypxDw0VbHiIXGclbtUsJmQ5ftOXeLhBacq0d2M/yWUpasBr7uKdaAP9ym7Xn9LU+oXSgD0WNgKXkp841imRerdzQpoRQNGQulWKAWbwZclFuuiP63J6CMOhZZ7Cv9W5nx/f0M1F63c1aZUppXrSEolzHAsK4vLImXi9LRdCFWOtBw/9TIa6YJU/ZzGpREh7D0B8KTzRkC2jTe3OpINCdlgbJn1wVR48h20NrqFg7ySI8AM082pCmTxtoEuny8oonurS+WarThhP6T2USoFWb+Gy9hCVLNxJNXR360huXnGAPtdbrcCTPk63T//5X9RByqh7iZF4n9CmamvnwIDB/mK2nztmUe+rVwzfhr+JSa5TRTh6+wVgOUHE6ePPsxDlpAVSlmXvKrzxJ3RTKKFsIdWPRiwW9z7AgF+WjGMPtmellcajs4tGxzmzMGtg6NkvUj03aTsOnA/D2QClP6w3z7xDJV7LzRvatBt7pv0vM2Nd9GWZ4HOwpJQK/QrN9EPoqf7iQpqKJtAQw2cKycDqo+DKTyf7xQeMeeqlMYQoiYGGTLshKAN5w7/ZR7RJsadg9VyyOwY//3h2ZUy6p0In+30Bnzp6A6hoKpBTNaatyB8/IXINt5eNykjKXTgC/YisXqFbcG9qjx+cRrf5xw1zLwhYct+ZX6dgiA2Bw2OOs4WmN/N2EZLefjei3hUHlxJr8augJRP/V1BLqzYfvUi5XRskOm4Q+X3v4LOUftSiptZYl4js6czhuIIrTflVOpc6bU5W9sO3KY0rRyKVXEClZ56sgc6qGAHk3olWa9Xn8/abnq997mnIuM7jCKPMrnva8Q3A44l4BU2t/25zmXN+PF26XeTMnEIlSqubhSt/2K8cSga2xl8SP+kx9jcHXcE6OXgny86a0FWra7ohVjL4D/E4cXvrp9KRiU22VAi+mCoLR6O1+jAZguX2ojUY4+Nw88/HRo+mvbL+esmZpjCSF4l10S3UVy7TsMlLpu3JNsPA8keAXmdtU+pKKqMDhinGtYHRqPfG1+e3yVbCQybIxf7ZmnkHFhRr+VT2w4B0zCKRguBBWCG9A9ZjHhvkz/SE1JQQyM2RyRiJdiIv3+m/YC30UuZEvIaDdhyL7r5UJeTnmceR0IQWCpnQJZwzlq6JrPAeoR4osQtoymvlC5473gN6Q+asgXT/EnLI3Wr47K5S0ZU7442lw3pE5jrIP1t54wWainV1RaXxpEffiRE5bnElka2sQcTk8A11z/z5MwWOyiOlZQ/W50eiwKlHapJypGGAU303wM3WUvFWxEZa9VKhe9P9wy3Xhr5p2gUP6Nle9gySfbc72P4RlyhTz7Lh2Q+AgQ2jGHXvoNiVRg49N3k8BhNHMEOsIg25r0siBIdEVGXlzMdODHp/LvWLqq3GusabW4C7cc15VXZJyu4J11HLCpaU03VNQqDqiSLYnH8tDKuxEtvuhuvKrn1bOZ8JR8rBSvTar3p0baO6Vhu5ptW6jtYCj9qbu9onNibD9IyFa1GDVFq8z9o4Wt5rdkuGGXE6+6dnK8/d8PYw2RCmqSSEsBHSqCAmEa84QoxBEF0Whv3HMaOVlmoLF6vh5zLshthGVAOujfLIfUAeVqgEeaXKsdl8IIgv9PUob/G9K5M7vHbmF+B0swr/lj8zN7l1qjJE8s+vNWWaK02ZDDbloUzGORKmXJ2vo3o4JRuVRo7jm49RQySVVdDNhevLmNETeQnYmZ+qe4e89aY/wmczTcs8SKX6/DoskxEQqJjxC5oPvtipE+6B3UM5hvQc7+PvzhVFl65yQfVrTj7YyBKtrUaayx71lNiSqgJOEQ3C4dm0MMdygWbbfcREbcppRg8JPT2YyMq5aJaCTELYSUk2llmZo/+UlfP9MaBRg+sCPe1+Kf7dbUjYV349bFRJiDEPS1ht/k8zOpHn2Gd//GQcAzIsheoiTAvme9YbkJXJKLFQ5XFipHjiEY/7LgVqxElszw7yxzD6TU5Y9Ks4gf2yxpSJ6jfgylHplDi01tOCHyBzi1Mi7/CxZCeUbiOkgm5rNIWdLAFlwLT1VW6d0acfUuHsj5umWGAl6agRHOF1tjaquMOpKW7G8xYtWMpYnkA3hynII7Bbt7VmqZnKhATMs3DYRtD5lY4F1POSdnsA9/aE5DpiIxO32xqPD5953u9LXHHZ+pWT47hlqY/L4sLNkIrhujZg9YLesnMy3AebvdhokVHXb1GFjaoTxhKAhgAFt87B5nfRdpc2Q/5R8HH1E/IA6AFd8Uki22fBfdMaEmRdRzEY1FRaDdWDI+7ePXKgDnE4f4XSuPdUXDizqVAE8vjsFIV7sWVlSpuC9hOQ789tcwGfL5RxvlcLPcxSQES2x43ZqkIeXxXJ4wDDF49uWSlAE0OayH6UevP8ywaOgJ2ppAqE7NLGLPpo9qMj8o3fVsZcsMp8oATfvW916nzo/F48Qump2ftm8wbPm47K9heu0Q9CHnmHApLEhpfXV6yGOZ0fgwqbwua78XdIf4Niq4DwfGzrEBA0KPbMhqKp5iJbpY7EKSXCVFC/HBCeitUZauXQTAc5cXPjBsHqVXAKRt9jPENIsO/9xyGVfK+JPUygdD3iFSixxrK725BSY"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Gambie : le président Adama Barrow réélu pour un troisième mandat",
+   "resume": "Les Gambiens ont voté le samedi 5 décembre 2026 pour élire leur président. Le dimanche 6 décembre au soir, Joseph Colley, président de la Commission électorale indépendante, a déclaré vainqueur le président sortant Adama Barrow. Il obtient 309 774 voix, soit 39,3 % des suffrages selon les résultats compilés, devant l'opposant Ousainou Darboe, du Parti démocratique uni (UDP), avec 272 222 voix (34,5 %). L'élection se fait en un seul tour : le candidat arrivé en tête l'emporte, même sans majorité absolue. Adama Barrow est élu pour un nouveau mandat de cinq ans.",
+   "enjeu": "Ce sujet permet de réviser le vocabulaire des élections : scrutin, mandat, majorité relative, président sortant. À l'oral, il peut servir à comparer avec la France, où l'élection présidentielle se fait au suffrage universel direct à deux tours. La Gambie est un petit pays d'Afrique de l'Ouest, presque entièrement entouré par le Sénégal.",
+   "sources": [
+    {
+     "nom": "PressAfrik, 6 décembre 2026",
+     "url": "https://www.pressafrik.com/Presidentielle-en-Gambie-Adama-Barrow-en-tete-des-resultats-provisoires-avec-393-des-voix_a315631.html"
+    },
+    {
+     "nom": "Le Soleil (Sénégal), 6 décembre 2026",
+     "url": "https://lesoleil.sn/actualites/politique/presidentielle-en-gambie-adama-barrow-officiellement-declare-vainqueur/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes au secrétariat d'un service de préfecture. Le téléphone sonne alors qu'un usager est devant vous au guichet et que votre responsable vous demande un dossier urgent. Comment organisez-vous ces trois demandes ?",
+ "genere": "2026-12-07T14:50:00+01:00"
+}
