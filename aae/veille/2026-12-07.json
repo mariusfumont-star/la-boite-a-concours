@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-07",
+ "titre": "Exclusions de lycéens, derniers jours du scrutin professionnel et débat sur la présence européenne aux pourparlers ukrainiens",
+ "chapo": "Le projet de décret transférant une partie des exclusions de lycéens aux directeurs académiques reste contesté par les syndicats. Le vote électronique des élections professionnelles de la fonction publique se clôt le 10 décembre. Sur l'Ukraine, le Kremlin juge « problématique » une participation européenne aux négociations, ce qui complique l'appel lancé vendredi par l'UE et ses partenaires.",
+ "chiffres": [
+  {
+   "valeur": "10 déc. 2026",
+   "libelle": "Date de clôture des élections professionnelles dans les trois versants de la fonction publique"
+  },
+  {
+   "valeur": "3 au 10 déc.",
+   "libelle": "Période du vote électronique des personnels de l'Éducation nationale"
+  },
+  {
+   "valeur": "24 lycées",
+   "libelle": "Nombre de lycées bloqués avancé par le ministre (sur environ 3 700), chiffre contesté dans la presse"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Éducation nationale",
+   "titre": "Blocages lycéens : le projet de décret sur les exclusions reste au cœur du débat",
+   "resume": "Après la mobilisation lycéenne, le ministère de l'Éducation nationale, dirigé par Édouard Geffray, prépare un projet de décret. Il retirerait aux chefs d'établissement une partie de leur pouvoir de sanction au profit de leur hiérarchie, les directeurs académiques des services de l'éducation nationale (DASEN). Les syndicats s'y opposent. Selon la presse, le texte devait être réexaminé le 2 décembre lors d'un Conseil supérieur de l'éducation exceptionnel ; le résultat de cette réunion n'a pas pu être confirmé. Le ministre a aussi été entendu par la commission des affaires culturelles de l'Assemblée nationale sur les blocages. Il a avancé le chiffre de 24 lycées bloqués, soit 0,65 % des quelque 3 700 établissements, chiffre dont l'exactitude est discutée.",
+   "enjeu": "Le sujet touche à l'équilibre entre l'autonomie des EPLE et le pilotage académique. Un futur attaché doit savoir qui sanctionne, qui contrôle et comment les décisions sont motivées. Il doit aussi distinguer le droit de manifester et l'obligation d'assurer la continuité du service public.",
+   "sources": [
+    {
+     "nom": "Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/blocage-des-lycees-audition-d-edouard-geffray-ministre-de-l-education-nationale"
+    },
+    {
+     "nom": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/plus-democratique-que-les-mortiers-edouard-geffray-defend-sa-reponse-a-la-crise-des-lycees"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Les lycées publics sont des établissements publics locaux d'enseignement (EPLE) dirigés par un chef d'établissement, qui préside le conseil de discipline et peut prononcer certaines sanctions. Les blocages de lycées ont conduit le ministère à proposer de confier une partie des exclusions aux DASEN. Le projet est un texte réglementaire, non encore en vigueur d'après les sources consultées. Il doit passer devant les instances consultatives, dont le Conseil supérieur de l'éducation.",
+    "acteurs": [
+     "Ministre de l'Éducation nationale : porte le projet de décret et en répond devant le Parlement",
+     "Chef d'établissement : détient le pouvoir disciplinaire dans l'EPLE",
+     "DASEN : directeur académique placé sous l'autorité du recteur, échelon visé par le transfert",
+     "Organisations syndicales : contestent le texte au nom de l'autonomie des établissements",
+     "Conseil supérieur de l'éducation : instance consultée sur les textes réglementaires"
+    ],
+    "notions": [
+     {
+      "terme": "EPLE",
+      "def": "Établissement public local d'enseignement : collège, lycée ou établissement régional, doté de l'autonomie administrative et financière."
+     },
+     {
+      "terme": "Pouvoir disciplinaire",
+      "def": "Pouvoir de sanctionner un élève pour un manquement au règlement intérieur, dans le respect du contradictoire et de la proportionnalité."
+     },
+     {
+      "terme": "Continuité du service public",
+      "def": "Principe selon lequel le service public doit fonctionner de façon régulière, sans interruption injustifiée."
+     }
+    ],
+    "analyse": "Le projet pose une question de pilotage : jusqu'où l'échelon académique peut-il se substituer à l'établissement pour traiter des situations de tension ? Il y a un risque de perte de proximité et de lenteur, mais aussi un bénéfice possible de protection du chef d'établissement. Un cadre doit savoir motiver une décision, garantir les droits de la défense et articuler sécurité, dialogue et pédagogie.",
+    "situation": {
+     "cas": "Secrétaire général d'EPLE, un blocage empêche l'accès au lycée dès 7 h 30 et des familles vous interrogent. Que faites-vous ?",
+     "demarche": [
+      "Alerter immédiatement le chef d'établissement et rendre compte au rectorat",
+      "Assurer la sécurité des élèves et des personnels, et prévenir les forces de l'ordre si nécessaire",
+      "Informer les familles par l'ENT et maintenir un dialogue avec les représentants des élèves",
+      "Consigner les faits de façon précise pour une éventuelle procédure disciplinaire",
+      "Faire un retour d'expérience avec l'équipe de direction après l'incident"
+     ]
+    },
+    "questions": [
+     "Qui détient le pouvoir disciplinaire dans un EPLE et sous quelles garanties ?",
+     "Comment concilier droit de manifester des lycéens et continuité du service public ?"
+    ],
+    "themes": [
+     "T02",
+     "T04",
+     "T14"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Élections professionnelles : le scrutin se clôt le 10 décembre",
+   "resume": "Un arrêté du 2 juillet 2025 fixe au 10 décembre 2026 le renouvellement général des instances de dialogue social dans les trois versants de la fonction publique. Les personnels de l'Éducation nationale votent en ligne du 3 au 10 décembre. Ce scrutin se tient dans un climat de désaccord entre syndicats et gouvernement sur les rémunérations : les syndicats réclament un dégel du point d'indice, tandis que le ministre David Amiel écarte toute hausse générale en faveur de mesures ciblées. Un rendez-vous avec le Premier ministre était annoncé à la mi-décembre ; sa date exacte n'a pas pu être confirmée.",
+   "enjeu": "Les résultats détermineront la représentativité des syndicats et leur poids dans les instances (comités sociaux, commissions consultatives paritaires). Un attaché doit comprendre comment les scrutins structurent le dialogue social et la gestion des carrières.",
+   "sources": [
+    {
+     "nom": "Fonction publique (DGAFP)",
+     "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026/des-mesures-de-simplification-et-dharmonisation-pour-les-elections-professionnelles-2026-et-les-instances-de-dialogue-social-dans"
+    },
+    {
+     "nom": "Banque des Territoires",
+     "url": "https://www.banquedesterritoires.fr/fonction-publique-le-gouvernement-rejette-une-augmentation-generale-des-salaires-et-defend-des"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : sanctions des élèves et procédure disciplinaire en EPLE",
+   "resume": "Le code de l'éducation distingue les punitions scolaires, prononcées par les personnels, et les sanctions disciplinaires, décidées par le chef d'établissement ou le conseil de discipline. Les sanctions s'inscrivent dans une échelle allant de l'avertissement à l'exclusion définitive. La procédure est contradictoire : l'élève et ses représentants légaux peuvent présenter leur défense. Ce rappel éclaire le débat en cours sur les exclusions de lycéens.",
+   "enjeu": "À l'oral, on peut demander de distinguer punition et sanction et de citer les garanties de procédure. La proportionnalité et l'individualisation sont les maîtres mots.",
+   "sources": [
+    {
+     "nom": "Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/blocage-des-lycees-audition-d-edouard-geffray-ministre-de-l-education-nationale"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : le Kremlin juge « problématique » une participation européenne aux négociations",
+   "resume": "Vendredi 4 décembre, l'UE, plusieurs États européens (France, Allemagne, Italie, Pologne, Royaume-Uni), l'OTAN et l'Ukraine ont demandé à Moscou de fixer une date et de négocier sans délai. Le Kremlin a jugé problématique une participation des Européens après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique. Paris et Londres la qualifient de faux, et son authenticité n'a pas pu être vérifiée de façon indépendante. Dimanche, le Kremlin a demandé aux Européens de clarifier leur position avant tout changement du format ; la décision reviendrait à Vladimir Poutine.",
+   "enjeu": "Un futur attaché doit comprendre que le format des négociations est lui-même un enjeu politique : qui y siège pèse sur le résultat. La guerre a des effets en France sur l'énergie, les finances publiques, l'accueil d'élèves allophones et la coopération universitaire.",
+   "sources": [
+    {
+     "nom": "La Presse",
+     "url": "https://www.lapresse.ca/international/europe/2026-12-04/guerre-en-ukraine/le-kremlin-juge-desormais-problematique-une-participation-des-europeens-aux-negociations.php"
+    },
+    {
+     "nom": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire général d'EPLE, comment articulez-vous le droit de manifester des lycéens, la sécurité de l'établissement et la continuité du service public lors d'un blocage ?",
+ "genere": "2026-12-07T14:24:14+00:00"
+}
