@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-07",
+ "titre": "Budget 2027 : le Sénat et les délais de l'OFPRA ; record de traversées de la Manche ; l'ONU demande 37 milliards de dollars",
+ "chapo": "Le 5 décembre, le Sénat a adopté la mission « Immigration, asile et intégration » du budget 2027, avec deux amendements d'économies dont l'un vise les délais de l'OFPRA. Le Royaume-Uni a enregistré 823 arrivées par la Manche en une journée, record de 2026. Le 7 décembre, l'ONU a lancé un appel de 37 milliards de dollars pour 2027, dont 2,9 milliards pour la Syrie.",
+ "chiffres": [
+  {
+   "valeur": "138 jours",
+   "libelle": "délai moyen d'instruction à l'OFPRA cité par le ministre au Sénat (260 jours en 2020)"
+  },
+  {
+   "valeur": "13,5 M€",
+   "libelle": "crédits OFPRA pour la mise en œuvre du Pacte européen, maintenus par le Sénat"
+  },
+  {
+   "valeur": "823",
+   "libelle": "arrivées par la Manche au Royaume-Uni le 5 décembre 2026, record de l'année"
+  },
+  {
+   "valeur": "37 Md$",
+   "libelle": "appel humanitaire de l'ONU pour 2027, pour 148 millions de personnes"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : le Sénat adopte la mission « Immigration, asile et intégration » avec deux amendements d'économies",
+   "resume": "Le 5 décembre 2026, le Sénat a examiné les crédits de la mission « Immigration, asile et intégration » du projet de loi de finances pour 2027. Il a adopté un amendement de 30 millions d'euros d'économies sur l'immigration et l'asile (scrutin n° 230 : 201 voix pour, 127 contre), le ministre s'en remettant à la sagesse du Sénat. Il a aussi adopté un second amendement, lié à la durée de la procédure devant l'OFPRA, que son auteur justifie par « 70 millions d'euros d'économie » pour trois semaines de procédure en moins. Le ministre délégué Jean-Didier Berger indiquait que les délais d'instruction sont passés de 260 jours en 2020 à environ 138 jours ; la rapporteure Marie-Carole Ciuntu estime que la hausse des moyens n'a pas réduit les délais. Le Sénat a rejeté la suppression des 13,5 millions d'euros destinés à l'OFPRA pour appliquer le Pacte européen. Les crédits de la mission, ainsi modifiés, ont été adoptés ; le texte doit encore passer en commission mixte paritaire.",
+   "enjeu": "Le budget fixe les moyens de l'OFPRA et donc sa capacité à tenir les délais. Pour la note, distinguer le vote d'une chambre du texte définitif et rappeler que les délais d'instruction sont un indicateur de performance suivi par le Parlement. À l'oral, savoir articuler rapidité, qualité de l'instruction et droit à un examen individuel.",
+   "sources": [
+    {
+     "nom": "Sénat, compte rendu analytique officiel, séance du 5 décembre 2026",
+     "url": "https://www.senat.fr/cra/s20261205/s20261205_0.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Les crédits de l'asile relèvent de la mission « Immigration, asile et intégration », votée chaque année en loi de finances selon la LOLF. L'OFPRA est un opérateur du ministère de l'Intérieur, financé par subvention. Le Pacte européen sur la migration et l'asile, applicable depuis juin 2026, impose des adaptations (procédures de frontière, outils numériques, formation). Le Sénat a voté le 5 décembre 2026 sa version de la mission, qui sera confrontée à celle de l'Assemblée nationale en commission mixte paritaire.",
+    "acteurs": [
+     "Sénat : adopte sa version des crédits en première lecture de la seconde partie",
+     "Gouvernement (ministre délégué Jean-Didier Berger) : défend le projet initial et signale ses réserves",
+     "Rapporteurs Marie-Carole Ciuntu et Olivier Bitz : commissions des finances et des lois",
+     "OFPRA : opérateur dont les moyens et les délais sont en jeu",
+     "Cour des comptes : contrôle l'efficacité de la dépense publique d'asile"
+    ],
+    "notions": [
+     {
+      "terme": "LOLF",
+      "def": "Loi organique relative aux lois de finances : organise le budget en missions, programmes et actions, avec objectifs et indicateurs de performance."
+     },
+     {
+      "terme": "Commission mixte paritaire",
+      "def": "Réunion de sept députés et sept sénateurs chargée de proposer un texte commun après désaccord entre les deux chambres."
+     },
+     {
+      "terme": "Délai d'instruction",
+      "def": "Durée entre l'introduction de la demande à l'OFPRA et la décision ; indicateur central de performance de l'Office."
+     }
+    ],
+    "analyse": "Un amendement lié aux délais de l'OFPRA peut réduire ses moyens alors que l'Office doit appliquer le Pacte européen. Les agents seront exposés à une pression accrue sur les délais, sans que cela doive affecter la qualité de l'examen individuel. Pour les demandeurs, des délais plus courts sont un avantage s'ils restent compatibles avec les garanties de procédure. Le sort final dépendra de la commission mixte paritaire et du vote définitif.",
+    "situation": {
+     "cas": "Attaché à l'OFPRA, vous êtes chargé de préparer une note sur l'effet d'une baisse de crédits sur les délais d'instruction.",
+     "demarche": [
+      "Rassembler les indicateurs officiels : délais, stock, décisions par officier de protection",
+      "Distinguer ce qui relève du vote d'une chambre et du texte définitif",
+      "Identifier les leviers : organisation, outils numériques, priorisation des procédures accélérées",
+      "Évaluer les risques pour la qualité et les garanties de procédure",
+      "Proposer des options chiffrées à la direction, sans prendre position sur le choix politique"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que le programme budgétaire d'un opérateur comme l'OFPRA et comment est-il suivi ?",
+     "Comment concilier réduction des délais et qualité de l'instruction ?",
+     "Quel est le rôle de la commission mixte paritaire ?"
+    ],
+    "themes": [
+     "T08",
+     "T15"
+    ]
+   }
+  },
+  {
+   "theme": "Asile et protection",
+   "titre": "Manche : 823 personnes traversent en une journée vers le Royaume-Uni, record de 2026",
+   "resume": "Selon une dépêche publiée le 6 décembre 2026, 823 personnes sont arrivées au Royaume-Uni le samedi 5 décembre en traversant la Manche sur de petits bateaux, record journalier de l'année. Le précédent record datait du 23 septembre avec 781 personnes. La veille, 303 personnes avaient traversé, après vingt jours sans arrivée. Depuis janvier, 25 109 personnes ont emprunté cette route, contre 39 292 pour toute l'année 2025. La dépêche compte 28 morts en mer depuis janvier et deux décès lors des traversées de samedi.",
+   "enjeu": "Les traversées de la Manche concernent des personnes dont certaines relèvent d'une protection internationale, y compris en France avant le départ. Un attaché doit savoir distinguer migration irrégulière et demande d'asile, et rappeler que le droit d'asile ne dépend pas du mode d'entrée. Pour la note, citer les chiffres avec leur source et leur date.",
+   "sources": [
+    {
+     "nom": "La Libre (dépêche), 6 décembre 2026",
+     "url": "https://lalibre.be/dernieres-depeches/2026/12/06/asile-et-migration-royaume-uni-823-migrants-arrives-samedi-clandestinement-sur-de-petits-bateaux-TKLYXVNIWJAWFII7A7JX6OVSO4"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Pays d'origine et géopolitique",
+   "titre": "ONU : appel humanitaire de 37 milliards de dollars pour 2027, dont 2,9 milliards pour la Syrie",
+   "resume": "Le 7 décembre 2026, l'ONU a lancé son appel humanitaire pour 2027 : 37 milliards de dollars pour aider 148 millions de personnes, soit 13 millions de plus qu'en 2026, sur 234 millions de personnes ayant besoin d'une aide d'urgence. Les plus gros montants concernent les territoires palestiniens occupés (4,6 milliards), le Soudan (3,3 milliards), la Syrie (2,9 milliards, plus 2,7 milliards pour un plan de résilience et de retour des réfugiés) et l'Ukraine (2,7 milliards). L'appel 2026 n'est financé qu'à 45 %. Le chef de l'aide humanitaire, Tom Fletcher, a demandé que « chaque dollar compte ». À Gaza, selon l'ONU, 1,4 million de personnes vivent sous tente ou en abri précaire, et plus de 20 000 tentes ont été endommagées depuis le 2 décembre.",
+   "enjeu": "Les crises financées ou non conditionnent les déplacements et les besoins de protection. Un attaché doit relier la situation d'un pays d'origine à la crédibilité des craintes et à la notion de protection. Attention aux chiffres : la source présente une incohérence sur l'écart avec 2026 (3 ou 4 milliards).",
+   "sources": [
+    {
+     "nom": "Euronews, 7 décembre 2026",
+     "url": "https://fr.euronews.com/2026/12/07/lonu-reclame-37-milliards-de-dollars-daide-pour-148-millions-de-personnes-en-2027"
+    },
+    {
+     "nom": "ONU Info, 5 décembre 2026",
+     "url": "https://news.un.org/fr/story/2026/12/1159955"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le directeur général vous demande de rédiger en une page une note sur l'effet d'une réduction budgétaire sur les délais d'instruction : comment procédez-vous, et comment protégez-vous la qualité de l'examen individuel ?",
+ "genere": "2026-12-07T15:00:22+01:00"
+}
