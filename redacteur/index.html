@@ -738,6 +738,11 @@ img{max-width:100%}
           <h3>Contenus de la version complète</h3>
           <p style="margin:0 0 8px;font-size:.88rem;color:var(--muted)">Les contenus réservés sont publiés dans Firebase depuis votre application. La publication est automatique à votre connexion quand une nouvelle version est disponible.</p>
           <div class="row"><span class="pill" id="gPub">—</span><button class="btn ghost" id="gPubBtn" type="button">Publier maintenant</button></div>
+          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+            <p style="margin:0 0 8px;font-size:.88rem;color:var(--muted)"><strong>Importer des sujets d'entraînement</strong> (fichier .json). Chaque sujet remplace celui qui a le même identifiant, ou s'ajoute. Réservé aux abonnés, sans clé à saisir.</p>
+            <div class="row"><input id="gImpFile" type="file" accept=".json,application/json" aria-label="Fichier de sujets (.json)"><button class="btn" id="gImpBtn" type="button">Importer</button></div>
+            <p id="gImpMsg" role="status" style="margin:8px 0 0;font-size:.88rem;color:var(--muted)"></p>
+          </div>
         </div>
       </div>
     </section>
@@ -1831,13 +1836,17 @@ function cachePut(v, data){ const exp = ACC.fin || (Date.now()+7*DAY); try{ loca
 function cacheDrop(){ try{ localStorage.removeItem(PC_KEY); localStorage.removeItem(LS+"-k"); }catch(e){} }
 async function fetchContenu(){
   const col = firebase.firestore().collection("red_contenu");
-  const meta = await col.doc("meta").get();
+  const [meta, imp] = await Promise.all([col.doc("meta").get(), col.doc("imp").get().catch(()=>null)]);
   if(!meta.exists) return null;
   const {n, v} = meta.data();
-  const cached = cacheGet(); if(cached && cached.v===v) return {v, data:cached.data};
+  // Sujets importés par le gestionnaire (doc « imp ») : ils remplacent ou complètent les sujets du contenu publié, à identifiant égal.
+  let I = null; try{ if(imp && imp.exists) I = JSON.parse(imp.data().d); }catch(e){ I = null; }
+  const vv = I ? v+"+"+I.v : v;
+  const cached = cacheGet(); if(cached && cached.v===vv) return {v:vv, data:cached.data};
   const parts = await Promise.all(Array.from({length:n}, (_,i)=>col.doc("p"+i).get()));
   const P = JSON.parse(parts.map(d=>d.data().d).join(""));
-  return {v, data:P.data};
+  if(I && Array.isArray(I.BLANCS)){ const m = new Map((P.data.BLANCS||[]).map(b=>[b.id,b])); I.BLANCS.forEach(b=>m.set(b.id,b)); P.data.BLANCS = Array.from(m.values()); }
+  return {v:vv, data:P.data};
 }
 function applyPremium(P){
   ANNALES = [];
@@ -2437,6 +2446,42 @@ function gRender(){
   });
   $("#nav-gestion").textContent = cnt.abonne? String(cnt.abonne) : "";
 }
+function verifSujet(b){
+  const e=[], id=b&&b.id||"?";
+  const txt=k=>typeof b[k]==="string" && b[k].trim();
+  if(!b || typeof b!=="object") return ["entrée invalide"];
+  ["id","y","theme","titre","role","contexte","dest"].forEach(k=>{ if(!txt(k)) e.push(id+" : champ « "+k+" » manquant"); });
+  if(b.id!==b.y) e.push(id+" : « y » doit être égal à « id »");
+  ["commande","annexes","attendus","plan","acteurs","risques"].forEach(k=>{ if(!Array.isArray(b[k])) e.push(id+" : « "+k+" » doit être une liste"); });
+  if(!Array.isArray(b.dossier)) e.push(id+" : « dossier » doit être une liste");
+  else b.dossier.forEach((d,i)=>{ if(!d || !d.titre || !d.source || (d.fictif? !d.texte : !Array.isArray(d.points))) e.push(id+" : document "+(i+1)+" incomplet"); });
+  return e;
+}
+async function importerSujets(){
+  const msg=$("#gImpMsg"), f=$("#gImpFile").files[0], btn=$("#gImpBtn");
+  const say=(t,warn)=>{ msg.textContent=t; msg.style.color = warn? "var(--stamp)" : "var(--muted)"; };
+  if(!f){ say("Choisissez d'abord le fichier .json envoyé par Claude.", true); return; }
+  btn.disabled=true;
+  try{
+    let J; try{ J = JSON.parse(await f.text()); }catch(e){ throw new Error("Le fichier n'est pas un JSON valide."); }
+    const liste = Array.isArray(J) ? J : J.BLANCS;
+    if(!Array.isArray(liste) || !liste.length) throw new Error("Le fichier ne contient aucun sujet (liste « BLANCS » attendue).");
+    const err = liste.flatMap(verifSujet);
+    if(err.length) throw new Error(err.slice(0,6).join(" · ")+(err.length>6? " · … ("+err.length+" problèmes)" : ""));
+    say("Import en cours…");
+    const ref = firebase.firestore().collection("red_contenu").doc("imp");
+    const cur = await ref.get(); let m = new Map();
+    if(cur.exists){ try{ (JSON.parse(cur.data().d).BLANCS||[]).forEach(b=>m.set(b.id,b)); }catch(e){} }
+    liste.forEach(b=>m.set(b.id,b));
+    const d = JSON.stringify({v:Date.now(), BLANCS:Array.from(m.values())});
+    if(new Blob([d]).size>950000) throw new Error("Trop volumineux pour un seul import : demandez à Claude de le scinder.");
+    await ref.set({d});
+    cacheDrop(); if(premiumState==="ok"||premiumState==="nocontent"){ premiumState="none"; loadPremium(); }
+    say(liste.length+" sujet(s) importé(s) : "+liste.map(b=>b.id).join(", ")+". Les abonnés les verront à leur prochaine ouverture de l'application.");
+    $("#gImpFile").value="";
+  }catch(e){ say("Import impossible : "+(e && e.message || e), true); }
+  btn.disabled=false;
+}
 function gestionOpen(){
   if(!gInit){
     gInit=true;
@@ -2444,6 +2489,7 @@ function gestionOpen(){
     $("#gReload").addEventListener("click",gLoad);
     $("#gCreerBtn").addEventListener("click",gCreer);
     $("#gPubBtn").addEventListener("click",()=>publierContenus(true));
+    $("#gImpBtn").addEventListener("click",importerSujets);
     $("#gPaySave").addEventListener("click",async()=>{ const u=$("#gPay").value.trim(), pt=$("#gPortail").value.trim(), ps=$("#gPass").value.trim(); if([u,pt,ps].some(x=>x && !/^https:\/\//.test(x))){ toast("Les liens doivent commencer par https://"); return; } try{ await firebase.firestore().collection("config").doc("red_paiement").set({url:u, portail:pt, pass:ps}); PAY_URL=u||null; PORTAIL_URL=pt||null; PASS_URL=ps||null; renderAcctHeader(); toast("Liens de paiement enregistrés"); }catch(e){ toast("Échec : "+(e.code||e.message)); } });
   }
   $("#gPay").value = PAY_URL||""; $("#gPortail").value = PORTAIL_URL||""; $("#gPass").value = PASS_URL||"";
