@@ -1,24 +1,341 @@
 {
- "derniere_veille": "2026-12-06",
+ "derniere_veille": "2026-12-08",
  "sujets": [
+  {
+   "id": "birmanie-rohingyas",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Birmanie : génocide des Rohingyas jugé par la Cour internationale de justice",
+   "resume": "Le 19 novembre 2026, la Cour internationale de justice, saisie par la Gambie, a jugé la Birmanie responsable de génocide contre les Rohingyas. Le 7 décembre, le Conseil des droits de l'homme de l'ONU lui a demandé de respecter l'arrêt ; la Birmanie rejette les accusations.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "La CIJ juge la responsabilité d'un État, non la culpabilité d'individus, qui relève des juridictions pénales ; l'arrêt est un élément objectif majeur, sans dispenser d'un examen individuel de chaque demande.",
+   "carte": {
+    "centre": "Rohingyas",
+    "branches": [
+     {
+      "t": "Arrêt de la CIJ",
+      "f": [
+       "19 novembre 2026 : la Birmanie jugée responsable de génocide, sur saisine de la Gambie",
+       "Ordre de poursuivre les auteurs présumés et de permettre un retour sûr, volontaire et digne",
+       "Indemnisation des victimes ordonnée, montant à fixer ultérieurement"
+      ]
+     },
+     {
+      "t": "Conseil des droits de l'homme",
+      "f": [
+       "7 décembre : session spéciale demandée par le Pakistan au nom de l'Organisation de la coopération islamique",
+       "Résolution adoptée par consensus ; la Chine ne s'y est pas associée",
+       "Volker Türk demande au Conseil de sécurité de saisir la Cour pénale internationale"
+      ]
+     },
+     {
+      "t": "Déplacements",
+      "f": [
+       "Environ 700 000 Rohingyas ont fui vers le Bangladesh après les opérations militaires de 2017 (ONU Info)",
+       "La Birmanie rejette les accusations"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer responsabilité d'un État (CIJ) et responsabilité pénale individuelle",
+       "Utiliser l'arrêt comme information objective sur la situation des Rohingyas",
+       "Maintenir un examen individuel de chaque demande"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-19",
+     "t": "La Cour internationale de justice juge la Birmanie responsable de génocide contre les Rohingyas.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Conseil des droits de l'homme adopte par consensus une résolution demandant à la Birmanie de respecter l'arrêt.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "cnda-exclusion-wagner-centrafrique",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : clause d'exclusion et rupture avec le groupe Wagner",
+   "resume": "Dans une décision du 27 novembre 2026, mise en ligne le 4 décembre, la CNDA reconnaît la qualité de réfugié à un Centrafricain qui avait travaillé pour le groupe Wagner puis dénoncé ses agissements, sans lui appliquer la clause d'exclusion.",
+   "statut": "Terminé",
+   "maj": "2026-12-08",
+   "enjeu": "L'exclusion s'examine à partir de la responsabilité personnelle du demandeur, et son comportement ultérieur peut compter : distinguer les craintes en cas de retour, puis l'existence éventuelle d'une cause d'exclusion.",
+   "carte": {
+    "centre": "Exclusion et désolidarisation",
+    "branches": [
+     {
+      "t": "Faits",
+      "f": [
+       "En 2021, l'intéressé rejoint la cellule de communication du groupe Wagner en Centrafrique",
+       "Diffusion de contenus favorables au groupe, d'informations mensongères et d'attaques contre la Minusca",
+       "Il dénonce ensuite le fonctionnement du groupe auprès de médias internationaux"
+      ]
+     },
+     {
+      "t": "Clause en cause",
+      "f": [
+       "Article 1er, F, c) de la convention de Genève : agissements contraires aux buts et principes des Nations unies",
+       "La Cour retient de sérieuses raisons de penser qu'il y a été personnellement impliqué"
+      ]
+     },
+     {
+      "t": "Solution",
+      "f": [
+       "Dénonciation faite au prix de risques pour sa sécurité et sa liberté",
+       "Désolidarisation profonde et durable : pas d'exclusion",
+       "Qualité de réfugié reconnue"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Raisonner sur la responsabilité personnelle, non sur la seule appartenance",
+       "Examiner d'abord les craintes en cas de retour, puis l'exclusion",
+       "Prendre en compte le comportement postérieur aux faits"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "La CNDA reconnaît la qualité de réfugié à un ressortissant centrafricain ayant rompu avec le groupe Wagner, sans l'exclure.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La CNDA met en ligne la décision.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "dgafp-reorganisation-rh-etat",
+   "rubrique": "Fonction publique et État",
+   "titre": "DGAFP : nouvelle organisation des ressources humaines de l'État",
+   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié le 1er décembre, réorganise au 1er janvier 2027 la direction générale de l'administration et de la fonction publique, avec notamment une direction des ressources humaines de l'État qui orientera le corps des attachés.",
+   "statut": "À venir",
+   "maj": "2026-12-08",
+   "enjeu": "Un candidat attaché doit savoir qui pilote son futur corps et distinguer ce pilotage interministériel de la gestion assurée par l'administration d'emploi.",
+   "carte": {
+    "centre": "Réorganisation de la DGAFP",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel le 1er décembre",
+       "Entrée en vigueur le 1er janvier 2027 ; remplace un décret du 22 décembre 2016"
+      ]
+     },
+     {
+      "t": "Deux directions",
+      "f": [
+       "Direction de la fonction publique, compétente pour les trois versants",
+       "Direction des ressources humaines de l'État"
+      ]
+     },
+     {
+      "t": "Ressources humaines de l'État",
+      "f": [
+       "Coordonne recrutement, mobilité, parcours et pratiques managériales",
+       "Définit avec la direction du budget la politique salariale de l'État",
+       "Gère le corps des administrateurs de l'État et fixe les orientations pour celui des attachés"
+      ]
+     },
+     {
+      "t": "Pilotage",
+      "f": [
+       "Stratégie interministérielle des ressources humaines arrêtée tous les cinq ans par le Premier ministre",
+       "Plateformes régionales d'appui placées sous l'autorité des préfets de région"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer pilotage interministériel du corps et gestion par l'administration d'emploi",
+       "À l'oral : mobilité, parcours professionnels, attractivité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Signature du décret n° 2026-1107 réorganisant la DGAFP.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Publication du décret au Journal officiel.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur prévue de la nouvelle organisation.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Début décembre 2026, une offensive des FSR dans l'État du Nil-Bleu rapproche les combats de Damazin et provoque de nouveaux déplacements, dans un pays où plus de 19 millions de personnes sont en insécurité alimentaire aiguë.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
+       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan"
+      ]
+     },
+     {
+      "t": "État du Nil-Bleu",
+      "f": [
+       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
+       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
+       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
+       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
+       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
+      ]
+     },
+     {
+      "t": "Bilan civil et Kordofan",
+      "f": [
+       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
+       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
+       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
+       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
+       "Examiner la région d'origine, le trajet de retour et la date de la décision",
+       "Chiffres divergents : citer la source, la période et le périmètre de chacun"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le rapport spécial du Sénat (19 novembre 2026) relève des crédits de la mission « Immigration, asile et intégration » en baisse de 2 % en crédits de paiement et une dotation de l'OFPRA en recul. Le 2 décembre, le Sénat a adopté par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA. La mission devait être examinée le 5 décembre ; le vote d'ensemble est annoncé le 9 décembre, avant une commission mixte paritaire.",
-   "statut": "À venir",
-   "maj": "2026-12-06",
+   "resume": "Le 5 décembre 2026, le Sénat a adopté les crédits de la mission « Immigration, asile et intégration » après deux amendements d'économies, dont l'un lié à la durée de la procédure devant l'OFPRA, et a maintenu 13,5 M€ destinés à l'Office pour appliquer le Pacte européen. Le 2 décembre, il avait aussi retiré 15 M€ à la justice administrative, dont la CNDA. Le texte doit encore passer en commission mixte paritaire.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
    "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
      {
-      "t": "Calendrier au Sénat",
+      "t": "Calendrier",
       "f": [
-       "Examen en séance publique le samedi 5 décembre 2026, durée prévisionnelle maximale de deux heures",
-       "Dépôt des amendements au plus tard le mercredi 2 décembre à 11 heures",
-       "Explications de vote et scrutin public sur l'ensemble du PLF le mercredi 9 décembre à 16 h 30",
-       "Calendrier prévisionnel : dimanche 6 décembre réservé aux missions non achevées"
+       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
+       "Explications de vote et scrutin public sur l'ensemble du PLF au Sénat annoncés le 9 décembre à 16 h 30",
+       "Ensuite : commission mixte paritaire, puis texte définitif ; le vote d'une chambre n'est pas le droit applicable"
       ]
      },
      {
@@ -32,12 +349,21 @@
       ]
      },
      {
+      "t": "Vote du 5 décembre",
+      "f": [
+       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
+       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
+       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
+       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger",
+       "La rapporteure Marie-Carole Ciuntu estime que la hausse des moyens n'a pas réduit les délais"
+      ]
+     },
+     {
       "t": "Amendement sur la justice administrative",
       "f": [
-       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) un amendement retirant 15 M€ aux juridictions administratives, dont la CNDA",
+       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) le retrait de 15 M€ aux juridictions administratives, dont la CNDA",
        "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
-       "Objectif affiché : pousser la CNDA à généraliser le juge unique",
-       "Un amendement de 79 M€ sur le programme « Immigration et asile » était attendu le 5 décembre ; son sort n'a pas été vérifié"
+       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
       ]
      },
      {
@@ -99,6 +425,293 @@
      "d": "2026-12-09",
      "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
      "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "gaza",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Gaza : force internationale de stabilisation et cessez-le-feu fragile",
+   "resume": "Israël a signé le 29 novembre 2026 avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza, sans calendrier de déploiement. Selon l'ONU, le cessez-le-feu en vigueur depuis octobre 2025 reste fragile et la quasi-totalité des 2,1 millions d'habitants demeure déplacée.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
+   "enjeu": "Les demandes d'asile de Palestiniens de Gaza et de Cisjordanie posent des questions juridiques propres, notamment l'articulation avec l'assistance de l'UNRWA ; l'attaché doit suivre la situation sécuritaire et humanitaire pour apprécier les craintes et la possibilité d'un retour.",
+   "carte": {
+    "centre": "Gaza et territoires palestiniens",
+    "branches": [
+     {
+      "t": "Force internationale de stabilisation",
+      "f": [
+       "Accord sur son statut signé par Israël avec le Conseil de la paix le 29 novembre 2026",
+       "Participation du Maroc, du Kosovo et de l'Albanie ; commandement américain",
+       "Mandat issu de la résolution 2803 (2025) du Conseil de sécurité ; pas de calendrier de déploiement"
+      ]
+     },
+     {
+      "t": "Cessez-le-feu",
+      "f": [
+       "En vigueur depuis octobre 2025",
+       "Frappes israéliennes presque quotidiennes selon Rosemary DiCarlo (ONU)"
+      ]
+     },
+     {
+      "t": "Situation humanitaire",
+      "f": [
+       "Quasi-totalité des 2,1 millions d'habitants déplacés selon l'ONU",
+       "1,4 million de personnes en insécurité alimentaire aiguë",
+       "Cisjordanie : 477 attaques de colons en octobre 2026, un record depuis 2006",
+       "1,4 million de personnes sous tente ou en abri précaire ; plus de 20 000 tentes endommagées depuis le 2 décembre (ONU)",
+       "Appel de l'ONU pour 2027 : 4,6 milliards de dollars pour les territoires palestiniens occupés"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Nickolay Mladenov, haut représentant du Conseil de la paix à Gaza",
+       "Rosemary DiCarlo, Secrétaire générale adjointe de l'ONU aux affaires politiques"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Articulation des demandes d'asile palestiniennes avec l'assistance de l'UNRWA",
+       "CNDA réunie en grande formation le 19 novembre 2026 sur le recours d'un Palestinien de Cisjordanie",
+       "Suivre l'évolution sécuritaire pour apprécier les craintes et la possibilité d'un retour"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Israël signe avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Devant le Conseil de sécurité, l'ONU confirme l'accord et s'inquiète d'un cessez-le-feu fragile marqué par des frappes presque quotidiennes.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "En lançant son appel 2027, l'ONU indique que 1,4 million de personnes à Gaza vivent sous tente ou en abri précaire.",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "hcr-financement",
+   "rubrique": "Asile et protection",
+   "titre": "Aide humanitaire et HCR : appels 2027 et écarts de financement",
+   "resume": "Le 7 décembre 2026, l'ONU a lancé un appel humanitaire de 37 milliards de dollars pour 2027, destiné à 148 millions de personnes. Le HCR a de son côté lancé un appel de 7,1 milliards et réuni 1,587 milliard de promesses le 1er décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
+   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
+   "carte": {
+    "centre": "Financement humanitaire et HCR",
+    "branches": [
+     {
+      "t": "Appel global de l'ONU 2027",
+      "f": [
+       "37 milliards de dollars pour 148 millions de personnes, soit 13 millions de plus qu'en 2026",
+       "234 millions de personnes ont besoin d'une aide d'urgence ; appel 2026 financé à 45 % seulement",
+       "Territoires palestiniens occupés : 4,6 Md$ ; Soudan : 3,3 Md$ ; Ukraine : 2,7 Md$",
+       "Syrie : 2,9 Md$, plus 2,7 Md$ pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Appels du HCR",
+      "f": [
+       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
+       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
+      ]
+     },
+     {
+      "t": "Promesses pour 2027",
+      "f": [
+       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
+       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
+       "Gouvernements contributeurs : 31, contre 22 auparavant",
+       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
+       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
+      ]
+     },
+     {
+      "t": "Déplacements forcés",
+      "f": [
+       "117,8 millions de personnes déplacées de force fin 2025",
+       "Record de 123,2 millions fin 2024",
+       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
+      ]
+     },
+     {
+      "t": "Effets de la baisse",
+      "f": [
+       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
+       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
+       "Risque de départs accrus depuis les pays de premier asile",
+       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
+       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'ONU lance un appel humanitaire de 37 milliards de dollars pour 2027, pour 148 millions de personnes.",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "route-manche-royaume-uni",
+   "rubrique": "Union européenne",
+   "titre": "Manche : traversées vers le Royaume-Uni",
+   "resume": "Le 5 décembre 2026, 823 personnes sont arrivées au Royaume-Uni par la Manche, record journalier de l'année, selon une dépêche reprise par La Libre. 25 109 personnes ont emprunté cette route depuis janvier, contre 39 292 sur toute l'année 2025.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
+   "enjeu": "La Manche et l'Atlantique connaissent des évolutions inverses, ce qui nourrit le débat sur la solidarité européenne. Citer la source et la période de chaque chiffre et ne pas additionner des données de nature différente (arrivées, demandes d'asile, décisions).",
+   "carte": {
+    "centre": "Traversées de la Manche",
+    "branches": [
+     {
+      "t": "Chiffres",
+      "f": [
+       "823 arrivées le 5 décembre 2026, record journalier de l'année (précédent : 781 le 23 septembre)",
+       "303 personnes la veille, après vingt jours sans arrivée (La Libre, 6 décembre)",
+       "25 109 arrivées depuis janvier, contre 39 292 sur toute l'année 2025"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "28 morts en mer depuis janvier selon la dépêche reprise par La Libre",
+       "Deux décès lors des traversées du samedi 5 décembre (même source)",
+       "La veille du 06/12 signalait le décès d'une fillette après un incident le matin du 5 décembre"
+      ]
+     },
+     {
+      "t": "Comparaison des routes",
+      "f": [
+       "Baisse sur la Manche, forte hausse sur la route atlantique vers les Canaries",
+       "Voir le sujet Route atlantique"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer migration irrégulière et demande d'asile",
+       "Le droit d'asile ne dépend pas du mode d'entrée",
+       "Toujours indiquer la source et la période d'un chiffre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "303 personnes traversent la Manche après vingt jours sans arrivée (traversées d'abord datées du 5 décembre, date corrigée par la veille du 7).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "823 personnes arrivent au Royaume-Uni par la Manche, record journalier de 2026.",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Aide humanitaire 2027",
+      "f": [
+       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
+       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
+     "v": "2026-12-07"
     }
    ]
   },
@@ -234,55 +847,6 @@
     {
      "d": "2026-12-05",
      "t": "Plus de 400 migrants arrivent aux Canaries en huit embarcations : six à El Hierro, deux à Lanzarote.",
-     "v": "2026-12-06"
-    }
-   ]
-  },
-  {
-   "id": "route-manche-royaume-uni",
-   "rubrique": "Union européenne",
-   "titre": "Manche : reprise des traversées vers le Royaume-Uni",
-   "resume": "Le 5 décembre 2026, 303 personnes ont traversé la Manche en quatre embarcations, selon le Home Office, premier passage en près de trois semaines. 24 286 personnes ont rejoint le Royaume-Uni par cette voie depuis janvier, soit 38 % de moins qu'un an plus tôt.",
-   "statut": "En cours",
-   "maj": "2026-12-06",
-   "enjeu": "La Manche et l'Atlantique connaissent des évolutions inverses, ce qui nourrit le débat sur la solidarité européenne. Citer la source et la période de chaque chiffre et ne pas additionner des données de nature différente (arrivées, demandes d'asile, décisions).",
-   "carte": {
-    "centre": "Traversées de la Manche",
-    "branches": [
-     {
-      "t": "Chiffres",
-      "f": [
-       "303 personnes en quatre embarcations le 5 décembre 2026 (Home Office)",
-       "Premier passage en près de trois semaines",
-       "24 286 arrivées depuis janvier, 38 % de moins qu'un an plus tôt"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "Une fillette est décédée après un incident dans la Manche le matin du 5 décembre"
-      ]
-     },
-     {
-      "t": "Comparaison des routes",
-      "f": [
-       "Baisse sur la Manche, forte hausse sur la route atlantique vers les Canaries",
-       "Voir le sujet Route atlantique"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer arrivées, demandes d'asile et décisions",
-       "Toujours indiquer la source et la période d'un chiffre"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-05",
-     "t": "303 personnes traversent la Manche en quatre embarcations, premier passage en près de trois semaines (Home Office).",
      "v": "2026-12-06"
     }
    ]
@@ -844,134 +1408,6 @@
    ]
   },
   {
-   "id": "syrie",
-   "rubrique": "Asile et protection",
-   "titre": "Syrie : le guide européen d'analyse actualisé",
-   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine.",
-   "carte": {
-    "centre": "Syrie : guide de l'AUEA",
-    "branches": [
-     {
-      "t": "La mise à jour",
-      "f": [
-       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
-       "Les États membres doivent en tenir compte dans l'examen des demandes",
-       "Le guide n'impose pas le sens d'une décision"
-      ]
-     },
-     {
-      "t": "Profils",
-      "f": [
-       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
-       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
-       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
-      ]
-     },
-     {
-      "t": "Sécurité et territoire",
-      "f": [
-       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
-       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
-       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
-      ]
-     },
-     {
-      "t": "Chiffres (AUEA)",
-      "f": [
-       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
-       "Demandes en baisse de plus de moitié",
-       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
-       "Environ 66 000 dossiers en attente en première instance début septembre"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
-       "S'appuyer sur une information actualisée sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-04",
-     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
-     "v": "2026-12-05"
-    }
-   ]
-  },
-  {
-   "id": "hcr-financement",
-   "rubrique": "Asile et protection",
-   "titre": "HCR : appel 2027, promesses de dons et écarts de financement",
-   "resume": "Le 1er décembre 2026 à Genève, la conférence d'annonce de contributions a réuni 1,587 milliard de dollars de promesses pour 2027, un record qui reste loin de l'appel global de 7,1 milliards lancé le 27 novembre (environ 22 %, selon les informations reprises par Urgent News).",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
-   "carte": {
-    "centre": "Financement du HCR",
-    "branches": [
-     {
-      "t": "Appels",
-      "f": [
-       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
-       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
-      ]
-     },
-     {
-      "t": "Promesses pour 2027",
-      "f": [
-       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
-       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
-       "Gouvernements contributeurs : 31, contre 22 auparavant",
-       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
-       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
-      ]
-     },
-     {
-      "t": "Déplacements forcés",
-      "f": [
-       "117,8 millions de personnes déplacées de force fin 2025",
-       "Record de 123,2 millions fin 2024",
-       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
-      ]
-     },
-     {
-      "t": "Effets de la baisse",
-      "f": [
-       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
-       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
-       "Risque de départs accrus depuis les pays de premier asile",
-       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
-       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
-     "v": "2026-12-04"
-    }
-   ]
-  },
-  {
    "id": "pays-origine-surs-bangladesh",
    "rubrique": "Droit et contentieux",
    "titre": "Pays d'origine sûrs de l'UE et retours : le cas du Bangladesh",
@@ -1018,140 +1454,6 @@
     {
      "d": "2026-12-03",
      "t": "Les ministres de l'Intérieur de l'UE devaient discuter de la réadmission des personnes en situation irrégulière, en particulier vers le Bangladesh, selon l'Agence Europe.",
-     "v": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Début décembre 2026, une frappe présumée de drone a touché une résidence de personnels humanitaires à Nyala, les Émirats arabes unis ont quitté le groupe de médiation « Quad » et l'ONU a alerté sur la famine, avec plus de 19 millions de personnes en insécurité alimentaire aiguë.",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit et crise humanitaire",
-      "f": [
-       "Depuis avril 2023, l'armée régulière affronte les Forces de soutien rapide (FSR)",
-       "Extension des combats au Kordofan, frappes jusqu'au Darfour du Sud et à Khartoum",
-       "Fin novembre 2026 : l'alliance dirigée par les FSR affirme avoir pris des localités dans l'État du Nil-Bleu",
-       "État du Nil-Bleu : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre (OIM)",
-       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)"
-      ]
-     },
-     {
-      "t": "Bilan civil et frappes",
-      "f": [
-       "Au moins 2 230 civils tués entre janvier et fin octobre 2026 (Haut-Commissariat aux droits de l'homme)",
-       "Plus de 1 630 tués par des drones, soit près des trois quarts",
-       "Le Kordofan concentre plus des deux tiers des victimes civiles recensées",
-       "22 novembre 2026 : drones sur des quartiers résidentiels de Khartoum, bâtiment occupé par du personnel de l'ONU endommagé (OCHA)",
-       "2 décembre : à Nyala, résidence de personnels de l'ONU et d'ONG touchée, plusieurs blessés (Arab News)"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Déplacements au Kordofan",
-      "f": [
-       "Plus de 383 000 déplacés au Kordofan entre octobre 2025 et octobre 2026 (OIM)",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés, 21 épisodes au Kordofan occidental",
-       "Près de 12 720 personnes parties de la seule localité d'Abu Zabad",
-       "70 % des ménages interrogés au Kordofan occidental ont des besoins de protection",
-       "Départs vers le Kordofan du Nord, le Nil Blanc et Khartoum"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
-       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
-       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
-       "Déplacements répétés : absence d'alternative de protection interne fiable",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
      "v": "2026-12-04"
     }
    ]
@@ -1348,70 +1650,6 @@
     {
      "d": "2026-11-30",
      "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
-     "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "gaza",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Gaza : force internationale de stabilisation et cessez-le-feu fragile",
-   "resume": "Israël a signé le 29 novembre 2026 avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza, sans calendrier de déploiement. Selon l'ONU, le cessez-le-feu en vigueur depuis octobre 2025 reste fragile et la quasi-totalité des 2,1 millions d'habitants demeure déplacée.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "Les demandes d'asile de Palestiniens de Gaza et de Cisjordanie posent des questions juridiques propres, notamment l'articulation avec l'assistance de l'UNRWA ; l'attaché doit suivre la situation sécuritaire et humanitaire pour apprécier les craintes et la possibilité d'un retour.",
-   "carte": {
-    "centre": "Gaza et territoires palestiniens",
-    "branches": [
-     {
-      "t": "Force internationale de stabilisation",
-      "f": [
-       "Accord sur son statut signé par Israël avec le Conseil de la paix le 29 novembre 2026",
-       "Participation du Maroc, du Kosovo et de l'Albanie ; commandement américain",
-       "Mandat issu de la résolution 2803 (2025) du Conseil de sécurité ; pas de calendrier de déploiement"
-      ]
-     },
-     {
-      "t": "Cessez-le-feu",
-      "f": [
-       "En vigueur depuis octobre 2025",
-       "Frappes israéliennes presque quotidiennes selon Rosemary DiCarlo (ONU)"
-      ]
-     },
-     {
-      "t": "Situation humanitaire",
-      "f": [
-       "Quasi-totalité des 2,1 millions d'habitants déplacés selon l'ONU",
-       "1,4 million de personnes en insécurité alimentaire aiguë",
-       "Cisjordanie : 477 attaques de colons en octobre 2026, un record depuis 2006"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Nickolay Mladenov, haut représentant du Conseil de la paix à Gaza",
-       "Rosemary DiCarlo, Secrétaire générale adjointe de l'ONU aux affaires politiques"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Articulation des demandes d'asile palestiniennes avec l'assistance de l'UNRWA",
-       "CNDA réunie en grande formation le 19 novembre 2026 sur le recours d'un Palestinien de Cisjordanie",
-       "Suivre l'évolution sécuritaire pour apprécier les craintes et la possibilité d'un retour"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-29",
-     "t": "Israël signe avec le Conseil de la paix l'accord sur le statut de la Force internationale de stabilisation pour Gaza.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Devant le Conseil de sécurité, l'ONU confirme l'accord et s'inquiète d'un cessez-le-feu fragile marqué par des frappes presque quotidiennes.",
      "v": "2026-12-01"
     }
    ]
