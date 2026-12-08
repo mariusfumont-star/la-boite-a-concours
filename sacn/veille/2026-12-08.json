@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-08",
+ "titre": "Numérique de l'État : Ariane et DITSP, nouveau décret DGAFP et frappes en Ukraine",
+ "chapo": "Deux décrets publiés le 27 novembre créent au 1er janvier 2027 l'autorité Ariane et la DITSP pour piloter le numérique et la transformation de l'État. La DGAFP voit ses missions et son organisation redéfinies par un nouveau décret, à deux jours des élections professionnelles du 10 décembre. À l'international, les frappes russes se poursuivent en Ukraine pendant que les pourparlers continuent.",
+ "chiffres": [
+  {
+   "valeur": "5,85 M",
+   "libelle": "agents publics en France (données 2024)"
+  },
+  {
+   "valeur": "2,58 M",
+   "libelle": "agents dans la fonction publique de l'État (environ)"
+  },
+  {
+   "valeur": "1er janv. 2027",
+   "libelle": "création d'Ariane et de la DITSP"
+  },
+  {
+   "valeur": "10 déc. 2026",
+   "libelle": "élections professionnelles"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Administration de l'État",
+   "titre": "Numérique de l'État : Ariane et la DITSP créées au 1er janvier 2027",
+   "resume": "Deux décrets publiés au Journal officiel du 27 novembre 2026 créent, au 1er janvier 2027, deux directions distinctes : l'autorité Ariane, qui succède à la DINUM (direction interministérielle du numérique), et la direction interministérielle de la transformation et des services publics (DITSP). Ariane pourra imposer des outils numériques communs aux ministères et élaborera les standards et architectures de référence, en intégrant les prescriptions de sécurité de l'ANSSI. La DITSP reprend une partie des services de l'ancienne DINUM et pilotera le plan gouvernemental « Notre IA ». Selon Banque des Territoires, Ariane ne valide finalement pas les nominations des responsables numériques des ministères, contrairement à une version antérieure du projet.",
+   "enjeu": "Un SA utilisera de plus en plus des outils numériques imposés au niveau interministériel. Au cas pratique, il faut savoir distinguer le pilotage technique (Ariane) du pilotage de la qualité du service rendu à l'usager (DITSP).",
+   "sources": [
+    {
+     "nom": "Banque des Territoires, novembre 2026",
+     "url": "https://www.banquedesterritoires.fr/avec-lariane-et-la-ditsp-letat-maintient-deux-directions-pour-piloter-le-numerique"
+    },
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/la-future-autorite-du-numerique-de-letat-confirmee-dans-son-role-de-pilotage/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "DGAFP : un nouveau décret fixe ses missions et son organisation",
+   "resume": "La direction générale de l'administration et de la fonction publique (DGAFP) fait l'objet d'un nouveau décret et d'un arrêté d'organisation, annoncés sur son site le 1er décembre 2026. Le texte, daté du 27 novembre 2026, clarifie ses deux missions : définir le cadre commun de la fonction publique et piloter la politique de ressources humaines de l'État. Par ailleurs, la DGAFP invite les employeurs à utiliser sa charte nationale de communication pour les élections professionnelles du 10 décembre 2026. Selon la Revue stratégique, la fonction publique compte 5,85 millions d'agents (données 2024), dont environ 2,58 millions dans la fonction publique de l'État.",
+   "enjeu": "Le SA doit savoir que la DGAFP est l'administration centrale de référence pour le statut et la gestion des ressources humaines de l'État. À l'oral, citer ses deux rôles montre la maîtrise de l'organisation RH.",
+   "sources": [
+    {
+     "nom": "fonction-publique.gouv.fr, 1er décembre 2026",
+     "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/un-nouveau-chapitre-souvre-pour-la-dgafp"
+    },
+    {
+     "nom": "Landot Avocats, 3 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/03/dgafp-un-nouveau-decret-fixe-ses-missions-et-lorganisation-de-la-politique-de-ressources-humaines-de-letat/amp/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : nouvelles frappes russes et pourparlers de paix toujours en cours",
+   "resume": "Selon Euronews, l'attaque russe de la nuit du 1er décembre 2026 contre l'Ukraine a fait au moins six morts ; le président Volodymyr Zelensky a évoqué quatre missiles balistiques, 36 missiles de croisière et environ cent drones. Le 3 décembre, de nouvelles frappes ont fait au moins huit morts, dont quatre dans un centre commercial de Kiev, et la France les a qualifiées de « cyniques et inacceptables ». Sur le plan diplomatique, les positions restent éloignées, notamment sur les territoires revendiqués par la Russie, et des pourparlers se poursuivent avec des négociateurs américains. Ces informations proviennent de dépêches de presse et sont à suivre dans leur évolution.",
+   "enjeu": "Le conflit en Ukraine reste un sujet majeur pour la France (sanctions, énergie, accueil des déplacés). Au jury, il faut rester factuel et neutre, citer les sources et relier le sujet à l'action de l'État.",
+   "sources": [
+    {
+     "nom": "Euronews, 1er décembre 2026",
+     "url": "https://fr.euronews.com/2026/12/01/guerre-en-ukraine-frappes-massives-russes-des-logements-et-des-infrastructures-touches"
+    },
+    {
+     "nom": "Paris Match Belgique, 4 décembre 2026",
+     "url": "https://www.parismatch.be/actualites/monde/2026/12/04/guerre-en-ukraine-moscou-hausse-le-ton-avec-paris-et-londres-2YL2TXMDW5DTJJ73SCZ6VWG44Q/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif, votre ministère adopte un outil numérique interministériel imposé : comment accompagnez-vous votre équipe et protégez-vous les données des usagers ?",
+ "genere": "2026-12-08T09:00:00+01:00"
+}
