@@ -289,6 +289,8 @@ details.sub li{margin-bottom:4px}
 .bdoc .bn{font-family:var(--f-mono);color:var(--stamp);font-weight:700;margin-right:6px}
 .bdoc .src{font-size:.85rem;color:var(--muted);margin:2px 0 4px}
 .bdoc .txt{white-space:pre-wrap;font-family:var(--f-body);background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin:6px 0 0;font-size:.95rem}
+.bdoc td,.bdoc th,.doc td,.doc th{white-space:normal;vertical-align:top}
+.bdoc table,.doc table{font-size:.86rem}
 .bdoc ul{margin:4px 0 0;padding-left:20px;font-family:var(--f-body);font-size:.95rem}
 .fict{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
 .simq{font-family:var(--f-body);font-size:1.2rem;line-height:1.4;padding:16px;border-left:4px solid var(--accent);background:var(--paper);border-radius:0 var(--r) var(--r) 0}
@@ -1087,9 +1089,13 @@ function blancSujetEl(b, avecPoints){
   if(b.annexes && b.annexes.length) w.append(el("div",{class:"label",text:"Documents complémentaires à produire",style:"margin-top:10px"}), ann);
   return w;
 }
+function blancDocTexte(d){
+  return d.texte+(d.tableaux||[]).map(tb=>"\n\n"+(tb.titre||"")+"\n"+tb.entetes.join(" | ")+"\n"+tb.lignes.map(r=>r.join(" | ")).join("\n")).join("")+(d.texte_fin? "\n\n"+d.texte_fin : "");
+}
 function blancDocTelecharger(b,d){
   const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const corps=d.fictif ? esc(d.texte).replace(/\n/g,"<br>") : "<ul>"+(d.points||[]).map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>"+(d.url?"<p>"+esc(d.url)+"</p>":"");
+  const tabs=(d.tableaux||[]).map(tb=>"<p><b>"+esc(tb.titre||"")+"</b></p><table border='1' cellspacing='0' cellpadding='4' style='border-collapse:collapse'><tr>"+tb.entetes.map(h=>"<th>"+esc(h)+"</th>").join("")+"</tr>"+tb.lignes.map(r=>"<tr>"+r.map(c=>"<td>"+esc(c)+"</td>").join("")+"</tr>").join("")+"</table>").join("");
+  const corps=d.fictif ? esc(d.texte).replace(/\n/g,"<br>")+(tabs? "</p>"+tabs+"<p>" : "")+(d.texte_fin? esc(d.texte_fin).replace(/\n/g,"<br>") : "") : "<ul>"+(d.points||[]).map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>"+(d.url?"<p>"+esc(d.url)+"</p>":"");
   const html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>'+esc(d.titre)+'</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;line-height:1.4}h1{font-size:14pt}.src{color:#555;font-size:10pt}</style></head><body><p class="src">Sujet '+esc(b.id)+' · '+esc(b.titre)+'</p><h1>Document '+d.n+' – '+esc(d.titre)+'</h1><p class="src">'+esc(d.source||"")+'</p><p>'+corps+'</p></body></html>';
   const blob=new Blob(["\ufeff"+html],{type:"application/msword"});
   const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=b.id+"-document-"+d.n+".doc";
@@ -1099,8 +1105,14 @@ function blancDocEl(d, imprim, b){
   const t=el("div",{class:imprim?"doc":"bdoc"});
   t.append(el("div",{}, el("span",{class:"bn",text:"Document "+d.n}), el("strong",{text:d.titre}), d.fictif? el("span",{class:"fict",text:"Fictif"}) : ""));
   t.append(el("p",{class:"src",text:d.source}));
-  if(d.fictif) t.append(el("div",{class:"txt",text:d.texte}));
-  else {
+  if(d.fictif){
+    t.append(el("div",{class:"txt",text:d.texte}));
+    (d.tableaux||[]).forEach(tb=>{
+      if(tb.titre) t.append(el("p",{class:"src",text:tb.titre,style:"margin:10px 0 3px;font-weight:600"}));
+      t.append(el("div",{class:"tablewrap"}, el("table",{}, el("thead",{}, el("tr",{}, ...tb.entetes.map(h=>el("th",{text:h})))), el("tbody",{}, ...tb.lignes.map(r=>el("tr",{}, ...r.map(c=>el("td",{text:c}))))))));
+    });
+    if(d.texte_fin) t.append(el("div",{class:"txt",text:d.texte_fin}));
+  } else {
     if(d.url) t.append(imprim? el("p",{class:"src",text:d.url}) : el("a",{href:d.url,target:"_blank",rel:"noopener",text:"Ouvrir le document officiel",style:"font-size:.9rem"}));
     const ul=el("ul"); d.points.forEach(x=>ul.append(el("li",{text:x}))); t.append(el("p",{class:"src",text:"Ce qu'il faut en retenir :",style:"margin-top:6px"}), ul);
   }
@@ -1418,7 +1430,7 @@ function iaPrompt(){
     sujet = "Sujet d'entraînement (situation : "+bl.date+") : "+bl.titre+"\nPoste occupé par le candidat : "+bl.role+"\nContexte : "+bl.contexte+"\nDestinataire et forme : "+bl.dest+
       "\nCommande :\n"+bl.commande.map(c=>"- "+c).join("\n")+
       (bl.annexes && bl.annexes.length ? "\nDocuments complémentaires demandés (obligatoires) :\n"+bl.annexes.map(x=>"- "+x).join("\n") : "\nAucun document complémentaire demandé : la note seule est attendue, selon le plan imposé.")+
-      "\nDossier documentaire :\n"+bl.dossier.map(d=>"Document "+d.n+" – "+d.titre+" ("+d.source+")\n"+(d.fictif? d.texte : d.points.map(x=>"  - "+x).join("\n"))).join("\n")+
+      "\nDossier documentaire :\n"+bl.dossier.map(d=>"Document "+d.n+" – "+d.titre+" ("+d.source+")\n"+(d.fictif? blancDocTexte(d) : d.points.map(x=>"  - "+x).join("\n"))).join("\n")+
       "\nÉléments de correction :\n"+bl.attendus.map(([t,l])=>t+" :\n"+l.map(x=>"  - "+x).join("\n")).join("\n")+
       "\nPlan possible (une autre construction cohérente est acceptable) :\n"+bl.plan.join("\n")+
       "\nActeurs à mobiliser : "+bl.acteurs.join(" ; ")+
@@ -1928,7 +1940,7 @@ async function fetchContenu(){
 }
 function applyPremium(P){
   ANNALES = [];
-  BLANCS = P.BLANCS||[];
+  BLANCS = (P.BLANCS||[]).map(b=>(window.BLANCS_LIBRES||[]).find(l=>l.id===b.id) || b);
   REV = P.REV||[]; PLAN = P.PLAN||[];
   window.EXERCICES = EX_FREE.concat(P.EXERCICES||[]).sort((a,b)=>a.id.localeCompare(b.id));
   THEMES = (window.THEMES_LIBRES||[]).concat(P.THEMES||[]).sort((a,b)=>a.id.localeCompare(b.id));
