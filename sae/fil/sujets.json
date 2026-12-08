@@ -1,89 +1,244 @@
 {
- "derniere_veille": "2026-12-06",
+ "derniere_veille": "2026-12-08",
  "sujets": [
   {
-   "id": "droit-international-humanitaire",
-   "rubrique": "Organisations internationales",
-   "titre": "Initiative mondiale pour le droit international humanitaire",
-   "resume": "Jean-Noël Barrot se rend en Jordanie le 7 décembre pour la conférence de haut niveau sur le respect du droit international humanitaire, à l'invitation du roi Abdallah II. Elle conclut l'Initiative mondiale lancée en septembre 2024 par la Jordanie, le Brésil, la Chine, la France, le Kazakhstan et l'Afrique du Sud, avec le CICR. 118 États l'ont rejointe (déclaration de septembre 2026). Une déclaration politique est attendue.",
-   "statut": "À venir",
-   "maj": "2026-12-06",
-   "enjeu": "Illustre une diplomatie française attachée au droit international et à des coalitions dépassant les clivages habituels. Savoir expliquer ce qu'est le droit international humanitaire, le rôle du CICR et la différence entre engagement politique et obligation conventionnelle.",
+   "id": "eau-conference-onu",
+   "rubrique": "Climat et environnement",
+   "titre": "Eau : Conférence des Nations unies d'Abou Dhabi",
+   "resume": "La Conférence des Nations unies sur l'eau s'ouvre le 8 décembre à Abou Dhabi, jusqu'au 10. Elle est coorganisée par le Sénégal et les Émirats arabes unis. Elle vise à accélérer l'objectif de développement durable n° 6. Selon l'ONU, 2,1 milliards de personnes n'ont pas accès à une eau potable gérée en toute sécurité.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "L'eau est un bien public mondial à la croisée du climat, de la sécurité alimentaire, de la santé et de la sécurité. Connaître sa gouvernance internationale, encore peu institutionnalisée, et l'engagement français sur ce thème, notamment par l'aide au développement.",
    "carte": {
-    "centre": "Droit international humanitaire",
+    "centre": "Conférence sur l'eau",
     "branches": [
      {
-      "t": "Initiative mondiale",
+      "t": "Organisation",
       "f": [
-       "Lancée en septembre 2024",
-       "Cofondateurs : Jordanie, Brésil, Chine, France, Kazakhstan, Afrique du Sud",
-       "Partenariat avec le CICR",
-       "118 États ralliés (déclaration de septembre 2026)"
+       "8-10 déc. : centre des expositions d'Abou Dhabi (ADNEC)",
+       "Coorganisateurs : Émirats arabes unis et Sénégal",
+       "Appui du Département des affaires économiques et sociales de l'ONU (DESA)"
       ]
      },
      {
-      "t": "Conférence du 7 décembre",
+      "t": "Enjeux",
       "f": [
-       "Lieu : Jordanie, à l'invitation du roi Abdallah II",
-       "Participation de Jean-Noël Barrot",
-       "Déclaration politique attendue"
+       "Troisième grande conférence de l'ONU sur l'eau depuis 1977",
+       "Accélérer l'ODD n° 6",
+       "2,1 milliards de personnes sans eau potable gérée en toute sécurité (ONU)",
+       "3,4 milliards sans services d'assainissement sûrs (ONU)",
+       "Initialement prévue du 2 au 4 déc., reportée par l'Assemblée générale"
+      ]
+     },
+     {
+      "t": "Suites attendues",
+      "f": [
+       "Les États insistent sur la mise en œuvre après la conférence",
+       "Rencontres tous les trois ans envisagées à partir de 2031"
+      ]
+     },
+     {
+      "t": "Récoltes 2027",
+      "f": [
+       "Alerte de l'ONU : prix des engrais et des carburants",
+       "El Niño : pic attendu en décembre-janvier"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2024-09-01",
-     "t": "Lancement de l'Initiative mondiale en faveur du droit international humanitaire (mois de septembre ; jour non précisé).",
-     "v": "2026-12-06"
+     "d": "2026-12-05",
+     "t": "L'ONU alerte sur les menaces qui s'accumulent sur les récoltes de 2027.",
+     "v": "2026-12-05"
     },
     {
-     "d": "2026-12-07",
-     "t": "Conférence de haut niveau en Jordanie, avec Jean-Noël Barrot.",
-     "v": "2026-12-06"
+     "d": "2026-12-08",
+     "t": "Ouverture prévue de la Conférence des Nations unies sur l'eau à Abou Dhabi, jusqu'au 10 décembre.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Ouverture de la Conférence des Nations unies sur l'eau à Abou Dhabi.",
+     "v": "2026-12-08"
     }
    ]
   },
   {
-   "id": "marche-carbone-innovation",
-   "rubrique": "Climat et environnement",
-   "titre": "Marché carbone de l'UE et Fonds d'innovation",
-   "resume": "La Commission a ouvert début décembre les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€ issus des enchères de quotas du système d'échange de quotas d'émission (SEQE). Le 11 décembre, les ministres de l'environnement chercheront un accord sur la réforme du marché carbone, selon Toute l'Europe. La présidence irlandaise du Conseil conduit ces travaux jusqu'au 31 décembre.",
-   "statut": "À venir",
-   "maj": "2026-12-06",
-   "enjeu": "Le SEQE est l'instrument central de la politique climatique de l'Union et un exemple de ressource qui finance des politiques européennes. Connaître son fonctionnement, la procédure législative ordinaire et le rôle des présidences tournantes.",
+   "id": "golfe-ormuz",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Golfe, Ormuz et Asie-Pacifique",
+   "resume": "Depuis le 4 décembre, les Gardiens de la révolution iraniens font état de pétroliers touchés par des mines dans le détroit d'Ormuz ; ces affirmations ne sont pas vérifiées de source indépendante. Les forces américaines disent avoir déminé les principales routes. Avant la guerre déclenchée fin février, le détroit voyait transiter environ un cinquième du pétrole et du gaz mondiaux.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien.",
    "carte": {
-    "centre": "Marché carbone",
+    "centre": "Golfe et Asie-Pacifique",
     "branches": [
      {
-      "t": "Fonds d'innovation 2026",
+      "t": "Golfe et Ormuz",
       "f": [
-       "Appels ouverts début décembre",
-       "Budget : 5,2 Md€, issus des enchères de quotas du SEQE",
-       "Environ 3,3 Md€ pour les technologies « zéro émission nette »",
-       "1,5 Md€ pour des enchères sur l'hydrogène et la chaleur industrielle",
-       "400 M€ pour les PME"
+       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
+       "Attaques contre les navires à un niveau record",
+       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
+       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
+       "Reuters n'a pas pu vérifier ces affirmations",
+       "JMIC : sept pétroliers touchés depuis le 16 nov.",
+       "Téhéran exige la levée du blocus naval américain des ports iraniens"
       ]
      },
      {
-      "t": "Réforme du SEQE",
+      "t": "Asie-Pacifique",
       "f": [
-       "11 déc. : Conseil Environnement à Bruxelles, accord recherché",
-       "Présidence irlandaise du Conseil jusqu'au 31 déc."
+       "APEC à Shenzhen",
+       "ASEAN à Manille, 15-17 novembre"
+      ]
+     },
+     {
+      "t": "Koweït",
+      "f": [
+       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
+       "Cible : station de surveillance de la défense aérienne ; deux blessés",
+       "Koweït dénonce une « agression iranienne »",
+       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
+       "Abbas Araghchi dément toute implication"
+      ]
+     },
+     {
+      "t": "Yémen et Houthis",
+      "f": [
+       "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
+       "Cibles : notamment des infrastructures civiles à Riyad",
+       "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
+       "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
+      ]
+     },
+     {
+      "t": "Incidents de décembre",
+      "f": [
+       "6 déc. : deux navires touchés selon l'AFP ; les Gardiens évoquent ensuite quatre navires en feu",
+       "Gardiens : localisation coupée et route non autorisée",
+       "Affirmations non vérifiées de source indépendante",
+       "Forces américaines : principales routes déminées",
+       "Enjeux : liberté de navigation, approvisionnements, protection des marins et ressortissants"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-12-06",
-     "t": "La Commission a ouvert les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€.",
-     "v": "2026-12-06"
+     "d": "2026-11-15",
+     "t": "Sommet de l'ASEAN à Manille.",
+     "v": "2026-11-16"
     },
     {
-     "d": "2026-12-11",
-     "t": "Les ministres de l'environnement chercheront un accord sur la réforme du marché carbone.",
-     "v": "2026-12-06"
+     "d": "2026-11-17",
+     "t": "Frappe américaine sur l'île de Qeshm.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "L'Iran affirme que des pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "pays-baltes-frontiere-russe",
+   "rubrique": "Europe et sécurité",
+   "titre": "Pays baltes : frontière russe et solidarité française",
+   "resume": "Après la fermeture par l'Estonie de ses points de passage routiers avec la Russie, Jean-Noël Barrot se rend dans les trois États baltes les 5 et 6 décembre. Le 6, la France et les trois pays publient une déclaration commune de soutien « indéfectible » à l'Ukraine, qui évoque de nouvelles sanctions contre la Russie et la Biélorussie. Le ministre dément toute intention européenne d'isoler Kaliningrad.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "Lie diplomatie bilatérale et cadre européen : la France affirme sa solidarité avec le flanc est de l'Union et de l'OTAN et porte la politique de sanctions décidée à Bruxelles. Permet de traiter les menaces hybrides, la désinformation et le rôle d'une ambassade dans la préparation d'une visite ministérielle.",
+   "carte": {
+    "centre": "Pays baltes et Russie",
+    "branches": [
+     {
+      "t": "Fermeture",
+      "f": [
+       "1er déc. : points de passage routiers fermés",
+       "Au moins six mois selon UPI, avant évaluation ; illimitée selon AP",
+       "Igor Taro, ministre de l'intérieur : des frontières ouvertes facilitent les repérages et actions clandestines"
+      ]
+     },
+     {
+      "t": "Sabotages allégués",
+      "f": [
+       "Le KAPO (sécurité intérieure) met en cause le renseignement russe",
+       "Août : incendie criminel à Tallinn contre un fabricant de véhicules militaires destinés à l'Ukraine",
+       "Novembre : tentative déjouée contre un fabricant de drones"
+      ]
+     },
+     {
+      "t": "Réaction russe",
+      "f": [
+       "Le Kremlin dément toute responsabilité",
+       "Selon la presse, la diplomatie russe juge la décision « au bord de déclencher une guerre ouverte »"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "Barrot : réponse aux sabotages, cyberattaques et désinformation attribués à Moscou",
+       "Appel à une réponse européenne commune et ferme, sans escalade",
+       "Défense de la poursuite de l'aide à l'Ukraine",
+       "Aucune nouvelle mesure militaire annoncée"
+      ]
+     },
+     {
+      "t": "Tournée des 5-6 décembre",
+      "f": [
+       "Estonie, Lettonie puis Lituanie",
+       "Narva, sur la frontière fermée, avec l'ambassadeur de France",
+       "4 déc. : déclaration d'intention France-Baltes contre les opérations hybrides",
+       "6 déc. : déclaration commune sur la souveraineté et l'intégrité territoriale de l'Ukraine",
+       "Medininkai : pas d'intention européenne d'isoler Kaliningrad",
+       "Nouveau paquet de sanctions en préparation dans l'Union"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-01",
+     "t": "L'Estonie ferme ses points de passage routiers avec la Russie.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Jean-Noël Barrot annonce sur franceinfo une visite en Lettonie, en Estonie et en Lituanie en fin de semaine.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La France et les trois États baltes signent une déclaration d'intention sur la coopération contre les opérations hybrides.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Début de la tournée de Jean-Noël Barrot en Estonie, en Lettonie et en Lituanie.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Déclaration commune de la France et des États baltes sur l'Ukraine ; mise au point du ministre sur Kaliningrad.",
+     "v": "2026-12-08"
     }
    ]
   },
@@ -91,9 +246,9 @@
    "id": "sanctions-securite",
    "rubrique": "Europe et sécurité",
    "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "Le 4 décembre, la France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays et d'organisations internationales, dont Kaja Kallas. La France plaide pour l'adoption rapide du 22e paquet de sanctions. Le 2 décembre, des frappes russes ont fait au moins 24 morts en Ukraine et endommagé l'ambassade d'Allemagne à Kiev.",
+   "resume": "Le 6 décembre, la France et les trois États baltes évoquent de nouvelles sanctions contre la Russie et la Biélorussie. Jean-Noël Barrot indique que l'Union prépare un nouveau paquet. Le 4 décembre, la France et le Royaume-Uni avaient coprésidé à Paris une conférence ministérielle contre la flotte fantôme russe, avec environ 40 pays.",
    "statut": "En cours",
-   "maj": "2026-12-06",
+   "maj": "2026-12-08",
    "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
    "carte": {
     "centre": "Sanctions et sécurité",
@@ -154,7 +309,9 @@
      {
       "t": "Calendrier des sanctions",
       "f": [
-       "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre"
+       "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre",
+       "6 déc. : déclaration franco-balte évoquant de nouvelles sanctions contre la Russie et la Biélorussie",
+       "Barrot à Medininkai : l'Union prépare un nouveau paquet"
       ]
      }
     ]
@@ -211,6 +368,11 @@
      "v": "2026-12-04"
     },
     {
+     "d": "2026-12-06",
+     "t": "La France et les États baltes évoquent de nouvelles sanctions contre la Russie et la Biélorussie.",
+     "v": "2026-12-08"
+    },
+    {
      "d": "2026-12-14",
      "t": "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre.",
      "v": "2026-12-06"
@@ -218,13 +380,119 @@
    ]
   },
   {
+   "id": "securite-energetique-ue",
+   "rubrique": "Union européenne",
+   "titre": "Sécurité énergétique et stocks pétroliers d'urgence",
+   "resume": "Le 2 décembre, la Commission présente un paquet sur la sécurité énergétique. Une proposition de règlement sur les carburants liquides abrogerait la directive de 2009 sur les stocks pétroliers. L'obligation globale de stocks resterait inchangée, mais au moins un tiers devrait être en produits raffinés et tous les stocks dans l'Union.",
+   "statut": "En cours",
+   "maj": "2026-12-08",
+   "enjeu": "Le passage d'une directive à un règlement renforce l'harmonisation, car le règlement s'applique directement. Le texte relève de la procédure législative ordinaire. Il fait écho aux tensions dans le détroit d'Ormuz.",
+   "carte": {
+    "centre": "Sécurité énergétique",
+    "branches": [
+     {
+      "t": "Carburants liquides",
+      "f": [
+       "Proposition de règlement COM(2026) 1160",
+       "Abrogerait la directive 2009/119/CE",
+       "Un tiers au moins en produits raffinés",
+       "Tous les stocks dans l'Union",
+       "Produits éligibles : essence, kérosène, gazole, fioul lourd"
+      ]
+     },
+     {
+      "t": "Outils de crise",
+      "f": [
+       "Observatoire des carburants",
+       "Cadre de gestion de crise"
+      ]
+     },
+     {
+      "t": "Gaz et électricité",
+      "f": [
+       "Proposition voisine COM(2026) 1150 sur la sécurité gaz-électricité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-02",
+     "t": "La Commission présente un paquet sur la sécurité énergétique, dont la refonte des stocks pétroliers d'urgence.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "droit-international-humanitaire",
+   "rubrique": "Organisations internationales",
+   "titre": "Initiative mondiale pour le droit international humanitaire",
+   "resume": "La conférence de haut niveau sur l'humanité dans la guerre s'ouvre le 7 décembre en Jordanie, avec le CICR et plus de cent pays. Elle conclut deux ans de travaux de l'Initiative mondiale lancée en septembre 2024 par la Jordanie, le Brésil, la Chine, la France, le Kazakhstan et l'Afrique du Sud, qui compte 133 États membres. Jean-Noël Barrot annonce une conférence à Paris sur la protection des enfants dans les conflits armés en février 2027 (presse). Les participants doivent adopter une déclaration politique.",
+   "statut": "En cours",
+   "maj": "2026-12-07",
+   "enjeu": "Illustre la diplomatie des normes de la France : coalitions d'États, partenariat avec le CICR, initiatives de suivi. Savoir expliquer ce qu'est le droit international humanitaire, la protection des civils et des humanitaires, et les limites d'un engagement politique non contraignant quand des acteurs majeurs restent à l'écart.",
+   "carte": {
+    "centre": "Droit international humanitaire",
+    "branches": [
+     {
+      "t": "Initiative mondiale",
+      "f": [
+       "Lancée en septembre 2024",
+       "Cofondateurs : Jordanie, Brésil, Chine, France, Kazakhstan, Afrique du Sud",
+       "Partenariat avec le CICR",
+       "133 États membres selon le CICR (7 déc.)"
+      ]
+     },
+     {
+      "t": "Conférence du 7 décembre",
+      "f": [
+       "Lieu : Jordanie, à l'invitation du roi Abdallah II",
+       "Plus de cent pays, dont des chefs d'État et de gouvernement",
+       "France représentée par Jean-Noël Barrot",
+       "Barrot : principes des Conventions de Genève de 1949 largement violés (presse)",
+       "Déclaration politique à adopter",
+       "Absence des États-Unis, de la Russie et d'Israël (presse)"
+      ]
+     },
+     {
+      "t": "Suites",
+      "f": [
+       "Février 2027 : conférence à Paris sur la protection des enfants dans les conflits armés (annonce rapportée par la presse)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2024-09-01",
+     "t": "Lancement de l'Initiative mondiale en faveur du droit international humanitaire (mois de septembre ; jour non précisé).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Conférence de haut niveau en Jordanie, avec Jean-Noël Barrot.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Ouverture en Jordanie de la conférence sur l'humanité dans la guerre ; Jean-Noël Barrot annonce une conférence à Paris sur les enfants dans les conflits armés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "Conférence internationale annoncée à Paris sur la protection des enfants dans les conflits armés (mois de février ; jour non précisé).",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
    "id": "ue-legislation",
    "rubrique": "Union européenne",
    "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Semaine chargée avant le Conseil européen des 17 et 18 décembre : passeport de sécurité sociale (7 déc.), budgets nationaux 2027 à l'Eurogroupe (10 déc.), Conseil Environnement (11 déc.), Conseil Affaires générales (15 déc.). Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification » ; engagements de Meta rendus contraignants au titre du DSA.",
+   "resume": "Avant le Conseil européen des 17 et 18 décembre, un Conseil des affaires étrangères se tient le 14 décembre à Bruxelles. Le 3 décembre, la Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses ; Meta conteste. Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification ».",
    "statut": "En cours",
-   "maj": "2026-12-06",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil et la procédure de trilogue. La régulation numérique fondée sur les risques (règlement sur l'IA, DSA) est promue par l'Union comme norme internationale (« effet Bruxelles »). Utile pour la diplomatie numérique et la lutte contre les violences faites aux femmes. Sujet de friction possible avec les États-Unis.",
+   "maj": "2026-12-07",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil : le Conseil des affaires étrangères est présidé par le haut représentant, et non par la présidence tournante. Savoir expliquer l'unanimité, l'articulation avec le Conseil européen et la procédure de trilogue. La régulation numérique (règlement sur l'IA, DSA) touche à la souveraineté numérique, à la protection des consommateurs et aux tensions avec les États-Unis.",
    "carte": {
     "centre": "Textes européens",
     "branches": [
@@ -278,6 +546,25 @@
        "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
        "17-18 déc. : Conseil européen à Bruxelles"
       ]
+     },
+     {
+      "t": "Publicités frauduleuses (Meta)",
+      "f": [
+       "3 déc. : conclusions préliminaires de la Commission au titre du DSA",
+       "Risques liés aux publicités frauduleuses sur Facebook et Instagram insuffisamment évalués et atténués",
+       "Procédure ouverte en avril 2024",
+       "Meta peut consulter le dossier et répondre ; il conteste",
+       "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel"
+      ]
+     },
+     {
+      "t": "Affaires étrangères du 14 décembre",
+      "f": [
+       "Bâtiment Europa, à Bruxelles",
+       "Ministres des affaires étrangères des 27, environ une fois par mois",
+       "Présidé par le haut représentant",
+       "Prépare notamment le Conseil européen des 17-18 déc."
+      ]
      }
     ]
    },
@@ -308,6 +595,11 @@
      "v": "2026-12-03"
     },
     {
+     "d": "2026-12-03",
+     "t": "La Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses.",
+     "v": "2026-12-07"
+    },
+    {
      "d": "2026-12-07",
      "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
      "v": "2026-12-06"
@@ -323,6 +615,11 @@
      "v": "2026-12-06"
     },
     {
+     "d": "2026-12-14",
+     "t": "Conseil des affaires étrangères de l'Union à Bruxelles.",
+     "v": "2026-12-07"
+    },
+    {
      "d": "2026-12-15",
      "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
      "v": "2026-12-06"
@@ -333,9 +630,9 @@
    "id": "ukraine-garanties",
    "rubrique": "Europe et sécurité",
    "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Le 4 décembre, après une visioconférence avec Steve Witkoff et Jared Kushner, l'Ukraine, l'E5 (France, Allemagne, Italie, Pologne, Royaume-Uni), l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation. Ils proposent une première étape au niveau des envoyés, avec Ukraine, Russie, États-Unis et Européens, sans date ni lieu. Le Kremlin juge « problématique » une participation européenne. Les États-Unis ne sont pas signataires de la déclaration.",
+   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade.",
    "statut": "En cours",
-   "maj": "2026-12-06",
+   "maj": "2026-12-07",
    "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte.",
    "carte": {
     "centre": "Ukraine : négociations",
@@ -408,6 +705,16 @@
        "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
        "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
       ]
+     },
+     {
+      "t": "Point du 7 décembre",
+      "f": [
+       "Peskov : pas d'accord sur un nouveau cycle avant le Nouvel An",
+       "Peskov : prématuré de parler d'un processus bloqué",
+       "Kiev attendait une rencontre dans la semaine, sans date",
+       "Précédent cycle d'Abou Dhabi conclu sans percée majeure",
+       "Format trilatéral sous médiation américaine ; les Européens demandent à y être associés"
+      ]
      }
     ]
    },
@@ -466,6 +773,54 @@
      "d": "2026-12-05",
      "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
      "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Kremlin indique qu'aucun accord n'existe sur un nouveau cycle de négociations trilatérales avant le Nouvel An.",
+     "v": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "marche-carbone-innovation",
+   "rubrique": "Climat et environnement",
+   "titre": "Marché carbone de l'UE et Fonds d'innovation",
+   "resume": "La Commission a ouvert début décembre les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€ issus des enchères de quotas du système d'échange de quotas d'émission (SEQE). Le 11 décembre, les ministres de l'environnement chercheront un accord sur la réforme du marché carbone, selon Toute l'Europe. La présidence irlandaise du Conseil conduit ces travaux jusqu'au 31 décembre.",
+   "statut": "À venir",
+   "maj": "2026-12-06",
+   "enjeu": "Le SEQE est l'instrument central de la politique climatique de l'Union et un exemple de ressource qui finance des politiques européennes. Connaître son fonctionnement, la procédure législative ordinaire et le rôle des présidences tournantes.",
+   "carte": {
+    "centre": "Marché carbone",
+    "branches": [
+     {
+      "t": "Fonds d'innovation 2026",
+      "f": [
+       "Appels ouverts début décembre",
+       "Budget : 5,2 Md€, issus des enchères de quotas du SEQE",
+       "Environ 3,3 Md€ pour les technologies « zéro émission nette »",
+       "1,5 Md€ pour des enchères sur l'hydrogène et la chaleur industrielle",
+       "400 M€ pour les PME"
+      ]
+     },
+     {
+      "t": "Réforme du SEQE",
+      "f": [
+       "11 déc. : Conseil Environnement à Bruxelles, accord recherché",
+       "Présidence irlandaise du Conseil jusqu'au 31 déc."
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-06",
+     "t": "La Commission a ouvert les appels 2026 du Fonds d'innovation, dotés de 5,2 Md€.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Les ministres de l'environnement chercheront un accord sur la réforme du marché carbone.",
+     "v": "2026-12-06"
     }
    ]
   },
@@ -650,61 +1005,6 @@
      "d": "2026-12-17",
      "t": "Conseil européen des 17 et 18 décembre : accord espéré sur le cadre 2028-2034 et le prêt à l'Ukraine.",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "eau-conference-onu",
-   "rubrique": "Climat et environnement",
-   "titre": "Eau : Conférence des Nations unies d'Abou Dhabi",
-   "resume": "La Conférence des Nations unies sur l'eau se tient du 8 au 10 décembre à Abou Dhabi. Elle est coorganisée par les Émirats arabes unis et le Sénégal, avec le DESA. Elle vise à accélérer l'objectif de développement durable n° 6 (eau et assainissement pour tous).",
-   "statut": "À venir",
-   "maj": "2026-12-05",
-   "enjeu": "L'eau est un bien public mondial à la croisée du climat, de la sécurité alimentaire, de la santé et de la sécurité. Connaître sa gouvernance internationale, encore peu institutionnalisée, et l'engagement français sur ce thème, notamment par l'aide au développement.",
-   "carte": {
-    "centre": "Conférence sur l'eau",
-    "branches": [
-     {
-      "t": "Organisation",
-      "f": [
-       "8-10 déc. : centre des expositions d'Abou Dhabi (ADNEC)",
-       "Coorganisateurs : Émirats arabes unis et Sénégal",
-       "Appui du Département des affaires économiques et sociales de l'ONU (DESA)"
-      ]
-     },
-     {
-      "t": "Enjeux",
-      "f": [
-       "Troisième grande conférence de l'ONU sur l'eau depuis 1977",
-       "Accélérer l'ODD n° 6"
-      ]
-     },
-     {
-      "t": "Suites attendues",
-      "f": [
-       "Les États insistent sur la mise en œuvre après la conférence",
-       "Rencontres tous les trois ans envisagées à partir de 2031"
-      ]
-     },
-     {
-      "t": "Récoltes 2027",
-      "f": [
-       "Alerte de l'ONU : prix des engrais et des carburants",
-       "El Niño : pic attendu en décembre-janvier"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-05",
-     "t": "L'ONU alerte sur les menaces qui s'accumulent sur les récoltes de 2027.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Ouverture prévue de la Conférence des Nations unies sur l'eau à Abou Dhabi, jusqu'au 10 décembre.",
-     "v": "2026-12-05"
     }
    ]
   },
@@ -1082,65 +1382,6 @@
    ]
   },
   {
-   "id": "pays-baltes-frontiere-russe",
-   "rubrique": "Europe et sécurité",
-   "titre": "Pays baltes : fermeture de la frontière estono-russe",
-   "resume": "L'Estonie ferme ses points de passage routiers avec la Russie, qu'elle accuse de complots de sabotage ; Moscou dément. Jean-Noël Barrot annonce une visite dans les trois États baltes en fin de semaine.",
-   "statut": "En cours",
-   "maj": "2026-12-02",
-   "enjeu": "Cas concret de menace hybride et de réponse souveraine d'un État membre de l'Union et de l'OTAN. Permet de traiter la sécurité du flanc oriental, la solidarité européenne et les limites de l'escalade. La visite ministérielle sert de signal politique et mobilise les ambassades.",
-   "carte": {
-    "centre": "Frontière estono-russe",
-    "branches": [
-     {
-      "t": "Fermeture",
-      "f": [
-       "1er déc. : points de passage routiers fermés",
-       "Au moins six mois selon UPI, avant évaluation ; illimitée selon AP",
-       "Igor Taro, ministre de l'intérieur : des frontières ouvertes facilitent les repérages et actions clandestines"
-      ]
-     },
-     {
-      "t": "Sabotages allégués",
-      "f": [
-       "Le KAPO (sécurité intérieure) met en cause le renseignement russe",
-       "Août : incendie criminel à Tallinn contre un fabricant de véhicules militaires destinés à l'Ukraine",
-       "Novembre : tentative déjouée contre un fabricant de drones"
-      ]
-     },
-     {
-      "t": "Réaction russe",
-      "f": [
-       "Le Kremlin dément toute responsabilité",
-       "Selon la presse, la diplomatie russe juge la décision « au bord de déclencher une guerre ouverte »"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "Barrot : réponse aux sabotages, cyberattaques et désinformation attribués à Moscou",
-       "Appel à une réponse européenne commune et ferme, sans escalade",
-       "Défense de la poursuite de l'aide à l'Ukraine",
-       "Visite annoncée : Lettonie vendredi, Estonie et Lituanie samedi et dimanche",
-       "Aucune nouvelle mesure militaire annoncée"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-01",
-     "t": "L'Estonie ferme ses points de passage routiers avec la Russie.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Jean-Noël Barrot annonce sur franceinfo une visite en Lettonie, en Estonie et en Lituanie en fin de semaine.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
    "id": "france-etats-unis-ingerence",
    "rubrique": "Action extérieure de la France",
    "titre": "Relation franco-américaine et non-ingérence électorale",
@@ -1355,85 +1596,6 @@
     {
      "d": "2027-01-05",
      "t": "Fin de la période de commentaires publics ouverte par l'USTR.",
-     "v": "2026-11-29"
-    }
-   ]
-  },
-  {
-   "id": "golfe-ormuz",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Golfe, Ormuz et Asie-Pacifique",
-   "resume": "Après des attaques contre des navires dans le détroit d'Ormuz et la mort de deux techniciens italiens au Koweït, la France condamne le 26 novembre les attaques répétées des Houthis contre l'Arabie saoudite.",
-   "statut": "En cours",
-   "maj": "2026-11-29",
-   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien.",
-   "carte": {
-    "centre": "Golfe et Asie-Pacifique",
-    "branches": [
-     {
-      "t": "Golfe et Ormuz",
-      "f": [
-       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
-       "Attaques contre les navires à un niveau record",
-       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
-       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
-       "Reuters n'a pas pu vérifier ces affirmations",
-       "JMIC : sept pétroliers touchés depuis le 16 nov.",
-       "Téhéran exige la levée du blocus naval américain des ports iraniens"
-      ]
-     },
-     {
-      "t": "Asie-Pacifique",
-      "f": [
-       "APEC à Shenzhen",
-       "ASEAN à Manille, 15-17 novembre"
-      ]
-     },
-     {
-      "t": "Koweït",
-      "f": [
-       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
-       "Cible : station de surveillance de la défense aérienne ; deux blessés",
-       "Koweït dénonce une « agression iranienne »",
-       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
-       "Abbas Araghchi dément toute implication"
-      ]
-     },
-     {
-      "t": "Yémen et Houthis",
-      "f": [
-       "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
-       "Cibles : notamment des infrastructures civiles à Riyad",
-       "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
-       "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-15",
-     "t": "Sommet de l'ASEAN à Manille.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Frappe américaine sur l'île de Qeshm.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
      "v": "2026-11-29"
     }
    ]
