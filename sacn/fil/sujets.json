@@ -1,46 +1,59 @@
 {
-  "derniere_veille": "2026-12-06",
+  "derniere_veille": "2026-12-08",
   "sujets": [
     {
-      "id": "deconcentration-decentralisation",
-      "rubrique": "Collectivités et société",
-      "titre": "Déconcentration et décentralisation : ne pas confondre",
-      "resume": "La déconcentration confie des pouvoirs de décision à des agents de l'État situés localement, comme le préfet, qui restent sous l'autorité hiérarchique de l'État. La décentralisation transfère des compétences à des collectivités territoriales dotées de la personnalité juridique et d'organes élus. L'actualité sur la réforme de l'État local, recentrée sur les préfets, illustre le versant déconcentration.",
-      "statut": "Rappels",
-      "maj": "2026-12-06",
-      "enjeu": "Distinguer les deux notions est un classique de l'oral. Un SA doit savoir dire quel acteur décide et sous quel contrôle.",
+      "id": "cybersecurite-etat",
+      "rubrique": "Administration de l'État",
+      "titre": "Cybersécurité de l'État",
+      "resume": "Après des cyberattaques contre l'État, 200 M€ ont été débloqués en urgence ; chaque ministère devrait consacrer au moins 5 % de son budget numérique à la cybersécurité dès 2027. La future autorité Ariane, créée au 1er janvier 2027, élaborera les standards numériques en intégrant les prescriptions de sécurité de l'ANSSI.",
+      "statut": "En cours",
+      "maj": "2026-12-08",
+      "enjeu": "La sécurité des données est un sujet de cas pratique fréquent. Connaître les bons réflexes (mots de passe, signalement d'incident), le rôle du RSSI et le lien avec la protection des données des usagers (RGPD).",
       "carte": {
-        "centre": "Déconcentration et décentralisation",
+        "centre": "Cybersécurité de l'État",
         "branches": [
           {
-            "t": "Déconcentration",
+            "t": "Moyens",
             "f": [
-              "Pouvoirs de décision confiés à des agents de l'État au niveau local",
-              "Exemple : le préfet",
-              "Autorité hiérarchique de l'État maintenue"
+              "200 M€ débloqués en urgence après les cyberattaques",
+              "Au moins 5 % du budget numérique de chaque ministère dès 2027",
+              "Nouvelle gouvernance numérique annoncée"
             ]
           },
           {
-            "t": "Décentralisation",
+            "t": "Gouvernance",
             "f": [
-              "Compétences transférées à des collectivités territoriales",
-              "Personnalité juridique propre",
-              "Organes élus"
+              "Après l'attaque contre la DGFiP, le RSSI est rattaché directement à la direction générale",
+              "L'IGF et le CGE doivent évaluer la maturité cyber des ministères économiques et financiers",
+              "Autorité Ariane au 1er janvier 2027 : standards et architectures intégrant les prescriptions de sécurité de l'ANSSI"
             ]
           },
           {
-            "t": "Actualité",
+            "t": "Législation",
             "f": [
-              "Réforme de l'État local recentrée sur les préfets : versant déconcentration"
+              "Un projet de loi sur la cybersécurité attend son examen au Parlement"
+            ]
+          },
+          {
+            "t": "Réflexes de l'agent",
+            "f": [
+              "Ne pas ouvrir de courriel suspect",
+              "Signaler tout incident",
+              "Protéger les données des usagers (RGPD)"
             ]
           }
         ]
       },
       "chrono": [
         {
-          "d": "2026-12-06",
-          "t": "Rappel de la distinction entre déconcentration et décentralisation, en lien avec la réforme de l'État local.",
-          "v": "2026-12-06"
+          "d": "2026-11-25",
+          "t": "Annonce de 200 M€ d'urgence et d'un seuil de 5 % du budget numérique pour la cybersécurité dès 2027.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Création prévue de l'autorité Ariane, qui intégrera les prescriptions de sécurité de l'ANSSI dans ses standards.",
+          "v": "2026-12-08"
         }
       ]
     },
@@ -48,10 +61,10 @@
       "id": "dgafp-reorganisation",
       "rubrique": "Fonction publique",
       "titre": "DGAFP : un nouveau décret fixe ses missions et son organisation",
-      "resume": "Un décret du 27 novembre 2026, publié au Journal officiel le 1er décembre, redéfinit les missions et l'organisation de la DGAFP. Il entre en vigueur le 1er janvier 2027. La DGAFP reste placée sous l'autorité du Premier ministre et du ministre chargé de la fonction publique. Elle sera composée de deux services : la direction de la fonction publique et la direction des ressources humaines de l'État. Son rapport d'activité 2025 est publié. Lors d'un rendez-vous salarial, le ministre a annoncé une amélioration des taux de promotion en catégories C et B avec effet au 1er janvier 2027.",
+      "resume": "Un décret du 27 novembre 2026, publié au Journal officiel le 1er décembre, redéfinit les missions et l'organisation de la DGAFP. Il entre en vigueur le 1er janvier 2027. Avec un arrêté d'organisation, il clarifie deux missions : définir le cadre commun de la fonction publique et piloter la politique de ressources humaines de l'État. La DGAFP reste placée sous l'autorité du Premier ministre et du ministre chargé de la fonction publique. Elle sera composée de deux services : la direction de la fonction publique et la direction des ressources humaines de l'État. Son rapport d'activité 2025 est publié. Lors d'un rendez-vous salarial, le ministre a annoncé une amélioration des taux de promotion en catégories C et B avec effet au 1er janvier 2027.",
       "statut": "À venir",
-      "maj": "2026-12-06",
-      "enjeu": "Un SA doit savoir que la DGAFP pilote la politique RH commune à l'État et que la fonction RH de l'État est désormais identifiée dans son organisation. Au cas pratique comme à l'oral, on peut relier ce sujet aux promotions de C en B et à la carrière.",
+      "maj": "2026-12-08",
+      "enjeu": "Un SA doit savoir que la DGAFP est l'administration centrale de référence pour le statut et la gestion des ressources humaines de l'État. À l'oral, citer ses deux missions montre la maîtrise de l'organisation RH. On peut relier ce sujet aux promotions de C en B et à la carrière.",
       "carte": {
         "centre": "DGAFP",
         "branches": [
@@ -63,6 +76,14 @@
               "Rôle de DRH de l'État renforcé grâce à de nouveaux leviers",
               "Deux services : direction de la fonction publique et direction des ressources humaines de l'État",
               "DGAFP placée sous l'autorité du Premier ministre et du ministre chargé de la fonction publique"
+            ]
+          },
+          {
+            "t": "Les deux missions",
+            "f": [
+              "Définir le cadre commun de la fonction publique",
+              "Piloter la politique de ressources humaines de l'État",
+              "Décret accompagné d'un arrêté d'organisation"
             ]
           },
           {
@@ -101,6 +122,11 @@
           "v": "2026-12-04"
         },
         {
+          "d": "2026-12-01",
+          "t": "La DGAFP annonce sur son site le nouveau décret et l'arrêté d'organisation qui précisent ses deux missions.",
+          "v": "2026-12-08"
+        },
+        {
           "d": "2026-12-03",
           "t": "Publication d'analyses du décret : deux services, direction de la fonction publique et DRH de l'État.",
           "v": "2026-12-06"
@@ -113,13 +139,119 @@
       ]
     },
     {
+      "id": "elections-professionnelles-2026",
+      "rubrique": "Fonction publique",
+      "titre": "Élections professionnelles 2026 dans la fonction publique",
+      "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre. Les mandats des représentants dans les conseils supérieurs, dont le Conseil commun de la fonction publique, sont aussi renouvelés.",
+      "statut": "En cours",
+      "maj": "2026-12-08",
+      "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
+      "carte": {
+        "centre": "Élections professionnelles 2026",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "Scrutin le 10 décembre 2026",
+              "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
+              "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
+              "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
+              "Horaires d'ouverture variables selon les ministères",
+              "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
+              "Résultats publiés à partir du 11 décembre",
+              "Répartition des sièges publiée avec les résultats, à partir du 11 décembre",
+              "Mandats renouvelés aussi dans les conseils supérieurs, dont le Conseil commun de la fonction publique"
+            ]
+          },
+          {
+            "t": "Modalités de vote",
+            "f": [
+              "Vote électronique par internet obligatoire dans la fonction publique de l'État",
+              "Vote à l'urne ou par correspondance uniquement le 10 décembre",
+              "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
+              "Vote à l'urne ou par correspondance possible seulement par dérogation",
+              "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre"
+            ]
+          },
+          {
+            "t": "Cadre juridique",
+            "f": [
+              "Décret n° 2025-1430 du 30 décembre 2025",
+              "Harmonise les règles des élections et des instances de dialogue social"
+            ]
+          },
+          {
+            "t": "Rôle du SA",
+            "f": [
+              "Informer les agents et faciliter leur accès au vote",
+              "Respecter la neutralité de l'administration",
+              "La participation conditionne la représentativité syndicale",
+              "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote",
+              "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour le scrutin"
+            ]
+          },
+          {
+            "t": "Liens",
+            "f": [
+              "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
+            ]
+          },
+          {
+            "t": "Chiffres",
+            "f": [
+              "Trois versants concernés : État, territoriale, hospitalière",
+              "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
+              "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2025-07-02",
+          "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2025-12-30",
+          "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-09-28",
+          "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour les élections du 10 décembre.",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-11",
+          "t": "Publication des résultats à partir de cette date.",
+          "v": "2026-12-03"
+        }
+      ]
+    },
+    {
       "id": "etat-prefectures",
       "rubrique": "Administration de l'État",
       "titre": "Préfectures, État local et numérique",
-      "resume": "Réforme de l'État local : l'Assemblée nationale lui a donné un premier feu vert (Acteurs publics, 2 décembre), après le retrait du volet Ademe, le texte étant recentré sur le préfet. Titres de séjour en attente, projet de décret transformant la DITP en direction des services publics, projet de loi cybersécurité.",
+      "resume": "Réforme de l'État local : le 1er décembre, la commission des lois de l'Assemblée nationale a adopté une proposition de loi de la députée Blandine Brocard sur l'efficacité de l'État au niveau local (presse spécialisée). Elle reprend le régime d'un projet de loi retiré en juin et renforce le rôle du préfet. Son examen en séance est prévu le 10 décembre. Autres sujets : titres de séjour en attente, création au 1er janvier 2027 de la direction interministérielle de la transformation et des services publics (DITSP), projet de loi cybersécurité.",
       "statut": "En cours",
-      "maj": "2026-12-06",
-      "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. À l'oral, savoir expliquer qui dirige les services déconcentrés et pourquoi la coordination locale sert la cohérence et la proximité. Distinguer un projet de décret d'un texte publié au Journal officiel.",
+      "maj": "2026-12-08",
+      "enjeu": "Les missions du préfet, le délai de traitement des dossiers et la transformation publique sont au cœur du métier de secrétaire administratif en préfecture. À l'oral, savoir expliquer simplement le rôle du préfet, la différence entre déconcentration et décentralisation, et celle entre projet de loi (Gouvernement) et proposition de loi (parlementaire).",
       "carte": {
         "centre": "État local et préfectures",
         "branches": [
@@ -144,21 +276,23 @@
               "Règles précisées par des décrets et une circulaire",
               "Projet de loi sur l'État local déposé au Sénat le 20 mai 2026",
               "France Simplification : 520 dossiers de préfets, 423 réponses",
-              "2 déc. (Acteurs publics) : premier feu vert de l'Assemblée au projet de loi, recentré sur le préfet",
               "Volet Ademe retiré : le Conseil d'État avait jugé la mise à disposition d'office des agents non justifiée par l'intérêt général (97 % relèvent du droit privé)",
-              "Projet de loi « visant à renforcer l'État local » enregistré au Sénat le 20 mai 2026 en procédure accélérée"
+              "Projet de loi sur l'État local retiré en juin 2026",
+              "1er déc. : la commission des lois de l'Assemblée adopte la proposition de loi de Blandine Brocard, qui en reprend le régime",
+              "Examen en séance à l'Assemblée prévu le 10 décembre",
+              "Préfet délégué territorial des agences de l'État : disposition validée par le Conseil d'État (avis du 7 mai 2026)",
+              "10 juil. 2026 : le Conseil d'État rejette le recours d'un syndicat contre le décret confiant aux préfets certains actes RH des agents de l'administration territoriale de l'État"
             ]
           },
           {
             "t": "Transformation publique",
             "f": [
-              "Projet de décret : la DITP deviendrait la direction des services publics, au périmètre élargi",
+              "Décrets publiés au Journal officiel du 27 novembre 2026 : création au 1er janvier 2027 de l'autorité Ariane et de la DITSP",
+              "La DITSP : direction interministérielle de la transformation et des services publics",
               "Le réseau France Services reste piloté par l'ANCT",
-              "Pierre Bouillon, ancien directeur du programme France services, préfigure la future direction",
-              "Annonce d'une autorité numérique de l'État, ARIANE, rattachée au Premier ministre",
-              "Publication du décret au Journal officiel non confirmée à ce jour",
-              "Délégué interministériel rattaché au Premier ministre",
-              "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations"
+              "Pierre Bouillon, ancien directeur du programme France services, préfigurait la future direction",
+              "Rapport d'inspections du 5 nov. : organiser l'instruction des projets plutôt qu'accorder des dérogations",
+              "Délégué interministériel rattaché au Premier ministre"
             ]
           },
           {
@@ -176,6 +310,16 @@
           "d": "2025-07-08",
           "t": "Réforme de l'action territoriale de l'État présentée à Chartres : le préfet devient délégué territorial des opérateurs.",
           "v": "2026-11-29"
+        },
+        {
+          "d": "2026-05-07",
+          "t": "Avis du Conseil d'État validant la désignation du préfet comme délégué territorial des agences de l'État.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-07-10",
+          "t": "Le Conseil d'État rejette le recours d'un syndicat contre le décret confiant aux préfets certains actes RH.",
+          "v": "2026-12-07"
         },
         {
           "d": "2026-11-02",
@@ -198,9 +342,82 @@
           "v": "2026-11-27"
         },
         {
+          "d": "2026-11-27",
+          "t": "Publication au Journal officiel des décrets créant, au 1er janvier 2027, l'autorité Ariane et la DITSP.",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "La commission des lois de l'Assemblée adopte la proposition de loi sur l'efficacité de l'État au niveau local.",
+          "v": "2026-12-07"
+        },
+        {
           "d": "2026-12-02",
-          "t": "Premier feu vert de l'Assemblée nationale à la réforme de l'État local, recentrée sur les préfets après le retrait du volet Ademe.",
+          "t": "Acteurs publics rapporte un premier feu vert à l'Assemblée nationale pour la réforme de l'État local, recentrée sur les préfets après le retrait du volet Ademe.",
           "v": "2026-12-06"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Examen prévu en séance à l'Assemblée de la proposition de loi sur l'État local.",
+          "v": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "numerique-etat-ariane-ditsp",
+      "rubrique": "Administration de l'État",
+      "titre": "Numérique et transformation de l'État : Ariane et la DITSP",
+      "resume": "Deux décrets publiés au Journal officiel du 27 novembre 2026 créent, au 1er janvier 2027, deux directions distinctes. L'autorité Ariane succède à la DINUM (direction interministérielle du numérique) : elle pourra imposer des outils numériques communs aux ministères. La direction interministérielle de la transformation et des services publics (DITSP) reprend une partie des services de l'ancienne DINUM et pilotera le plan gouvernemental « Notre IA ».",
+      "statut": "À venir",
+      "maj": "2026-12-08",
+      "enjeu": "Un SA utilisera de plus en plus des outils numériques imposés au niveau interministériel. Au cas pratique, distinguer le pilotage technique (Ariane) du pilotage de la qualité du service rendu à l'usager (DITSP), accompagner son équipe et protéger les données des usagers.",
+      "carte": {
+        "centre": "Numérique de l'État",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "Décrets publiés au Journal officiel du 27 novembre 2026",
+              "Création des deux directions au 1er janvier 2027"
+            ]
+          },
+          {
+            "t": "Autorité Ariane",
+            "f": [
+              "Succède à la DINUM",
+              "Peut imposer des outils numériques communs aux ministères",
+              "Élabore les standards et architectures de référence",
+              "Intègre les prescriptions de sécurité de l'ANSSI",
+              "Ne valide finalement pas les nominations des responsables numériques des ministères (Banque des Territoires)"
+            ]
+          },
+          {
+            "t": "DITSP",
+            "f": [
+              "Direction interministérielle de la transformation et des services publics",
+              "Reprend une partie des services de l'ancienne DINUM",
+              "Pilotera le plan gouvernemental « Notre IA »"
+            ]
+          },
+          {
+            "t": "À retenir",
+            "f": [
+              "Ariane : pilotage technique",
+              "DITSP : qualité du service rendu à l'usager"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-27",
+          "t": "Publication au Journal officiel de deux décrets créant l'autorité Ariane et la DITSP.",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Création prévue de l'autorité Ariane et de la DITSP.",
+          "v": "2026-12-08"
         }
       ]
     },
@@ -208,9 +425,9 @@
       "id": "ukraine-negociations",
       "rubrique": "Europe et monde",
       "titre": "Guerre en Ukraine : négociations et frappes",
-      "resume": "Dans la nuit du 1er décembre, la Russie a mené une frappe massive contre Kyiv et d'autres villes ukrainiennes, avec au moins six morts et des dizaines de blessés selon Euronews. Les discussions continuent en parallèle : Jared Kushner a évoqué des « discussions très positives » avec la partie ukrainienne, et Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité. En novembre, des pourparlers sous médiation américaine s'étaient tenus à Abou Dhabi. Aucune source consultée par la veille du 3 décembre ne faisait état d'un accord.",
+      "resume": "Les frappes russes se poursuivent. Selon Euronews, l'attaque de la nuit du 1er décembre a fait au moins six morts. Le 3 décembre, de nouvelles frappes ont fait au moins huit morts, dont quatre dans un centre commercial de Kyiv ; la France les a qualifiées de « cyniques et inacceptables ». Le 6 décembre, des frappes sur Kyiv ont fait au moins huit morts selon franceinfo. Des pourparlers continuent avec des négociateurs américains, mais les positions restent éloignées, notamment sur les territoires revendiqués par la Russie.",
       "statut": "En cours",
-      "maj": "2026-12-06",
+      "maj": "2026-12-08",
       "enjeu": "Présenter les faits de façon neutre et factuelle. Citer les effets du conflit pour la France : énergie, réfugiés, sanctions, soutien européen. Un SA doit mesurer les conséquences possibles sur l'action des administrations, par exemple l'accueil des déplacés ukrainiens.",
       "carte": {
         "centre": "Ukraine",
@@ -259,7 +476,8 @@
               "À Abou Dhabi, rencontres séparées avec les délégations ukrainienne et américaine",
               "Volodymyr Zelensky salue la perspective d'une association des Européens",
               "Réunion des dirigeants de l'UE prévue le 18 déc. ; objet précis de la décision non établi",
-              "19 nov. à Berlin : Friedrich Merz indique que l'Europe compte « bientôt » participer aux négociations"
+              "19 nov. à Berlin : Friedrich Merz indique que l'Europe compte « bientôt » participer aux négociations",
+              "6 déc., en Lituanie : le chef de la diplomatie française déclare que les Européens n'entendent pas isoler Kaliningrad et n'ont pas d'ambition territoriale"
             ]
           },
           {
@@ -271,7 +489,10 @@
               "17 nov. : selon Euronews, la Russie temporise quand l'Europe et les États-Unis poussent à des pourparlers directs",
               "Nuit du 1er déc. : frappe russe massive sur Kyiv et d'autres villes",
               "Au moins six morts et des dizaines de blessés (Euronews)",
-              "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones"
+              "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones",
+              "3 déc. : au moins huit morts, dont quatre dans un centre commercial de Kyiv",
+              "La France qualifie ces frappes de « cyniques et inacceptables »",
+              "6 déc. : au moins huit morts à Kyiv (franceinfo)"
             ]
           },
           {
@@ -357,6 +578,21 @@
           "v": "2026-12-02"
         },
         {
+          "d": "2026-12-03",
+          "t": "Nouvelles frappes russes : au moins huit morts ; la France les juge « cyniques et inacceptables ».",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "Frappes russes sur Kyiv : au moins huit morts selon franceinfo.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "Depuis la Lituanie, le chef de la diplomatie française écarte toute volonté d'isoler l'exclave russe de Kaliningrad.",
+          "v": "2026-12-07"
+        },
+        {
           "d": "2026-12-18",
           "t": "Réunion prévue des dirigeants de l'Union européenne.",
           "v": "2026-12-05"
@@ -367,9 +603,9 @@
       "id": "budget-2027",
       "rubrique": "Finances publiques",
       "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée.",
+      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée. La commission mixte paritaire du 20 novembre au Sénat portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Aucune commission mixte paritaire sur le PLF 2027 n'était confirmée au 7 décembre.",
       "statut": "En cours",
-      "maj": "2026-12-05",
+      "maj": "2026-12-07",
       "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
       "carte": {
         "centre": "Budget 2027",
@@ -441,12 +677,21 @@
               "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
               "Crédits votés par missions, programmes et actions (LOLF)",
               "Étapes : dépôt, lecture dans chaque assemblée, commission mixte paritaire, promulgation avant la fin de l'année",
-              "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément"
+              "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément",
+              "Ne pas confondre loi de finances initiale (budget 2027) et loi de finances de fin de gestion (année 2026)",
+              "CMP du 20 nov. : elle portait sur la loi de finances de fin de gestion pour 2026",
+              "Aucune CMP sur le PLF 2027 confirmée au 7 décembre",
+              "Pour mémoire : CMP du budget 2026 le 19 décembre 2025"
             ]
           }
         ]
       },
       "chrono": [
+        {
+          "d": "2025-12-19",
+          "t": "Commission mixte paritaire sur le budget 2026.",
+          "v": "2026-12-07"
+        },
         {
           "d": "2026-10-01",
           "t": "Présentation du PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État.",
@@ -498,6 +743,11 @@
           "v": "2026-12-03"
         },
         {
+          "d": "2026-11-20",
+          "t": "Commission mixte paritaire au Sénat sur le projet de loi de finances de fin de gestion pour 2026.",
+          "v": "2026-12-07"
+        },
+        {
           "d": "2026-11-26",
           "t": "Commission mixte paritaire prévue sur le PLFSS 2027.",
           "v": "2026-11-27"
@@ -525,101 +775,110 @@
       ]
     },
     {
-      "id": "elections-professionnelles-2026",
-      "rubrique": "Fonction publique",
-      "titre": "Élections professionnelles 2026 dans la fonction publique",
-      "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre.",
+      "id": "justice-crises-internationales",
+      "rubrique": "Europe et monde",
+      "titre": "Justice internationale et crises humanitaires",
+      "resume": "La CIJ juge que la Birmanie a commis un génocide contre les Rohingyas ; l'ONU alerte sur le Soudan ; sommet UE-Royaume-Uni. En République démocratique du Congo, l'OMS avertit que la violence rend presque impossible la lutte contre l'épidémie d'Ebola.",
       "statut": "En cours",
-      "maj": "2026-12-05",
-      "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
+      "maj": "2026-12-07",
+      "enjeu": "La CIJ, juridiction de l'ONU, tranche des différends entre États : un arrêt sur le génocide est un repère de culture générale internationale. Les crises sanitaires montrent aussi le lien entre sécurité, action humanitaire et rôle des organisations internationales comme l'OMS.",
       "carte": {
-        "centre": "Élections professionnelles 2026",
+        "centre": "Justice et crises",
         "branches": [
           {
-            "t": "Calendrier",
+            "t": "Rohingyas devant la CIJ",
             "f": [
-              "Scrutin le 10 décembre 2026",
-              "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
-              "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
-              "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
-              "Horaires d'ouverture variables selon les ministères",
-              "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
-              "Résultats publiés à partir du 11 décembre",
-              "Répartition des sièges publiée avec les résultats, à partir du 11 décembre"
+              "19 nov. 2026 : la Birmanie a commis un génocide, par neuf voix contre six",
+              "Selon les médias, première fois que la Cour juge qu'un État a commis un génocide",
+              "Affaire introduite par la Gambie en 2019 sur le fondement de la Convention de 1948",
+              "Violences dans le nord de l'État de Rakhine",
+              "La Cour s'était déclarée compétente en juillet 2022",
+              "Arrêts obligatoires pour les États parties, sans mécanisme d'exécution propre"
             ]
           },
           {
-            "t": "Modalités de vote",
+            "t": "Soudan",
             "f": [
-              "Vote électronique par internet obligatoire dans la fonction publique de l'État",
-              "Vote à l'urne ou par correspondance uniquement le 10 décembre",
-              "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
-              "Vote à l'urne ou par correspondance possible seulement par dérogation",
-              "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre"
+              "Guerre depuis avril 2023",
+              "Environ 15,4 millions de personnes ont un besoin urgent d'abris et de biens de première nécessité",
+              "Financement humanitaire jugé insuffisant"
             ]
           },
           {
-            "t": "Cadre juridique",
+            "t": "UE-Royaume-Uni",
             "f": [
-              "Décret n° 2025-1430 du 30 décembre 2025",
-              "Harmonise les règles des élections et des instances de dialogue social"
+              "Deuxième sommet à Bruxelles le 20 novembre 2026",
+              "Avec António Costa, Ursula von der Leyen et le Premier ministre britannique Andy Burnham"
             ]
           },
           {
-            "t": "Rôle du SA",
+            "t": "Ebola en RDC",
             "f": [
-              "Informer les agents et faciliter leur accès au vote",
-              "Respecter la neutralité de l'administration",
-              "La participation conditionne la représentativité syndicale",
-              "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote"
-            ]
-          },
-          {
-            "t": "Liens",
-            "f": [
-              "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
-            ]
-          },
-          {
-            "t": "Chiffres",
-            "f": [
-              "Trois versants concernés : État, territoriale, hospitalière",
-              "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
-              "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre"
+              "L'OMS alerte : la violence rend presque impossible la lutte contre l'épidémie (franceinfo, 6 déc.)",
+              "Enjeux : insécurité, accès aux soins, risque de propagation",
+              "Pas de bilan chiffré vérifié dans la veille"
             ]
           }
         ]
       },
       "chrono": [
         {
-          "d": "2025-07-02",
-          "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
-          "v": "2026-12-01"
+          "d": "2026-11-03",
+          "t": "La CIJ annonce son arrêt pour le 19 novembre.",
+          "v": "2026-11-15"
         },
         {
-          "d": "2025-12-30",
-          "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
-          "v": "2026-12-01"
+          "d": "2026-11-19",
+          "t": "Arrêt de la CIJ : génocide contre les Rohingyas.",
+          "v": "2026-11-22"
         },
         {
-          "d": "2026-09-28",
-          "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
-          "v": "2026-12-03"
-        },
+          "d": "2026-12-06",
+          "t": "L'OMS avertit que la violence en RDC rend presque impossible la lutte contre Ebola.",
+          "v": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "deconcentration-decentralisation",
+      "rubrique": "Collectivités et société",
+      "titre": "Déconcentration et décentralisation : ne pas confondre",
+      "resume": "La déconcentration confie des pouvoirs de décision à des agents de l'État situés localement, comme le préfet, qui restent sous l'autorité hiérarchique de l'État. La décentralisation transfère des compétences à des collectivités territoriales dotées de la personnalité juridique et d'organes élus. L'actualité sur la réforme de l'État local, recentrée sur les préfets, illustre le versant déconcentration.",
+      "statut": "Rappels",
+      "maj": "2026-12-06",
+      "enjeu": "Distinguer les deux notions est un classique de l'oral. Un SA doit savoir dire quel acteur décide et sous quel contrôle.",
+      "carte": {
+        "centre": "Déconcentration et décentralisation",
+        "branches": [
+          {
+            "t": "Déconcentration",
+            "f": [
+              "Pouvoirs de décision confiés à des agents de l'État au niveau local",
+              "Exemple : le préfet",
+              "Autorité hiérarchique de l'État maintenue"
+            ]
+          },
+          {
+            "t": "Décentralisation",
+            "f": [
+              "Compétences transférées à des collectivités territoriales",
+              "Personnalité juridique propre",
+              "Organes élus"
+            ]
+          },
+          {
+            "t": "Actualité",
+            "f": [
+              "Réforme de l'État local recentrée sur les préfets : versant déconcentration"
+            ]
+          }
+        ]
+      },
+      "chrono": [
         {
-          "d": "2026-12-03",
-          "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-12-11",
-          "t": "Publication des résultats à partir de cette date.",
-          "v": "2026-12-03"
+          "d": "2026-12-06",
+          "t": "Rappel de la distinction entre déconcentration et décentralisation, en lien avec la réforme de l'État local.",
+          "v": "2026-12-06"
         }
       ]
     },
@@ -1135,108 +1394,6 @@
           "d": "2026-11-10",
           "t": "Déclaration conjointe à l'issue de la réunion du G7 de Paris.",
           "v": "2026-11-27"
-        }
-      ]
-    },
-    {
-      "id": "justice-crises-internationales",
-      "rubrique": "Europe et monde",
-      "titre": "Justice internationale et crises humanitaires",
-      "resume": "La CIJ juge que la Birmanie a commis un génocide contre les Rohingyas ; l'ONU alerte sur le Soudan ; sommet UE-Royaume-Uni.",
-      "statut": "Terminé",
-      "maj": "2026-11-26",
-      "enjeu": "La CIJ, juridiction de l'ONU, tranche des différends entre États : un arrêt sur le génocide est un repère de culture générale internationale.",
-      "carte": {
-        "centre": "Justice et crises",
-        "branches": [
-          {
-            "t": "Rohingyas devant la CIJ",
-            "f": [
-              "19 nov. 2026 : la Birmanie a commis un génocide, par neuf voix contre six",
-              "Selon les médias, première fois que la Cour juge qu'un État a commis un génocide",
-              "Affaire introduite par la Gambie en 2019 sur le fondement de la Convention de 1948",
-              "Violences dans le nord de l'État de Rakhine",
-              "La Cour s'était déclarée compétente en juillet 2022",
-              "Arrêts obligatoires pour les États parties, sans mécanisme d'exécution propre"
-            ]
-          },
-          {
-            "t": "Soudan",
-            "f": [
-              "Guerre depuis avril 2023",
-              "Environ 15,4 millions de personnes ont un besoin urgent d'abris et de biens de première nécessité",
-              "Financement humanitaire jugé insuffisant"
-            ]
-          },
-          {
-            "t": "UE-Royaume-Uni",
-            "f": [
-              "Deuxième sommet à Bruxelles le 20 novembre 2026",
-              "Avec António Costa, Ursula von der Leyen et le Premier ministre britannique Andy Burnham"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-03",
-          "t": "La CIJ annonce son arrêt pour le 19 novembre.",
-          "v": "2026-11-15"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Arrêt de la CIJ : génocide contre les Rohingyas.",
-          "v": "2026-11-22"
-        }
-      ]
-    },
-    {
-      "id": "cybersecurite-etat",
-      "rubrique": "Administration de l'État",
-      "titre": "Cybersécurité de l'État",
-      "resume": "Après des cyberattaques contre l'État, 200 M€ ont été débloqués en urgence ; chaque ministère devrait consacrer au moins 5 % de son budget numérique à la cybersécurité dès 2027.",
-      "statut": "En cours",
-      "maj": "2026-11-25",
-      "enjeu": "La sécurité des données est un sujet de cas pratique fréquent. Connaître les bons réflexes (mots de passe, signalement d'incident), le rôle du RSSI et le lien avec la protection des données des usagers (RGPD).",
-      "carte": {
-        "centre": "Cybersécurité de l'État",
-        "branches": [
-          {
-            "t": "Moyens",
-            "f": [
-              "200 M€ débloqués en urgence après les cyberattaques",
-              "Au moins 5 % du budget numérique de chaque ministère dès 2027",
-              "Nouvelle gouvernance numérique annoncée"
-            ]
-          },
-          {
-            "t": "Gouvernance",
-            "f": [
-              "Après l'attaque contre la DGFiP, le RSSI est rattaché directement à la direction générale",
-              "L'IGF et le CGE doivent évaluer la maturité cyber des ministères économiques et financiers"
-            ]
-          },
-          {
-            "t": "Législation",
-            "f": [
-              "Un projet de loi sur la cybersécurité attend son examen au Parlement"
-            ]
-          },
-          {
-            "t": "Réflexes de l'agent",
-            "f": [
-              "Ne pas ouvrir de courriel suspect",
-              "Signaler tout incident",
-              "Protéger les données des usagers (RGPD)"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-25",
-          "t": "Annonce de 200 M€ d'urgence et d'un seuil de 5 % du budget numérique pour la cybersécurité dès 2027.",
-          "v": "2026-11-25"
         }
       ]
     },
