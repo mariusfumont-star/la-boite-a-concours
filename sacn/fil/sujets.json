@@ -1,6 +1,537 @@
 {
-  "derniere_veille": "2026-12-08",
+  "derniere_veille": "2026-12-09",
   "sujets": [
+    {
+      "id": "budget-2027",
+      "rubrique": "Finances publiques",
+      "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
+      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Selon le ministre David Amiel, cette version porterait le déficit à 5,1 % du PIB. Le Sénat devait se prononcer sur l'ensemble du texte le 9 décembre ; ce vote ne clôt pas la procédure, car les deux assemblées doivent encore s'accorder. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée. La commission mixte paritaire du 20 novembre au Sénat portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Aucune commission mixte paritaire sur le PLF 2027 n'était confirmée au 7 décembre.",
+      "statut": "En cours",
+      "maj": "2026-12-09",
+      "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
+      "carte": {
+        "centre": "Budget 2027",
+        "branches": [
+          {
+            "t": "Le PLF (État)",
+            "f": [
+              "Enregistré à l'Assemblée le 1er octobre 2026 (n° 3210)",
+              "4 nov. : première partie (recettes) rejetée par 458 voix contre, aucune pour, 2 abstentions",
+              "Texte considéré comme rejeté en première lecture : le Sénat examine la version initiale du Gouvernement",
+              "19 nov. : texte transmis au Sénat",
+              "Hypothèses : croissance de 1 %, inflation de 1,8 %",
+              "43 Md€ de mesures (Vie-publique)",
+              "Rapport de Christine Lavarde (Sénat) : plus fort déficit de l'État depuis 2023, en hausse d'environ 20 Md€ par rapport à 2026",
+              "Vote sur l'ensemble du texte au Sénat annoncé le 9 déc. ; calendrier parlementaire jusqu'au 17 déc.",
+              "Objectif : déficit public à 5 % du PIB en 2027",
+              "1er oct. : texte déposé à l'Assemblée et présenté en Conseil des ministres",
+              "20 nov. : discussion générale ouverte au Sénat",
+              "29 nov. : le Sénat adopte la partie recettes (194 voix contre 119)",
+              "Demi-part fiscale rétablie pour les mères isolées",
+              "Fiscalité des donations familiales allégée temporairement (6 % dans la limite de 100 000 €)",
+              "Selon Legifiscal, la version du Sénat porterait le déficit à 5,1 % du PIB",
+              "Une semaine de discussions entre le Premier ministre Sébastien Lecornu et les parlementaires a suivi",
+              "Déficit de l'État estimé à 156,4 Md€ en 2027, soit 19,2 Md€ de plus qu'en 2026",
+              "Cause principale de la hausse : la charge de la dette",
+              "Première partie adoptée au Sénat : elle comprend l'article 4 sur la fiscalité des donations familiales",
+              "Selon le ministre David Amiel, la version sénatoriale conduit à 5,1 % de déficit, contre 5 % visé par le Gouvernement",
+              "Vote d'ensemble au Sénat attendu le 9 déc. : il ne clôt pas la procédure, les deux assemblées devant encore s'accorder"
+            ]
+          },
+          {
+            "t": "Effectifs de l'État",
+            "f": [
+              "Création nette de 8 025 ETP dans la fonction publique d'État, hors opérateurs (Acteurs publics)",
+              "« Réinternalisation numérique » : des agents plutôt que des prestataires",
+              "Point d'indice gelé en 2027",
+              "Commission des finances du Sénat : forfaitisation du supplément familial de traitement (amendement d'Albéric de Montgolfier)",
+              "Réduction de la rémunération du temps partiel thérapeutique : 100 M€ d'économie attendue"
+            ]
+          },
+          {
+            "t": "Le PLFSS (Sécurité sociale)",
+            "f": [
+              "Rejeté par l'Assemblée le 23 octobre",
+              "Sénat : recettes adoptées le 13 nov. (200 voix contre 110)",
+              "18 nov. : texte adopté en première lecture (201 voix contre 124)",
+              "Déficit visé : 12,7 Md€ en 2027, contre 21,8 Md€ en 2026",
+              "Commission mixte paritaire prévue le 26 nov.",
+              "Issue de la commission mixte paritaire du 26 nov. non vérifiée (veille du 1er déc.)",
+              "Accord entre les deux chambres jugé peu probable avant la commission mixte paritaire (source consultée)",
+              "Il fixe les objectifs de dépenses et de recettes de la protection sociale (santé, retraites, famille)"
+            ]
+          },
+          {
+            "t": "Pistes d'économies",
+            "f": [
+              "Cour des comptes (9 nov.) : 18 mesures, de 32 à 38 Md€ dès 2027",
+              "Parmi elles : gel des avancements (3,9 Md€) et non-revalorisation de prestations sociales hors minima (4,8 Md€)",
+              "Selon la Cour, 11 à 14 Md€ figurent déjà dans le projet de budget"
+            ]
+          },
+          {
+            "t": "Rappels de procédure",
+            "f": [
+              "Dépôt du PLF au plus tard le premier mardi d'octobre (LOLF)",
+              "Deux parties : recettes et équilibre, puis dépenses",
+              "Le recours à l'article 49.3 est évoqué dans les sources",
+              "Ne pas confondre loi de finances (État) et loi de financement de la sécurité sociale",
+              "Désaccord entre les deux chambres : réunion d'une commission mixte paritaire",
+              "Première partie (recettes) votée avant la seconde (dépenses)",
+              "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
+              "Crédits votés par missions, programmes et actions (LOLF)",
+              "Étapes : dépôt, lecture dans chaque assemblée, commission mixte paritaire, promulgation avant la fin de l'année",
+              "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément",
+              "Ne pas confondre loi de finances initiale (budget 2027) et loi de finances de fin de gestion (année 2026)",
+              "CMP du 20 nov. : elle portait sur la loi de finances de fin de gestion pour 2026",
+              "Aucune CMP sur le PLF 2027 confirmée au 7 décembre",
+              "Pour mémoire : CMP du budget 2026 le 19 décembre 2025"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2025-12-19",
+          "t": "Commission mixte paritaire sur le budget 2026.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-10-01",
+          "t": "Présentation du PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2026-10-23",
+          "t": "L'Assemblée rejette le PLFSS 2027.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-04",
+          "t": "L'Assemblée rejette la première partie du PLF : le texte part au Sénat.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-09",
+          "t": "La Cour des comptes publie 18 mesures de rétablissement des finances publiques.",
+          "v": "2026-11-13"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Le Sénat adopte les recettes du PLFSS.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "La commission des finances du Sénat propose de forfaitiser le SFT et de réduire la rémunération du temps partiel thérapeutique.",
+          "v": "2026-11-26"
+        },
+        {
+          "d": "2026-11-18",
+          "t": "Le Sénat adopte le PLFSS en première lecture (201 voix contre 124).",
+          "v": "2026-11-23"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Le PLF 2027 est transmis au Sénat.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Début prévu de l'examen du PLF au Sénat.",
+          "v": "2026-11-19"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Ouverture de la discussion générale sur le PLF 2027 au Sénat.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Commission mixte paritaire au Sénat sur le projet de loi de finances de fin de gestion pour 2026.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Commission mixte paritaire prévue sur le PLFSS 2027.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Issue de la commission mixte paritaire sur le PLFSS non vérifiée à ce stade.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Vote prévu au Sénat sur la première partie du PLF (éventuellement le 29).",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-29",
+          "t": "Le Sénat adopte la première partie (recettes) du PLF 2027 par 194 voix contre 119.",
+          "v": "2026-12-04"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "Le Sénat devait se prononcer sur l'ensemble du PLF 2027 ; les deux assemblées doivent encore s'accorder.",
+          "v": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "communication-etat",
+      "rubrique": "Administration de l'État",
+      "titre": "Communication de l'État : le SIG devient une direction interministérielle",
+      "resume": "Selon Acteurs publics, le service d'information du gouvernement (SIG) doit devenir une direction interministérielle de la communication publique au 1er janvier 2027. Un décret du 26 novembre 2026 lui confie notamment un rôle d'accompagnement des référents chargés de la communication au sein des préfectures. Cette réforme s'inscrit dans une nouvelle architecture visant à distinguer la communication de l'État de la parole gouvernementale. Elle concerne les services déconcentrés, qui relaient l'information publique auprès des usagers.",
+      "statut": "À venir",
+      "maj": "2026-12-09",
+      "enjeu": "Un SA en préfecture peut être amené à relayer des campagnes d'information de l'État. Il faut comprendre la distinction entre communication institutionnelle, qui informe le citoyen, et communication politique, et connaître les réseaux de référents.",
+      "carte": {
+        "centre": "Communication de l'État",
+        "branches": [
+          {
+            "t": "Réforme",
+            "f": [
+              "Le SIG devient une direction interministérielle de la communication publique au 1er janvier 2027",
+              "Décret du 26 novembre 2026",
+              "Objectif : distinguer communication de l'État et parole gouvernementale"
+            ]
+          },
+          {
+            "t": "Préfectures",
+            "f": [
+              "Rôle d'accompagnement des référents communication au sein des préfectures",
+              "Les services déconcentrés relaient l'information publique auprès des usagers"
+            ]
+          },
+          {
+            "t": "Pour le SA",
+            "f": [
+              "Communication institutionnelle : informer le citoyen",
+              "Communication politique : parole du Gouvernement",
+              "Connaître le réseau de référents"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-26",
+          "t": "Décret confiant notamment au SIG un rôle d'accompagnement des référents communication en préfecture.",
+          "v": "2026-12-09"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Le SIG doit devenir une direction interministérielle de la communication publique.",
+          "v": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "elections-professionnelles-2026",
+      "rubrique": "Fonction publique",
+      "titre": "Élections professionnelles 2026 dans la fonction publique",
+      "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre. Les mandats des représentants dans les conseils supérieurs, dont le Conseil commun de la fonction publique, sont aussi renouvelés. Selon Acteurs publics, le premier jour de vote en ligne a été perturbé par des difficultés d'accès à la plateforme dans plusieurs ministères. Des représentants syndicaux avancent une participation supérieure d'environ 2,5 points à celle du même jour en 2022, mais ces chiffres ne sont pas des mesures indépendantes. Participation passée : 43,7 % en 2022, 49,8 % en 2018.",
+      "statut": "En cours",
+      "maj": "2026-12-09",
+      "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
+      "carte": {
+        "centre": "Élections professionnelles 2026",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "Scrutin le 10 décembre 2026",
+              "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
+              "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
+              "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
+              "Horaires d'ouverture variables selon les ministères",
+              "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
+              "Résultats publiés à partir du 11 décembre",
+              "Répartition des sièges publiée avec les résultats, à partir du 11 décembre",
+              "Mandats renouvelés aussi dans les conseils supérieurs, dont le Conseil commun de la fonction publique"
+            ]
+          },
+          {
+            "t": "Modalités de vote",
+            "f": [
+              "Vote électronique par internet obligatoire dans la fonction publique de l'État",
+              "Vote à l'urne ou par correspondance uniquement le 10 décembre",
+              "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
+              "Vote à l'urne ou par correspondance possible seulement par dérogation",
+              "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre",
+              "Selon Acteurs publics, difficultés d'accès à la plateforme de vote en ligne le premier jour dans plusieurs ministères"
+            ]
+          },
+          {
+            "t": "Cadre juridique",
+            "f": [
+              "Décret n° 2025-1430 du 30 décembre 2025",
+              "Harmonise les règles des élections et des instances de dialogue social"
+            ]
+          },
+          {
+            "t": "Rôle du SA",
+            "f": [
+              "Informer les agents et faciliter leur accès au vote",
+              "Respecter la neutralité de l'administration",
+              "La participation conditionne la représentativité syndicale",
+              "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote",
+              "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour le scrutin"
+            ]
+          },
+          {
+            "t": "Liens",
+            "f": [
+              "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
+            ]
+          },
+          {
+            "t": "Chiffres",
+            "f": [
+              "Trois versants concernés : État, territoriale, hospitalière",
+              "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
+              "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre",
+              "Participation : 43,7 % en 2022, 49,8 % en 2018",
+              "Chiffres syndicaux de participation (environ +2,5 points par rapport au même jour de 2022) : non mesurés de façon indépendante"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2025-07-02",
+          "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2025-12-30",
+          "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-09-28",
+          "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Selon Acteurs publics, le premier jour de vote en ligne est perturbé par des difficultés d'accès à la plateforme dans plusieurs ministères.",
+          "v": "2026-12-09"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour les élections du 10 décembre.",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
+          "v": "2026-12-01"
+        },
+        {
+          "d": "2026-12-11",
+          "t": "Publication des résultats à partir de cette date.",
+          "v": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-negociations",
+      "rubrique": "Europe et monde",
+      "titre": "Guerre en Ukraine : négociations et frappes",
+      "resume": "Les frappes russes se poursuivent. Selon Euronews, l'attaque de la nuit du 1er décembre a fait au moins six morts. Le 3 décembre, de nouvelles frappes ont fait au moins huit morts, dont quatre dans un centre commercial de Kyiv ; la France les a qualifiées de « cyniques et inacceptables ». Le 6 décembre, des frappes sur Kyiv ont fait au moins huit morts selon franceinfo. Des pourparlers continuent avec des négociateurs américains, mais les positions restent éloignées, notamment sur les territoires revendiqués par la Russie. Le 4 décembre, Moscou a diffusé la transcription, d'origine obscure, d'un prétendu échange entre le président français et un responsable britannique, évoquant une guerre prolongée jusqu'en 2029. Paris et Londres l'ont qualifiée de faux grossier et de manœuvre de désinformation dans une déclaration conjointe ; Paris a convoqué le chargé d'affaires russe. Une conférence de 40 pays, coprésidée par la France et le Royaume-Uni, s'est tenue à Paris pour renforcer les sanctions contre la Russie.",
+      "statut": "En cours",
+      "maj": "2026-12-09",
+      "enjeu": "Présenter les faits de façon neutre et factuelle. Citer les effets du conflit pour la France : énergie, réfugiés, sanctions, soutien européen. Un SA doit mesurer les conséquences possibles sur l'action des administrations, par exemple l'accueil des déplacés ukrainiens. La désinformation touche aussi les administrations : vérifier une source avant de relayer une information, et distinguer fait établi et affirmation d'une partie.",
+      "carte": {
+        "centre": "Ukraine",
+        "branches": [
+          {
+            "t": "Négociations",
+            "f": [
+              "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
+              "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
+              "Les deux camps conviennent d'un vaste échange de prisonniers",
+              "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
+              "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
+              "Délégation ukrainienne conduite par Roustem Oumerov",
+              "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
+              "Moscou refuse toute pause des combats avant un accord sur le fond",
+              "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
+              "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
+              "Désaccords majeurs persistants : territoires et garanties de sécurité",
+              "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté",
+              "Reprise des pourparlers après plus de huit mois d'interruption",
+              "Derniers cycles directs : seulement des échanges de prisonniers et de corps de militaires",
+              "Aucun accord signalé par les sources consultées (veille du 3 déc.)",
+              "Jared Kushner évoque des « discussions très positives » avec la partie ukrainienne",
+              "Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité"
+            ]
+          },
+          {
+            "t": "Sommet de Shenzhen",
+            "f": [
+              "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
+              "Environ 80 minutes, déclaration commune en quatre points",
+              "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
+              "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
+              "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
+              "Les Européens, absents, ont exprimé leur méfiance",
+              "Sommet de Shenzhen : « déclaration de paix » adoptée selon Noovo ; Jean-Noël Barrot : « ces trois dirigeants ne s'entendent sur rien »"
+            ]
+          },
+          {
+            "t": "Les Européens",
+            "f": [
+              "13 nov. : l'Europe doit participer au prochain cycle de discussions",
+              "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
+              "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
+              "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur",
+              "À Abou Dhabi, rencontres séparées avec les délégations ukrainienne et américaine",
+              "Volodymyr Zelensky salue la perspective d'une association des Européens",
+              "Réunion des dirigeants de l'UE prévue le 18 déc. ; objet précis de la décision non établi",
+              "19 nov. à Berlin : Friedrich Merz indique que l'Europe compte « bientôt » participer aux négociations",
+              "6 déc., en Lituanie : le chef de la diplomatie française déclare que les Européens n'entendent pas isoler Kaliningrad et n'ont pas d'ambition territoriale",
+              "4 déc. : Paris et Londres dénoncent un faux document diffusé par Moscou (déclaration conjointe Élysée–Downing Street)",
+              "Paris convoque le chargé d'affaires russe, après la convocation des ambassadeurs français et britannique à Moscou",
+              "Conférence de 40 pays à Paris, coprésidée par la France et le Royaume-Uni, pour renforcer les sanctions contre la Russie"
+            ]
+          },
+          {
+            "t": "Sur le terrain",
+            "f": [
+              "Frappes réciproques malgré les efforts diplomatiques",
+              "Peu de progrès selon les analystes après Abou Dhabi",
+              "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès",
+              "17 nov. : selon Euronews, la Russie temporise quand l'Europe et les États-Unis poussent à des pourparlers directs",
+              "Nuit du 1er déc. : frappe russe massive sur Kyiv et d'autres villes",
+              "Au moins six morts et des dizaines de blessés (Euronews)",
+              "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones",
+              "3 déc. : au moins huit morts, dont quatre dans un centre commercial de Kyiv",
+              "La France qualifie ces frappes de « cyniques et inacceptables »",
+              "6 déc. : au moins huit morts à Kyiv (franceinfo)"
+            ]
+          },
+          {
+            "t": "Réaction de Kiev",
+            "f": [
+              "Zelensky critique le fait que Trump qualifie Poutine d'« ami » (selon des médias)",
+              "Il demande à Washington davantage de pression sur Moscou",
+              "Désaccords de fond : territoires et OTAN",
+              "Sommet du G20 prévu en décembre à Miami, selon les sources consultées"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-05-09",
+          "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-10",
+          "t": "Ouverture des pourparlers à Abou Dhabi.",
+          "v": "2026-11-12"
+        },
+        {
+          "d": "2026-11-11",
+          "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-12",
+          "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
+          "v": "2026-11-20"
+        },
+        {
+          "d": "2026-11-12",
+          "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
+          "v": "2026-11-25"
+        },
+        {
+          "d": "2026-11-13",
+          "t": "Annonce de la participation européenne au prochain cycle.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "Selon Euronews, la Russie temporise face à la demande de pourparlers directs de l'Europe et des États-Unis.",
+          "v": "2026-12-03"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Réunion de la Coalition des volontaires à Berlin.",
+          "v": "2026-11-16"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "À Berlin, Merz indique que l'Europe compte bientôt participer aux négociations ; Barrot juge que les trois dirigeants de Shenzhen ne s'entendent sur rien.",
+          "v": "2026-12-06"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "Frappe russe massive sur Kyiv et d'autres villes : au moins six morts selon Euronews.",
+          "v": "2026-12-05"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "La veille rapporte que Zelensky critique le rapprochement affiché entre Trump et Poutine et demande plus de pression sur Moscou.",
+          "v": "2026-12-02"
+        },
+        {
+          "d": "2026-12-03",
+          "t": "Nouvelles frappes russes : au moins huit morts ; la France les juge « cyniques et inacceptables ».",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-04",
+          "t": "Moscou diffuse un prétendu échange entre le président français et un responsable britannique ; Paris et Londres dénoncent un faux et une manœuvre de désinformation.",
+          "v": "2026-12-09"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "Frappes russes sur Kyiv : au moins huit morts selon franceinfo.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "Depuis la Lituanie, le chef de la diplomatie française écarte toute volonté d'isoler l'exclave russe de Kaliningrad.",
+          "v": "2026-12-07"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Réunion prévue des dirigeants de l'Union européenne.",
+          "v": "2026-12-05"
+        }
+      ]
+    },
     {
       "id": "cybersecurite-etat",
       "rubrique": "Administration de l'État",
@@ -135,112 +666,6 @@
           "d": "2027-01-01",
           "t": "Entrée en vigueur prévue de la nouvelle organisation de la DGAFP.",
           "v": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "elections-professionnelles-2026",
-      "rubrique": "Fonction publique",
-      "titre": "Élections professionnelles 2026 dans la fonction publique",
-      "resume": "Le renouvellement général des instances de représentation du personnel a lieu le 10 décembre 2026 dans les trois versants de la fonction publique. Environ 5,8 millions d'agents publics sont appelés à voter. Dans la fonction publique de l'État, le vote électronique est ouvert du 3 au 10 décembre, avec une clôture le 10 à 17 h (heure de Paris) ; les horaires précis peuvent varier selon les ministères. Il y est obligatoire, le vote à l'urne ou par correspondance n'étant possible que par dérogation. Les résultats et la répartition des sièges sont publiés à partir du 11 décembre. Les mandats des représentants dans les conseils supérieurs, dont le Conseil commun de la fonction publique, sont aussi renouvelés.",
-      "statut": "En cours",
-      "maj": "2026-12-08",
-      "enjeu": "Un SA est électeur. Il peut être associé à l'organisation matérielle du scrutin (listes électorales, information des agents, accès au vote), dans le respect de la neutralité. Ces élections déterminent la représentativité des organisations syndicales et la composition des instances de dialogue social. Question possible à l'oral : à quoi servent-elles et comment rester neutre ?",
-      "carte": {
-        "centre": "Élections professionnelles 2026",
-        "branches": [
-          {
-            "t": "Calendrier",
-            "f": [
-              "Scrutin le 10 décembre 2026",
-              "Date fixée par un arrêté du Premier ministre du 2 juillet 2025",
-              "Vote électronique du 3 au 10 décembre dans la fonction publique de l'État",
-              "Clôture le 10 décembre à 17 h (heure de Paris) selon les ministères",
-              "Horaires d'ouverture variables selon les ministères",
-              "3 déc. : le vote électronique est ouvert dans la fonction publique de l'État",
-              "Résultats publiés à partir du 11 décembre",
-              "Répartition des sièges publiée avec les résultats, à partir du 11 décembre",
-              "Mandats renouvelés aussi dans les conseils supérieurs, dont le Conseil commun de la fonction publique"
-            ]
-          },
-          {
-            "t": "Modalités de vote",
-            "f": [
-              "Vote électronique par internet obligatoire dans la fonction publique de l'État",
-              "Vote à l'urne ou par correspondance uniquement le 10 décembre",
-              "Centres d'assistance aux électeurs ouverts jusqu'au 10 décembre",
-              "Vote à l'urne ou par correspondance possible seulement par dérogation",
-              "Centre d'assistance ouvert les jours ouvrés du 28 septembre au 10 décembre"
-            ]
-          },
-          {
-            "t": "Cadre juridique",
-            "f": [
-              "Décret n° 2025-1430 du 30 décembre 2025",
-              "Harmonise les règles des élections et des instances de dialogue social"
-            ]
-          },
-          {
-            "t": "Rôle du SA",
-            "f": [
-              "Informer les agents et faciliter leur accès au vote",
-              "Respecter la neutralité de l'administration",
-              "La participation conditionne la représentativité syndicale",
-              "Possible participation à l'organisation matérielle : listes électorales, information, accès au vote",
-              "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour le scrutin"
-            ]
-          },
-          {
-            "t": "Liens",
-            "f": [
-              "Rendez-vous salarial à Matignon prévu le 11 décembre, au lendemain du scrutin"
-            ]
-          },
-          {
-            "t": "Chiffres",
-            "f": [
-              "Trois versants concernés : État, territoriale, hospitalière",
-              "2,58 millions d'agents de l'État sur 5,85 millions d'agents publics (données 2024)",
-              "Environ 5,8 millions d'agents publics appelés à voter le 10 décembre"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2025-07-02",
-          "t": "Arrêté du Premier ministre fixant la date des élections professionnelles au 10 décembre 2026.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2025-12-30",
-          "t": "Décret n° 2025-1430 harmonisant les règles des élections et des instances de dialogue social.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-09-28",
-          "t": "Ouverture du centre d'assistance, les jours ouvrés jusqu'au 10 décembre.",
-          "v": "2026-12-03"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "Ouverture du vote électronique dans la fonction publique de l'État.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-12-08",
-          "t": "La DGAFP invite les employeurs à utiliser sa charte nationale de communication pour les élections du 10 décembre.",
-          "v": "2026-12-08"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "Jour du scrutin ; clôture du vote électronique à 17 h (heure de Paris) selon les ministères.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-12-11",
-          "t": "Publication des résultats à partir de cette date.",
-          "v": "2026-12-03"
         }
       ]
     },
@@ -418,359 +843,6 @@
           "d": "2027-01-01",
           "t": "Création prévue de l'autorité Ariane et de la DITSP.",
           "v": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "ukraine-negociations",
-      "rubrique": "Europe et monde",
-      "titre": "Guerre en Ukraine : négociations et frappes",
-      "resume": "Les frappes russes se poursuivent. Selon Euronews, l'attaque de la nuit du 1er décembre a fait au moins six morts. Le 3 décembre, de nouvelles frappes ont fait au moins huit morts, dont quatre dans un centre commercial de Kyiv ; la France les a qualifiées de « cyniques et inacceptables ». Le 6 décembre, des frappes sur Kyiv ont fait au moins huit morts selon franceinfo. Des pourparlers continuent avec des négociateurs américains, mais les positions restent éloignées, notamment sur les territoires revendiqués par la Russie.",
-      "statut": "En cours",
-      "maj": "2026-12-08",
-      "enjeu": "Présenter les faits de façon neutre et factuelle. Citer les effets du conflit pour la France : énergie, réfugiés, sanctions, soutien européen. Un SA doit mesurer les conséquences possibles sur l'action des administrations, par exemple l'accueil des déplacés ukrainiens.",
-      "carte": {
-        "centre": "Ukraine",
-        "branches": [
-          {
-            "t": "Négociations",
-            "f": [
-              "10-12 nov. : pourparlers Ukraine-Russie-États-Unis à Abou Dhabi, premiers de ce type depuis février",
-              "12 nov. : des émissaires américains rencontrent Poutine à Moscou",
-              "Les deux camps conviennent d'un vaste échange de prisonniers",
-              "Kiev veut un cessez-le-feu avant toute discussion territoriale ; Moscou propose un cessez-le-feu de courte durée",
-              "Zelensky confirme des discussions sous médiation américaine en novembre (Ouest-France)",
-              "Délégation ukrainienne conduite par Roustem Oumerov",
-              "Steve Witkoff s'est entretenu avec Zelensky puis avec Poutine",
-              "Moscou refuse toute pause des combats avant un accord sur le fond",
-              "Précédents en 2026 : trêve de Pâques (avril), cessez-le-feu de trois jours (9-11 mai)",
-              "Kiev fait état d'une « bonne dynamique » en vue d'un accord avant le début de 2027",
-              "Désaccords majeurs persistants : territoires et garanties de sécurité",
-              "Échange de prisonniers : une source évoque 1 500 prisonniers de chaque côté",
-              "Reprise des pourparlers après plus de huit mois d'interruption",
-              "Derniers cycles directs : seulement des échanges de prisonniers et de corps de militaires",
-              "Aucun accord signalé par les sources consultées (veille du 3 déc.)",
-              "Jared Kushner évoque des « discussions très positives » avec la partie ukrainienne",
-              "Washington et Kyiv se rapprocheraient d'une vision commune des garanties de sécurité"
-            ]
-          },
-          {
-            "t": "Sommet de Shenzhen",
-            "f": [
-              "19 nov. : Xi Jinping, Donald Trump et Vladimir Poutine réunis en marge de l'APEC",
-              "Environ 80 minutes, déclaration commune en quatre points",
-              "Le texte ne mentionne pas l'Ukraine (Kyiv Post)",
-              "Aucune percée sur l'Ukraine ni l'Iran selon Le Temps",
-              "Quatre points : ONU, énergie, immunités, nucléaire ; évocation de la « stabilité stratégique »",
-              "Les Européens, absents, ont exprimé leur méfiance",
-              "Sommet de Shenzhen : « déclaration de paix » adoptée selon Noovo ; Jean-Noël Barrot : « ces trois dirigeants ne s'entendent sur rien »"
-            ]
-          },
-          {
-            "t": "Les Européens",
-            "f": [
-              "13 nov. : l'Europe doit participer au prochain cycle de discussions",
-              "Coalition des volontaires : sommet à Berlin le 19 nov., le même jour que Shenzhen",
-              "Plusieurs médias soulignent que les Européens sont tenus à l'écart des derniers pourparlers",
-              "Washington et Kiev estiment que les Européens devront être associés à un stade ultérieur",
-              "À Abou Dhabi, rencontres séparées avec les délégations ukrainienne et américaine",
-              "Volodymyr Zelensky salue la perspective d'une association des Européens",
-              "Réunion des dirigeants de l'UE prévue le 18 déc. ; objet précis de la décision non établi",
-              "19 nov. à Berlin : Friedrich Merz indique que l'Europe compte « bientôt » participer aux négociations",
-              "6 déc., en Lituanie : le chef de la diplomatie française déclare que les Européens n'entendent pas isoler Kaliningrad et n'ont pas d'ambition territoriale"
-            ]
-          },
-          {
-            "t": "Sur le terrain",
-            "f": [
-              "Frappes réciproques malgré les efforts diplomatiques",
-              "Peu de progrès selon les analystes après Abou Dhabi",
-              "17 nov. : l'institut PRIO conclut que les pourparlers ont produit peu de progrès",
-              "17 nov. : selon Euronews, la Russie temporise quand l'Europe et les États-Unis poussent à des pourparlers directs",
-              "Nuit du 1er déc. : frappe russe massive sur Kyiv et d'autres villes",
-              "Au moins six morts et des dizaines de blessés (Euronews)",
-              "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones",
-              "3 déc. : au moins huit morts, dont quatre dans un centre commercial de Kyiv",
-              "La France qualifie ces frappes de « cyniques et inacceptables »",
-              "6 déc. : au moins huit morts à Kyiv (franceinfo)"
-            ]
-          },
-          {
-            "t": "Réaction de Kiev",
-            "f": [
-              "Zelensky critique le fait que Trump qualifie Poutine d'« ami » (selon des médias)",
-              "Il demande à Washington davantage de pression sur Moscou",
-              "Désaccords de fond : territoires et OTAN",
-              "Sommet du G20 prévu en décembre à Miami, selon les sources consultées"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-05-09",
-          "t": "Début d'un cessez-le-feu annoncé de trois jours (9-11 mai).",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-11-10",
-          "t": "Ouverture des pourparlers à Abou Dhabi.",
-          "v": "2026-11-12"
-        },
-        {
-          "d": "2026-11-11",
-          "t": "Fin des pourparlers d'Abou Dhabi : Kiev évoque une « bonne dynamique », désaccords territoriaux maintenus.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-11-12",
-          "t": "Rencontre des émissaires américains avec Poutine au Kremlin.",
-          "v": "2026-11-20"
-        },
-        {
-          "d": "2026-11-12",
-          "t": "Les deux camps conviennent d'un vaste échange de prisonniers.",
-          "v": "2026-11-25"
-        },
-        {
-          "d": "2026-11-13",
-          "t": "Annonce de la participation européenne au prochain cycle.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-11-17",
-          "t": "L'institut PRIO juge que les pourparlers d'Abou Dhabi ont produit peu de progrès.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-11-17",
-          "t": "Selon Euronews, la Russie temporise face à la demande de pourparlers directs de l'Europe et des États-Unis.",
-          "v": "2026-12-03"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Réunion de la Coalition des volontaires à Berlin.",
-          "v": "2026-11-16"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Sommet Xi–Trump–Poutine à Shenzhen : déclaration commune en quatre points.",
-          "v": "2026-11-27"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "À Berlin, Merz indique que l'Europe compte bientôt participer aux négociations ; Barrot juge que les trois dirigeants de Shenzhen ne s'entendent sur rien.",
-          "v": "2026-12-06"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Zelensky confirme des discussions russo-ukrainiennes sous médiation américaine en novembre.",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "Frappe russe massive sur Kyiv et d'autres villes : au moins six morts selon Euronews.",
-          "v": "2026-12-05"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "La veille rapporte que Zelensky critique le rapprochement affiché entre Trump et Poutine et demande plus de pression sur Moscou.",
-          "v": "2026-12-02"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "Nouvelles frappes russes : au moins huit morts ; la France les juge « cyniques et inacceptables ».",
-          "v": "2026-12-08"
-        },
-        {
-          "d": "2026-12-06",
-          "t": "Frappes russes sur Kyiv : au moins huit morts selon franceinfo.",
-          "v": "2026-12-07"
-        },
-        {
-          "d": "2026-12-06",
-          "t": "Depuis la Lituanie, le chef de la diplomatie française écarte toute volonté d'isoler l'exclave russe de Kaliningrad.",
-          "v": "2026-12-07"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Réunion prévue des dirigeants de l'Union européenne.",
-          "v": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "id": "budget-2027",
-      "rubrique": "Finances publiques",
-      "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Vote du Sénat sur l'ensemble annoncé le 9 décembre. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée. La commission mixte paritaire du 20 novembre au Sénat portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Aucune commission mixte paritaire sur le PLF 2027 n'était confirmée au 7 décembre.",
-      "statut": "En cours",
-      "maj": "2026-12-07",
-      "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service.",
-      "carte": {
-        "centre": "Budget 2027",
-        "branches": [
-          {
-            "t": "Le PLF (État)",
-            "f": [
-              "Enregistré à l'Assemblée le 1er octobre 2026 (n° 3210)",
-              "4 nov. : première partie (recettes) rejetée par 458 voix contre, aucune pour, 2 abstentions",
-              "Texte considéré comme rejeté en première lecture : le Sénat examine la version initiale du Gouvernement",
-              "19 nov. : texte transmis au Sénat",
-              "Hypothèses : croissance de 1 %, inflation de 1,8 %",
-              "43 Md€ de mesures (Vie-publique)",
-              "Rapport de Christine Lavarde (Sénat) : plus fort déficit de l'État depuis 2023, en hausse d'environ 20 Md€ par rapport à 2026",
-              "Vote sur l'ensemble du texte au Sénat annoncé le 9 déc. ; calendrier parlementaire jusqu'au 17 déc.",
-              "Objectif : déficit public à 5 % du PIB en 2027",
-              "1er oct. : texte déposé à l'Assemblée et présenté en Conseil des ministres",
-              "20 nov. : discussion générale ouverte au Sénat",
-              "29 nov. : le Sénat adopte la partie recettes (194 voix contre 119)",
-              "Demi-part fiscale rétablie pour les mères isolées",
-              "Fiscalité des donations familiales allégée temporairement (6 % dans la limite de 100 000 €)",
-              "Selon Legifiscal, la version du Sénat porterait le déficit à 5,1 % du PIB",
-              "Une semaine de discussions entre le Premier ministre Sébastien Lecornu et les parlementaires a suivi",
-              "Déficit de l'État estimé à 156,4 Md€ en 2027, soit 19,2 Md€ de plus qu'en 2026",
-              "Cause principale de la hausse : la charge de la dette",
-              "Première partie adoptée au Sénat : elle comprend l'article 4 sur la fiscalité des donations familiales"
-            ]
-          },
-          {
-            "t": "Effectifs de l'État",
-            "f": [
-              "Création nette de 8 025 ETP dans la fonction publique d'État, hors opérateurs (Acteurs publics)",
-              "« Réinternalisation numérique » : des agents plutôt que des prestataires",
-              "Point d'indice gelé en 2027",
-              "Commission des finances du Sénat : forfaitisation du supplément familial de traitement (amendement d'Albéric de Montgolfier)",
-              "Réduction de la rémunération du temps partiel thérapeutique : 100 M€ d'économie attendue"
-            ]
-          },
-          {
-            "t": "Le PLFSS (Sécurité sociale)",
-            "f": [
-              "Rejeté par l'Assemblée le 23 octobre",
-              "Sénat : recettes adoptées le 13 nov. (200 voix contre 110)",
-              "18 nov. : texte adopté en première lecture (201 voix contre 124)",
-              "Déficit visé : 12,7 Md€ en 2027, contre 21,8 Md€ en 2026",
-              "Commission mixte paritaire prévue le 26 nov.",
-              "Issue de la commission mixte paritaire du 26 nov. non vérifiée (veille du 1er déc.)",
-              "Accord entre les deux chambres jugé peu probable avant la commission mixte paritaire (source consultée)",
-              "Il fixe les objectifs de dépenses et de recettes de la protection sociale (santé, retraites, famille)"
-            ]
-          },
-          {
-            "t": "Pistes d'économies",
-            "f": [
-              "Cour des comptes (9 nov.) : 18 mesures, de 32 à 38 Md€ dès 2027",
-              "Parmi elles : gel des avancements (3,9 Md€) et non-revalorisation de prestations sociales hors minima (4,8 Md€)",
-              "Selon la Cour, 11 à 14 Md€ figurent déjà dans le projet de budget"
-            ]
-          },
-          {
-            "t": "Rappels de procédure",
-            "f": [
-              "Dépôt du PLF au plus tard le premier mardi d'octobre (LOLF)",
-              "Deux parties : recettes et équilibre, puis dépenses",
-              "Le recours à l'article 49.3 est évoqué dans les sources",
-              "Ne pas confondre loi de finances (État) et loi de financement de la sécurité sociale",
-              "Désaccord entre les deux chambres : réunion d'une commission mixte paritaire",
-              "Première partie (recettes) votée avant la seconde (dépenses)",
-              "Sans loi de finances avant la fin de l'année, une loi spéciale peut autoriser la perception des impôts",
-              "Crédits votés par missions, programmes et actions (LOLF)",
-              "Étapes : dépôt, lecture dans chaque assemblée, commission mixte paritaire, promulgation avant la fin de l'année",
-              "Budget de l'État (loi de finances) et budget de la Sécurité sociale (LFSS) : deux textes votés séparément",
-              "Ne pas confondre loi de finances initiale (budget 2027) et loi de finances de fin de gestion (année 2026)",
-              "CMP du 20 nov. : elle portait sur la loi de finances de fin de gestion pour 2026",
-              "Aucune CMP sur le PLF 2027 confirmée au 7 décembre",
-              "Pour mémoire : CMP du budget 2026 le 19 décembre 2025"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2025-12-19",
-          "t": "Commission mixte paritaire sur le budget 2026.",
-          "v": "2026-12-07"
-        },
-        {
-          "d": "2026-10-01",
-          "t": "Présentation du PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État.",
-          "v": "2026-11-25"
-        },
-        {
-          "d": "2026-10-23",
-          "t": "L'Assemblée rejette le PLFSS 2027.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-11-04",
-          "t": "L'Assemblée rejette la première partie du PLF : le texte part au Sénat.",
-          "v": "2026-11-12"
-        },
-        {
-          "d": "2026-11-09",
-          "t": "La Cour des comptes publie 18 mesures de rétablissement des finances publiques.",
-          "v": "2026-11-13"
-        },
-        {
-          "d": "2026-11-13",
-          "t": "Le Sénat adopte les recettes du PLFSS.",
-          "v": "2026-11-20"
-        },
-        {
-          "d": "2026-11-13",
-          "t": "La commission des finances du Sénat propose de forfaitiser le SFT et de réduire la rémunération du temps partiel thérapeutique.",
-          "v": "2026-11-26"
-        },
-        {
-          "d": "2026-11-18",
-          "t": "Le Sénat adopte le PLFSS en première lecture (201 voix contre 124).",
-          "v": "2026-11-23"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Le PLF 2027 est transmis au Sénat.",
-          "v": "2026-11-27"
-        },
-        {
-          "d": "2026-11-20",
-          "t": "Début prévu de l'examen du PLF au Sénat.",
-          "v": "2026-11-19"
-        },
-        {
-          "d": "2026-11-20",
-          "t": "Ouverture de la discussion générale sur le PLF 2027 au Sénat.",
-          "v": "2026-12-03"
-        },
-        {
-          "d": "2026-11-20",
-          "t": "Commission mixte paritaire au Sénat sur le projet de loi de finances de fin de gestion pour 2026.",
-          "v": "2026-12-07"
-        },
-        {
-          "d": "2026-11-26",
-          "t": "Commission mixte paritaire prévue sur le PLFSS 2027.",
-          "v": "2026-11-27"
-        },
-        {
-          "d": "2026-11-26",
-          "t": "Issue de la commission mixte paritaire sur le PLFSS non vérifiée à ce stade.",
-          "v": "2026-12-01"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Vote prévu au Sénat sur la première partie du PLF (éventuellement le 29).",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-11-29",
-          "t": "Le Sénat adopte la première partie (recettes) du PLF 2027 par 194 voix contre 119.",
-          "v": "2026-12-04"
-        },
-        {
-          "d": "2026-12-09",
-          "t": "Vote annoncé au Sénat sur l'ensemble du PLF 2027.",
-          "v": "2026-11-28"
         }
       ]
     },
