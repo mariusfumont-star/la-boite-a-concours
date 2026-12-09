@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-09",
+ "titre": "Mesures pour le bac et le supérieur, dégel du point d'indice évoqué, scrutin professionnel et Ukraine",
+ "chapo": "Le gouvernement a détaillé le 7 décembre des mesures sur le contrôle continu du bac et de nouvelles places dans le supérieur. La presse évoque un possible dégel du point d'indice, que Matignon ne confirme pas. Le vote en ligne des élections professionnelles s'achève le 10 décembre.",
+ "chiffres": [
+  {
+   "valeur": "60 000",
+   "libelle": "places supplémentaires annoncées dans le supérieur (horizon 2028 ou 2029 selon les sources)"
+  },
+  {
+   "valeur": "0,4 à 0,6 %",
+   "libelle": "hausse du point d'indice évoquée par la presse, non confirmée"
+  },
+  {
+   "valeur": "indice 372",
+   "libelle": "minimum de traitement proposé au 1er janvier 2027"
+  },
+  {
+   "valeur": "45 Md€",
+   "libelle": "aide supplémentaire à l'Ukraine proposée par la Commission pour 2027"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Éducation nationale",
+   "titre": "Bac et supérieur : contrôle continu de 1re allégé, 60 000 places annoncées",
+   "resume": "Le 7 décembre 2026, le gouvernement a détaillé de nouvelles mesures en réponse à la mobilisation lycéenne. Selon L'Étudiant, le poids du contrôle continu de première dans le bac serait allégé, avec une baisse des coefficients reportée sur le contrôle continu de terminale et sur l'épreuve anticipée de mathématiques. L'ouverture de 60 000 places dans le supérieur est aussi annoncée, en plus des 15 000 places promises le 28 octobre. L'horizon est donné pour 2028 par L'Étudiant, mais pour 2029 par Public Sénat : les sources divergent. Le remplacement de la plateforme Parcoursup par un nouveau système est prévu pour la campagne 2028. Le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
+   "enjeu": "Un futur attaché doit savoir distinguer annonce politique, texte réglementaire et mise en œuvre budgétée. Les chiffres et l'échéance restent à confirmer par un texte officiel ; l'oral valorise cette prudence.",
+   "sources": [
+    {
+     "nom": "L'Étudiant",
+     "url": "https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html"
+    },
+    {
+     "nom": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/education/refonte-de-parcoursup-60-000-places-supplementaires-dans-le-superieur-100-000-nouveaux-boursiers-les-reponses-de-sebastien-lecornu-au-mouvement-lyceen"
+    },
+    {
+     "nom": "info.gouv.fr",
+     "url": "https://www.info.gouv.fr/actualite/declaration-du-premier-ministre-a-l-assemblee-nationale"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Point d'indice : un dégel évoqué, non confirmé par le gouvernement",
+   "resume": "Selon Acteurs publics du 7 décembre 2026, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027, après trois ans sans changement. Matignon ne confirme ni n'infirme. L'augmentation évoquée serait de 0,4 à 0,6 %, pour un coût d'environ 1 milliard d'euros. L'hypothèse est liée au vote du budget et à la volonté d'éviter une censure. Le projet de loi de finances présenté le 1er octobre prévoyait au contraire le gel, avec un relèvement du minimum de traitement à l'indice majoré 372 au 1er janvier 2027, proposé par le ministre David Amiel. Le cabinet du ministre estimait à 2,4 milliards d'euros par an le coût d'une hausse de 1 %.",
+   "enjeu": "Le point d'indice est le levier général de la rémunération des agents. Un attaché doit savoir qu'une rumeur de presse n'est pas une décision, et distinguer mesures générales et mesures catégorielles.",
+   "sources": [
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/le-degel-du-point-dindice-dans-la-fonction-publique-revient-dans-le-debat-entre-piste-salariale-et-strategie-anticensure/"
+    },
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/budget-2027-la-confirmation-du-gel-du-point-dindice-plombe-un-peu-plus-le-climat-dans-la-fonction-publique/"
+    },
+    {
+     "nom": "LCP",
+     "url": "https://lcp.fr/actualites/salaire-des-fonctionnaires-le-ministre-david-amiel-propose-aux-syndicats-de-relever-l"
+    }
+   ],
+   "fiche_enc": "c+CRWz0CNQogFdUDaja01htM2FEPRkmBkGrUsdjen0uqR5irqx5NqzekU55tROpkIPZsXM58BWVvz2WlTdQ+iUt7yvsH7v968HAFvHE/GZqSLaZULjy2jwcVJdz/PxWGZbKccjZfiGi7tN6Jfhx3rQY1K7crlKlI0g+7Ssznx+IC5h38thzHhurgcXqIpZgtKoDFCkanBhYvXdbaHgZlm9QYxANHtlgBIDPP9Ov7DYz3+kQUtCd6IUkUcglLgnZTPuze5lCLUwx9HQvFLEks+lJaURawpOrXPoguW4JkCTnjiIvjQP+p/dyjhoYwYw+sQ7aoVJJzPZnpKL2zEazaYMOp+ietARf9JbmbEf4Xrl8RSk40njW5iHr9gcL2NvkF3yH5Gv/nO9zj4j/aeXAsHERvGXBTTJtyPXaDpm8U0x2WxXWlpIYBPY/RH0qA5SL/mTGZA5HI0pLxwcE5sgWv13O6UJPKEFIN25Y8p50k74czXkODtEiVpY6CV0MraKs3ma0B5se+pOnjTRVVGZcRdjp6U8N8MnPWtEjpxJu5a6s/OO7r9SO1cTFy8+ZBtxEk7i9iFvMCjREiZXN4IYGa3/w+sHaYYOIGgH7aXn0LkKNglDRGBfj9z8w1cxH7bpat2IyCLBRif8e5I0rGe/VH7y4akLEfp22VbAUn5FRLqUO4N2cvJW29ihX2B1LFKckKiuZF5a+uBqKOzYUL4lKNhmjiaqdgu37omrQNbqthKkblO+dMVZsYUuAzFmYKAgS0QnGwdR1o76L7RMwnYN5TQcMdxF1+OsO14GK8jG63sdFdYZ8KJHZtj+iakr+ktxZUCC8VjNad05GVKtqLpb4sMVmFC6izw7F4IpaQ7jHLIcFICawG/L2F/zXB4jAWSqMyam7tWt9d3obZtJX/j3mcwjxuS7yAtYvUnTC6+HRfmrD2coGYWGbn9YOJ8uf+WY4UKbsJ2p18Y13/l56FL1quxJNySKKzyLokZezhKvg6zQWD7/V0Po976ISJLLZDGjNCODbPe0XS5ilOqkH/Lmc4gD8jJFXiWjLxR/tepc6Ed89S88M4J/9p2lktmaOH79+8t8Sjd1V/H+zHryh5UJp7uhw1h6T80nyuowrxs3YDk1WhnBlxMQ0cP4l76ZdZSZgoCHYex9PmLMbZjclUeBy6+Z2bwxDT9bcMAwxq7xbkGj23+hiQuqOggkB4C/DHUJJFGeZby9FWubKRqZ+EPR1JVQr/pTJnAVRlNUqHdcg4SuPdEHUyrJSDk8xsMH1JnJsJjnqtETZ3jrFX5vxrZem/ZLT0plGCxAMTVCqNFKoWcX4FVtD1TN5SmLTMCTN6//e1uws6Dn4jUXLksWxkvjJz/yViXRdo6iXPsrUliiFo1lFF+pO2gd4opHDCXFLluda7J1KqfpAmv0uDwAFOLESPFXIjmp7Ies2HM26Um8U5Stc1Wp5O78zhnXc+vf8h6aBVT8cQqmmJ1qzIL43TZp5Up5ON4cVVQBaq9C8k/28dzxC8qwt92hKrneXzK1pSufiPGGAWjWMUC1hycC2mYP1c0Ro3W9vkYMQj3BQ+ZZjT0fhdgB2J9jTm8ufFk7tivX5zhksLhsbRN2KH9EO+gGHbKFHVr90hrM+LIMcT/HJjp3T8LwrccTqP8gXArho5gDBylIWA8Z0L4FPj+jEbzOjKt4PR2rF4PFJlHDCF4Fu+VyY0SJy8awyRduOgzIw04G8rXJ9d6OLv9P3Ll+SbFd9m3t5nu6Kl0Zv/6PZzp2LAxojjAhFhSZ34Ds8JkSBvV8+n10wh8AOPgTL1oeJFXjFJu9Te5ITwebNiHbFxm03eIDEbicVkbf0WGr+FwJf1v4BwkB5HfPce6wbavEDHpQVskeEF/zJPeLAQa+H6ia08lffbX4T3ZzeE+wssm9RahyjoFcGofzzmRYzxPYeuJdByT61zWy1niXlHJLnU0fM4KDPUL0kpTpJAxN48VBqGbaDiC6PxVLSVYjlVK3BmZp41z8627fWE9Qs/Sv+U3BFoshEwR6KfuZfh7zPUKwHkecLlyRPPLgdFJMunGWJoT7IuEnBX0t/LrCO3/O8wi+QFvwOrc3skW0xhZ/yB+oehK9WGRegkOrJEdZOARFy1ci7dmRECtccqvEW882Dh1oCr2HHKkka8+ZuzgBiH7dO6wQI7J8LkHo5qyC6OCKw1AQdOwYqhVoM1MKRfEzQH0yGWeC6bAXtL5JEz/RXV3Kgh2HHonbWJ1mqiyJ4CH2svYRUnlj8zLHEtl/BSRq+FdfY0UXlAdThwdqW7PwoLd5UdyIHQQL/gZ/8zwES2WDkx9FmjYlBRQhmArPxFqGZviIgmZtC+cRVfIYOOjbM9WGPHsIXT3klS2RIYiVa1pxFQypA280EDDZWFm4NRFj2JdpluMl5SIiJ04XdXx7gaSQJRdlKxR822OGUY683/vURTMByOKHHQUHzcIjluOdrU4NVdO3EqgBHf0sgRRS2i7eTc1JrGxteRivSVs9rJKMImaS9pGjCIgna2vPFBZE4txMbXlXiUR3ZF+HTyItWODv4DTsPaCzZyjuGPqxS9/zCeFZYoFA1rykFK21KVCA=="
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Élections professionnelles : le vote en ligne se clôt le 10 décembre",
+   "resume": "Le ministère de l'Éducation nationale rappelle sur son site que le vote en ligne pour désigner les représentants du personnel se déroule du 3 au 10 décembre 2026. Ce scrutin détermine la représentativité des organisations syndicales. Elle conditionne leur place dans les instances de dialogue social, dont les comités sociaux d'administration. Dans l'éducation, la participation est un enjeu récurrent. Cette période coïncide avec un climat social tendu autour des mouvements lycéens et du budget.",
+   "enjeu": "Un attaché doit comprendre que les résultats fixent la représentativité syndicale et les sièges. Il doit aussi garantir l'information et l'accès au vote des agents.",
+   "sources": [
+    {
+     "nom": "Ministère de l'Éducation nationale",
+     "url": "https://www.education.gouv.fr/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : l'Europe cherche sa place dans les négociations de paix",
+   "resume": "Le 19 novembre 2026, un sommet entre Donald Trump, Xi Jinping et Vladimir Poutine à Shenzhen a débouché sur une « déclaration de paix ». Le même jour, la « coalition des volontaires » s'est réunie à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants, les chefs de l'UE et de l'OTAN, et des envoyés américains, selon le gouvernement allemand. La Commission européenne propose 45 milliards d'euros supplémentaires pour 2027. Le 13 novembre, l'UE s'était accordée sur une équipe européenne pour les négociations. Je n'ai pas trouvé d'événement daté du 8 décembre 2026 : ces faits sont des repères récents.",
+   "enjeu": "Un futur attaché doit connaître les acteurs et formats de la diplomatie européenne sur l'Ukraine. Les répercussions touchent la France : énergie, budget européen, accueil d'élèves et étudiants ukrainiens, coopération universitaire.",
+   "sources": [
+    {
+     "nom": "Gouvernement fédéral allemand",
+     "url": "https://www.bundesregierung.de/breg-fr/service/coalition-volontaires-berlin-2461998"
+    },
+    {
+     "nom": "The Local",
+     "url": "https://www.thelocal.de/20261119/ukraine-allies-meet-in-berlin-following-trump-putin-xi-talks"
+    },
+    {
+     "nom": "Paris Match",
+     "url": "https://www.parismatch.be/actualites/monde/2026/11/19/entre-declaration-de-paix-guerre-en-ukraine-et-controle-de-lia-trump-xi-et-poutine-se-felicitent-dun-sommet-inedit-qui-ecrit-lhistoire-PMZ7SPCPOZEPJHGO7GNQ2G7TZY/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Un projet annoncé par le gouvernement n'est pas encore un texte : comment, en tant qu'attaché, préparez-vous sa mise en œuvre dans votre service ?",
+ "genere": "2026-12-09T08:00:00+01:00"
+}
