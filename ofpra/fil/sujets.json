@@ -1,6 +1,268 @@
 {
- "derniere_veille": "2026-12-08",
+ "derniere_veille": "2026-12-09",
  "sujets": [
+  {
+   "id": "aae-promotions-2027",
+   "rubrique": "Fonction publique et État",
+   "titre": "Attachés d'administration de l'État : nouvelles règles de promotion au 1er janvier 2027",
+   "resume": "Le décret n° 2026-388 du 19 mai 2026 modifie le statut du corps des attachés d'administration de l'État (39 000 agents, selon la DGAFP) : nouveaux taux de promotion dès le 1er janvier 2027 et création d'un collège interministériel.",
+   "statut": "À venir",
+   "maj": "2026-12-09",
+   "enjeu": "Concerne directement la carrière d'un futur attaché : retenir les dates, les taux et l'objectif d'un corps plus interministériel. Les attachés de l'OFPRA relèvent d'un recrutement propre à l'Office : vérifier comment ces règles s'y appliquent.",
+   "carte": {
+    "centre": "Corps des attachés d'administration de l'État",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Décret n° 2026-388 du 19 mai 2026 modifiant le statut particulier",
+       "Corps interministériel de 39 000 agents (DGAFP)"
+      ]
+     },
+     {
+      "t": "Hors classe",
+      "f": [
+       "À compter du 1er janvier 2027, taux de promotion de 8 % (10 % en 2028)",
+       "Il remplace l'accès fonctionnel au grade d'attaché hors classe"
+      ]
+     },
+     {
+      "t": "Attaché principal",
+      "f": [
+       "Taux de promotion de 7 % à 10 % en 2027, puis 12 % en 2028"
+      ]
+     },
+     {
+      "t": "Pilotage",
+      "f": [
+       "Création d'un collège interministériel des AAE",
+       "Objectif : convergence et mobilité interministérielles"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Question probable à l'oral sur le déroulement de carrière et la mobilité",
+       "Vérifier l'application à l'OFPRA, qui a un recrutement propre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-19",
+     "t": "Décret n° 2026-388 modifiant le statut particulier du corps des attachés d'administration de l'État.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-05-21",
+     "t": "La DGAFP présente la rénovation des parcours de carrière des attachés d'administration de l'État.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur des nouveaux taux de promotion : 8 % vers la hors classe et 10 % vers le grade d'attaché principal.",
+     "v": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "ofpra-activite-2025",
+   "rubrique": "Asile et protection",
+   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
+   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours.",
+   "statut": "Rappels",
+   "maj": "2026-12-09",
+   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
+   "carte": {
+    "centre": "OFPRA, bilan 2025",
+    "branches": [
+     {
+      "t": "Demandes",
+      "f": [
+       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
+       "Premières demandes en recul de 14,4 %",
+       "Demandes ultérieures (réexamens) en hausse de 43 %"
+      ]
+     },
+     {
+      "t": "Origines",
+      "f": [
+       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "156 509 décisions, plus haut niveau de l'Office",
+       "95 200 entretiens, soit +8,2 %"
+      ]
+     },
+     {
+      "t": "Protection et délais",
+      "f": [
+       "Taux de protection de 41 % (39 % en 2024)",
+       "Délai moyen de traitement de 163 jours",
+       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Citer volume, taux et délai avec leur source",
+       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-27",
+     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
+     "v": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "pays-tiers-surs-accord-2025",
+   "rubrique": "Union européenne",
+   "titre": "Pays tiers sûr : l'accord provisoire de décembre 2025",
+   "resume": "Dans la nuit du 17 au 18 décembre 2025, le Parlement européen et le Conseil ont conclu, selon Toute l'Europe, un accord provisoire qui assouplit le concept de « pays tiers sûr » : le lien avec le pays tiers n'est plus exigé et le recours contre une irrecevabilité n'est plus automatiquement suspensif.",
+   "statut": "Rappels",
+   "maj": "2026-12-09",
+   "enjeu": "Sujet transversal (procédure, contentieux, relations avec les pays tiers). Retenir l'équilibre entre efficacité de la procédure et garanties (non-refoulement, recours effectif), de façon descriptive et neutre : les positions des institutions, des États et des ONG divergent.",
+   "carte": {
+    "centre": "Pays tiers sûr",
+    "branches": [
+     {
+      "t": "Accord provisoire",
+      "f": [
+       "Nuit du 17 au 18 décembre 2025 : accord entre Parlement européen et Conseil",
+       "Le Pacte sur la migration et l'asile est entré en application en juin 2026"
+      ]
+     },
+     {
+      "t": "Assouplissements",
+      "f": [
+       "Suppression de l'exigence d'un lien (nationalité, résidence) avec le pays tiers",
+       "Demande irrecevable possible si la personne a transité par un pays tiers sûr",
+       "Transfert possible vers des pays tiers ayant conclu un accord avec l'Union, sauf mineurs non accompagnés"
+      ]
+     },
+     {
+      "t": "Recours",
+      "f": [
+       "Le recours contre une irrecevabilité n'a plus d'effet suspensif automatique"
+      ]
+     },
+     {
+      "t": "Garanties invoquées",
+      "f": [
+       "La Commission affirme que demeurent la protection effective et l'interdiction du refoulement"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Équilibrer efficacité de la procédure et garanties",
+       "Rester neutre : les positions divergent"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-12-18",
+     "t": "Le Parlement européen et le Conseil concluent un accord provisoire sur le concept de « pays tiers sûr », selon Toute l'Europe.",
+     "v": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "rdc",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "RDC : violences des ADF et déplacements massifs dans l'est",
+   "resume": "Selon l'OCHA (8 décembre 2026), environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC, où les forces gouvernementales affrontent depuis fin novembre le Front pour la refondation de la nation au Sud-Kivu. Human Rights Watch impute par ailleurs aux ADF des exécutions de civils (rapport du 2 décembre).",
+   "statut": "En cours",
+   "maj": "2026-12-09",
+   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir. La RDC est l'un des principaux pays d'origine des demandeurs en France ; croiser les sources de l'ONU avec l'analyse de la crainte de persécution ou des atteintes graves.",
+   "carte": {
+    "centre": "Est de la RDC",
+    "branches": [
+     {
+      "t": "Acteur et exactions",
+      "f": [
+       "ADF : groupe affilié à l'organisation État islamique",
+       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
+       "HRW qualifie ces actes de crimes de guerre"
+      ]
+     },
+     {
+      "t": "Bilans",
+      "f": [
+       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
+       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
+       "OMS sur Cantine : 66 civils tués, dont trois soignants"
+      ]
+     },
+     {
+      "t": "Déplacements et combats (OCHA)",
+      "f": [
+       "Plus de 260 000 personnes déplacées au Nord-Kivu et en Ituri depuis octobre",
+       "Près de 600 000 personnes touchées au Sud-Kivu par déplacements et retours depuis novembre",
+       "Soit environ 860 000 personnes au total, selon l'ONU",
+       "Affrontements au Sud-Kivu depuis fin novembre avec le Front pour la refondation de la nation (mouvement dirigé par Joseph Kabila, associé au M23)",
+       "Opérations humanitaires suspendues, reportées ou réorientées en Ituri, Nord-Kivu, Sud-Kivu et Haut-Uélé"
+      ]
+     },
+     {
+      "t": "Contexte sanitaire",
+      "f": [
+       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
+       "Les violences entravent la riposte à l'épidémie",
+       "Crainte d'un nouvel afflux de réfugiés au Burundi"
+      ]
+     },
+     {
+      "t": "Protection",
+      "f": [
+       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
+       "HRW demande une protection renforcée des civils et une enquête impartiale"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Situer précisément les faits : acteurs et zones distincts",
+       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités",
+       "Lien entre violences et protection subsidiaire (violence aveugle) ; rester descriptif sur les acteurs du conflit"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "L'OCHA indique qu'environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC ; une épidémie d'Ebola est en cours.",
+     "v": "2026-12-09"
+    }
+   ]
+  },
   {
    "id": "birmanie-rohingyas",
    "rubrique": "Pays d'origine et géopolitique",
@@ -1335,74 +1597,6 @@
     {
      "d": "2026-12-15",
      "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    }
-   ]
-  },
-  {
-   "id": "rdc",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "RDC : tueries de civils attribuées aux ADF dans l'est",
-   "resume": "Dans un rapport du 2 décembre 2026, Human Rights Watch impute aux Forces démocratiques alliées (ADF) des exécutions de civils et des enlèvements au Nord-Kivu et en Ituri, dans des zones aussi frappées par Ebola.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir.",
-   "carte": {
-    "centre": "Est de la RDC",
-    "branches": [
-     {
-      "t": "Acteur et exactions",
-      "f": [
-       "ADF : groupe affilié à l'organisation État islamique",
-       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
-       "HRW qualifie ces actes de crimes de guerre"
-      ]
-     },
-     {
-      "t": "Bilans",
-      "f": [
-       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
-       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
-       "OMS sur Cantine : 66 civils tués, dont trois soignants"
-      ]
-     },
-     {
-      "t": "Contexte sanitaire",
-      "f": [
-       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
-       "Les violences entravent la riposte à l'épidémie"
-      ]
-     },
-     {
-      "t": "Protection",
-      "f": [
-       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
-       "HRW demande une protection renforcée des civils et une enquête impartiale"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Situer précisément les faits : acteurs et zones distincts",
-       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-15",
-     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
      "v": "2026-12-05"
     }
    ]
