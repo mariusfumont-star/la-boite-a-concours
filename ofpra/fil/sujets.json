@@ -1,6 +1,527 @@
 {
- "derniere_veille": "2026-12-09",
+ "derniere_veille": "2026-12-10",
  "sujets": [
+  {
+   "id": "budget-2027-mission-immigration-asile-integration",
+   "rubrique": "Finances publiques",
+   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
+   "resume": "Le 5 décembre 2026, le Sénat a adopté, lors de l'examen de la mission « Immigration, asile et intégration », deux amendements de réduction (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 30 M€ sur l'hébergement des déboutés), soit environ 109 M€. Le 2 décembre, il avait retiré 15 M€ à la justice administrative (CNDA). Le texte doit encore passer en commission mixte paritaire, avec une échéance fixée au 17 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
+   "carte": {
+    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
+    "branches": [
+     {
+      "t": "Calendrier",
+      "f": [
+       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
+       "Explications de vote et scrutin public sur l'ensemble du PLF au Sénat annoncés le 9 décembre à 16 h 30",
+       "Ensuite : commission mixte paritaire, échéance fixée au 17 décembre ; vote d'une chambre ≠ droit applicable"
+      ]
+     },
+     {
+      "t": "Rapport spécial du Sénat",
+      "f": [
+       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
+       "Crédits de paiement de la mission en baisse de 2 %",
+       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
+       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
+      ]
+     },
+     {
+      "t": "Vote du 5 décembre",
+      "f": [
+       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
+       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ pour l'OFPRA, 69 M€ pour l'accueil des demandeurs",
+       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
+       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
+       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger"
+      ]
+     },
+     {
+      "t": "Amendement sur la justice administrative",
+      "f": [
+       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
+       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
+       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
+      ]
+     },
+     {
+      "t": "Contenu",
+      "f": [
+       "Programme 303 « Immigration et asile »",
+       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
+       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
+       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
+       "Relier les moyens votés aux délais d'instruction",
+       "Articuler moyens, activité et performance (indicateurs du programme 303)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat vote deux réductions de crédits : 79 M€ sur l'asile, dont 10 M€ pour l'OFPRA (192 voix contre 151), et 30 M€ sur l'hébergement des déboutés (201 voix contre 127), soit environ 109 M€.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "fonction-publique-remunerations",
+   "rubrique": "Fonction publique et État",
+   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
+   "resume": "Le vote aux élections professionnelles de la fonction publique, ouvert le 3 décembre 2026 jusqu'au 10, a démarré avec une participation interministérielle supérieure à celle de 2022 ; le Premier ministre doit recevoir les syndicats le 11. Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
+   "carte": {
+    "centre": "Salaires des agents publics",
+    "branches": [
+     {
+      "t": "Annonces et calendrier salarial",
+      "f": [
+       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
+       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
+       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
+       "Après les élections : discussion de cinq réformes des grilles"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
+       "Refonte des grilles et fin de leur tassement face au Smic",
+       "Égalité salariale entre femmes et hommes",
+       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
+      ]
+     },
+     {
+      "t": "Mobilisation",
+      "f": [
+       "29 septembre : 200 000 manifestants selon LCP",
+       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
+       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
+       "1er décembre : la CGT revendique plus de 100 000 manifestants"
+      ]
+     },
+     {
+      "t": "Budget 2027 : votes du Sénat",
+      "f": [
+       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
+       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
+       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
+       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
+       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
+       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Élections professionnelles",
+      "f": [
+       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
+       "Environ 5,8 millions d'agents des trois versants appelés à voter",
+       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
+       "3 décembre à 17 h : participation interministérielle de 9,6 %, contre 7,1 % en 2022",
+       "Participation 2022 : 43,7 % (Acteurs publics) ; 44,9 % dans la fonction publique de l'État (AFP)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir distinguer traitement et indemnité",
+       "Assurer la continuité du service les jours de grève",
+       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
+       "Connaître les règles du droit de grève dans la fonction publique",
+       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "frontex-reforme-mandat",
+   "rubrique": "Union européenne",
+   "titre": "Frontex : proposition de réforme du mandat et doublement du budget",
+   "resume": "Le 27 octobre 2026, la Commission européenne a proposé de réformer le mandat de Frontex, avec 11,8 Md€ prévus pour 2028-2034, soit environ le double du cadre 2021-2027, et des missions de retour élargies. La proposition doit encore être adoptée par les États membres et le Parlement européen.",
+   "statut": "À venir",
+   "maj": "2026-12-10",
+   "enjeu": "Le sujet relie le Pacte sur la migration et l'asile à la politique de retour : distinguer l'examen de la demande de protection (compétence nationale, OFPRA) des missions de contrôle aux frontières et de retour. La proposition n'est pas encore adoptée et les États restent décisionnaires des retours.",
+   "carte": {
+    "centre": "Réforme du mandat de Frontex",
+    "branches": [
+     {
+      "t": "Proposition",
+      "f": [
+       "Présentée par la Commission européenne le 27 octobre 2026",
+       "Doit être adoptée par les États membres et le Parlement européen",
+       "Des mobilisations d'ONG sont annoncées le 18 décembre"
+      ]
+     },
+     {
+      "t": "Budget",
+      "f": [
+       "11,8 Md€ proposés pour 2028-2034",
+       "Environ le double du cadre 2021-2027"
+      ]
+     },
+     {
+      "t": "Capacités",
+      "f": [
+       "Intervention en moins de 24 heures en cas d'afflux massif",
+       "Réserve de 30 000 gardes-frontières à terme, dont 17 000 agents mobilisables"
+      ]
+     },
+     {
+      "t": "Retours",
+      "f": [
+       "Centre de coordination des retours",
+       "Participation possible à des « hubs de retour » dans des pays tiers, comme celui envisagé au Rwanda"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer examen de la demande (OFPRA) et contrôle aux frontières ou retour",
+       "Retenir que la proposition n'est pas encore adoptée",
+       "Les États restent décisionnaires des retours"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-27",
+     "t": "La Commission européenne présente une réforme du mandat de Frontex : budget de 11,8 Md€ pour 2028-2034 et missions de retour élargies.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Mobilisations d'ONG annoncées contre la réforme.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "hubs-de-retour-rwanda",
+   "rubrique": "Union européenne",
+   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
+   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union, avec des renvois prévus en 2027 ; Chypre se dit prête à les rejoindre. Aucun accord n'était signé lors de la présentation.",
+   "statut": "À venir",
+   "maj": "2026-12-10",
+   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
+   "carte": {
+    "centre": "Hub de retour au Rwanda",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
+       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
+       "La France ne participe pas au projet",
+       "Renvois prévus en 2027 par les cinq États ; Chypre se dit prête à les rejoindre"
+      ]
+     },
+     {
+      "t": "Public visé",
+      "f": [
+       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
+       "Non renvoyables dans leur pays d'origine",
+       "Mineurs exclus",
+       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
+       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
+       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
+      ]
+     },
+     {
+      "t": "Critiques",
+      "f": [
+       "Une coalition de 47 ONG demande l'abandon du projet",
+       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
+      ]
+     },
+     {
+      "t": "Notions à ne pas confondre",
+      "f": [
+       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
+       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
+       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
+       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
+       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
+       "Rappeler le principe de non-refoulement"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-16",
+     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Danemark, l'Autriche, l'Allemagne, les Pays-Bas et la Grèce prévoient des renvois vers un centre de retour au Rwanda en 2027 ; Chypre se dit prête à les rejoindre.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "La proposition de réforme de Frontex prévoit que l'agence puisse participer à des « hubs de retour » dans des pays tiers, comme celui envisagé au Rwanda.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Le HCR indique le 8 décembre que près de 4 millions de Syriens sont rentrés en deux ans, tout en soulignant les obstacles au retour.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Retours (HCR)",
+      "f": [
+       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
+       "Environ 1,68 million de réfugiés revenus de l'étranger et plus de 2 millions de déplacés internes",
+       "Plus de 5,5 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
+       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
+       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
+      ]
+     },
+     {
+      "t": "Aide humanitaire 2027",
+      "f": [
+       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
+       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
+     "v": "2026-12-10"
+    }
+   ]
+  },
   {
    "id": "aae-promotions-2027",
    "rubrique": "Fonction publique et État",
@@ -582,120 +1103,6 @@
    ]
   },
   {
-   "id": "budget-2027-mission-immigration-asile-integration",
-   "rubrique": "Finances publiques",
-   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le 5 décembre 2026, le Sénat a adopté les crédits de la mission « Immigration, asile et intégration » après deux amendements d'économies, dont l'un lié à la durée de la procédure devant l'OFPRA, et a maintenu 13,5 M€ destinés à l'Office pour appliquer le Pacte européen. Le 2 décembre, il avait aussi retiré 15 M€ à la justice administrative, dont la CNDA. Le texte doit encore passer en commission mixte paritaire.",
-   "statut": "En cours",
-   "maj": "2026-12-07",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
-   "carte": {
-    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
-    "branches": [
-     {
-      "t": "Calendrier",
-      "f": [
-       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
-       "Explications de vote et scrutin public sur l'ensemble du PLF au Sénat annoncés le 9 décembre à 16 h 30",
-       "Ensuite : commission mixte paritaire, puis texte définitif ; le vote d'une chambre n'est pas le droit applicable"
-      ]
-     },
-     {
-      "t": "Rapport spécial du Sénat",
-      "f": [
-       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
-       "Crédits de paiement de la mission en baisse de 2 %",
-       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
-       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
-      ]
-     },
-     {
-      "t": "Vote du 5 décembre",
-      "f": [
-       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
-       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
-       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
-       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger",
-       "La rapporteure Marie-Carole Ciuntu estime que la hausse des moyens n'a pas réduit les délais"
-      ]
-     },
-     {
-      "t": "Amendement sur la justice administrative",
-      "f": [
-       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
-       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
-       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
-      ]
-     },
-     {
-      "t": "Contenu",
-      "f": [
-       "Programme 303 « Immigration et asile »",
-       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
-       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
-       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
-       "Relier les moyens votés aux délais d'instruction",
-       "Articuler moyens, activité et performance (indicateurs du programme 303)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
-     "v": "2026-12-07"
-    }
-   ]
-  },
-  {
    "id": "gaza",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Gaza : force internationale de stabilisation et cessez-le-feu fragile",
@@ -905,79 +1312,6 @@
    ]
   },
   {
-   "id": "syrie",
-   "rubrique": "Asile et protection",
-   "titre": "Syrie : le guide européen d'analyse actualisé",
-   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel.",
-   "statut": "En cours",
-   "maj": "2026-12-07",
-   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine.",
-   "carte": {
-    "centre": "Syrie : guide de l'AUEA",
-    "branches": [
-     {
-      "t": "La mise à jour",
-      "f": [
-       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
-       "Les États membres doivent en tenir compte dans l'examen des demandes",
-       "Le guide n'impose pas le sens d'une décision"
-      ]
-     },
-     {
-      "t": "Profils",
-      "f": [
-       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
-       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
-       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
-      ]
-     },
-     {
-      "t": "Sécurité et territoire",
-      "f": [
-       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
-       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
-       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
-      ]
-     },
-     {
-      "t": "Chiffres (AUEA)",
-      "f": [
-       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
-       "Demandes en baisse de plus de moitié",
-       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
-       "Environ 66 000 dossiers en attente en première instance début septembre"
-      ]
-     },
-     {
-      "t": "Aide humanitaire 2027",
-      "f": [
-       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
-       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
-       "S'appuyer sur une information actualisée sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-04",
-     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
-     "v": "2026-12-07"
-    }
-   ]
-  },
-  {
    "id": "cnda-recours-delais-budget",
    "rubrique": "Droit et contentieux",
    "titre": "CNDA : recours des demandeurs, délais de jugement et moyens",
@@ -1175,160 +1509,6 @@
    ]
   },
   {
-   "id": "fonction-publique-remunerations",
-   "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
-   "resume": "Le vote aux élections professionnelles de la fonction publique, ouvert le 3 décembre 2026 jusqu'au 10, a démarré avec une participation interministérielle supérieure à celle de 2022 ; le Premier ministre doit recevoir les syndicats le 11. Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
-   "carte": {
-    "centre": "Salaires des agents publics",
-    "branches": [
-     {
-      "t": "Annonces et calendrier salarial",
-      "f": [
-       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
-       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
-       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
-       "Après les élections : discussion de cinq réformes des grilles"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
-       "Refonte des grilles et fin de leur tassement face au Smic",
-       "Égalité salariale entre femmes et hommes",
-       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
-      ]
-     },
-     {
-      "t": "Mobilisation",
-      "f": [
-       "29 septembre : 200 000 manifestants selon LCP",
-       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
-       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
-       "1er décembre : la CGT revendique plus de 100 000 manifestants"
-      ]
-     },
-     {
-      "t": "Budget 2027 : votes du Sénat",
-      "f": [
-       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
-       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
-       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
-       "Délai de carence porté d'un à trois jours (112 millions d'euros attendus) ; temps partiel thérapeutique moins rémunéré",
-       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis"
-      ]
-     },
-     {
-      "t": "Élections professionnelles",
-      "f": [
-       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
-       "Environ 5,8 millions d'agents des trois versants appelés à voter",
-       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
-       "3 décembre à 17 h : participation interministérielle de 9,6 %, contre 7,1 % en 2022",
-       "Participation 2022 : 43,7 % (Acteurs publics) ; 44,9 % dans la fonction publique de l'État (AFP)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir distinguer traitement et indemnité",
-       "Assurer la continuité du service les jours de grève",
-       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
-       "Connaître les règles du droit de grève dans la fonction publique",
-       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-29",
-     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
-     "v": "2026-11-30"
-    }
-   ]
-  },
-  {
    "id": "haiti",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Haïti : record de déplacés internes et retours forcés massifs",
@@ -1393,87 +1573,6 @@
      "d": "2026-12-01",
      "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
      "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "hubs-de-retour-rwanda",
-   "rubrique": "Union européenne",
-   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
-   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union, avec des renvois prévus en 2027 ; Chypre se dit prête à les rejoindre. Aucun accord n'était signé lors de la présentation.",
-   "statut": "À venir",
-   "maj": "2026-12-05",
-   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
-   "carte": {
-    "centre": "Hub de retour au Rwanda",
-    "branches": [
-     {
-      "t": "Le projet",
-      "f": [
-       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
-       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
-       "La France ne participe pas au projet",
-       "Renvois prévus en 2027 par les cinq États ; Chypre se dit prête à les rejoindre"
-      ]
-     },
-     {
-      "t": "Public visé",
-      "f": [
-       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
-       "Non renvoyables dans leur pays d'origine",
-       "Mineurs exclus",
-       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
-      ]
-     },
-     {
-      "t": "Cadre juridique",
-      "f": [
-       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
-       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
-       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
-      ]
-     },
-     {
-      "t": "Critiques",
-      "f": [
-       "Une coalition de 47 ONG demande l'abandon du projet",
-       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
-      ]
-     },
-     {
-      "t": "Notions à ne pas confondre",
-      "f": [
-       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
-       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
-       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
-       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
-       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
-       "Rappeler le principe de non-refoulement"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-16",
-     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Danemark, l'Autriche, l'Allemagne, les Pays-Bas et la Grèce prévoient des renvois vers un centre de retour au Rwanda en 2027 ; Chypre se dit prête à les rejoindre.",
-     "v": "2026-12-05"
     }
    ]
   },
