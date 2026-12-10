@@ -1,6 +1,413 @@
 {
- "derniere_veille": "2026-12-09",
+ "derniere_veille": "2026-12-10",
  "sujets": [
+  {
+   "id": "chine-visite-barrot",
+   "rubrique": "Action extérieure de la France",
+   "titre": "Jean-Noël Barrot en Chine",
+   "resume": "Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, se rend en Chine les 10 et 11 décembre 2026, à l'invitation de Wang Yi, annoncée le 7 décembre par Pékin. La visite suit la présentation par la Commission du paquet « DiversifyEU » et une tournée dans les États baltes (4-6 décembre). Le contenu des entretiens n'était pas public à la date de la veille.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "La relation franco-chinoise se joue au niveau bilatéral et européen, la politique commerciale relevant de la compétence exclusive de l'Union. Savoir articuler la triple approche européenne de la Chine (partenaire, concurrent, rival systémique) et les sujets bilatéraux ; rappeler que les deux pays sont membres permanents du Conseil de sécurité.",
+   "carte": {
+    "centre": "Visite en Chine",
+    "branches": [
+     {
+      "t": "La visite",
+      "f": [
+       "10-11 décembre 2026",
+       "Invitation de Wang Yi, ministre chinois des affaires étrangères",
+       "Annoncée par Pékin le 7 décembre",
+       "Contenu des entretiens non public à la date de la veille"
+      ]
+     },
+     {
+      "t": "Contexte",
+      "f": [
+       "Au lendemain du paquet « DiversifyEU » de la Commission (9 déc.)",
+       "Tournée dans les États baltes du 4 au 6 décembre"
+      ]
+     },
+     {
+      "t": "Points d'attention",
+      "f": [
+       "Articulation bilatéral / européen",
+       "Triple approche de l'Union : partenaire, concurrent, rival systémique",
+       "Deux membres permanents du Conseil de sécurité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-07",
+     "t": "Pékin annonce la visite de Jean-Noël Barrot en Chine les 10 et 11 décembre.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Début de la visite de Jean-Noël Barrot en Chine.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "diversifyeu-dependances",
+   "rubrique": "Union européenne",
+   "titre": "« DiversifyEU » : réduire les dépendances stratégiques",
+   "resume": "Le 9 décembre 2026, la Commission présente le paquet « DiversifyEU ». Un instrument de diversification permet des réponses sectorielles quand une chaîne d'approvisionnement dépend à plus de 50 % d'une source unique, ou risque de l'être dans les trois ans. La Commission a recensé 941 produits importés fortement dépendants d'un petit nombre de fournisseurs. Le paquet comprend aussi « ReadyEU », outil d'application rapide contre les rétorsions économiques, et l'accélération des procédures antidumping et antisubventions. Le dispositif est présenté comme neutre à l'égard des pays, mais une grande partie des dépendances concernent la Chine.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "Passage d'une politique commerciale libérale à une logique de sécurité économique. Mobilise la compétence exclusive de l'Union en politique commerciale commune et le rôle du Parlement et du Conseil dans l'adoption des règlements. Utile pour les questions européennes et pour un sujet sur l'autonomie stratégique.",
+   "carte": {
+    "centre": "DiversifyEU",
+    "branches": [
+     {
+      "t": "Instrument de diversification",
+      "f": [
+       "Seuil : dépendance de plus de 50 % à une source unique",
+       "Ou risque de l'atteindre dans les trois ans",
+       "Réponses sectorielles"
+      ]
+     },
+     {
+      "t": "Chiffres",
+      "f": [
+       "941 produits importés fortement dépendants d'un petit nombre de fournisseurs (Maroš Šefčovič)"
+      ]
+     },
+     {
+      "t": "Secteurs prioritaires",
+      "f": [
+       "Aimants permanents",
+       "Batteries au lithium",
+       "Onduleurs",
+       "Logiciels de conception de puces",
+       "Uranium enrichi"
+      ]
+     },
+     {
+      "t": "Autres volets",
+      "f": [
+       "« ReadyEU » : application rapide contre les mesures économiques de rétorsion",
+       "Accélération des procédures antidumping et antisubventions"
+      ]
+     },
+     {
+      "t": "Position de la Commission",
+      "f": [
+       "Dispositif présenté comme neutre à l'égard des pays",
+       "Une grande partie des dépendances identifiées concernent la Chine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-09",
+     "t": "La Commission européenne présente le paquet « DiversifyEU ».",
+     "v": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "rubrique": "Organisations internationales",
+   "titre": "ONU et organisations internationales",
+   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral.",
+   "carte": {
+    "centre": "ONU",
+    "branches": [
+     {
+      "t": "Succession de Guterres",
+      "f": [
+       "Mandat achevé le 31 décembre 2026",
+       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+       "Décomptes différents selon les sources",
+       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+      ]
+     },
+     {
+      "t": "Autres",
+      "f": [
+       "Houngbo réélu à la tête de l'OIT",
+       "Conseil de la paix pour Gaza",
+       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+      ]
+     },
+     {
+      "t": "Sécurité alimentaire",
+      "f": [
+       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+       "16 foyers de faim aiguë, contre 13 en juin",
+       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+      ]
+     },
+     {
+      "t": "Droit de la mer",
+      "f": [
+       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+       "Cible : projet pétrolier Sea Lion, au large des Malouines",
+       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+       "Pablo Quirno juge « biaisée » la lecture britannique"
+      ]
+     },
+     {
+      "t": "Droits de l'homme (10 déc.)",
+      "f": [
+       "Journée internationale des droits de l'homme",
+       "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
+       "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
+       "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
+       "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "1948-12-10",
+     "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-09-28",
+     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Arrêt de la CIJ sur les Rohingyas.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+     "v": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-garanties",
+   "rubrique": "Europe et sécurité",
+   "titre": "Ukraine : négociations et garanties de sécurité",
+   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-11 nov. : réunion à Abou Dhabi",
+       "12 nov. : rencontre au Kremlin avec les émissaires américains",
+       "Échange de prisonniers annoncé",
+       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
+       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
+       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
+       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
+       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
+      ]
+     },
+     {
+      "t": "Consultations de Washington",
+      "f": [
+       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
+       "Witkoff : réunion productive",
+       "Kushner : échanges « très constructifs »",
+       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
+       "4 déc. : entretien prévu avec Marco Rubio",
+       "Commission, 3 déc. : aucune date pour un nouveau cycle"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
+       "Conditions posées par Kaja Kallas à toute négociation",
+       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
+      ]
+     },
+     {
+      "t": "Garanties de sécurité",
+      "f": [
+       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
+       "Trois piliers de la réflexion",
+       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
+       "Kushner évoque des garanties de type article 5"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
+       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
+       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
+       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
+      ]
+     },
+     {
+      "t": "Appel du 4 décembre",
+      "f": [
+       "Visioconférence avec Witkoff et Kushner, puis déclaration commune",
+       "Signataires : Ukraine, E5, Union européenne, OTAN ; pas les États-Unis",
+       "Russie appelée à s'engager « sans plus tarder »",
+       "Première étape proposée : réunion des envoyés (Ukraine, Russie, États-Unis, Européens)",
+       "Ni date ni lieu fixés",
+       "Kushner : session hebdomadaire de coordination, notamment sur les garanties de sécurité",
+       "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
+       "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
+      ]
+     },
+     {
+      "t": "Point du 7 décembre",
+      "f": [
+       "Peskov : pas d'accord sur un nouveau cycle avant le Nouvel An",
+       "Peskov : prématuré de parler d'un processus bloqué",
+       "Kiev attendait une rencontre dans la semaine, sans date",
+       "Précédent cycle d'Abou Dhabi conclu sans percée majeure",
+       "Format trilatéral sous médiation américaine ; les Européens demandent à y être associés"
+      ]
+     },
+     {
+      "t": "Menace de Trump du 7 décembre",
+      "f": [
+       "Message sur Truth Social : retrait de troupes d'Asie, d'Europe et d'Afrique et suspension de l'aide à l'Ukraine en cas de « shutdown » provoqué par les démocrates",
+       "Échéance budgétaire : 11 déc. à minuit, heure de Washington (La Libre)",
+       "Alliés de l'OTAN dans l'attente d'un réexamen du Pentagone sur les forces américaines en Europe (Euronews)",
+       "Al Jazeera : pas établi que le Président puisse supprimer l'aide sans le Congrès",
+       "Démocrates vainqueurs de la Chambre et du Sénat aux élections de mi-mandat du 3 nov. (AFP)"
+      ]
+     },
+     {
+      "t": "Point du 9 décembre",
+      "f": [
+       "Poutine à Guerassimov : la Russie prendra à terme toute la région de Zaporijia (Al Jazeera)",
+       "NBC News : Moscou prépare une opération pour s'emparer de la ville de Zaporijia",
+       "L'armée ukrainienne indique repousser les attaques dans ce secteur",
+       "Taganrog (Rostov) : attaque de drones ukrainiens, au moins 8 morts et 77 blessés selon les autorités russes",
+       "Marco Rubio : risque d'extension de la guerre au territoire de l'OTAN",
+       "Kremlin : aucun nouveau cycle de négociation convenu avant le Nouvel An"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Début de l'exercice « Koalicja ».",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunion à Abou Dhabi.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Cinq pays désignés pour représenter l'Europe.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Coalition des volontaires réunie à Berlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'Ukraine, l'E5, l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation ; le Kremlin juge « problématique » la participation européenne.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Kremlin indique qu'aucun accord n'existe sur un nouveau cycle de négociations trilatérales avant le Nouvel An.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe en cas de paralysie budgétaire aux États-Unis.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vladimir Poutine affirme que la Russie prendra l'ensemble de la région ukrainienne de Zaporijia.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Une attaque de drones ukrainiens à Taganrog (Russie) fait au moins huit morts et 77 blessés selon les autorités russes.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
+     "v": "2026-12-10"
+    }
+   ]
+  },
   {
    "id": "afghanistan-pakistan",
    "rubrique": "Moyen-Orient et Asie-Pacifique",
@@ -247,176 +654,6 @@
     {
      "d": "2026-12-08",
      "t": "Annonce de la réouverture du consulat général de France à Benghazi.",
-     "v": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-garanties",
-   "rubrique": "Europe et sécurité",
-   "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-09",
-   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-11 nov. : réunion à Abou Dhabi",
-       "12 nov. : rencontre au Kremlin avec les émissaires américains",
-       "Échange de prisonniers annoncé",
-       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
-       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
-       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
-       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
-       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés"
-      ]
-     },
-     {
-      "t": "Consultations de Washington",
-      "f": [
-       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
-       "Witkoff : réunion productive",
-       "Kushner : échanges « très constructifs »",
-       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
-       "4 déc. : entretien prévu avec Marco Rubio",
-       "Commission, 3 déc. : aucune date pour un nouveau cycle"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
-       "Conditions posées par Kaja Kallas à toute négociation",
-       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
-      ]
-     },
-     {
-      "t": "Garanties de sécurité",
-      "f": [
-       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
-       "Trois piliers de la réflexion",
-       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
-       "Kushner évoque des garanties de type article 5"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
-       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
-       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
-       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
-      ]
-     },
-     {
-      "t": "Appel du 4 décembre",
-      "f": [
-       "Visioconférence avec Witkoff et Kushner, puis déclaration commune",
-       "Signataires : Ukraine, E5, Union européenne, OTAN ; pas les États-Unis",
-       "Russie appelée à s'engager « sans plus tarder »",
-       "Première étape proposée : réunion des envoyés (Ukraine, Russie, États-Unis, Européens)",
-       "Ni date ni lieu fixés",
-       "Kushner : session hebdomadaire de coordination, notamment sur les garanties de sécurité",
-       "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
-       "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
-      ]
-     },
-     {
-      "t": "Point du 7 décembre",
-      "f": [
-       "Peskov : pas d'accord sur un nouveau cycle avant le Nouvel An",
-       "Peskov : prématuré de parler d'un processus bloqué",
-       "Kiev attendait une rencontre dans la semaine, sans date",
-       "Précédent cycle d'Abou Dhabi conclu sans percée majeure",
-       "Format trilatéral sous médiation américaine ; les Européens demandent à y être associés"
-      ]
-     },
-     {
-      "t": "Menace de Trump du 7 décembre",
-      "f": [
-       "Message sur Truth Social : retrait de troupes d'Asie, d'Europe et d'Afrique et suspension de l'aide à l'Ukraine en cas de « shutdown » provoqué par les démocrates",
-       "Échéance budgétaire : 11 déc. à minuit, heure de Washington (La Libre)",
-       "Alliés de l'OTAN dans l'attente d'un réexamen du Pentagone sur les forces américaines en Europe (Euronews)",
-       "Al Jazeera : pas établi que le Président puisse supprimer l'aide sans le Congrès",
-       "Démocrates vainqueurs de la Chambre et du Sénat aux élections de mi-mandat du 3 nov. (AFP)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Début de l'exercice « Koalicja ».",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunion à Abou Dhabi.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Cinq pays désignés pour représenter l'Europe.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Coalition des volontaires réunie à Berlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'Ukraine, l'E5, l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation ; le Kremlin juge « problématique » la participation européenne.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le Kremlin indique qu'aucun accord n'existe sur un nouveau cycle de négociations trilatérales avant le Nouvel An.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe en cas de paralysie budgétaire aux États-Unis.",
      "v": "2026-12-09"
     }
    ]
@@ -1555,93 +1792,6 @@
     {
      "d": "2026-12-01",
      "t": "Le Conseil de l'UE adopte des conclusions sur la coopération au développement et l'approche « Équipe Europe ».",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "onu",
-   "rubrique": "Organisations internationales",
-   "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan.",
-   "statut": "En cours",
-   "maj": "2026-12-02",
-   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale.",
-   "carte": {
-    "centre": "ONU",
-    "branches": [
-     {
-      "t": "Succession de Guterres",
-      "f": [
-       "Mandat achevé le 31 décembre 2026",
-       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
-       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
-       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
-       "Décomptes différents selon les sources",
-       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
-       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
-      ]
-     },
-     {
-      "t": "Autres",
-      "f": [
-       "Houngbo réélu à la tête de l'OIT",
-       "Conseil de la paix pour Gaza",
-       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-      ]
-     },
-     {
-      "t": "Sécurité alimentaire",
-      "f": [
-       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-       "16 foyers de faim aiguë, contre 13 en juin",
-       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-      ]
-     },
-     {
-      "t": "Droit de la mer",
-      "f": [
-       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-       "Cible : projet pétrolier Sea Lion, au large des Malouines",
-       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-       "Pablo Quirno juge « biaisée » la lecture britannique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-28",
-     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ sur les Rohingyas.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
      "v": "2026-12-02"
     }
    ]
