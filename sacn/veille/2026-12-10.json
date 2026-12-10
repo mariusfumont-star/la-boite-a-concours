@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-10",
+ "titre": "Budget 2027 : échec de la CMP, fin des élections professionnelles, nouvelles directions du numérique de l'État et Ukraine avant le Conseil européen",
+ "chapo": "Le Sénat a adopté le projet de loi de finances pour 2027 le 9 décembre, mais la commission mixte paritaire n'a pas trouvé d'accord : le texte retourne à l'Assemblée nationale. Le scrutin des élections professionnelles s'achève le 10 décembre dans la fonction publique. Sur la scène internationale, l'UE, l'OTAN, le E5 et l'Ukraine demandent à Moscou de fixer une date de négociations, avant le Conseil européen des 17 et 18 décembre.",
+ "chiffres": [
+  {
+   "valeur": "188 voix contre 123",
+   "libelle": "Vote du Sénat sur le PLF 2027 le 9 décembre (32 abstentions)"
+  },
+  {
+   "valeur": "35,6 %",
+   "libelle": "Participation interministérielle à l'État au 8 décembre (32,8 % à la même étape en 2022)"
+  },
+  {
+   "valeur": "43,7 %",
+   "libelle": "Participation de 2022 pour l'ensemble de la fonction publique"
+  },
+  {
+   "valeur": "1er janvier 2027",
+   "libelle": "Date de création de deux directions distinctes pour le numérique de l'État"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : le Sénat adopte le PLF, la commission mixte paritaire échoue",
+   "resume": "Le Sénat a adopté le 9 décembre 2026 le projet de loi de finances (PLF) pour 2027 par 188 voix contre 123, avec 32 abstentions, après environ trois semaines de débats. La majorité sénatoriale de centre droit a soutenu le texte modifié, tandis que les groupes de gauche et le Rassemblement national ont voté contre. Le soir même, la commission mixte paritaire (CMP), composée de sept députés et sept sénateurs, s'est conclue sans version commune. Le texte revient donc à l'Assemblée nationale pour une nouvelle lecture. Selon la presse parlementaire, le recours à l'article 49.3 de la Constitution par le Premier ministre est évoqué ; les sources divergent sur le détail du calendrier.",
+   "enjeu": "Un SA doit comprendre le calendrier budgétaire : lecture par chaque assemblée, CMP, nouvelle lecture, lecture définitive. Au cas pratique, il peut devoir expliquer l'incidence d'un budget tardif sur la programmation des crédits et des recrutements du service.",
+   "sources": [
+    {
+     "nom": "Public Sénat, Budget 2027 : pas d'accord entre députés et sénateurs, un nouveau 49.3 se profile, 9-10 décembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+    },
+    {
+     "nom": "Euronews, Budget 2027 : le Sénat adopte le projet de loi de finances, 10 décembre 2026",
+     "url": "https://fr.euronews.com/2026/12/10/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-mais-le-bras-de-fer-politique-se-"
+    },
+    {
+     "nom": "Vie-publique.fr, Budget 2027 : projet de loi de finances",
+     "url": "https://www.vie-publique.fr/loi/304797-budget-2027-projet-de-loi-de-finances-plf"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Élections professionnelles : le scrutin s'achève le 10 décembre",
+   "resume": "Les agents publics votent pour renouveler leurs représentants dans les instances de dialogue social, le scrutin s'achevant le jeudi 10 décembre 2026. Selon les points d'étape de la DGAFP relayés par la presse spécialisée, la participation interministérielle à l'État atteignait 35,6 % au 8 décembre, contre 32,8 % à la même étape en 2022. Des difficultés d'accès à la plateforme de vote électronique ont été signalées dans six ministères le premier jour. En 2022, la participation avait été de 43,7 % dans l'ensemble de la fonction publique. Les résultats définitifs ne sont pas encore publiés.",
+   "enjeu": "Le dialogue social est un levier du management : un SA doit connaître le rôle des instances représentatives et savoir faciliter la participation de ses agents au vote. À l'oral, il peut être interrogé sur la représentativité syndicale.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, Élections professionnelles : une participation en hausse dans la fonction publique d'État malgré des failles techniques, décembre 2026",
+     "url": "https://acteurspublics.fr/articles/elections-professionnelles-une-participation-en-hausse-dans-la-fonction-publique-detat-malgre-des-failles-techniques/"
+    },
+    {
+     "nom": "Boursorama (AFP), Fonction publique : les résultats des élections professionnelles attendus, 10 décembre 2026",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/fonction-publique-les-resultats-des-elections-professionnelles-attendus-sur-fond-de-crise-sociale-edd6afb204744715d05e47067ad6e417"
+    },
+    {
+     "nom": "DGAFP, Les élections professionnelles 2026",
+     "url": "https://www.fonction-publique.gouv.fr/dialogue-social-et-representation/les-elections-professionnelles-2026"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Administration de l'État",
+   "titre": "Numérique de l'État : deux directions distinctes au 1er janvier 2027",
+   "resume": "Selon la presse spécialisée, deux décrets publiés au Journal officiel du 27 novembre 2026 créent au 1er janvier 2027 deux directions distinctes pour piloter le numérique de l'État, dont une autorité de référence sur l'intelligence artificielle et le numérique appelée Ariane, et la DITSP. La DITSP doit généraliser, avec l'ANCT et le réseau France services, un dispositif de remontée des difficultés des usagers et des agents. Acteurs publics relève que le projet de décret ne précise pas le pilotage du réseau France Services, aujourd'hui confié à l'ANCT. Par ailleurs, la DGAFP a annoncé le 1er décembre un nouveau chapitre pour sa direction, à la suite d'un décret du 27 novembre 2026.",
+   "enjeu": "Un SA doit situer les directions d'administration centrale et comprendre que la réorganisation de l'État modifie les circuits de pilotage. À l'oral, il peut expliquer comment la transformation numérique améliore la relation aux usagers.",
+   "sources": [
+    {
+     "nom": "Banque des Territoires, Avec l'Ariane et la DITSP, l'État maintient deux directions pour piloter le numérique, novembre 2026",
+     "url": "https://www.banquedesterritoires.fr/avec-lariane-et-la-ditsp-letat-maintient-deux-directions-pour-piloter-le-numerique"
+    },
+    {
+     "nom": "DGAFP, Un nouveau chapitre s'ouvre pour la DGAFP, 1er décembre 2026",
+     "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/un-nouveau-chapitre-souvre-pour-la-dgafp"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : l'UE, l'OTAN, le E5 et Kiev demandent à Moscou de fixer une date de négociations",
+   "resume": "Le 4 décembre 2026, l'Union européenne, l'OTAN, l'Ukraine et le E5 (Allemagne, France, Italie, Pologne, Royaume-Uni) ont publié une déclaration après une consultation sur la paix et la sécurité en Ukraine. Ils se disent prêts à des négociations avec la Russie, d'abord au niveau des émissaires, et demandent à Moscou de fixer une date. Les États-Unis ont participé aux consultations sans signer le texte. Selon un projet de conclusions, les dirigeants européens comptent demander lors du Conseil européen des 17 et 18 décembre un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sécurisée en mer Noire. Moscou met en avant l'architecture de sécurité européenne.",
+   "enjeu": "Un SA doit suivre les grandes crises internationales et leurs effets sur l'action publique (énergie, accueil de réfugiés, sécurité). À l'oral, il doit rester neutre et factuel et distinguer position de l'UE, de l'OTAN et des États.",
+   "sources": [
+    {
+     "nom": "Conseil de l'UE, Statement by the EU, E5, NATO and Ukraine, 4 décembre 2026",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/"
+    },
+    {
+     "nom": "Libnanews, Ukraine : Kyiv et ses alliés européens demandent à Moscou de fixer une date de négociation, décembre 2026",
+     "url": "https://libnanews.com/ukraine-kyiv-et-ses-allies-europeens-demandent-a-moscou-de-fixer-une-date-de-negociation/"
+    },
+    {
+     "nom": "L'Économiste maghrébin, Europe–Russie : bras de fer diplomatique, 9 décembre 2026",
+     "url": "https://www.leconomistemaghrebin.com/2026/12/09/europe-russie-bras-de-fer-diplomatique-et-tensions-militaires-autour-de-lukraine/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "En tant que secrétaire administratif, votre service doit adapter son organisation à un budget voté tardivement : comment informez-vous votre équipe et priorisez-vous les actions ?",
+ "genere": "2026-12-10T08:00:00+01:00"
+}
