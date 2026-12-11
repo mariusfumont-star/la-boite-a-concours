@@ -1,6 +1,333 @@
 {
- "derniere_veille": "2026-12-10",
+ "derniere_veille": "2026-12-11",
  "sujets": [
+  {
+   "id": "cnda-grande-formation-cisjordanie",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : statut de réfugié accordé à un Palestinien de Cisjordanie (grande formation)",
+   "resume": "Le 10 décembre 2026, la CNDA, en grande formation, a reconnu la qualité de réfugié à un Palestinien de Cisjordanie qui ne bénéficiait pas de la protection de l'UNRWA, en retenant un risque de persécution en raison de sa « nationalité ». C'est une première pour la Cisjordanie ; le statut avait été accordé en juillet 2025 à une ressortissante de Gaza.",
+   "statut": "Terminé",
+   "maj": "2026-12-11",
+   "enjeu": "Une décision de grande formation fixe la jurisprudence que l'OFPRA doit intégrer dans ses lignes directrices et son instruction. Retenir l'articulation entre l'UNRWA, le motif de « nationalité » de la Convention de Genève et l'examen individuel de chaque demande.",
+   "carte": {
+    "centre": "CNDA, décisions de principe",
+    "branches": [
+     {
+      "t": "Office du juge",
+      "f": [
+       "7 octobre : précisions pour les recours formés à la frontière",
+       "Lien avec la procédure à la frontière du Pacte"
+      ]
+     },
+     {
+      "t": "Grande formation",
+      "f": [
+       "Annoncée le 13 novembre ; audience le 19 novembre",
+       "Décision du 10 décembre 2026, après trois semaines de délibéré",
+       "Recours d'un ressortissant palestinien de Cisjordanie"
+      ]
+     },
+     {
+      "t": "Solution retenue",
+      "f": [
+       "Qualité de réfugié reconnue : première fois pour un Palestinien de Cisjordanie",
+       "Requérant sans protection de l'UNRWA : accès au statut de droit commun",
+       "Risque de persécutions en raison de la « nationalité »",
+       "Juillet 2025 : statut déjà accordé à une ressortissante de Gaza"
+      ]
+     },
+     {
+      "t": "Changement de pratique",
+      "f": [
+       "Auparavant, l'OFPRA et la CNDA refusaient ce statut aux Palestiniens de Cisjordanie",
+       "Source : Le Club des Juristes, 10 décembre 2026"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Suivre la jurisprudence et adapter l'instruction",
+       "Informer les équipes et ajuster les lignes directrices",
+       "Examen individuel de chaque demande"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-07",
+     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "La CNDA siège en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie (trois semaines de délibéré avant la décision).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "La CNDA, en grande formation, reconnaît la qualité de réfugié à un Palestinien de Cisjordanie sans protection de l'UNRWA, pour un risque de persécution en raison de sa « nationalité » ; c'est une première pour la Cisjordanie.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "conseil-etat-protection-subsidiaire-menace",
+   "rubrique": "Droit et contentieux",
+   "titre": "Conseil d'État : menace grave à l'ordre public et protection subsidiaire",
+   "resume": "Selon une analyse d'avocats, le Conseil d'État juge le 20 octobre 2026 (n° 503186) que la menace grave s'apprécie à la date de la décision, au vu de l'ensemble du comportement et du temps écoulé. Rappel de fond (11 décembre) : la protection subsidiaire couvre trois cas d'atteinte grave.",
+   "statut": "Terminé",
+   "maj": "2026-12-11",
+   "enjeu": "La décision rappelle l'appréciation à la date où l'on statue ; à relire à la source avant de la citer. Savoir distinguer le statut de réfugié (persécution et cinq motifs) de la protection subsidiaire (atteinte grave), avec un exemple par cas.",
+   "carte": {
+    "centre": "Menace et protection subsidiaire",
+    "branches": [
+     {
+      "t": "Faits",
+      "f": [
+       "Interpellation en juin 2023 et propos menaçants",
+       "Hospitalisation en psychiatrie",
+       "État stabilisé et suivi effectif selon les certificats"
+      ]
+     },
+     {
+      "t": "Règle posée",
+      "f": [
+       "Tenir compte de l'ensemble des agissements",
+       "Pas besoin de caractériser un crime",
+       "Tenir compte du temps écoulé et des circonstances à la date de la décision"
+      ]
+     },
+     {
+      "t": "Solution",
+      "f": [
+       "Rejet du pourvoi de l'OFPRA",
+       "Protection subsidiaire maintenue"
+      ]
+     },
+     {
+      "t": "Rappel : trois cas d'atteinte grave",
+      "f": [
+       "Peine de mort ou exécution",
+       "Torture ou peines et traitements inhumains ou dégradants",
+       "Menace grave et individuelle contre un civil du fait d'une violence aveugle en conflit armé",
+       "Accordée par l'OFPRA ou, sur recours, par la CNDA ; durée limitée, renouvelable"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Documenter la situation actuelle",
+       "Appréciation individuelle",
+       "Source : analyse d'un cabinet d'avocats"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-20",
+     "t": "Le Conseil d'État rejette, sous le n° 503186, le pourvoi de l'OFPRA contre une décision de la CNDA accordant la protection subsidiaire (d'après une analyse d'avocats).",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rappel de fond : la protection subsidiaire (directive Qualification) complète le statut de réfugié dans trois cas d'atteinte grave.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
+       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
+       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
+       "La Bulgarie ne doit que dix relocalisations",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
+      ]
+     },
+     {
+      "t": "Outils et seuils",
+      "f": [
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
+       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+      ]
+     },
+     {
+      "t": "Premiers engagements 2027",
+      "f": [
+       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
+       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
+       "Ces chiffres peuvent inclure d'autres formes d'appui",
+       "Avec les autres contributions, environ 62 % de la référence serait couverte"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
+       "L'Union a enregistré 669 000 demandes d'asile en 2025"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
+       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
+       "Savoir présenter avantages et limites de la solidarité flexible",
+       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "tchad-refugies-soudanais-forum-mondial-2027",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Tchad : pays d'accueil des réfugiés soudanais et Forum mondial des réfugiés 2027",
+   "resume": "Les 7 et 8 décembre 2026, à Genève, le Tchad a été désigné co-organisateur du Forum mondial des réfugiés de 2027, avec la Suisse comme hôte. Il accueille plus de 1,5 million de réfugiés, majoritairement soudanais, et réclame des financements prévisibles.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "La crise soudanaise est l'une des principales sources de déplacement mondial et la baisse des financements pèse sur les pays d'accueil voisins. Retenir le lien entre pays de premier asile, Pacte mondial sur les réfugiés et pressions migratoires secondaires.",
+   "carte": {
+    "centre": "Tchad et réfugiés soudanais",
+    "branches": [
+     {
+      "t": "Forum mondial des réfugiés 2027",
+      "f": [
+       "Dialogue préparatoire à Genève, 7 et 8 décembre 2026",
+       "Tchad co-organisateur, Suisse hôte",
+       "Sous l'égide du Haut-Commissaire Barham Salih"
+      ]
+     },
+     {
+      "t": "Accueil au Tchad",
+      "f": [
+       "Plus de 2,3 millions de personnes déplacées de force (Agence tchadienne de presse et d'édition)",
+       "Dont plus de 1,5 million de réfugiés, majoritairement soudanais"
+      ]
+     },
+     {
+      "t": "Financements",
+      "f": [
+       "Le Tchad réclame des financements prévisibles et un partage plus équitable des responsabilités",
+       "Fonds disponibles du HCR : 3,9 Md$ en 2025, contre 5,2 en 2024",
+       "HCR (septembre 2026) : près de 8,3 millions de personnes risquent de perdre une aide, dont 319 000 réfugiés au Tchad"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Situer l'OFPRA dans le contexte du déplacement soudanais",
+       "Relier pays d'accueil voisins, Pacte mondial sur les réfugiés et départs secondaires"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Rapport du HCR : près de 8,3 millions de personnes risquent de perdre une aide, dont 319 000 réfugiés au Tchad touchés par des retards d'enregistrement.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Au dialogue préparatoire de Genève (7-8 décembre), le Tchad est désigné co-organisateur du Forum mondial des réfugiés de 2027, avec la Suisse comme hôte.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
@@ -1577,130 +1904,6 @@
    ]
   },
   {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
-       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
-       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
-       "La Bulgarie ne doit que dix relocalisations",
-       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
-      ]
-     },
-     {
-      "t": "Outils et seuils",
-      "f": [
-       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
-       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
-      ]
-     },
-     {
-      "t": "Premiers engagements 2027",
-      "f": [
-       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
-       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
-       "Ces chiffres peuvent inclure d'autres formes d'appui",
-       "Avec les autres contributions, environ 62 % de la référence serait couverte"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
-       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
-       "Savoir présenter avantages et limites de la solidarité flexible",
-       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    }
-   ]
-  },
-  {
    "id": "pays-origine-surs-bangladesh",
    "rubrique": "Droit et contentieux",
    "titre": "Pays d'origine sûrs de l'UE et retours : le cas du Bangladesh",
@@ -2200,113 +2403,6 @@
      "d": "2026-11-06",
      "t": "Bruno Lemarquis, coordonnateur humanitaire de l'ONU en Afghanistan, alerte sur les retours massifs et le désengagement international.",
      "v": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "cnda-grande-formation-cisjordanie",
-   "rubrique": "Droit et contentieux",
-   "titre": "CNDA : grande formation sur le recours d'un Palestinien de Cisjordanie et office du juge à la frontière",
-   "resume": "La CNDA précise le 7 octobre l'étendue de son office dans une procédure à la frontière et siège le 19 novembre en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie.",
-   "statut": "En cours",
-   "maj": "2026-11-15",
-   "enjeu": "La grande formation traite les questions de droit nouvelles ou sensibles ; sa décision servira de repère pour l'instruction.",
-   "carte": {
-    "centre": "CNDA, décisions de principe",
-    "branches": [
-     {
-      "t": "Office du juge",
-      "f": [
-       "7 octobre : précisions pour les recours formés à la frontière",
-       "Lien avec la procédure à la frontière du Pacte"
-      ]
-     },
-     {
-      "t": "Grande formation",
-      "f": [
-       "Annoncée le 13 novembre",
-       "Audience le 19 novembre à 9 h",
-       "Recours d'un ressortissant palestinien de Cisjordanie"
-      ]
-     },
-     {
-      "t": "Suite",
-      "f": [
-       "Décision attendue après l'audience",
-       "À relire à la source avant de la citer"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Suivre la jurisprudence",
-       "Adapter l'instruction"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-07",
-     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
-     "v": "2026-11-15"
-    }
-   ]
-  },
-  {
-   "id": "conseil-etat-protection-subsidiaire-menace",
-   "rubrique": "Droit et contentieux",
-   "titre": "Conseil d'État : menace grave à l'ordre public et protection subsidiaire",
-   "resume": "Selon une analyse d'avocats, le Conseil d'État juge le 20 octobre 2026 (n° 503186) que la menace grave s'apprécie à la date de la décision, au vu de l'ensemble du comportement et du temps écoulé.",
-   "statut": "Terminé",
-   "maj": "2026-10-25",
-   "enjeu": "La décision rappelle l'appréciation à la date où l'on statue ; à relire à la source avant de la citer.",
-   "carte": {
-    "centre": "Menace et protection subsidiaire",
-    "branches": [
-     {
-      "t": "Faits",
-      "f": [
-       "Interpellation en juin 2023 et propos menaçants",
-       "Hospitalisation en psychiatrie",
-       "État stabilisé et suivi effectif selon les certificats"
-      ]
-     },
-     {
-      "t": "Règle posée",
-      "f": [
-       "Tenir compte de l'ensemble des agissements",
-       "Pas besoin de caractériser un crime",
-       "Tenir compte du temps écoulé et des circonstances à la date de la décision"
-      ]
-     },
-     {
-      "t": "Solution",
-      "f": [
-       "Rejet du pourvoi de l'OFPRA",
-       "Protection subsidiaire maintenue"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Documenter la situation actuelle",
-       "Appréciation individuelle",
-       "Source : analyse d'un cabinet d'avocats"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-20",
-     "t": "Le Conseil d'État rejette, sous le n° 503186, le pourvoi de l'OFPRA contre une décision de la CNDA accordant la protection subsidiaire (d'après une analyse d'avocats).",
-     "v": "2026-10-25"
     }
    ]
   },
