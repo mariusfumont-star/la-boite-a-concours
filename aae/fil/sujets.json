@@ -1,22 +1,40 @@
 {
- "derniere_veille": "2026-12-10",
+ "derniere_veille": "2026-12-11",
  "sujets": [
   {
    "id": "bac-controle-continu",
    "rubrique": "Éducation et jeunesse",
-   "titre": "Bac : mesures annoncées le 7 décembre",
-   "resume": "Selon L'Étudiant, le gouvernement a annoncé le 7 décembre 2026 des mesures sur le baccalauréat, dont une part réduite du contrôle continu dès la première année de lycée dans la note finale. L'article, source secondaire, devra être confirmé par les textes officiels.",
+   "titre": "Lycées et bac : mesures annoncées le 7 décembre",
+   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Des réponses opérationnelles sont promises dès la rentrée prochaine ; les textes d'application restent à publier.",
    "statut": "À venir",
-   "maj": "2026-12-10",
-   "enjeu": "L'évaluation du bac est un sujet classique de l'oral. Un attaché doit distinguer l'annonce politique de sa mise en œuvre (décret, arrêté, circulaire, moyens) et mesurer l'impact pour les académies et les établissements.",
+   "maj": "2026-12-11",
+   "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
    "carte": {
     "centre": "Bac et accès au supérieur",
     "branches": [
      {
       "t": "L'annonce",
       "f": [
-       "Annonce du 7 décembre 2026, selon L'Étudiant",
-       "Part réduite du contrôle continu dès la première année de lycée",
+       "7 déc. 2026 : Sébastien Lecornu et Édouard Geffray présentent les mesures",
+       "Fait suite à plus de deux mois de mobilisation lycéenne",
+       "Réponses opérationnelles promises dès la rentrée prochaine"
+      ]
+     },
+     {
+      "t": "Organisation des lycées",
+      "f": [
+       "Plafond de 28 élèves par classe de seconde",
+       "Combinaisons de spécialités en première limitées à 20, contre 420 l'an dernier",
+       "Exception prévue pour les spécialités rares",
+       "Création d'un observatoire du bâti scolaire"
+      ]
+     },
+     {
+      "t": "Évaluation et bac",
+      "f": [
+       "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
+       "« Droit à l'erreur » promis aux élèves",
+       "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
        "Source secondaire : à confirmer par les textes officiels"
       ]
      },
@@ -32,6 +50,7 @@
       "t": "Mise en œuvre",
       "f": [
        "Distinguer annonce, texte réglementaire et moyens budgétaires",
+       "Postes et dotations horaires à traduire localement",
        "Impact territorial pour les académies et établissements"
       ]
      }
@@ -42,6 +61,687 @@
      "d": "2026-12-07",
      "t": "Annonce de mesures sur le bac (part réduite du contrôle continu dès la première année de lycée) et de 60 000 places dans le supérieur d'ici 2028, selon L'Étudiant.",
      "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "elections-professionnelles",
+   "rubrique": "Fonction publique",
+   "titre": "Élections professionnelles 2026 dans la fonction publique",
+   "resume": "Le scrutin des élections professionnelles 2026 s'est achevé le 10 décembre (vote électronique du 3 au 10 décembre) ; environ 5,8 millions d'agents des trois versants étaient appelés à voter. Les résultats officiels n'avaient pas été retrouvés à la date de la veille du 11 décembre. Fin novembre, les huit organisations syndicales représentatives avaient quitté une réunion salariale du 27 novembre ; un rendez-vous évoqué le 11 décembre n'est pas confirmé.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
+   "carte": {
+    "centre": "Élections professionnelles",
+    "branches": [
+     {
+      "t": "Les dates",
+      "f": [
+       "Vote électronique du 3 déc. (9 h selon la veille du 5 déc., 8 h selon de précédentes) au 10 déc. à 17 h, fonction publique de l'État",
+       "Vote à l'urne : dérogatoire, uniquement le 10 décembre",
+       "Dépôt des listes avant le 22 octobre",
+       "Arrêté du 2 juillet 2025 : renouvellement général fixé au 10 décembre 2026 ; vote en ligne à l'Éducation nationale du 3 au 10",
+       "Scrutin clos le 10 décembre ; résultats officiels non retrouvés au 11 décembre"
+      ]
+     },
+     {
+      "t": "Qui vote ?",
+      "f": [
+       "Environ 5,8 millions d'agents",
+       "Les trois versants : État, territoriale, hospitalière",
+       "Représentants élus pour quatre ans",
+       "Éducation nationale, Supérieur, Jeunesse et Sports : titulaires, stagiaires, contractuels et maîtres du privé sous contrat"
+      ]
+     },
+     {
+      "t": "Règles",
+      "f": [
+       "Trêve électorale pendant la campagne",
+       "Vote électronique : la règle dans la fonction publique de l'État",
+       "Territoriale et hospitalière : le vote électronique n'y est pas imposé de façon générale",
+       "Pas de second tour, quel que soit le taux de participation"
+      ]
+     },
+     {
+      "t": "Comment voter",
+      "f": [
+       "Vote en ligne 24 h sur 24, depuis un ordinateur, une tablette ou un smartphone (ministères de l'Éducation et du Supérieur)",
+       "Code de vote à récupérer sur l'ENSAP, puis connexion à l'espace électeur",
+       "Selon le ministère, émargement et suffrage sont cryptés et séparés : on ne peut pas les relier"
+      ]
+     },
+     {
+      "t": "Enjeux",
+      "f": [
+       "Représentativité des organisations syndicales",
+       "Composition des instances de dialogue social, notamment les comités sociaux d'administration",
+       "Pèse sur la négociation salariale et les carrières ; l'intersyndicale réclame le dégel du point et la fin du jour de carence",
+       "Un rendez-vous salarial évoqué le 11 décembre n'est pas confirmé par une source récente"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-07-02",
+     "t": "Un arrêté interministériel fixe les dates des élections professionnelles 2026.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Date limite de dépôt des listes.",
+     "v": "2026-10-20"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon le ministère de l'Enseignement supérieur, le vote électronique est ouvert du 3 décembre à 8 h au 10 décembre à 17 h ; le vote à l'urne ou par correspondance, dérogatoire, n'a lieu que le 10 décembre.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le scrutin est ouvert dans les trois versants de la fonction publique jusqu'au 10 décembre ; environ 5,8 millions d'agents sont appelés à voter.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le vote en ligne se poursuit jusqu'au 10 décembre à 17 h ; dans les ministères chargés de l'Éducation, du Supérieur et de la Jeunesse, les agents récupèrent leur code de vote sur l'ENSAP.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le vote électronique se poursuit jusqu'au 10 décembre à 17 h ; les résultats et la répartition des sièges sont attendus à partir du 11 décembre, aucun taux de participation n'étant disponible dans les sources consultées.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Dernière semaine de vote électronique, ouvert depuis le 3 décembre jusqu'au 10 décembre ; selon la presse spécialisée, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le scrutin entre dans ses derniers jours avant la clôture du 10 décembre, sur fond de désaccord sur les rémunérations : les syndicats réclament le dégel du point d'indice, le ministre David Amiel écarte toute hausse générale au profit de mesures ciblées.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le ministère de l'Éducation nationale rappelle que le vote en ligne se déroule du 3 au 10 décembre 2026 ; le scrutin détermine la représentativité des organisations syndicales et leur place dans les instances, dont les comités sociaux d'administration.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Dernier jour du vote électronique (3 au 10 décembre) ; selon le ministère, résultats et répartition des sièges annoncés à partir du 11 décembre.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin ; les résultats officiels n'avaient pas été retrouvés à la date de la veille du 11 décembre.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "mouvement-lyceen",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Le mouvement lycéen et étudiant",
+   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources).",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
+   "carte": {
+    "centre": "Mouvement lycéen",
+    "branches": [
+     {
+      "t": "Ampleur",
+      "f": [
+       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
+       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
+       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
+       "Plus de 50 campus universitaires bloqués le 10 nov.",
+       "Blessés : 609 (Public Sénat) ; 190 élèves (ministre), dont 98 en une semaine ; 280 personnels depuis le début (23 nov.)"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Manque de personnels et remplacements non assurés",
+       "Classes chargées et bâti dégradé",
+       "Parcoursup",
+       "Contre les 1 588 suppressions de postes du PLF 2027",
+       "Portées notamment par l'USL, le Renouveau lycéen et Les Lycéens !"
+      ]
+     },
+     {
+      "t": "Réponses du gouvernement",
+      "f": [
+       "Consultation du 5 au 23 oct. : plus de 90 000 contributions (≈ 100 000 selon DH)",
+       "3 000 remplaçants déployés dans les lycées en tension",
+       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
+       "Rattrapage possible en février ou à Pâques (9 nov.) ; fermeté : poursuites systématiques (13 nov.)",
+       "7 déc. : 28 élèves max en seconde, 20 combinaisons de spécialités, contrôle continu de 1re allégé, observatoire du bâti ; 60 000 places dans le supérieur"
+      ]
+     },
+     {
+      "t": "Règles à connaître",
+      "f": [
+       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
+       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
+       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
+       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)",
+       "Droit d'expression protégé ; le blocage entrave le service public (chaîne : chef d'établissement, rectorat, police)"
+      ]
+     },
+     {
+      "t": "Projet de décret sur les exclusions",
+      "f": [
+       "Une partie du pouvoir de sanction passerait des chefs d'établissement aux directeurs académiques (DASEN)",
+       "Projet porté par le ministre Édouard Geffray, non en vigueur d'après les sources consultées",
+       "Les syndicats s'y opposent et craignent une reprise en main des procédures disciplinaires",
+       "Réexamen prévu le 2 déc. en CSE exceptionnel selon la presse ; résultat non confirmé"
+      ]
+     },
+     {
+      "t": "Où en est-on ?",
+      "f": [
+       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
+       "Début nov. : ≈ 2,2 % des établissements touchés selon le ministère, chiffre contesté par des syndicats",
+       "Mouvement « résiduel » selon le ministre ; 24 lycées bloqués sur ≈ 3 700 selon lui (veille du 7 déc.), chiffre discuté",
+       "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres",
+       "Le ministre juge les blocages « illégaux » et maintient les dates du baccalauréat"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-06",
+     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
+     "v": "2026-10-10"
+    },
+    {
+     "d": "2026-10-07",
+     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-08",
+     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-17",
+     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-23",
+     "t": "Fin de la consultation Agora.",
+     "v": "2026-10-23"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Le ministre de l'Éducation nationale juge les blocages de lycées « résiduels ».",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Selon le ministre, une trentaine de personnels ont aussi été blessés en une semaine, et 280 depuis le début du mouvement.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon Mediapart, repris par plusieurs médias, le ministre Édouard Geffray prépare un décret confiant une partie du pouvoir d'exclusion des lycéens aux services départementaux de l'Éducation nationale ; les syndicats s'y opposent et son contenu final n'est pas confirmé.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Entendu par la commission des affaires culturelles de l'Assemblée nationale, le ministre avance le chiffre de 24 lycées bloqués (0,65 % des quelque 3 700), chiffre discuté ; le projet de décret transférant une partie des exclusions aux DASEN reste contesté par les syndicats.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le gouvernement détaille de nouvelles mesures : selon L'Étudiant, le poids du contrôle continu de première dans le bac serait allégé (baisse reportée sur le contrôle continu de terminale et l'épreuve anticipée de mathématiques) et 60 000 places supplémentaires sont annoncées dans le supérieur, en plus des 15 000 du 28 octobre ; horizon 2028 selon L'Étudiant, 2029 selon Public Sénat.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon Café pédagogique et franceinfo, les mesures présentées comprennent 28 élèves maximum en seconde, 20 combinaisons de spécialités en première et un observatoire du bâti scolaire.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
+   "resume": "Contesté par les lycéens, Parcoursup doit connaître une « évolution forte » à la session 2027 avant d'être remplacé en 2028, ce qui nécessiterait une nouvelle loi. Selon Service-Public, la plateforme ouvre le jeudi 17 décembre 2026 ; les universités attendent encore des consignes sur les nouveautés. Le gouvernement promet un « droit à l'erreur » pour réduire le stress des candidats.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
+   "carte": {
+    "centre": "Parcoursup",
+    "branches": [
+     {
+      "t": "Le bilan 2026",
+      "f": [
+       "1 046 000 candidats pour environ 25 000 formations",
+       "+ 66 000 candidats par rapport à 2025",
+       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
+       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
+       "33 établissements déréférencés pour difficultés économiques"
+      ]
+     },
+     {
+      "t": "Les critiques",
+      "f": [
+       "Manque de transparence des critères et des algorithmes",
+       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
+       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
+      ]
+     },
+     {
+      "t": "Les annonces du 26 octobre",
+      "f": [
+       "« Évolution forte » dès la session 2027",
+       "Remplacement de la plateforme en 2028",
+       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
+       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
+       "7 déc. : 60 000 places de plus annoncées (2028 ou 2029 selon les sources) ; travaux conclus en janvier selon le ministre"
+      ]
+     },
+     {
+      "t": "Le comité de réforme",
+      "f": [
+       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
+       "Première réunion le 9 nov., quittée par une partie des organisations",
+       "Premières recommandations attendues courant novembre",
+       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
+       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
+      ]
+     },
+     {
+      "t": "Les trois volets (ministre)",
+      "f": [
+       "L'avant : orientation et choix des spécialités",
+       "L'outil : amélioration de la plateforme",
+       "L'après : réponses données aux candidats",
+       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur, présidée par Gilles Roussel"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
+       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-14",
+     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
+     "v": "2026-10-24"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Premier comité de réforme, dans un climat tendu.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Publication de la carte des formations pour la session 2027.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 4 décembre, Européens, OTAN et Ukraine ont appelé Moscou à négocier sans délai ; le Kremlin juge « problématique » une participation européenne et demande aux Européens de clarifier leur position.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
+       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
+       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
+       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "16 nov. : Européens divisés à Bruxelles ; Kallas sans grandes attentes. Commission : 45 Md€ proposés pour 2027",
+       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
+       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
+       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
+       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
+       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias",
+       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
+      ]
+     },
+     {
+      "t": "Flotte fantôme et sanctions",
+      "f": [
+       "4 déc. : 40 pays, surtout européens, réunis à Paris contre la flotte fantôme russe",
+       "Extension envisagée des sanctions aux services maritimes et aux capitaines (J.-N. Barrot)",
+       "677 navires sanctionnés par l'UE, 655 par le Royaume-Uni",
+       "Marco Rubio : la Russie ne prend pas les négociations au sérieux (selon le Wall Street Journal)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Quarante pays réunis à Paris affichent leur détermination à durcir la lutte contre la « flotte fantôme » russe ; Jean-Noël Barrot veut étendre les sanctions aux services maritimes et aux capitaines. L'UE a sanctionné 677 navires, le Royaume-Uni 655 ; Marco Rubio juge, selon le Wall Street Journal, que la Russie ne prend pas les négociations au sérieux.",
+     "v": "2026-12-11"
     }
    ]
   },
@@ -198,648 +898,6 @@
      "d": "2026-10-21",
      "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
      "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "elections-professionnelles",
-   "rubrique": "Fonction publique",
-   "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Environ 5,8 millions d'agents des trois versants votent jusqu'au 10 décembre 2026, dernier jour du scrutin. Dans la fonction publique de l'État, le vote électronique, ouvert le 3 décembre, se clôt le 10 à 17 h (heure de Paris) ; résultats attendus à partir du 11. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
-   "carte": {
-    "centre": "Élections professionnelles",
-    "branches": [
-     {
-      "t": "Les dates",
-      "f": [
-       "Vote électronique du 3 déc. (9 h selon la veille du 5 déc., 8 h selon de précédentes) au 10 déc. à 17 h, fonction publique de l'État",
-       "Vote à l'urne : dérogatoire, uniquement le 10 décembre",
-       "Dépôt des listes avant le 22 octobre",
-       "Arrêté du 2 juillet 2025 : renouvellement général fixé au 10 décembre 2026 ; vote en ligne à l'Éducation nationale du 3 au 10",
-       "Résultats et répartition des sièges attendus à partir du 11 décembre"
-      ]
-     },
-     {
-      "t": "Qui vote ?",
-      "f": [
-       "Environ 5,8 millions d'agents",
-       "Les trois versants : État, territoriale, hospitalière",
-       "Représentants élus pour quatre ans",
-       "Éducation nationale, Supérieur, Jeunesse et Sports : titulaires, stagiaires, contractuels et maîtres du privé sous contrat"
-      ]
-     },
-     {
-      "t": "Règles",
-      "f": [
-       "Trêve électorale pendant la campagne",
-       "Vote électronique : la règle dans la fonction publique de l'État",
-       "Territoriale et hospitalière : le vote électronique n'y est pas imposé de façon générale",
-       "Pas de second tour, quel que soit le taux de participation"
-      ]
-     },
-     {
-      "t": "Comment voter",
-      "f": [
-       "Vote en ligne 24 h sur 24, depuis un ordinateur, une tablette ou un smartphone (ministères de l'Éducation et du Supérieur)",
-       "Code de vote à récupérer sur l'ENSAP, puis connexion à l'espace électeur",
-       "Selon le ministère, émargement et suffrage sont cryptés et séparés : on ne peut pas les relier"
-      ]
-     },
-     {
-      "t": "Enjeux",
-      "f": [
-       "Représentativité des organisations syndicales",
-       "Composition des instances de dialogue social, notamment les comités sociaux d'administration",
-       "Pèse sur la négociation salariale et les carrières ; l'intersyndicale réclame le dégel du point et la fin du jour de carence",
-       "Le chef de service explique les enjeux et facilite la participation de ses agents"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2025-07-02",
-     "t": "Un arrêté interministériel fixe les dates des élections professionnelles 2026.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Date limite de dépôt des listes.",
-     "v": "2026-10-20"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon le ministère de l'Enseignement supérieur, le vote électronique est ouvert du 3 décembre à 8 h au 10 décembre à 17 h ; le vote à l'urne ou par correspondance, dérogatoire, n'a lieu que le 10 décembre.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le scrutin est ouvert dans les trois versants de la fonction publique jusqu'au 10 décembre ; environ 5,8 millions d'agents sont appelés à voter.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Clôture du scrutin.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Le vote en ligne se poursuit jusqu'au 10 décembre à 17 h ; dans les ministères chargés de l'Éducation, du Supérieur et de la Jeunesse, les agents récupèrent leur code de vote sur l'ENSAP.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le vote électronique se poursuit jusqu'au 10 décembre à 17 h ; les résultats et la répartition des sièges sont attendus à partir du 11 décembre, aucun taux de participation n'étant disponible dans les sources consultées.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Dernière semaine de vote électronique, ouvert depuis le 3 décembre jusqu'au 10 décembre ; selon la presse spécialisée, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le scrutin entre dans ses derniers jours avant la clôture du 10 décembre, sur fond de désaccord sur les rémunérations : les syndicats réclament le dégel du point d'indice, le ministre David Amiel écarte toute hausse générale au profit de mesures ciblées.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le ministère de l'Éducation nationale rappelle que le vote en ligne se déroule du 3 au 10 décembre 2026 ; le scrutin détermine la représentativité des organisations syndicales et leur place dans les instances, dont les comités sociaux d'administration.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Dernier jour du vote électronique (3 au 10 décembre) ; selon le ministère, résultats et répartition des sièges annoncés à partir du 11 décembre.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "parcoursup",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit connaître une « évolution forte » à la session 2027 avant d'être remplacé en 2028. La plateforme ouvre le 17 décembre 2026, mais les universités attendent encore des consignes sur les nouveautés.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
-   "carte": {
-    "centre": "Parcoursup",
-    "branches": [
-     {
-      "t": "Le bilan 2026",
-      "f": [
-       "1 046 000 candidats pour environ 25 000 formations",
-       "+ 66 000 candidats par rapport à 2025",
-       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
-       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
-       "33 établissements déréférencés pour difficultés économiques"
-      ]
-     },
-     {
-      "t": "Les critiques",
-      "f": [
-       "Manque de transparence des critères et des algorithmes",
-       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
-       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
-      ]
-     },
-     {
-      "t": "Les annonces du 26 octobre",
-      "f": [
-       "« Évolution forte » dès la session 2027",
-       "Remplacement de la plateforme en 2028",
-       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
-       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
-       "7 déc. : 60 000 places de plus annoncées (2028 ou 2029 selon les sources) ; travaux conclus en janvier selon le ministre"
-      ]
-     },
-     {
-      "t": "Le comité de réforme",
-      "f": [
-       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
-       "Première réunion le 9 nov., quittée par une partie des organisations",
-       "Premières recommandations attendues courant novembre",
-       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
-       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
-      ]
-     },
-     {
-      "t": "Les trois volets (ministre)",
-      "f": [
-       "L'avant : orientation et choix des spécialités",
-       "L'outil : amélioration de la plateforme",
-       "L'après : réponses données aux candidats",
-       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur, présidée par Gilles Roussel"
-      ]
-     },
-     {
-      "t": "À savoir",
-      "f": [
-       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
-       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-14",
-     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
-     "v": "2026-10-24"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Premier comité de réforme, dans un climat tendu.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Publication de la carte des formations pour la session 2027.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 4 décembre, Européens, OTAN et Ukraine ont appelé Moscou à négocier sans délai ; le Kremlin juge « problématique » une participation européenne et demande aux Européens de clarifier leur position.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
-       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
-       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
-       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "16 nov. : Européens divisés à Bruxelles ; Kallas sans grandes attentes. Commission : 45 Md€ proposés pour 2027",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
-       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
-       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
-       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
-       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias",
-       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "mouvement-lyceen",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Le mouvement lycéen et étudiant",
-   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources).",
-   "statut": "En cours",
-   "maj": "2026-12-09",
-   "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
-   "carte": {
-    "centre": "Mouvement lycéen",
-    "branches": [
-     {
-      "t": "Ampleur",
-      "f": [
-       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
-       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
-       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
-       "Plus de 50 campus universitaires bloqués le 10 nov.",
-       "Blessés : 609 (Public Sénat) ; 190 élèves (ministre), dont 98 en une semaine ; 280 personnels depuis le début (23 nov.)"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Manque de personnels et remplacements non assurés",
-       "Classes chargées et bâti dégradé",
-       "Parcoursup",
-       "Contre les 1 588 suppressions de postes du PLF 2027",
-       "Portées notamment par l'USL, le Renouveau lycéen et Les Lycéens !"
-      ]
-     },
-     {
-      "t": "Réponses du gouvernement",
-      "f": [
-       "Consultation du 5 au 23 oct. : plus de 90 000 contributions (≈ 100 000 selon DH)",
-       "3 000 remplaçants déployés dans les lycées en tension",
-       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
-       "Rattrapage possible en février ou à Pâques (9 nov.) ; fermeté : poursuites systématiques (13 nov.)",
-       "7 déc. : contrôle continu de 1re allégé (L'Étudiant) ; 60 000 places dans le supérieur (2028 ou 2029)"
-      ]
-     },
-     {
-      "t": "Règles à connaître",
-      "f": [
-       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
-       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
-       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
-       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)",
-       "Droit d'expression protégé ; le blocage entrave le service public (chaîne : chef d'établissement, rectorat, police)"
-      ]
-     },
-     {
-      "t": "Projet de décret sur les exclusions",
-      "f": [
-       "Une partie du pouvoir de sanction passerait des chefs d'établissement aux directeurs académiques (DASEN)",
-       "Projet porté par le ministre Édouard Geffray, non en vigueur d'après les sources consultées",
-       "Les syndicats s'y opposent et craignent une reprise en main des procédures disciplinaires",
-       "Réexamen prévu le 2 déc. en CSE exceptionnel selon la presse ; résultat non confirmé"
-      ]
-     },
-     {
-      "t": "Où en est-on ?",
-      "f": [
-       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
-       "Début nov. : ≈ 2,2 % des établissements touchés selon le ministère, chiffre contesté par des syndicats",
-       "Mouvement « résiduel » selon le ministre ; 24 lycées bloqués sur ≈ 3 700 selon lui (veille du 7 déc.), chiffre discuté",
-       "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres",
-       "Le ministre juge les blocages « illégaux » et maintient les dates du baccalauréat"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-06",
-     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
-     "v": "2026-10-10"
-    },
-    {
-     "d": "2026-10-07",
-     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-08",
-     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-17",
-     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-23",
-     "t": "Fin de la consultation Agora.",
-     "v": "2026-10-23"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-02",
-     "t": "Le ministre de l'Éducation nationale juge les blocages de lycées « résiduels ».",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Selon le ministre, une trentaine de personnels ont aussi été blessés en une semaine, et 280 depuis le début du mouvement.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon Mediapart, repris par plusieurs médias, le ministre Édouard Geffray prépare un décret confiant une partie du pouvoir d'exclusion des lycéens aux services départementaux de l'Éducation nationale ; les syndicats s'y opposent et son contenu final n'est pas confirmé.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Entendu par la commission des affaires culturelles de l'Assemblée nationale, le ministre avance le chiffre de 24 lycées bloqués (0,65 % des quelque 3 700), chiffre discuté ; le projet de décret transférant une partie des exclusions aux DASEN reste contesté par les syndicats.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le gouvernement détaille de nouvelles mesures : selon L'Étudiant, le poids du contrôle continu de première dans le bac serait allégé (baisse reportée sur le contrôle continu de terminale et l'épreuve anticipée de mathématiques) et 60 000 places supplémentaires sont annoncées dans le supérieur, en plus des 15 000 du 28 octobre ; horizon 2028 selon L'Étudiant, 2029 selon Public Sénat.",
-     "v": "2026-12-09"
     }
    ]
   },
