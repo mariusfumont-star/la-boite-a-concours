@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-10",
+ "derniere_veille": "2026-12-11",
  "sujets": [
   {
    "id": "chine-visite-barrot",
    "rubrique": "Action extérieure de la France",
    "titre": "Jean-Noël Barrot en Chine",
-   "resume": "Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, se rend en Chine les 10 et 11 décembre 2026, à l'invitation de Wang Yi, annoncée le 7 décembre par Pékin. La visite suit la présentation par la Commission du paquet « DiversifyEU » et une tournée dans les États baltes (4-6 décembre). Le contenu des entretiens n'était pas public à la date de la veille.",
+   "resume": "Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, était en Chine les 10 et 11 décembre 2026, à l'invitation de Wang Yi. Le 11 décembre à Pékin, il s'est entretenu avec Liu Haixing, chef du département international du Parti communiste chinois. Il a demandé à la Chine d'user de son influence pour éviter une escalade en Ukraine, en invoquant la responsabilité des membres permanents du Conseil de sécurité, et plaidé pour un « rééquilibrage substantiel » des échanges commerciaux avec l'Union (déficit européen d'environ un milliard d'euros par jour). Il a fait état d'une convergence de vues sur l'intelligence artificielle, qui doit rester sous contrôle humain. La Chine n'a jamais condamné l'invasion russe de 2022 et se présente comme neutre.",
    "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "La relation franco-chinoise se joue au niveau bilatéral et européen, la politique commerciale relevant de la compétence exclusive de l'Union. Savoir articuler la triple approche européenne de la Chine (partenaire, concurrent, rival systémique) et les sujets bilatéraux ; rappeler que les deux pays sont membres permanents du Conseil de sécurité.",
+   "maj": "2026-12-11",
+   "enjeu": "La relation franco-chinoise se joue au niveau bilatéral et européen, la politique commerciale relevant de la compétence exclusive de l'Union. Savoir articuler trois registres : sécurité européenne (Ukraine), commerce (déficit, réciprocité) et enjeux globaux (intelligence artificielle), dans la triple approche européenne de la Chine (partenaire, concurrent, rival systémique). Rappeler que les deux pays sont membres permanents du Conseil de sécurité.",
    "carte": {
     "centre": "Visite en Chine",
     "branches": [
@@ -35,6 +35,18 @@
        "Triple approche de l'Union : partenaire, concurrent, rival systémique",
        "Deux membres permanents du Conseil de sécurité"
       ]
+     },
+     {
+      "t": "Entretiens du 11 décembre",
+      "f": [
+       "Rencontre avec Liu Haixing, chef du département international du Parti communiste chinois",
+       "Demande à Pékin d'aider à éviter une escalade en Ukraine",
+       "Argument : responsabilité des membres permanents du Conseil de sécurité",
+       "« Rééquilibrage substantiel » des échanges UE-Chine",
+       "Déficit européen d'environ 1 Md€ par jour",
+       "Convergence sur l'intelligence artificielle, qui doit rester sous contrôle humain",
+       "La Chine n'a jamais condamné l'invasion russe de 2022 ; elle se dit neutre et appelle à des négociations"
+      ]
      }
     ]
    },
@@ -48,65 +60,89 @@
      "d": "2026-12-10",
      "t": "Début de la visite de Jean-Noël Barrot en Chine.",
      "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "À Pékin, Jean-Noël Barrot demande à la Chine d'aider à éviter une escalade en Ukraine et plaide pour un rééquilibrage des échanges commerciaux avec l'Union.",
+     "v": "2026-12-11"
     }
    ]
   },
   {
-   "id": "diversifyeu-dependances",
-   "rubrique": "Union européenne",
-   "titre": "« DiversifyEU » : réduire les dépendances stratégiques",
-   "resume": "Le 9 décembre 2026, la Commission présente le paquet « DiversifyEU ». Un instrument de diversification permet des réponses sectorielles quand une chaîne d'approvisionnement dépend à plus de 50 % d'une source unique, ou risque de l'être dans les trois ans. La Commission a recensé 941 produits importés fortement dépendants d'un petit nombre de fournisseurs. Le paquet comprend aussi « ReadyEU », outil d'application rapide contre les rétorsions économiques, et l'accélération des procédures antidumping et antisubventions. Le dispositif est présenté comme neutre à l'égard des pays, mais une grande partie des dépendances concernent la Chine.",
+   "id": "droit-international-humanitaire",
+   "rubrique": "Organisations internationales",
+   "titre": "Initiative mondiale pour le droit international humanitaire",
+   "resume": "La conférence de haut niveau sur l'humanité dans la guerre s'ouvre le 7 décembre en Jordanie, avec le CICR et plus de cent pays. Elle conclut deux ans de travaux de l'Initiative mondiale lancée en septembre 2024 par la Jordanie, le Brésil, la Chine, la France, le Kazakhstan et l'Afrique du Sud, qui compte 133 États membres. Jean-Noël Barrot annonce une conférence à Paris sur la protection des enfants dans les conflits armés en février 2027 (presse). Les participants doivent adopter une déclaration politique. Le Conseil de sécurité a adopté le 7 décembre la résolution 2840 sur la protection des soins de santé en conflit armé (voir ONU).",
    "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Passage d'une politique commerciale libérale à une logique de sécurité économique. Mobilise la compétence exclusive de l'Union en politique commerciale commune et le rôle du Parlement et du Conseil dans l'adoption des règlements. Utile pour les questions européennes et pour un sujet sur l'autonomie stratégique.",
+   "maj": "2026-12-11",
+   "enjeu": "Illustre la diplomatie des normes de la France : coalitions d'États, partenariat avec le CICR, initiatives de suivi. Savoir expliquer ce qu'est le droit international humanitaire, la protection des civils et des humanitaires, et les limites d'un engagement politique non contraignant quand des acteurs majeurs restent à l'écart.",
    "carte": {
-    "centre": "DiversifyEU",
+    "centre": "Droit international humanitaire",
     "branches": [
      {
-      "t": "Instrument de diversification",
+      "t": "Initiative mondiale",
       "f": [
-       "Seuil : dépendance de plus de 50 % à une source unique",
-       "Ou risque de l'atteindre dans les trois ans",
-       "Réponses sectorielles"
+       "Lancée en septembre 2024",
+       "Cofondateurs : Jordanie, Brésil, Chine, France, Kazakhstan, Afrique du Sud",
+       "Partenariat avec le CICR",
+       "133 États membres selon le CICR (7 déc.)"
       ]
      },
      {
-      "t": "Chiffres",
+      "t": "Conférence du 7 décembre",
       "f": [
-       "941 produits importés fortement dépendants d'un petit nombre de fournisseurs (Maroš Šefčovič)"
+       "Lieu : Jordanie, à l'invitation du roi Abdallah II",
+       "Plus de cent pays, dont des chefs d'État et de gouvernement",
+       "France représentée par Jean-Noël Barrot",
+       "Barrot : principes des Conventions de Genève de 1949 largement violés (presse)",
+       "Déclaration politique à adopter",
+       "Absence des États-Unis, de la Russie et d'Israël (presse)"
       ]
      },
      {
-      "t": "Secteurs prioritaires",
+      "t": "Suites",
       "f": [
-       "Aimants permanents",
-       "Batteries au lithium",
-       "Onduleurs",
-       "Logiciels de conception de puces",
-       "Uranium enrichi"
+       "Février 2027 : conférence à Paris sur la protection des enfants dans les conflits armés (annonce rapportée par la presse)"
       ]
      },
      {
-      "t": "Autres volets",
+      "t": "Résolution 2840 du Conseil de sécurité",
       "f": [
-       "« ReadyEU » : application rapide contre les mesures économiques de rétorsion",
-       "Accélération des procédures antidumping et antisubventions"
-      ]
-     },
-     {
-      "t": "Position de la Commission",
-      "f": [
-       "Dispositif présenté comme neutre à l'égard des pays",
-       "Une grande partie des dépendances identifiées concernent la Chine"
+       "7 déc. : adoptée par 13 voix pour ; abstentions des États-Unis et de la Russie",
+       "Texte porté par le Danemark",
+       "Prolonge la résolution 2286 de 2016",
+       "Nouvelles menaces : cyberattaques contre les hôpitaux, drones, systèmes d'armes dotés d'IA",
+       "Mesures possibles, y compris des sanctions, en réponse aux attaques",
+       "Majorité de neuf voix et absence de veto : le texte est adopté malgré deux abstentions"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-12-09",
-     "t": "La Commission européenne présente le paquet « DiversifyEU ».",
-     "v": "2026-12-10"
+     "d": "2024-09-01",
+     "t": "Lancement de l'Initiative mondiale en faveur du droit international humanitaire (mois de septembre ; jour non précisé).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Conférence de haut niveau en Jordanie, avec Jean-Noël Barrot.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Ouverture en Jordanie de la conférence sur l'humanité dans la guerre ; Jean-Noël Barrot annonce une conférence à Paris sur les enfants dans les conflits armés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix, 2 abstentions).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2027-02-01",
+     "t": "Conférence internationale annoncée à Paris sur la protection des enfants dans les conflits armés (mois de février ; jour non précisé).",
+     "v": "2026-12-07"
     }
    ]
   },
@@ -114,9 +150,9 @@
    "id": "onu",
    "rubrique": "Organisations internationales",
    "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris.",
+   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie).",
    "statut": "En cours",
-   "maj": "2026-12-10",
+   "maj": "2026-12-11",
    "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral.",
    "carte": {
     "centre": "ONU",
@@ -171,6 +207,18 @@
        "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
        "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
       ]
+     },
+     {
+      "t": "Résolution 2840 (7 déc.)",
+      "f": [
+       "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
+       "13 voix pour ; abstentions des États-Unis et de la Russie",
+       "Prolonge la résolution 2286 de 2016",
+       "Aborde cyberattaques, drones et armes dotées d'IA",
+       "Le Conseil pourra envisager des mesures, y compris des sanctions",
+       "États-Unis : ne sont pas parties à un traité sous-jacent",
+       "Russie : appliquer les règles existantes plutôt que les réécrire"
+      ]
      }
     ]
    },
@@ -209,6 +257,169 @@
      "d": "2026-12-02",
      "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
      "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ue-legislation",
+   "rubrique": "Union européenne",
+   "titre": "Les Conseils de l'UE et les textes en cours",
+   "resume": "Avant le Conseil européen des 17 et 18 décembre, un Conseil des affaires étrangères se tient le 14 décembre à Bruxelles. Le 3 décembre, la Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses ; Meta conteste. Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification ». Le 10 décembre, le Conseil arrête sa position sur le règlement relatif aux tarifs de réseau électrique.",
+   "statut": "En cours",
+   "maj": "2026-12-11",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil : le Conseil des affaires étrangères est présidé par le haut représentant, et non par la présidence tournante. Savoir expliquer l'unanimité, l'articulation avec le Conseil européen et la procédure de trilogue. La régulation numérique (règlement sur l'IA, DSA) touche à la souveraineté numérique, à la protection des consommateurs et aux tensions avec les États-Unis.",
+   "carte": {
+    "centre": "Textes européens",
+    "branches": [
+     {
+      "t": "Paquet réseaux",
+      "f": [
+       "Accord provisoire entre Conseil et Parlement le 18 nov."
+      ]
+     },
+     {
+      "t": "Conseils",
+      "f": [
+       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
+       "Conseil Affaires générales",
+       "Cour pénale internationale : réunion de Dublin, 12 nov."
+      ]
+     },
+     {
+      "t": "Règlement méthane",
+      "f": [
+       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
+      ]
+     },
+     {
+      "t": "Services numériques (DSA)",
+      "f": [
+       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
+       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
+       "Signalements de contenus illicites séparés de ceux sur les règles internes",
+       "Délai de 4 mois pour la mise en œuvre",
+       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
+      ]
+     },
+     {
+      "t": "Règlement sur l'IA",
+      "f": [
+       "2 déc. : interdiction des systèmes de « nudification » applicable",
+       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
+       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
+       "Contrôle : autorités nationales et Bureau européen de l'IA",
+       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
+       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
+      ]
+     },
+     {
+      "t": "Semaine du 7 au 13 décembre",
+      "f": [
+       "7 déc. : ministres de l'emploi, position commune sur le passeport de sécurité sociale (ESSPASS)",
+       "10 déc. : Eurogroupe, projets de budgets nationaux 2027 de la zone euro",
+       "11 déc. : Conseil Affaires économiques et financières ; Conseil Environnement",
+       "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
+       "17-18 déc. : Conseil européen à Bruxelles"
+      ]
+     },
+     {
+      "t": "Publicités frauduleuses (Meta)",
+      "f": [
+       "3 déc. : conclusions préliminaires de la Commission au titre du DSA",
+       "Risques liés aux publicités frauduleuses sur Facebook et Instagram insuffisamment évalués et atténués",
+       "Procédure ouverte en avril 2024",
+       "Meta peut consulter le dossier et répondre ; il conteste",
+       "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel"
+      ]
+     },
+     {
+      "t": "Affaires étrangères du 14 décembre",
+      "f": [
+       "Bâtiment Europa, à Bruxelles",
+       "Ministres des affaires étrangères des 27, environ une fois par mois",
+       "Présidé par le haut représentant",
+       "Prépare notamment le Conseil européen des 17-18 déc."
+      ]
+     },
+     {
+      "t": "Tarifs de réseau électrique (10 déc.)",
+      "f": [
+       "Position du Conseil arrêtée par les ministres de l'énergie à Bruxelles",
+       "Proposition de la Commission du 17 juillet 2026",
+       "Tarifs de réseau : environ un quart de la facture des ménages",
+       "Tarifs transparents et comparables ; l'ACER élabore un modèle de publication",
+       "« Premier prêt, premier servi » possible à la place de « premier arrivé, premier servi » pour le raccordement",
+       "Objectifs de compteurs intelligents maintenus",
+       "Suite : trilogues avec le Parlement européen ; présidence lituanienne au 1er janvier 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "Réunion de Dublin sur la Cour pénale internationale.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Conseil Affaires étrangères en format défense.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Accord provisoire sur le paquet réseaux.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "La Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "L'Eurogroupe examine les projets de budgets nationaux 2027 des États de la zone euro.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Le Conseil de l'UE arrête sa position de négociation sur le règlement relatif aux tarifs de réseau électrique.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Conseil Affaires économiques et financières.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Conseil des affaires étrangères de l'Union à Bruxelles.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
+     "v": "2026-12-06"
     }
    ]
   },
@@ -216,9 +427,9 @@
    "id": "ukraine-garanties",
    "rubrique": "Europe et sécurité",
    "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
+   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année.",
    "statut": "En cours",
-   "maj": "2026-12-10",
+   "maj": "2026-12-11",
    "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire.",
    "carte": {
     "centre": "Ukraine : négociations",
@@ -322,6 +533,18 @@
        "Marco Rubio : risque d'extension de la guerre au territoire de l'OTAN",
        "Kremlin : aucun nouveau cycle de négociation convenu avant le Nouvel An"
       ]
+     },
+     {
+      "t": "Point du 11 décembre",
+      "f": [
+       "10 déc. : Poutine refuse de fixer une date pour la fin de la guerre, conférence de presse annuelle",
+       "16 missiles balistiques sur Kiev et Dnipro selon Zelensky",
+       "Pont Sud sur le Dniepr touché, dégâts sur le métro (autorités de Kiev)",
+       "Zelensky demande davantage de missiles intercepteurs",
+       "Kremlin : aucune session trilatérale prévue d'ici à la fin de l'année",
+       "11 déc. : Barrot demande à Pékin d'aider à éviter une escalade",
+       "Conseil européen des 17 et 18 décembre à venir"
+      ]
      }
     ]
    },
@@ -404,6 +627,75 @@
     {
      "d": "2026-12-09",
      "t": "Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Vladimir Poutine refuse de fixer une date pour la fin de la guerre lors de sa conférence de presse annuelle.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Volodymyr Zelensky, la Russie tire 16 missiles balistiques sur Kiev et Dnipro dans la soirée.",
+     "v": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "diversifyeu-dependances",
+   "rubrique": "Union européenne",
+   "titre": "« DiversifyEU » : réduire les dépendances stratégiques",
+   "resume": "Le 9 décembre 2026, la Commission présente le paquet « DiversifyEU ». Un instrument de diversification permet des réponses sectorielles quand une chaîne d'approvisionnement dépend à plus de 50 % d'une source unique, ou risque de l'être dans les trois ans. La Commission a recensé 941 produits importés fortement dépendants d'un petit nombre de fournisseurs. Le paquet comprend aussi « ReadyEU », outil d'application rapide contre les rétorsions économiques, et l'accélération des procédures antidumping et antisubventions. Le dispositif est présenté comme neutre à l'égard des pays, mais une grande partie des dépendances concernent la Chine.",
+   "statut": "En cours",
+   "maj": "2026-12-10",
+   "enjeu": "Passage d'une politique commerciale libérale à une logique de sécurité économique. Mobilise la compétence exclusive de l'Union en politique commerciale commune et le rôle du Parlement et du Conseil dans l'adoption des règlements. Utile pour les questions européennes et pour un sujet sur l'autonomie stratégique.",
+   "carte": {
+    "centre": "DiversifyEU",
+    "branches": [
+     {
+      "t": "Instrument de diversification",
+      "f": [
+       "Seuil : dépendance de plus de 50 % à une source unique",
+       "Ou risque de l'atteindre dans les trois ans",
+       "Réponses sectorielles"
+      ]
+     },
+     {
+      "t": "Chiffres",
+      "f": [
+       "941 produits importés fortement dépendants d'un petit nombre de fournisseurs (Maroš Šefčovič)"
+      ]
+     },
+     {
+      "t": "Secteurs prioritaires",
+      "f": [
+       "Aimants permanents",
+       "Batteries au lithium",
+       "Onduleurs",
+       "Logiciels de conception de puces",
+       "Uranium enrichi"
+      ]
+     },
+     {
+      "t": "Autres volets",
+      "f": [
+       "« ReadyEU » : application rapide contre les mesures économiques de rétorsion",
+       "Accélération des procédures antidumping et antisubventions"
+      ]
+     },
+     {
+      "t": "Position de la Commission",
+      "f": [
+       "Dispositif présenté comme neutre à l'égard des pays",
+       "Une grande partie des dépendances identifiées concernent la Chine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-09",
+     "t": "La Commission européenne présente le paquet « DiversifyEU ».",
      "v": "2026-12-10"
     }
    ]
@@ -1077,209 +1369,6 @@
      "d": "2026-12-02",
      "t": "La Commission présente un paquet sur la sécurité énergétique, dont la refonte des stocks pétroliers d'urgence.",
      "v": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "id": "droit-international-humanitaire",
-   "rubrique": "Organisations internationales",
-   "titre": "Initiative mondiale pour le droit international humanitaire",
-   "resume": "La conférence de haut niveau sur l'humanité dans la guerre s'ouvre le 7 décembre en Jordanie, avec le CICR et plus de cent pays. Elle conclut deux ans de travaux de l'Initiative mondiale lancée en septembre 2024 par la Jordanie, le Brésil, la Chine, la France, le Kazakhstan et l'Afrique du Sud, qui compte 133 États membres. Jean-Noël Barrot annonce une conférence à Paris sur la protection des enfants dans les conflits armés en février 2027 (presse). Les participants doivent adopter une déclaration politique.",
-   "statut": "En cours",
-   "maj": "2026-12-07",
-   "enjeu": "Illustre la diplomatie des normes de la France : coalitions d'États, partenariat avec le CICR, initiatives de suivi. Savoir expliquer ce qu'est le droit international humanitaire, la protection des civils et des humanitaires, et les limites d'un engagement politique non contraignant quand des acteurs majeurs restent à l'écart.",
-   "carte": {
-    "centre": "Droit international humanitaire",
-    "branches": [
-     {
-      "t": "Initiative mondiale",
-      "f": [
-       "Lancée en septembre 2024",
-       "Cofondateurs : Jordanie, Brésil, Chine, France, Kazakhstan, Afrique du Sud",
-       "Partenariat avec le CICR",
-       "133 États membres selon le CICR (7 déc.)"
-      ]
-     },
-     {
-      "t": "Conférence du 7 décembre",
-      "f": [
-       "Lieu : Jordanie, à l'invitation du roi Abdallah II",
-       "Plus de cent pays, dont des chefs d'État et de gouvernement",
-       "France représentée par Jean-Noël Barrot",
-       "Barrot : principes des Conventions de Genève de 1949 largement violés (presse)",
-       "Déclaration politique à adopter",
-       "Absence des États-Unis, de la Russie et d'Israël (presse)"
-      ]
-     },
-     {
-      "t": "Suites",
-      "f": [
-       "Février 2027 : conférence à Paris sur la protection des enfants dans les conflits armés (annonce rapportée par la presse)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2024-09-01",
-     "t": "Lancement de l'Initiative mondiale en faveur du droit international humanitaire (mois de septembre ; jour non précisé).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Conférence de haut niveau en Jordanie, avec Jean-Noël Barrot.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Ouverture en Jordanie de la conférence sur l'humanité dans la guerre ; Jean-Noël Barrot annonce une conférence à Paris sur les enfants dans les conflits armés.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2027-02-01",
-     "t": "Conférence internationale annoncée à Paris sur la protection des enfants dans les conflits armés (mois de février ; jour non précisé).",
-     "v": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": "ue-legislation",
-   "rubrique": "Union européenne",
-   "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Avant le Conseil européen des 17 et 18 décembre, un Conseil des affaires étrangères se tient le 14 décembre à Bruxelles. Le 3 décembre, la Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses ; Meta conteste. Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification ».",
-   "statut": "En cours",
-   "maj": "2026-12-07",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil : le Conseil des affaires étrangères est présidé par le haut représentant, et non par la présidence tournante. Savoir expliquer l'unanimité, l'articulation avec le Conseil européen et la procédure de trilogue. La régulation numérique (règlement sur l'IA, DSA) touche à la souveraineté numérique, à la protection des consommateurs et aux tensions avec les États-Unis.",
-   "carte": {
-    "centre": "Textes européens",
-    "branches": [
-     {
-      "t": "Paquet réseaux",
-      "f": [
-       "Accord provisoire entre Conseil et Parlement le 18 nov."
-      ]
-     },
-     {
-      "t": "Conseils",
-      "f": [
-       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
-       "Conseil Affaires générales",
-       "Cour pénale internationale : réunion de Dublin, 12 nov."
-      ]
-     },
-     {
-      "t": "Règlement méthane",
-      "f": [
-       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
-      ]
-     },
-     {
-      "t": "Services numériques (DSA)",
-      "f": [
-       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
-       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
-       "Signalements de contenus illicites séparés de ceux sur les règles internes",
-       "Délai de 4 mois pour la mise en œuvre",
-       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
-      ]
-     },
-     {
-      "t": "Règlement sur l'IA",
-      "f": [
-       "2 déc. : interdiction des systèmes de « nudification » applicable",
-       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
-       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
-       "Contrôle : autorités nationales et Bureau européen de l'IA",
-       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
-       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
-      ]
-     },
-     {
-      "t": "Semaine du 7 au 13 décembre",
-      "f": [
-       "7 déc. : ministres de l'emploi, position commune sur le passeport de sécurité sociale (ESSPASS)",
-       "10 déc. : Eurogroupe, projets de budgets nationaux 2027 de la zone euro",
-       "11 déc. : Conseil Affaires économiques et financières ; Conseil Environnement",
-       "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
-       "17-18 déc. : Conseil européen à Bruxelles"
-      ]
-     },
-     {
-      "t": "Publicités frauduleuses (Meta)",
-      "f": [
-       "3 déc. : conclusions préliminaires de la Commission au titre du DSA",
-       "Risques liés aux publicités frauduleuses sur Facebook et Instagram insuffisamment évalués et atténués",
-       "Procédure ouverte en avril 2024",
-       "Meta peut consulter le dossier et répondre ; il conteste",
-       "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel"
-      ]
-     },
-     {
-      "t": "Affaires étrangères du 14 décembre",
-      "f": [
-       "Bâtiment Europa, à Bruxelles",
-       "Ministres des affaires étrangères des 27, environ une fois par mois",
-       "Présidé par le haut représentant",
-       "Prépare notamment le Conseil européen des 17-18 déc."
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "Réunion de Dublin sur la Cour pénale internationale.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Conseil Affaires étrangères en format défense.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Accord provisoire sur le paquet réseaux.",
-     "v": "2026-11-19"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "La Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "L'Eurogroupe examine les projets de budgets nationaux 2027 des États de la zone euro.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Conseil Affaires économiques et financières.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Conseil des affaires étrangères de l'Union à Bruxelles.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
-     "v": "2026-12-06"
     }
    ]
   },
