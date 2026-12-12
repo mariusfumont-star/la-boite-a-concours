@@ -1,6 +1,622 @@
 {
- "derniere_veille": "2026-12-11",
+ "derniere_veille": "2026-12-12",
  "sujets": [
+  {
+   "id": "fonction-publique-remunerations",
+   "rubrique": "Fonction publique et État",
+   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
+   "resume": "Le scrutin des élections professionnelles s'est clos le 10 décembre 2026 : selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique d'État (44,9 % en 2022). Au Conseil supérieur de la fonction publique de l'État, FO reste en tête (17,2 %) devant l'Unsa (17,1 %) et la FSU (16,7 %). Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
+   "statut": "En cours",
+   "maj": "2026-12-12",
+   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
+   "carte": {
+    "centre": "Salaires des agents publics",
+    "branches": [
+     {
+      "t": "Annonces et calendrier salarial",
+      "f": [
+       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
+       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
+       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
+       "Après les élections : discussion de cinq réformes des grilles"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
+       "Refonte des grilles et fin de leur tassement face au Smic",
+       "Égalité salariale entre femmes et hommes",
+       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
+      ]
+     },
+     {
+      "t": "Mobilisation",
+      "f": [
+       "29 septembre : 200 000 manifestants selon LCP",
+       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
+       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
+       "1er décembre : la CGT revendique plus de 100 000 manifestants"
+      ]
+     },
+     {
+      "t": "Budget 2027 : votes du Sénat",
+      "f": [
+       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
+       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
+       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
+       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
+       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
+       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Élections professionnelles",
+      "f": [
+       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
+       "Environ 5,8 millions d'agents des trois versants appelés à voter",
+       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
+       "Participation provisoire dans l'État : 47,8 % (+2,9 points sur 2022 : 44,9 %), fin du recul depuis 2012",
+       "CSFPE : FO 17,2 %, Unsa 17,1 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir distinguer traitement et indemnité",
+       "Assurer la continuité du service les jours de grève",
+       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
+       "Connaître les règles du droit de grève dans la fonction publique",
+       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin des élections professionnelles : participation provisoire de 47,8 % dans la fonction publique d'État, contre 44,9 % en 2022 ; FO (17,2 %), Unsa (17,1 %) et FSU (16,7 %) en tête au CSFPE.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote électronique connaît des difficultés d'accès le premier jour dans six ministères.",
+     "v": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "ofpra-activite-2025",
+   "rubrique": "Asile et protection",
+   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
+   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours.",
+   "statut": "Rappels",
+   "maj": "2026-12-12",
+   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
+   "carte": {
+    "centre": "OFPRA, bilan 2025",
+    "branches": [
+     {
+      "t": "Demandes",
+      "f": [
+       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
+       "Premières demandes en recul de 14,4 %",
+       "Demandes ultérieures (réexamens) en hausse de 43 %"
+      ]
+     },
+     {
+      "t": "Origines",
+      "f": [
+       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "156 509 décisions, plus haut niveau de l'Office",
+       "95 200 entretiens, soit +8,2 %"
+      ]
+     },
+     {
+      "t": "Protection et délais",
+      "f": [
+       "Taux de protection de 41 % (39 % en 2024)",
+       "Délai moyen de traitement de 163 jours",
+       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
+      ]
+     },
+     {
+      "t": "Rappel : parcours de la demande (Service-public)",
+      "f": [
+       "Premier accueil, puis guichet unique de la préfecture : enregistrement sous 3 jours ouvrés (10 en cas d'arrivée massive)",
+       "Dossier transmis à l'OFPRA dans les 21 jours suivant l'attestation de demandeur d'asile",
+       "Examen du statut de réfugié puis de la protection subsidiaire, en principe après entretien",
+       "Décision en 6 mois (normale) ou 15 jours (accélérée) ; recours à la CNDA dans le mois",
+       "Fiche « vérifiée le 7 mai 2025 » : délais à confronter aux textes applicables depuis le Pacte (juin 2026)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Citer volume, taux et délai avec leur source",
+       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-27",
+     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-12",
+     "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
+     "v": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-12",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
+       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
+       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
+       "La Bulgarie ne doit que dix relocalisations",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
+      ]
+     },
+     {
+      "t": "Outils et seuils",
+      "f": [
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
+       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+      ]
+     },
+     {
+      "t": "Premiers engagements 2027",
+      "f": [
+       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
+       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
+       "Ces chiffres peuvent inclure d'autres formes d'appui",
+       "Avec les autres contributions, environ 62 % de la référence serait couverte"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
+       "L'Union a enregistré 669 000 demandes d'asile en 2025"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
+       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
+       "Schengen (3 décembre) : baisse des entrées irrégulières et des demandes d'asile ; pics aux Canaries et en Crète",
+       "Commission : coopération du Bangladesh en matière de réadmission jugée insuffisante, sans décision signalée"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
+       "Savoir présenter avantages et limites de la solidarité flexible",
+       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
+     "v": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "rdc",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "RDC : violences des ADF et déplacements massifs dans l'est",
+   "resume": "Selon l'OCHA (8 décembre 2026), environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC, où les forces gouvernementales affrontent depuis fin novembre le Front pour la refondation de la nation au Sud-Kivu. Human Rights Watch impute par ailleurs aux ADF des exécutions de civils (rapport du 2 décembre).",
+   "statut": "En cours",
+   "maj": "2026-12-12",
+   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir. La RDC est l'un des principaux pays d'origine des demandeurs en France ; croiser les sources de l'ONU avec l'analyse de la crainte de persécution ou des atteintes graves.",
+   "carte": {
+    "centre": "Est de la RDC",
+    "branches": [
+     {
+      "t": "Acteur et exactions",
+      "f": [
+       "ADF : groupe affilié à l'organisation État islamique",
+       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
+       "HRW qualifie ces actes de crimes de guerre"
+      ]
+     },
+     {
+      "t": "Bilans",
+      "f": [
+       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
+       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
+       "OMS sur Cantine : 66 civils tués, dont trois soignants"
+      ]
+     },
+     {
+      "t": "Déplacements et combats (OCHA)",
+      "f": [
+       "Plus de 260 000 personnes déplacées au Nord-Kivu et en Ituri depuis octobre",
+       "Près de 600 000 personnes touchées au Sud-Kivu par déplacements et retours depuis novembre",
+       "Soit environ 860 000 personnes au total, selon l'ONU",
+       "Affrontements au Sud-Kivu depuis fin novembre avec le Front pour la refondation de la nation (mouvement dirigé par Joseph Kabila, associé au M23)",
+       "Opérations humanitaires suspendues, reportées ou réorientées en Ituri, Nord-Kivu, Sud-Kivu et Haut-Uélé",
+       "9 décembre : le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée de groupes armés vers Uvira"
+      ]
+     },
+     {
+      "t": "Contexte sanitaire",
+      "f": [
+       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
+       "Les violences entravent la riposte à l'épidémie",
+       "Crainte d'un nouvel afflux de réfugiés au Burundi"
+      ]
+     },
+     {
+      "t": "Protection",
+      "f": [
+       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
+       "HRW demande une protection renforcée des civils et une enquête impartiale"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Situer précisément les faits : acteurs et zones distincts",
+       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités",
+       "Lien entre violences et protection subsidiaire (violence aveugle) ; rester descriptif sur les acteurs du conflit"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "L'OCHA indique qu'environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC ; une épidémie d'Ebola est en cours.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée des groupes armés vers Uvira ; plus de 260 000 personnes ont fui depuis octobre dans le Nord-Kivu et l'Ituri.",
+     "v": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones, qui pourraient causer plus de 70 % des victimes cette année, et demandé d'étendre l'embargo sur les armes, aujourd'hui limité au Darfour. Les combats se poursuivent aussi dans l'État du Nil-Bleu.",
+   "statut": "En cours",
+   "maj": "2026-12-12",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
+       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan",
+       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU)",
+       "MSF (citant l'OIM) : plus de 443 000 personnes déracinées dans l'État du Nil Bleu (périmètre distinct des chiffres OIM ci-dessus)"
+      ]
+     },
+     {
+      "t": "État du Nil-Bleu",
+      "f": [
+       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
+       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
+       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
+       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
+       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
+      ]
+     },
+     {
+      "t": "Bilan civil et Kordofan",
+      "f": [
+       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
+       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
+       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
+       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
+       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
+       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
+       "Examiner la région d'origine, le trajet de retour et la date de la décision",
+       "Chiffres divergents : citer la source, la période et le périmètre de chacun"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
+     "v": "2026-12-12"
+    }
+   ]
+  },
   {
    "id": "cnda-grande-formation-cisjordanie",
    "rubrique": "Droit et contentieux",
@@ -138,136 +754,6 @@
     {
      "d": "2026-12-11",
      "t": "Rappel de fond : la protection subsidiaire (directive Qualification) complète le statut de réfugié dans trois cas d'atteinte grave.",
-     "v": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-11",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
-       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
-       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
-       "La Bulgarie ne doit que dix relocalisations",
-       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
-      ]
-     },
-     {
-      "t": "Outils et seuils",
-      "f": [
-       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
-       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
-      ]
-     },
-     {
-      "t": "Premiers engagements 2027",
-      "f": [
-       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
-       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
-       "Ces chiffres peuvent inclure d'autres formes d'appui",
-       "Avec les autres contributions, environ 62 % de la référence serait couverte"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
-       "L'Union a enregistré 669 000 demandes d'asile en 2025"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
-       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
-       "Savoir présenter avantages et limites de la solidarité flexible",
-       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
      "v": "2026-12-11"
     }
    ]
@@ -448,166 +934,6 @@
     {
      "d": "2026-12-17",
      "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "fonction-publique-remunerations",
-   "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
-   "resume": "Le vote aux élections professionnelles de la fonction publique, ouvert le 3 décembre 2026 jusqu'au 10, a démarré avec une participation interministérielle supérieure à celle de 2022 ; le Premier ministre doit recevoir les syndicats le 11. Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
-   "carte": {
-    "centre": "Salaires des agents publics",
-    "branches": [
-     {
-      "t": "Annonces et calendrier salarial",
-      "f": [
-       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
-       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
-       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
-       "Après les élections : discussion de cinq réformes des grilles"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
-       "Refonte des grilles et fin de leur tassement face au Smic",
-       "Égalité salariale entre femmes et hommes",
-       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
-      ]
-     },
-     {
-      "t": "Mobilisation",
-      "f": [
-       "29 septembre : 200 000 manifestants selon LCP",
-       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
-       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
-       "1er décembre : la CGT revendique plus de 100 000 manifestants"
-      ]
-     },
-     {
-      "t": "Budget 2027 : votes du Sénat",
-      "f": [
-       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
-       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
-       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
-       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
-       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
-       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Élections professionnelles",
-      "f": [
-       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
-       "Environ 5,8 millions d'agents des trois versants appelés à voter",
-       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
-       "3 décembre à 17 h : participation interministérielle de 9,6 %, contre 7,1 % en 2022",
-       "Participation 2022 : 43,7 % (Acteurs publics) ; 44,9 % dans la fonction publique de l'État (AFP)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir distinguer traitement et indemnité",
-       "Assurer la continuité du service les jours de grève",
-       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
-       "Connaître les règles du droit de grève dans la fonction publique",
-       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-29",
-     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
      "v": "2026-12-10"
     }
    ]
@@ -915,63 +1241,6 @@
    ]
   },
   {
-   "id": "ofpra-activite-2025",
-   "rubrique": "Asile et protection",
-   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
-   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours.",
-   "statut": "Rappels",
-   "maj": "2026-12-09",
-   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
-   "carte": {
-    "centre": "OFPRA, bilan 2025",
-    "branches": [
-     {
-      "t": "Demandes",
-      "f": [
-       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
-       "Premières demandes en recul de 14,4 %",
-       "Demandes ultérieures (réexamens) en hausse de 43 %"
-      ]
-     },
-     {
-      "t": "Origines",
-      "f": [
-       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
-      ]
-     },
-     {
-      "t": "Décisions",
-      "f": [
-       "156 509 décisions, plus haut niveau de l'Office",
-       "95 200 entretiens, soit +8,2 %"
-      ]
-     },
-     {
-      "t": "Protection et délais",
-      "f": [
-       "Taux de protection de 41 % (39 % en 2024)",
-       "Délai moyen de traitement de 163 jours",
-       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Citer volume, taux et délai avec leur source",
-       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-27",
-     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
-     "v": "2026-12-09"
-    }
-   ]
-  },
-  {
    "id": "pays-tiers-surs-accord-2025",
    "rubrique": "Union européenne",
    "titre": "Pays tiers sûr : l'accord provisoire de décembre 2025",
@@ -1022,91 +1291,6 @@
     {
      "d": "2025-12-18",
      "t": "Le Parlement européen et le Conseil concluent un accord provisoire sur le concept de « pays tiers sûr », selon Toute l'Europe.",
-     "v": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "id": "rdc",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "RDC : violences des ADF et déplacements massifs dans l'est",
-   "resume": "Selon l'OCHA (8 décembre 2026), environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC, où les forces gouvernementales affrontent depuis fin novembre le Front pour la refondation de la nation au Sud-Kivu. Human Rights Watch impute par ailleurs aux ADF des exécutions de civils (rapport du 2 décembre).",
-   "statut": "En cours",
-   "maj": "2026-12-09",
-   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir. La RDC est l'un des principaux pays d'origine des demandeurs en France ; croiser les sources de l'ONU avec l'analyse de la crainte de persécution ou des atteintes graves.",
-   "carte": {
-    "centre": "Est de la RDC",
-    "branches": [
-     {
-      "t": "Acteur et exactions",
-      "f": [
-       "ADF : groupe affilié à l'organisation État islamique",
-       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
-       "HRW qualifie ces actes de crimes de guerre"
-      ]
-     },
-     {
-      "t": "Bilans",
-      "f": [
-       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
-       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
-       "OMS sur Cantine : 66 civils tués, dont trois soignants"
-      ]
-     },
-     {
-      "t": "Déplacements et combats (OCHA)",
-      "f": [
-       "Plus de 260 000 personnes déplacées au Nord-Kivu et en Ituri depuis octobre",
-       "Près de 600 000 personnes touchées au Sud-Kivu par déplacements et retours depuis novembre",
-       "Soit environ 860 000 personnes au total, selon l'ONU",
-       "Affrontements au Sud-Kivu depuis fin novembre avec le Front pour la refondation de la nation (mouvement dirigé par Joseph Kabila, associé au M23)",
-       "Opérations humanitaires suspendues, reportées ou réorientées en Ituri, Nord-Kivu, Sud-Kivu et Haut-Uélé"
-      ]
-     },
-     {
-      "t": "Contexte sanitaire",
-      "f": [
-       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
-       "Les violences entravent la riposte à l'épidémie",
-       "Crainte d'un nouvel afflux de réfugiés au Burundi"
-      ]
-     },
-     {
-      "t": "Protection",
-      "f": [
-       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
-       "HRW demande une protection renforcée des civils et une enquête impartiale"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Situer précisément les faits : acteurs et zones distincts",
-       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités",
-       "Lien entre violences et protection subsidiaire (violence aveugle) ; rester descriptif sur les acteurs du conflit"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-15",
-     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "L'OCHA indique qu'environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC ; une épidémie d'Ebola est en cours.",
      "v": "2026-12-09"
     }
    ]
@@ -1288,143 +1472,6 @@
     {
      "d": "2027-01-01",
      "t": "Entrée en vigueur prévue de la nouvelle organisation.",
-     "v": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Début décembre 2026, une offensive des FSR dans l'État du Nil-Bleu rapproche les combats de Damazin et provoque de nouveaux déplacements, dans un pays où plus de 19 millions de personnes sont en insécurité alimentaire aiguë.",
-   "statut": "En cours",
-   "maj": "2026-12-08",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit et crise humanitaire",
-      "f": [
-       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
-       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
-       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan"
-      ]
-     },
-     {
-      "t": "État du Nil-Bleu",
-      "f": [
-       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
-       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
-       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
-       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
-       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
-      ]
-     },
-     {
-      "t": "Bilan civil et Kordofan",
-      "f": [
-       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
-       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
-       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
-       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
-       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
-       "Examiner la région d'origine, le trajet de retour et la date de la décision",
-       "Chiffres divergents : citer la source, la période et le périmètre de chacun"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
      "v": "2026-12-08"
     }
    ]
