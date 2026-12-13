@@ -1,6 +1,498 @@
 {
- "derniere_veille": "2026-12-12",
+ "derniere_veille": "2026-12-13",
  "sujets": [
+  {
+   "id": "budget-2027-mission-immigration-asile-integration",
+   "rubrique": "Finances publiques",
+   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
+   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote et le Gouvernement a engagé le 49.3 le 11 décembre sur la partie recettes, avec une adoption définitive visée d'ici au 18 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-13",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée, et reliez moyens de l'Office et délais d'instruction.",
+   "carte": {
+    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
+    "branches": [
+     {
+      "t": "Calendrier",
+      "f": [
+       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
+       "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; la CMP ne trouve pas d'accord le soir du vote",
+       "11 décembre : le Premier ministre engage le 49.3 sur la partie recettes ; nouvelle motion de censure annoncée par la gauche radicale",
+       "Adoption définitive visée d'ici au 18 décembre ; échéance de CMP citée plus tôt : 17 décembre"
+      ]
+     },
+     {
+      "t": "Rapport spécial du Sénat",
+      "f": [
+       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
+       "Crédits de paiement de la mission en baisse de 2 %",
+       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
+       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
+      ]
+     },
+     {
+      "t": "Vote du 5 décembre",
+      "f": [
+       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
+       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ pour l'OFPRA, 69 M€ pour l'accueil des demandeurs",
+       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
+       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
+       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger",
+       "Selon Public Sénat, le Sénat réduit de 79 M€ les crédits de l'OFPRA, contre 16,8 M€ proposés par le Gouvernement (chiffre divergent de celui du 5 décembre)"
+      ]
+     },
+     {
+      "t": "Amendement sur la justice administrative",
+      "f": [
+       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
+       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
+       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
+      ]
+     },
+     {
+      "t": "Contenu",
+      "f": [
+       "Programme 303 « Immigration et asile »",
+       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
+       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
+       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
+       "Relier les moyens votés aux délais d'instruction",
+       "Articuler moyens, activité et performance (indicateurs du programme 303)"
+      ]
+     },
+     {
+      "t": "Vote d'ensemble et 49.3",
+      "f": [
+       "9 décembre : 188 voix pour, 123 contre, 32 abstentions",
+       "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)",
+       "Non-remplacement d'un départ à la retraite sur deux dans la fonction publique adopté",
+       "11 décembre : 49.3 sur la partie recettes ; texte non définitif"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat vote deux réductions de crédits : 79 M€ sur l'asile, dont 10 M€ pour l'OFPRA (192 voix contre 151), et 30 M€ sur l'hébergement des déboutés (201 voix contre 127), soit environ 109 M€.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Sénat adopte le PLF 2027 par 188 voix contre 123 et 32 abstentions ; selon Public Sénat, il réduit de 79 M€ les crédits de l'OFPRA (16,8 M€ proposés par le Gouvernement) et vote 400 M€ d'économie sur l'AME.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le Premier ministre engage la responsabilité du Gouvernement (49.3) sur la partie recettes du PLF ; la gauche radicale annonce une nouvelle motion de censure.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Date visée par le Gouvernement pour l'adoption définitive du budget.",
+     "v": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "convention-geneve-1951",
+   "rubrique": "Asile et protection",
+   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
+   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967.",
+   "statut": "Rappels",
+   "maj": "2026-12-13",
+   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
+   "carte": {
+    "centre": "Convention de Genève de 1951",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Convention du 28 juillet 1951 relative au statut des réfugiés",
+       "Complétée par le protocole de New York de 1967"
+      ]
+     },
+     {
+      "t": "Notions clés",
+      "f": [
+       "Définition du réfugié : crainte fondée de persécution",
+       "Principe de non-refoulement",
+       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
+      ]
+     },
+     {
+      "t": "Actualité des 75 ans",
+      "f": [
+       "Prix Nansen du HCR, créé en 1954",
+       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
+       "Remise prévue le 8 décembre 2026 à Genève"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
+     "v": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires.",
+   "statut": "En cours",
+   "maj": "2026-12-13",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
+       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
+       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
+       "La Bulgarie ne doit que dix relocalisations",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
+      ]
+     },
+     {
+      "t": "Outils et seuils",
+      "f": [
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
+       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+      ]
+     },
+     {
+      "t": "Premiers engagements 2027",
+      "f": [
+       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
+       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
+       "Ces chiffres peuvent inclure d'autres formes d'appui",
+       "Avec les autres contributions, environ 62 % de la référence serait couverte"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
+       "L'Union a enregistré 669 000 demandes d'asile en 2025"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
+       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
+       "Conseil JAI du 3 décembre : baisse des entrées irrégulières et des demandes d'asile, pics aux Canaries et en Crète (communiqué de Léon Gloden)",
+       "Réadmission : examen individuel des pays tiers, Bangladesh jugé insuffisant ; mouvements secondaires aussi évoqués"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
+       "Savoir présenter avantages et limites de la solidarité flexible",
+       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
+     "v": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "route-atlantique-canaries",
+   "rubrique": "Union européenne",
+   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
+   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, une hausse de 552 % sur un an. Le 2 décembre, un nouveau drame est annoncé : après la dérive d'une pirogue partie du Sénégal et arrivée en Mauritanie, l'OIM compte 176 survivants et redoute plus de 100 victimes. Le 5 décembre, plus de 400 personnes sont arrivées en huit embarcations (six à El Hierro, deux à Lanzarote), après 729 arrivées à El Hierro la veille (Euronews). Selon le HCR, plus de 8 200 personnes sont arrivées aux Canaries en 12 jours de novembre, et l'OIM recense au moins 13 naufrages en 2026 (plus de 870 morts et disparus au 16 novembre, minimum).",
+   "statut": "En cours",
+   "maj": "2026-12-13",
+   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
+   "carte": {
+    "centre": "Route atlantique vers les Canaries",
+    "branches": [
+     {
+      "t": "Chiffres de novembre 2026",
+      "f": [
+       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
+       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
+       "Au moins 19 morts selon les informations disponibles",
+       "5 décembre : plus de 400 arrivées en huit embarcations ; 729 à El Hierro la veille (Euronews)",
+       "Selon la veille du 6 décembre, le gouvernement canarien recense 15 581 arrivées, +522 % sur un an, contre 17 788 sur toute l'année 2025 ; la période couverte et le taux (552 % cité plus haut) divergent selon les sources",
+       "Selon le HCR : plus de 8 200 arrivées en 12 jours de novembre, soit trois fois le total de novembre 2025"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
+       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre",
+       "OIM : au moins 13 naufrages en 2026 jusqu'au 16 novembre, plus de 870 morts et disparus (minimum)",
+       "Pirogue du 2 décembre : l'OIM ne confirme pas à ce stade un naufrage (ONU Info)"
+      ]
+     },
+     {
+      "t": "Pirogue partie de Bargny",
+      "f": [
+       "Départ le 19 novembre de Bargny, près de Dakar, avec environ 395 personnes à bord, vers les Canaries",
+       "Arrivée en détresse à Nouadhibou (Mauritanie), vivres et eau épuisés en quelques jours",
+       "176 survivants et plus de 100 victimes redoutées selon l'OIM ; plus de 220 disparus selon les autorités locales",
+       "Plus de 450 décès et disparitions sur la route depuis le début de l'année (OIM), bilan jugé sous-évalué",
+       "Le 5 décembre, le président Bassirou Diomaye Faye se rend à Bargny ; le bilan reste incertain (voir le sujet Sénégal)"
+      ]
+     },
+     {
+      "t": "Réponses politiques",
+      "f": [
+       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
+       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
+       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
+       "Articuler gestion des frontières, sauvetage en mer et accès à la protection",
+       "Seul un examen individuel distingue les besoins de protection ; attribuer les bilans provisoires à leur source"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-29",
+     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "729 personnes arrivent à El Hierro en une journée (Euronews).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Plus de 400 migrants arrivent aux Canaries en huit embarcations : six à El Hierro, deux à Lanzarote.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Selon ONU Info, plus de 100 migrants seraient morts de faim et de soif lors d'une traversée vers les Canaries ; l'OIM ne confirme pas à ce stade un naufrage. Le HCR compte plus de 8 200 arrivées en 12 jours de novembre.",
+     "v": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "route-libye-crete",
+   "rubrique": "Union européenne",
+   "titre": "Route Libye–Crète : arrivées massives et naufrages au sud de la Grèce",
+   "resume": "Plus de 1 100 personnes ont débarqué en Crète et sur l'îlot de Gavdos entre le 27 et le 28 novembre 2026, selon les garde-côtes grecs, et deux migrants sont morts. Plus de 23 000 personnes ont rejoint la Crète et les îles voisines depuis le début de 2026.",
+   "statut": "En cours",
+   "maj": "2026-12-13",
+   "enjeu": "La Grèce figure parmi les États sous pression qui bénéficieront du mécanisme de solidarité du Pacte en 2027. Ces flux se traduisent ensuite en demandes d'asile, reprises Dublin ou relocalisations, et posent la question de l'identification précoce des vulnérabilités, notamment des mineurs.",
+   "carte": {
+    "centre": "Route Libye–Crète",
+    "branches": [
+     {
+      "t": "Chiffres",
+      "f": [
+       "Plus de 1 100 arrivées en Crète et à Gavdos du 27 au 28 novembre 2026 (garde-côtes grecs)",
+       "Plus de 23 000 arrivées en Crète et îles voisines depuis début 2026",
+       "Au moins 22 morts début novembre 2026 sur cette route"
+      ]
+     },
+     {
+      "t": "Opérations de secours",
+      "f": [
+       "Gavdos : deux personnes mortes, 41 mises en sécurité, avec Frontex et un navire privé",
+       "102 personnes, dont 16 femmes et cinq mineurs, conduites au port d'Héraklion"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Garde-côtes grecs",
+       "Frontex",
+       "L'OIM alerte sur la faiblesse des capacités de recherche et de sauvetage"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Lien avec la solidarité du Pacte, dont la Grèce bénéficiera en 2027",
+       "Suites possibles : demandes d'asile, reprises Dublin, relocalisations",
+       "Identifier tôt les personnes vulnérables, notamment les mineurs"
+      ]
+     },
+     {
+      "t": "Droits des migrants en Libye",
+      "f": [
+       "Rapport de février 2026 du HCDH et de la mission des Nations unies en Libye : enlèvements, torture, extorsion",
+       "Prix Nansen 2026 du HCR décerné à Tarek Lamloum, défenseur libyen des droits humains (remise prévue le 8 décembre)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-28",
+     "t": "Plus de 1 100 migrants arrivent en Crète et à Gavdos en un peu plus de 24 heures ; deux personnes meurent lors d'un sauvetage à Gavdos.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "ONU Info rappelle un rapport de février 2026 du HCDH et de la mission des Nations unies en Libye décrivant enlèvements, torture et extorsion contre les migrants, à l'occasion du prix Nansen 2026 décerné à un défenseur libyen.",
+     "v": "2026-12-13"
+    }
+   ]
+  },
   {
    "id": "fonction-publique-remunerations",
    "rubrique": "Fonction publique et État",
@@ -239,143 +731,6 @@
     {
      "d": "2026-12-12",
      "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
-     "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
-       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
-       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
-       "La Bulgarie ne doit que dix relocalisations",
-       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
-      ]
-     },
-     {
-      "t": "Outils et seuils",
-      "f": [
-       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
-       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
-      ]
-     },
-     {
-      "t": "Premiers engagements 2027",
-      "f": [
-       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
-       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
-       "Ces chiffres peuvent inclure d'autres formes d'appui",
-       "Avec les autres contributions, environ 62 % de la référence serait couverte"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
-       "L'Union a enregistré 669 000 demandes d'asile en 2025"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
-       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
-       "Schengen (3 décembre) : baisse des entrées irrégulières et des demandes d'asile ; pics aux Canaries et en Crète",
-       "Commission : coopération du Bangladesh en matière de réadmission jugée insuffisante, sans décision signalée"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
-       "Savoir présenter avantages et limites de la solidarité flexible",
-       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
      "v": "2026-12-12"
     }
    ]
@@ -811,130 +1166,6 @@
      "d": "2026-12-08",
      "t": "Au dialogue préparatoire de Genève (7-8 décembre), le Tchad est désigné co-organisateur du Forum mondial des réfugiés de 2027, avec la Suisse comme hôte.",
      "v": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "id": "budget-2027-mission-immigration-asile-integration",
-   "rubrique": "Finances publiques",
-   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le 5 décembre 2026, le Sénat a adopté, lors de l'examen de la mission « Immigration, asile et intégration », deux amendements de réduction (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 30 M€ sur l'hébergement des déboutés), soit environ 109 M€. Le 2 décembre, il avait retiré 15 M€ à la justice administrative (CNDA). Le texte doit encore passer en commission mixte paritaire, avec une échéance fixée au 17 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile : l'attaché doit connaître le circuit budgétaire de la LOLF et savoir articuler moyens (crédits, emplois), activité (demandes, délais) et performance (indicateurs du programme 303).",
-   "carte": {
-    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
-    "branches": [
-     {
-      "t": "Calendrier",
-      "f": [
-       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
-       "Explications de vote et scrutin public sur l'ensemble du PLF au Sénat annoncés le 9 décembre à 16 h 30",
-       "Ensuite : commission mixte paritaire, échéance fixée au 17 décembre ; vote d'une chambre ≠ droit applicable"
-      ]
-     },
-     {
-      "t": "Rapport spécial du Sénat",
-      "f": [
-       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
-       "Crédits de paiement de la mission en baisse de 2 %",
-       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
-       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
-      ]
-     },
-     {
-      "t": "Vote du 5 décembre",
-      "f": [
-       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
-       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ pour l'OFPRA, 69 M€ pour l'accueil des demandeurs",
-       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
-       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
-       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger"
-      ]
-     },
-     {
-      "t": "Amendement sur la justice administrative",
-      "f": [
-       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
-       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
-       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
-      ]
-     },
-     {
-      "t": "Contenu",
-      "f": [
-       "Programme 303 « Immigration et asile »",
-       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
-       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
-       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
-       "Relier les moyens votés aux délais d'instruction",
-       "Articuler moyens, activité et performance (indicateurs du programme 303)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Sénat vote deux réductions de crédits : 79 M€ sur l'asile, dont 10 M€ pour l'OFPRA (192 voix contre 151), et 30 M€ sur l'hébergement des déboutés (201 voix contre 127), soit environ 109 M€.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
-     "v": "2026-12-10"
     }
    ]
   },
@@ -1738,90 +1969,6 @@
    ]
   },
   {
-   "id": "route-atlantique-canaries",
-   "rubrique": "Union européenne",
-   "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
-   "resume": "Selon le gouvernement canarien, 15 581 personnes sont arrivées aux Canaries en novembre 2026, une hausse de 552 % sur un an. Le 2 décembre, un nouveau drame est annoncé : après la dérive d'une pirogue partie du Sénégal et arrivée en Mauritanie, l'OIM compte 176 survivants et redoute plus de 100 victimes. Le 5 décembre, plus de 400 personnes sont arrivées en huit embarcations (six à El Hierro, deux à Lanzarote), après 729 arrivées à El Hierro la veille (Euronews).",
-   "statut": "En cours",
-   "maj": "2026-12-06",
-   "enjeu": "Comme la route Libye–Crète, la route atlantique illustre la pression sur les États de première ligne et la solidarité prévue par le Pacte sur la migration et l'asile ; elle annonce des demandes d'asile venant notamment d'Afrique de l'Ouest.",
-   "carte": {
-    "centre": "Route atlantique vers les Canaries",
-    "branches": [
-     {
-      "t": "Chiffres de novembre 2026",
-      "f": [
-       "15 581 arrivées en trente jours, la grande majorité à El Hierro (gouvernement canarien)",
-       "Hausse de 552 % par rapport à novembre 2025, pour 163 embarcations",
-       "Au moins 19 morts selon les informations disponibles",
-       "5 décembre : plus de 400 arrivées en huit embarcations ; 729 à El Hierro la veille (Euronews)",
-       "Selon la veille du 6 décembre, le gouvernement canarien recense 15 581 arrivées, +522 % sur un an, contre 17 788 sur toute l'année 2025 ; la période couverte et le taux (552 % cité plus haut) divergent selon les sources"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "« Mois le plus tragique en 32 ans » selon le porte-parole Alfonso Cabello",
-       "14 migrants inhumés au cimetière d'El Hierro le 29 novembre"
-      ]
-     },
-     {
-      "t": "Pirogue partie de Bargny",
-      "f": [
-       "Départ le 19 novembre de Bargny, près de Dakar, avec environ 395 personnes à bord, vers les Canaries",
-       "Arrivée en détresse à Nouadhibou (Mauritanie), vivres et eau épuisés en quelques jours",
-       "176 survivants et plus de 100 victimes redoutées selon l'OIM ; plus de 220 disparus selon les autorités locales",
-       "Plus de 450 décès et disparitions sur la route depuis le début de l'année (OIM), bilan jugé sous-évalué",
-       "Le 5 décembre, le président Bassirou Diomaye Faye se rend à Bargny ; le bilan reste incertain (voir le sujet Sénégal)"
-      ]
-     },
-     {
-      "t": "Réponses politiques",
-      "f": [
-       "Fernando Clavijo, président canarien, demande une réunion avec Ursula von der Leyen",
-       "Visite aux Canaries du vice-président exécutif Raffaele Fitto, prévue le 3 décembre, reportée"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Pression sur les États de première ligne et solidarité prévue par le Pacte",
-       "Flux annonçant des demandes d'asile venant notamment d'Afrique de l'Ouest",
-       "Articuler gestion des frontières, sauvetage en mer et accès à la protection",
-       "Seul un examen individuel distingue les besoins de protection ; attribuer les bilans provisoires à leur source"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-29",
-     "t": "Quatorze migrants sont inhumés au cimetière d'El Hierro.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le gouvernement canarien annonce 15 581 arrivées en novembre, mois « le plus tragique en 32 ans », et demande une réunion avec la présidente de la Commission européenne.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Un drame est annoncé après l'arrivée en détresse à Nouadhibou d'une pirogue partie le 19 novembre de Bargny (Sénégal) : l'OIM compte 176 survivants et redoute plus de 100 victimes.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "729 personnes arrivent à El Hierro en une journée (Euronews).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Plus de 400 migrants arrivent aux Canaries en huit embarcations : six à El Hierro, deux à Lanzarote.",
-     "v": "2026-12-06"
-    }
-   ]
-  },
-  {
    "id": "senegal-pirogue-rapatriements-dakhla",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Sénégal : pirogue disparue et rapatriement depuis Dakhla",
@@ -2194,58 +2341,6 @@
      "d": "2026-11-30",
      "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
      "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "route-libye-crete",
-   "rubrique": "Union européenne",
-   "titre": "Route Libye–Crète : arrivées massives et naufrages au sud de la Grèce",
-   "resume": "Plus de 1 100 personnes ont débarqué en Crète et sur l'îlot de Gavdos entre le 27 et le 28 novembre 2026, selon les garde-côtes grecs, et deux migrants sont morts. Plus de 23 000 personnes ont rejoint la Crète et les îles voisines depuis le début de 2026.",
-   "statut": "En cours",
-   "maj": "2026-11-29",
-   "enjeu": "La Grèce figure parmi les États sous pression qui bénéficieront du mécanisme de solidarité du Pacte en 2027. Ces flux se traduisent ensuite en demandes d'asile, reprises Dublin ou relocalisations, et posent la question de l'identification précoce des vulnérabilités, notamment des mineurs.",
-   "carte": {
-    "centre": "Route Libye–Crète",
-    "branches": [
-     {
-      "t": "Chiffres",
-      "f": [
-       "Plus de 1 100 arrivées en Crète et à Gavdos du 27 au 28 novembre 2026 (garde-côtes grecs)",
-       "Plus de 23 000 arrivées en Crète et îles voisines depuis début 2026",
-       "Au moins 22 morts début novembre 2026 sur cette route"
-      ]
-     },
-     {
-      "t": "Opérations de secours",
-      "f": [
-       "Gavdos : deux personnes mortes, 41 mises en sécurité, avec Frontex et un navire privé",
-       "102 personnes, dont 16 femmes et cinq mineurs, conduites au port d'Héraklion"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Garde-côtes grecs",
-       "Frontex",
-       "L'OIM alerte sur la faiblesse des capacités de recherche et de sauvetage"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Lien avec la solidarité du Pacte, dont la Grèce bénéficiera en 2027",
-       "Suites possibles : demandes d'asile, reprises Dublin, relocalisations",
-       "Identifier tôt les personnes vulnérables, notamment les mineurs"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-28",
-     "t": "Plus de 1 100 migrants arrivent en Crète et à Gavdos en un peu plus de 24 heures ; deux personnes meurent lors d'un sauvetage à Gavdos.",
-     "v": "2026-11-29"
     }
    ]
   },
