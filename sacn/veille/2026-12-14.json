@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-14",
+ "titre": "Budget 2027 : 49.3 attendu, État local en suspens et tensions internationales",
+ "chapo": "Le budget 2027 repart en nouvelle lecture à l'Assemblée après l'échec de la CMP, avec un 49.3 attendu et le risque d'une loi spéciale. La proposition de loi sur l'État local, centrée sur les préfets, a été interrompue en séance le 10 décembre. À l'international, l'UE prépare une proposition de cessez-le-feu énergétique en Ukraine et les tensions persistent au Moyen-Orient.",
+ "chiffres": [
+  {
+   "valeur": "18-19 déc.",
+   "libelle": "dates visées par l'exécutif pour la lecture définitive du budget"
+  },
+  {
+   "valeur": "31 déc.",
+   "libelle": "date limite avant recours à une loi spéciale"
+  },
+  {
+   "valeur": "4,8 %",
+   "libelle": "hausse de la production industrielle chinoise sur un an en novembre"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Budget 2027 : nouvelle lecture à l'Assemblée, 49.3 attendu et menace d'une loi spéciale",
+   "resume": "La commission mixte paritaire (CMP, réunion de députés et de sénateurs) sur le projet de loi de finances (PLF) pour 2027 a échoué le 9 décembre 2026. Le texte repart donc en nouvelle lecture à l'Assemblée nationale. Selon Legifiscal et Public Sénat, le Premier ministre devrait recourir à l'article 49.3 de la Constitution sur la seconde partie du PLF, et les motions de censure correspondantes seraient discutées le lundi 14 décembre. Viendraient ensuite une nouvelle lecture au Sénat puis une lecture définitive à l'Assemblée, que l'exécutif viserait les 18 ou 19 décembre. Faute de loi de finances promulguée au 31 décembre, une loi spéciale prendrait le relais, comme à la fin de 2024 et de 2025.",
+   "enjeu": "Un SA doit savoir expliquer le calendrier budgétaire et ses aléas : sans budget voté, la loi spéciale autorise seulement la perception des impôts et la continuité des services. Pour un service, cela signifie des crédits reconduits a minima et des engagements de dépenses à prioriser en début d'année.",
+   "sources": [
+    {
+     "nom": "Public Sénat, décembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+    },
+    {
+     "nom": "Legifiscal, décembre 2026",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le PLF est voté chaque automne en application de la loi organique relative aux lois de finances (LOLF). Le 4 novembre 2026, l'Assemblée a rejeté la première partie du texte, entraînant le rejet de l'ensemble en première lecture. Le Sénat a ensuite examiné le projet, puis la CMP du 9 décembre 2026 a échoué. La procédure se poursuit par une nouvelle lecture.",
+    "acteurs": [
+     "Gouvernement : engage sa responsabilité par l'article 49.3",
+     "Assemblée nationale : nouvelle lecture, motions de censure, lecture définitive",
+     "Sénat : examen en nouvelle lecture",
+     "Commission mixte paritaire : tente un texte de compromis entre les deux chambres",
+     "Conseil constitutionnel : contrôle éventuel de la loi avant promulgation"
+    ],
+    "notions": [
+     {
+      "terme": "Article 49.3",
+      "def": "Procédure par laquelle le Gouvernement engage sa responsabilité sur un texte, adopté sauf si une motion de censure est votée."
+     },
+     {
+      "terme": "Loi spéciale",
+      "def": "Loi de courte durée autorisant à percevoir les impôts existants et à continuer les services quand le budget n'est pas promulgué à temps (article 45 de la LOLF)."
+     },
+     {
+      "terme": "Lecture définitive",
+      "def": "Dernier mot donné à l'Assemblée nationale après l'échec de la CMP et de la nouvelle lecture."
+     }
+    ],
+    "analyse": "Pour un cadre intermédiaire, l'incertitude budgétaire retarde la programmation des dépenses, des marchés et des recrutements. Il faut préparer des scénarios de gestion en début d'année (crédits limités, priorités), informer les équipes et sécuriser les engagements juridiques. La continuité du service aux usagers reste l'objectif.",
+    "situation": {
+     "cas": "Secrétaire administratif en préfecture, vous gérez le budget de fonctionnement du bureau. À la mi-décembre, on vous annonce qu'une loi spéciale sera sans doute nécessaire en janvier. Que faites-vous ?",
+     "demarche": [
+      "Recenser les dépenses obligatoires et celles qui peuvent attendre",
+      "Prendre contact avec le service gestionnaire (secrétariat général) sur les règles de la loi spéciale",
+      "Prioriser les engagements avant la fin de l'exercice",
+      "Informer le chef de bureau et les agents concernés",
+      "Suivre la publication du texte et ajuster le plan de dépenses"
+     ]
+    },
+    "questions": [
+     "Que se passe-t-il si le budget n'est pas voté avant le 31 décembre ?",
+     "Expliquez la différence entre le 49.3 et une motion de censure.",
+     "Comment gérer un service en période d'incertitude budgétaire ?"
+    ],
+    "themes": [
+     "T01",
+     "T10"
+    ]
+   }
+  },
+  {
+   "theme": "Administration de l'État",
+   "titre": "État local : la proposition de loi sur le rôle des préfets interrompue en séance",
+   "resume": "La proposition de loi « visant à améliorer l'efficacité de l'État au niveau local », déposée le 27 octobre 2026 par la députée Blandine Brocard, a été adoptée par la commission des lois de l'Assemblée le 1er décembre 2026. Elle reprend l'idée d'un pouvoir général de dérogation des préfets, après le retrait en 2026 du projet de loi sur l'État local ; le volet sur l'Ademe a été retiré. Examinée en séance publique le 10 décembre, elle n'a pas pu aller jusqu'au vote final, selon Acteurs publics. Un amendement adopté en commission sur la responsabilité pénale du préfet figure parmi les points débattus.",
+   "enjeu": "L'État territorial est un thème central pour un SA en préfecture : place du préfet, services déconcentrés, marges d'adaptation de la norme. Retenez que le texte n'est pas adopté à ce stade et que son sort reste à suivre.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, décembre 2026",
+     "url": "https://acteurspublics.fr/articles/recentree-sur-les-prefets-apres-le-retrait-du-volet-ademe-la-reforme-de-letat-local-obtient-un-premier-feu-vert-a-lassemblee/"
+    },
+    {
+     "nom": "Assemblée nationale, proposition de loi n° 3414",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3414.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Administration de l'État",
+   "titre": "Cour des comptes : l'organisation du ministère des Armées jugée trop complexe",
+   "resume": "Dans un rapport publié le lundi 30 novembre 2026, la Cour des comptes estime que l'organisation du ministère des Armées est trop complexe pour répondre aux nouveaux défis militaires, et appelle à simplifier la machine administrative, selon Acteurs publics. Le rapport s'inscrit dans les travaux de la Cour sur l'efficacité des administrations de l'État. L'actualité date de quelques jours et a été relayée le 1er décembre.",
+   "enjeu": "Un SA doit connaître le rôle de la Cour des comptes (contrôle, évaluation, recommandations) et savoir que la simplification d'organisation est un enjeu récurrent de l'administration. À l'oral, citer une recommandation de la Cour montre une culture de gestionnaire.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, 1er décembre 2026",
+     "url": "https://acteurspublics.fr/articles/ministere-des-armees-la-cour-des-comptes-appelle-a-simplifier-la-machine-administrative/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : l'UE prépare une proposition de cessez-le-feu énergétique",
+   "resume": "Selon le média Eurointegration, daté du 8 décembre 2026, les dirigeants de l'Union européenne devraient proposer un cessez-le-feu énergétique comme première étape vers la fin de la guerre menée par la Russie contre l'Ukraine. Le média précise que les conclusions des sommets européens de mars, juin et octobre 2026 ne contenaient pas d'appel spécifique de ce type, même si le Conseil européen avait demandé à la Russie d'accepter un cessez-le-feu. La question de la représentation de l'Europe dans les pourparlers de paix avait déjà dominé le sommet informel de Dublin en novembre 2026, selon Euronews.",
+   "enjeu": "Retenez la méthode : l'UE agit par conclusions du Conseil européen et décisions du Conseil. Pour les administrations, les crises énergétiques et sécuritaires ont des effets sur les prix, la continuité d'activité et l'accueil des déplacés.",
+   "sources": [
+    {
+     "nom": "Eurointegration, 8 décembre 2026",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/8/7251642/"
+    },
+    {
+     "nom": "Euronews, 13 novembre 2026",
+     "url": "https://fr.euronews.com/2026/11/13/les-dirigeants-de-lue-reunis-a-dublin-cherchent-qui-representera-leurope-aux-pourparlers-d"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Moyen-Orient : frappes houthies sur Riyad, CPI et crise d'Ormuz",
+   "resume": "Selon franceinfo, une tour emblématique de Riyad (Arabie saoudite) a été touchée par une frappe houthie, trois jours après une autre frappe des combattants houthis du Yémen sur une autre tour de la capitale saoudienne. Le média évoque aussi une crise dans le détroit d'Ormuz. La Cour pénale internationale (CPI) a rejeté une demande israélienne visant à freiner l'enquête liée à la guerre à Gaza. Côté économique, la production industrielle chinoise a progressé de 4,8 % sur un an en novembre, son plus bas niveau depuis août 2024, selon la même source.",
+   "enjeu": "Retenez les grandes lignes : sécurité des routes maritimes, énergie, justice internationale. Pour la France, les enjeux sont les prix de l'énergie, la protection des ressortissants et la gestion de crise par les ministères.",
+   "sources": [
+    {
+     "nom": "franceinfo, rubrique Monde, décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/2.html"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le budget n'est pas voté au 1er janvier et une loi spéciale s'applique. Secrétaire administratif, comment organisez-vous la gestion de votre bureau pour garantir la continuité du service aux usagers ?",
+ "genere": "2026-12-14T08:00:00+01:00"
+}
