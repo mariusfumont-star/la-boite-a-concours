@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-14",
+ "titre": "Budget 2027 : postes d'enseignants, bâti universitaire, IA au lycée et sommet européen",
+ "chapo": "Le budget 2027 reste en discussion au Parlement, avec le rétablissement des postes d'enseignants en commission et un amendement du Sénat sur le bâti universitaire. Le programme d'IA pour la classe de seconde est attendu en décembre. Au niveau européen, le Conseil européen des 17-18 décembre doit se pencher sur le budget 2028-2034 et le financement de l'Ukraine.",
+ "chiffres": [
+  {
+   "valeur": "1 588",
+   "libelle": "postes d'enseignants titulaires supprimés dans le PLF initial 2027 (rétablis en commission)"
+  },
+  {
+   "valeur": "200 M€",
+   "libelle": "amendement voté au Sénat le 8 décembre pour le bâti universitaire (30 M€ versés en 2027)"
+  },
+  {
+   "valeur": "45 Md€",
+   "libelle": "prêt à l'Ukraine pour 2027 en discussion au niveau européen"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Éducation nationale",
+   "titre": "PLF 2027 : l'Éducation nationale, premier budget de l'État, et le débat sur les 1 588 postes d'enseignants",
+   "resume": "Le projet de loi de finances (PLF) pour 2027 a été présenté le 1er octobre 2026. Selon la presse spécialisée, la mission Enseignement scolaire atteindrait environ 64 milliards d'euros hors pensions, soit une hausse d'environ 1,2 milliard d'euros à périmètre constant par rapport à 2026. Le texte initial prévoyait le retrait de 1 588 postes d'enseignants titulaires, dont 1 250 dans le public, et 100 postes d'AESH supplémentaires. En commission, les députés ont ensuite rétabli ces postes (AEF info). La version définitive du budget n'est pas confirmée à ce jour.",
+   "enjeu": "Un attaché doit savoir lire un budget par mission et programme (LOLF) et distinguer crédits, emplois et plafond d'emplois. Il doit aussi comprendre que le débat parlementaire modifie le projet du gouvernement, et que la situation budgétaire reste mouvante tant que la loi n'est pas promulguée.",
+   "sources": [
+    {
+     "nom": "AEF info",
+     "url": "https://www.aefinfo.fr/depeche/759073-plf-2027-en-commission-les-deputes-retablissent-les-postes-denseignants"
+    },
+    {
+     "nom": "La Gazette des communes",
+     "url": "https://www.lagazettedescommunes.com/club-education-et-vie-scolaire/politiques-educatives/plf-2027-12-milliard-deuros-de-plus-pour-leducation-nationale-1-588-postes-denseignants-en-moins.W4PKMLDHSZDLPNVC7O5ZTS53OU.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le budget de l'État est voté chaque année en loi de finances, selon la loi organique relative aux lois de finances (LOLF). Le PLF 2027 a été présenté le 1er octobre 2026. L'enseignement scolaire est la première mission du budget de l'État. Le texte a évolué en commission à l'Assemblée nationale, qui a rétabli des postes d'enseignants. Le résultat final reste à vérifier au Journal officiel.",
+    "acteurs": [
+     "Gouvernement : prépare et défend le projet de loi de finances.",
+     "Parlement : amende, vote la loi de finances (Assemblée nationale et Sénat).",
+     "Ministre de l'Éducation nationale : défend la mission devant les commissions.",
+     "Recteurs et DRH académiques : répartissent les moyens et suivent les emplois.",
+     "Syndicats : portent les revendications sur les postes et le point d'indice."
+    ],
+    "notions": [
+     {
+      "terme": "Mission, programme, action",
+      "def": "Découpage du budget de l'État issu de la LOLF : une mission regroupe des programmes, eux-mêmes divisés en actions."
+     },
+     {
+      "terme": "Plafond d'emplois",
+      "def": "Nombre maximal d'emplois (en équivalents temps plein travaillés) qu'un ministère peut rémunérer dans l'année."
+     },
+     {
+      "terme": "Titre 2",
+      "def": "Crédits de personnel (salaires et cotisations) d'un programme."
+     }
+    ],
+    "analyse": "Le budget de l'Éducation nationale est surtout composé de dépenses de personnel : toute évolution des emplois a donc des effets immédiats sur la carte scolaire et la gestion des ressources humaines. Pour un cadre, l'enjeu est de piloter la répartition des moyens entre territoires dans un cadre contraint, tout en anticipant les arbitrages encore à venir au Parlement.",
+    "situation": {
+     "cas": "Attaché au rectorat, vous préparez la répartition des emplois entre départements alors que le budget n'est pas définitivement voté. Comment procédez-vous ?",
+     "demarche": [
+      "Identifier les hypothèses budgétaires possibles (texte initial, texte amendé).",
+      "Construire des scénarios de répartition avec les indicateurs sociaux et démographiques.",
+      "Échanger avec les directions départementales et les chefs d'établissement.",
+      "Préparer la présentation aux instances de dialogue social.",
+      "Ajuster après la promulgation de la loi de finances."
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que la LOLF et que change-t-elle pour un gestionnaire ?",
+     "Comment un recteur répartit-il les emplois entre départements ?"
+    ],
+    "themes": [
+     "T08",
+     "T14",
+     "T12"
+    ]
+   }
+  },
+  {
+   "theme": "Enseignement supérieur",
+   "titre": "Universités : le Sénat vote 200 millions d'euros pour le bâti, dont 30 millions effectivement versés en 2027",
+   "resume": "Le 8 décembre 2026, le Sénat a adopté un amendement du gouvernement prévoyant 200 millions d'euros pour la rénovation des bâtiments universitaires dans le PLF 2027. Selon L'Express Éducation, seuls 30 millions d'euros seraient réellement versés en 2027 (le reste relevant de crédits d'engagement, payés les années suivantes). Les présidents d'université réclament un milliard d'euros par an dès 2028. Le rapport sénatorial sur la mission Recherche et enseignement supérieur relève aussi que seulement 13 millions d'euros sont prévus pour la loi de programmation de la recherche.",
+   "enjeu": "Il faut savoir distinguer autorisations d'engagement et crédits de paiement, pour comprendre l'écart entre un montant annoncé et un montant versé. Le patrimoine immobilier universitaire est un sujet de gestion important, lié à l'autonomie des universités (loi LRU, devenue loi du 10 août 2007).",
+   "sources": [
+    {
+     "nom": "L'Express Éducation",
+     "url": "https://lexpress-education.com/actualites/senat-voter-200-millions-renover-universites/"
+    },
+    {
+     "nom": "Sénat – rapport sur la mission Recherche et enseignement supérieur (PLF 2027)",
+     "url": "https://www.senat.fr/rap/l26-156-324/l26-156-324_mono.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Éducation nationale",
+   "titre": "Intelligence artificielle en seconde : un programme attendu en décembre pour la rentrée 2027",
+   "resume": "Le Premier ministre a annoncé le 19 juin 2026 un enseignement obligatoire à l'intelligence artificielle (IA) pour tous les élèves de seconde, à raison d'une heure par semaine à partir de la rentrée 2027. Il sera intégré à l'enseignement de sciences numériques et technologie. Le ministre Édouard Geffray a saisi le Conseil supérieur des programmes (CSP). Selon la presse, le programme devait être prêt en décembre 2026 ; sa publication n'est pas confirmée à ce jour. L'année 2026-2027 doit servir à former les enseignants.",
+   "enjeu": "Ce sujet illustre la façon dont un programme national est préparé (CSP, publication au Bulletin officiel) puis déployé (formation, moyens). Un attaché doit en retenir le calendrier et les besoins de pilotage académique : formation des enseignants et équipements.",
+   "sources": [
+    {
+     "nom": "Studyrama",
+     "url": "https://www.studyrama.com/formations/specialites/intelligence-artificielle-ia/ia-enseignement-obligatoire-lycee"
+    },
+    {
+     "nom": "Thotis",
+     "url": "https://thotismedia.com/rentree-2026-annonces-edouard-geffray/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Conseil européen des 17-18 décembre : budget 2028-2034 de l'UE et financement de l'Ukraine toujours en suspens",
+   "resume": "Les dirigeants des 27 se réunissent les 17 et 18 décembre 2026. Le sommet de fin novembre s'était achevé sans accord sur le prochain cadre financier pluriannuel (2028-2034) ni sur un prêt de 45 milliards d'euros pour l'Ukraine en 2027. Selon une analyse publiée le 10 décembre, la discussion sur le cadre financier pourrait être reportée à un Conseil européen de mi-janvier. Le chancelier allemand Friedrich Merz a conditionné un accord budgétaire à une participation de tous les États membres au financement de l'Ukraine. Les positions restent divisées.",
+   "enjeu": "Un attaché doit connaître le fonctionnement du Conseil européen et la logique du cadre financier pluriannuel, qui détermine aussi les financements européens de l'éducation et de la recherche, dont Erasmus+ et Horizon Europe. Il doit aussi mesurer l'effet de la guerre en Ukraine sur la France (accueil d'élèves et d'étudiants, coopération scientifique).",
+   "sources": [
+    {
+     "nom": "Euronews",
+     "url": "https://www.euronews.com/2026/11/26/eu-budget-and-ukraine-aid-headed-for-collision-at-turbulent-summit"
+    },
+    {
+     "nom": "New Union Post",
+     "url": "https://newunionpost.eu/2026/12/10/eu-budget-ukraine-european-council-2027/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le budget de l'Éducation nationale est le premier budget de l'État : comment, en tant qu'attaché, répartiriez-vous des moyens contraints entre territoires tout en garantissant l'équité ?",
+ "genere": "2026-12-14T08:30:00+01:00"
+}
