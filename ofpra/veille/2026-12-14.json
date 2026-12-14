@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-14",
+ "titre": "Demande d'asile dans l'UE ; transposition du Pacte ; motions de censure sur le budget ; Syrie, deux ans après Assad",
+ "chapo": "Au premier semestre 2026, l'UE+ a enregistré environ 332 000 demandes d'asile (-17 %), la France restant le premier pays de demande avec 69 000. Le 11 décembre, l'Assemblée a rejeté deux motions de censure sur le budget de la Sécurité sociale, puis le Gouvernement a engagé le 49.3 sur les recettes du budget de l'État. En Syrie, près de 4 millions de personnes sont rentrées en deux ans, mais 15,6 millions ont encore besoin d'aide.",
+ "chiffres": [
+  {
+   "valeur": "332 000",
+   "libelle": "demandes de protection internationale dans l'UE+ au premier semestre 2026 (-17 %)"
+  },
+  {
+   "valeur": "69 000",
+   "libelle": "demandes d'asile en France au premier semestre 2026"
+  },
+  {
+   "valeur": "31 %",
+   "libelle": "taux de reconnaissance en première instance dans l'UE+"
+  },
+  {
+   "valeur": "15,6 millions",
+   "libelle": "personnes ayant besoin d'aide humanitaire en Syrie"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Asile et protection",
+   "titre": "Demande d'asile dans l'Union européenne : 332 000 demandes au premier semestre 2026, la France première destination",
+   "resume": "Dans son bilan de mi-année publié le 10 septembre 2026, l'Agence de l'Union européenne pour l'asile (AUAA) recense environ 332 000 demandes de protection internationale dans l'UE+ au premier semestre 2026. C'est 17 % de moins qu'un an plus tôt et le plus bas niveau pour un premier semestre depuis 2021. Les Afghans déposent 39 000 demandes (-7 %), les Vénézuéliens 33 000 (en baisse d'environ un tiers, dont 93 % en Espagne) et les Bangladais 20 000 (+13 %). Le taux de reconnaissance en première instance est de 31 % dans l'UE+. La France reçoit 69 000 demandes, soit environ un cinquième du total, devant l'Italie (66 000), l'Espagne (55 000) et l'Allemagne (55 000).",
+   "enjeu": "Ces ordres de grandeur sont à connaître pour une note : baisse européenne, mais France première destination. Distinguez toujours le niveau de l'UE+ de celui de la France et citez la source et la période. À l'oral, montrez que la baisse des demandes ne diminue pas mécaniquement la charge d'instruction, qui dépend des stocks et de la complexité des dossiers.",
+   "sources": [
+    {
+     "nom": "AUAA, 10 septembre 2026",
+     "url": "https://www.euaa.europa.eu/news-events/eu-asylum-applications-continued-decline-first-half-2026"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "L'AUAA publie chaque année un rapport sur l'asile et des bilans de situation en cours d'année. La baisse des demandes dans l'UE+ dure depuis fin 2024, selon l'Agence, qui l'attribue à une autre composition des nationalités, à la transition fragile en Syrie et à la coopération avec les pays d'origine et de transit. La France reste le premier pays de demande au premier semestre 2026.",
+    "acteurs": [
+     "AUAA : collecte et publie les statistiques de l'asile dans l'UE+ et soutient les États membres",
+     "OFPRA : instruit en première instance les demandes déposées en France",
+     "CNDA : juge les recours contre les décisions de l'OFPRA",
+     "Ministère de l'Intérieur : pilote la politique d'asile et l'accueil",
+     "Haut-Commissariat des Nations unies pour les réfugiés (HCR) : suit les mouvements et les besoins de protection"
+    ],
+    "notions": [
+     {
+      "terme": "UE+",
+      "def": "Ensemble formé des 27 États membres de l'Union européenne, de la Norvège et de la Suisse, utilisé par l'AUAA pour ses statistiques."
+     },
+     {
+      "terme": "Taux de reconnaissance en première instance",
+      "def": "Part des décisions de première instance qui accordent une protection (statut de réfugié ou protection subsidiaire) parmi l'ensemble des décisions rendues."
+     },
+     {
+      "terme": "Protection internationale",
+      "def": "Ensemble formé du statut de réfugié et de la protection subsidiaire."
+     }
+    ],
+    "analyse": "Une baisse des demandes en Europe n'allège pas automatiquement l'activité de l'OFPRA, qui doit aussi traiter les dossiers en stock et appliquer les nouvelles procédures du Pacte. Les nationalités les plus représentées orientent les besoins en information sur les pays d'origine, en langues et en formation des agents. Ces statistiques servent aussi d'argument dans les débats budgétaires sur les moyens de l'Office.",
+    "situation": {
+     "cas": "Attaché à l'OFPRA, vous préparez pour votre chef de division une note de synthèse sur l'évolution de la demande d'asile en Europe.",
+     "demarche": [
+      "Rassembler les chiffres de l'AUAA et ceux de l'OFPRA en précisant périmètre et période",
+      "Distinguer la tendance européenne de la situation française",
+      "Identifier les nationalités qui évoluent et leurs conséquences pour l'instruction",
+      "Présenter les limites de l'interprétation (chiffres provisoires, effet de la composition des flux)",
+      "Proposer deux ou trois points d'attention à la hiérarchie"
+     ]
+    },
+    "questions": [
+     "Que vous apprennent les chiffres de la demande d'asile en Europe sur la place de la France ?",
+     "Pourquoi un taux de reconnaissance ne se compare-t-il pas sans précaution d'un pays à l'autre ?"
+    ],
+    "themes": [
+     "T08",
+     "T10"
+    ]
+   }
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : la transposition du Pacte sur la migration et l'asile par ordonnances",
+   "resume": "Le 20 mai 2026, le Sénat a adopté un projet de loi d'habilitation autorisant le Gouvernement à transposer le Pacte par ordonnances. Le texte comporte un article unique ; la commission des lois a supprimé la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée. Le ministre de l'Intérieur, Laurent Nuñez, a reconnu que la date du 12 juin 2026, à laquelle la plupart des dispositions du Pacte s'appliquent directement, ne pourrait pas être tenue pour la transposition de la directive. Le débat a porté sur la méthode (absence de débat de fond au Parlement) et sur le concept de « pays tiers sûr ». Le plan national chiffrait la mise en œuvre à 508 millions d'euros.",
+   "enjeu": "Le Pacte est un thème central pour l'oral : sachez distinguer règlements d'application directe et directive à transposer. Pour une note, présentez la voie des ordonnances (article 38 de la Constitution) avec ses avantages (rapidité, cohérence) et ses limites (débat parlementaire réduit). Précisez que l'état d'avancement actuel doit être vérifié avant toute affirmation.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 21 mai 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/pacte-europeen-sur-la-migration-et-lasile-le-senat-habilite-le-gouvernement-a-avoir-recours-aux-ordonnances"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Institutions",
+   "titre": "Budget 2027 : deux motions de censure rejetées le 11 décembre, de nouvelles déposées après le 49.3 sur les recettes",
+   "resume": "Le 11 décembre 2026, l'Assemblée nationale a rejeté deux motions de censure déposées par la gauche après le recours au 49.3 sur la première partie du budget de la Sécurité sociale : 125 voix pour la première et 172 pour la seconde, sur les 288 nécessaires. Le Rassemblement national n'a voté aucune motion. Le même jour, le Premier ministre Sébastien Lecornu a engagé la responsabilité du Gouvernement sur la partie recettes du projet de loi de finances pour 2027. De nouvelles motions ont été annoncées, le RN demandant que l'abattement fiscal des retraités ne soit pas réduit. L'objectif du Gouvernement reste un déficit de 5 % du PIB en 2027.",
+   "enjeu": "Cette séquence illustre l'article 49 alinéa 3 de la Constitution, utile pour l'oral sur les institutions : seule la majorité absolue des membres de l'Assemblée fait tomber le Gouvernement et seules les voix pour comptent. Elle éclaire aussi le calendrier d'adoption des crédits dont dépend l'OFPRA. Restez strictement factuel.",
+   "sources": [
+    {
+     "nom": "Toute l'Europe, 11 décembre 2026",
+     "url": "https://www.touteleurope.eu/economie-et-social/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
+    },
+    {
+     "nom": "LCP, 11 décembre 2026",
+     "url": "https://lcp.fr/actualites/budget-2027-horaires-motions-de-censure-493-le-programme-d-une-journee-decisive-a-l"
+    },
+    {
+     "nom": "DH, 11 décembre 2026",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/france-lecornu-engage-a-nouveau-la-responsabilite-de-son-gouvernement-OTIUD4IOVRGWHFF7B7CUZYJNFA/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Pays d'origine et géopolitique",
+   "titre": "Syrie, deux ans après la chute de Bachar Al-Assad : près de 4 millions de retours, mais 15,6 millions de personnes ont besoin d'aide",
+   "resume": "Le 11 décembre 2026, ONU Info rend compte d'une séance du Conseil de sécurité sur la Syrie, deux ans après la chute de Bachar Al-Assad. Près de 4 millions de réfugiés et de déplacés internes sont rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays. 15,6 millions de personnes ont encore besoin d'aide humanitaire et l'appel humanitaire n'était financé qu'à 34,4 % à la fin de l'année. Les mines et restes explosifs ont fait 2 740 victimes depuis décembre 2024, dont plus de 950 morts. Le représentant spécial adjoint Claudio Cordone salue des progrès tout en appelant à des élections libres et à une constitution permanente.",
+   "enjeu": "La Syrie est un cas d'école pour l'analyse des pays d'origine : une amélioration partielle ne vaut pas sécurité généralisée. Pour l'instruction, il faut apprécier la situation individuelle du demandeur (région, profil, risque de persécution) et s'appuyer sur des sources récentes et croisées. À l'oral, évitez toute conclusion générale sur un retour sûr.",
+   "sources": [
+    {
+     "nom": "ONU Info, 11 décembre 2026",
+     "url": "https://news.un.org/fr/story/2026/12/1160002"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Attaché à l'OFPRA, vous apprenez que la situation s'améliore dans une région d'un pays d'origine où de nombreux réfugiés sont protégés. Un collègue propose d'en tirer des conclusions générales pour les dossiers en cours. Que lui répondez-vous et comment procédez-vous ?",
+ "genere": "2026-12-14T07:45:00+01:00"
+}
