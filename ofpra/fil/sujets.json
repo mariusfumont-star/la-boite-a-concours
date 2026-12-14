@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-13",
+ "derniere_veille": "2026-12-14",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote et le Gouvernement a engagé le 49.3 le 11 décembre sur la partie recettes, avec une adoption définitive visée d'ici au 18 décembre.",
+   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote et le Gouvernement a engagé le 49.3 le 11 décembre sur la partie recettes, avec une adoption définitive visée d'ici au 18 décembre. Le 11 décembre, l'Assemblée a rejeté deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; de nouvelles motions ont été annoncées.",
    "statut": "En cours",
-   "maj": "2026-12-13",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée, et reliez moyens de l'Office et délais d'instruction.",
+   "maj": "2026-12-14",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée, et reliez moyens de l'Office et délais d'instruction. Le 49.3 (article 49, alinéa 3) : seules les voix pour une motion comptent, et la majorité absolue des membres est requise.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
@@ -73,7 +73,8 @@
        "9 décembre : 188 voix pour, 123 contre, 32 abstentions",
        "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)",
        "Non-remplacement d'un départ à la retraite sur deux dans la fonction publique adopté",
-       "11 décembre : 49.3 sur la partie recettes ; texte non définitif"
+       "11 décembre : 49.3 sur la partie recettes ; texte non définitif",
+       "11 décembre : l'Assemblée rejette deux motions de censure (125 et 172 voix, 288 nécessaires) ; de nouvelles motions sont annoncées ; objectif de déficit de 5 % du PIB en 2027"
       ]
      }
     ]
@@ -148,50 +149,71 @@
      "d": "2026-12-18",
      "t": "Date visée par le Gouvernement pour l'adoption définitive du budget.",
      "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "L'Assemblée nationale rejette deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; le Premier ministre engage la responsabilité du Gouvernement sur la partie recettes du PLF 2027 et de nouvelles motions sont annoncées.",
+     "v": "2026-12-14"
     }
    ]
   },
   {
-   "id": "convention-geneve-1951",
-   "rubrique": "Asile et protection",
-   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
-   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967.",
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : bilan du premier semestre 2026",
+   "resume": "Selon l'Agence de l'Union européenne pour l'asile (bilan du 10 septembre 2026), l'UE+ a enregistré environ 332 000 demandes de protection internationale au premier semestre 2026, soit 17 % de moins qu'un an plus tôt. La France reste le premier pays de demande avec 69 000 demandes.",
    "statut": "Rappels",
-   "maj": "2026-12-13",
-   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
+   "maj": "2026-12-14",
+   "enjeu": "Distinguez toujours le niveau de l'UE+ de celui de la France et citez source et période. Une baisse des demandes ne réduit pas mécaniquement la charge d'instruction, qui dépend des stocks et de la complexité des dossiers.",
    "carte": {
-    "centre": "Convention de Genève de 1951",
+    "centre": "Demande d'asile UE+ : premier semestre 2026",
     "branches": [
      {
-      "t": "Texte",
+      "t": "Volume",
       "f": [
-       "Convention du 28 juillet 1951 relative au statut des réfugiés",
-       "Complétée par le protocole de New York de 1967"
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
       ]
      },
      {
-      "t": "Notions clés",
+      "t": "Pays de demande",
       "f": [
-       "Définition du réfugié : crainte fondée de persécution",
-       "Principe de non-refoulement",
-       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
+       "France : 69 000 demandes, environ un cinquième du total",
+       "Italie : 66 000",
+       "Espagne : 55 000 et Allemagne : 55 000"
       ]
      },
      {
-      "t": "Actualité des 75 ans",
+      "t": "Nationalités",
       "f": [
-       "Prix Nansen du HCR, créé en 1954",
-       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
-       "Remise prévue le 8 décembre 2026 à Genève"
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse en cours depuis fin 2024 ; l'Agence l'attribue à la composition des nationalités, à la transition fragile en Syrie et à la coopération avec les pays d'origine et de transit",
+       "UE+ : 27 États membres, Norvège et Suisse"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-12-03",
-     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
-     "v": "2026-12-13"
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
     }
    ]
   },
@@ -199,9 +221,9 @@
    "id": "pacte-migration-asile",
    "rubrique": "Union européenne",
    "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires.",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires. Rappel : le projet de loi d'habilitation à transposer le Pacte par ordonnances a été adopté par le Sénat le 20 mai 2026, la directive ne pouvant être transposée avant le 12 juin 2026.",
    "statut": "En cours",
-   "maj": "2026-12-13",
+   "maj": "2026-12-14",
    "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
    "carte": {
     "centre": "Pacte sur la migration et l'asile",
@@ -252,6 +274,16 @@
        "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
        "Conseil JAI du 3 décembre : baisse des entrées irrégulières et des demandes d'asile, pics aux Canaries et en Crète (communiqué de Léon Gloden)",
        "Réadmission : examen individuel des pays tiers, Bangladesh jugé insuffisant ; mouvements secondaires aussi évoqués"
+      ]
+     },
+     {
+      "t": "Transposition par ordonnances",
+      "f": [
+       "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
+       "La commission des lois supprime la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée",
+       "Selon le ministre de l'Intérieur Laurent Nuñez, la date du 12 juin 2026 ne pouvait être tenue pour la directive ; la plupart des autres dispositions s'appliquent directement",
+       "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
+       "Plan national : mise en œuvre chiffrée à 508 M€"
       ]
      },
      {
@@ -333,6 +365,157 @@
     {
      "d": "2026-12-03",
      "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Le HCR indique le 8 décembre que près de 4 millions de Syriens sont rentrés en deux ans, tout en soulignant les obstacles au retour. Le 11 décembre, selon ONU Info, le Conseil de sécurité fait le point deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire n'est financé qu'à 34,4 %.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Retours (HCR)",
+      "f": [
+       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
+       "Environ 1,68 million de réfugiés revenus de l'étranger et plus de 2 millions de déplacés internes",
+       "Plus de 5,5 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
+       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
+       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
+      ]
+     },
+     {
+      "t": "Aide humanitaire 2027",
+      "f": [
+       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
+       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Conseil de sécurité (11 décembre)",
+      "f": [
+       "Près de 4 millions de réfugiés et déplacés rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays",
+       "15,6 millions de personnes ont besoin d'aide humanitaire ; appel financé à 34,4 % fin 2026",
+       "Mines et restes explosifs : 2 740 victimes depuis décembre 2024, dont plus de 950 morts",
+       "Le représentant spécial adjoint Claudio Cordone appelle à des élections libres et à une constitution permanente"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Séance du Conseil de sécurité sur la Syrie deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire est financé à 34,4 %.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "convention-geneve-1951",
+   "rubrique": "Asile et protection",
+   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
+   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967.",
+   "statut": "Rappels",
+   "maj": "2026-12-13",
+   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
+   "carte": {
+    "centre": "Convention de Genève de 1951",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Convention du 28 juillet 1951 relative au statut des réfugiés",
+       "Complétée par le protocole de New York de 1967"
+      ]
+     },
+     {
+      "t": "Notions clés",
+      "f": [
+       "Définition du réfugié : crainte fondée de persécution",
+       "Principe de non-refoulement",
+       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
+      ]
+     },
+     {
+      "t": "Actualité des 75 ans",
+      "f": [
+       "Prix Nansen du HCR, créé en 1954",
+       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
+       "Remise prévue le 8 décembre 2026 à Genève"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
      "v": "2026-12-13"
     }
    ]
@@ -1314,94 +1497,6 @@
     {
      "d": "2026-10-27",
      "t": "La proposition de réforme de Frontex prévoit que l'agence puisse participer à des « hubs de retour » dans des pays tiers, comme celui envisagé au Rwanda.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "syrie",
-   "rubrique": "Asile et protection",
-   "titre": "Syrie : le guide européen d'analyse actualisé",
-   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Le HCR indique le 8 décembre que près de 4 millions de Syriens sont rentrés en deux ans, tout en soulignant les obstacles au retour.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
-   "carte": {
-    "centre": "Syrie : guide de l'AUEA",
-    "branches": [
-     {
-      "t": "La mise à jour",
-      "f": [
-       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
-       "Les États membres doivent en tenir compte dans l'examen des demandes",
-       "Le guide n'impose pas le sens d'une décision"
-      ]
-     },
-     {
-      "t": "Profils",
-      "f": [
-       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
-       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
-       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
-      ]
-     },
-     {
-      "t": "Sécurité et territoire",
-      "f": [
-       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
-       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
-       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
-      ]
-     },
-     {
-      "t": "Chiffres (AUEA)",
-      "f": [
-       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
-       "Demandes en baisse de plus de moitié",
-       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
-       "Environ 66 000 dossiers en attente en première instance début septembre"
-      ]
-     },
-     {
-      "t": "Retours (HCR)",
-      "f": [
-       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
-       "Environ 1,68 million de réfugiés revenus de l'étranger et plus de 2 millions de déplacés internes",
-       "Plus de 5,5 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
-       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
-       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
-      ]
-     },
-     {
-      "t": "Aide humanitaire 2027",
-      "f": [
-       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
-       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
-       "S'appuyer sur une information actualisée sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-04",
-     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
      "v": "2026-12-10"
     }
    ]
