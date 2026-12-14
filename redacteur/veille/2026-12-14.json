@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-14",
+ "titre": "Budget 2027 au Sénat, bas de grille de la fonction publique, élections annulées à Vars et régie de l'eau en Guadeloupe",
+ "chapo": "Le Sénat a réduit la contribution demandée aux collectivités dans le projet de loi de finances pour 2027. Le gouvernement privilégie un relèvement du bas de grille plutôt qu'une hausse du point d'indice. Le Conseil d'État a annulé une élection municipale à cause d'une vidéo générée par IA, et la régie de l'eau de Guadeloupe doit démarrer en janvier.",
+ "chiffres": [
+  {
+   "valeur": "1 Md€",
+   "libelle": "réduction de la CPEB votée par le Sénat"
+  },
+  {
+   "valeur": "4 000",
+   "libelle": "communes concernées par la CPEB après le vote du Sénat, contre 14 000 prévues"
+  },
+  {
+   "valeur": "6 voix",
+   "libelle": "écart du scrutin municipal annulé à Vars"
+  },
+  {
+   "valeur": "1er janvier 2027",
+   "libelle": "démarrage annoncé de la régie Archipel'Eau"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 : le Sénat réduit la contribution demandée aux collectivités",
+   "resume": "Le Sénat a voté la partie recettes puis, le 2 décembre 2026, la mission Relations avec les collectivités territoriales du projet de loi de finances (PLF) pour 2027. La contribution de précaution des communes (CPEB) est réduite d'un milliard d'euros et recentrée sur 4 000 communes, contre 14 000 dans le projet initial. Le remboursement du fonds de compensation pour la TVA (FCTVA) est maintenu. Les sénateurs ont refusé d'étaler le Dilico (dispositif de lissage des recettes fiscales des collectivités) sur cinq ans, par 176 voix contre 166. Ils ont créé une dotation de 50 millions d'euros pour les communes rurales peu denses. Le rapporteur Stéphane Sautarel juge la hausse des crédits « trompeuse », car elle vient surtout du rétablissement de 200 millions d'euros de DETR, DSIL et DPV supprimés l'an passé.",
+   "enjeu": "Le budget de l'État conditionne les ressources locales : dotations, péréquation, fonds d'investissement. Pour une note sur les finances locales, retenez que le vote du Sénat n'est qu'une étape : l'Assemblée nationale et la commission mixte paritaire peuvent encore modifier le texte. Distinguez toujours dotations de fonctionnement et soutien à l'investissement.",
+   "sources": [
+    {
+     "nom": "Localtis (Banque des Territoires), 3 décembre 2026",
+     "url": "https://www.banquedesterritoires.fr/budget-2027-le-senat-allege-nouveau-leffort-des-collectivites"
+    },
+    {
+     "nom": "Maire-info, 3 décembre 2026",
+     "url": "https://www.maire-info.com/imprimer2.php?param=31357"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque automne, le Parlement examine le projet de loi de finances (PLF) de l'année suivante, qui fixe les concours financiers de l'État aux collectivités. Le texte pour 2027 prévoit une contribution des collectivités au redressement des comptes publics, via notamment la CPEB et le Dilico. Le Sénat, représentant constitutionnel des collectivités, a modifié ces dispositifs les 2 et 3 décembre 2026. Le texte doit encore suivre la navette parlementaire.",
+    "acteurs": [
+     "Sénat : examine le PLF en première lecture sur la partie recettes puis dépenses",
+     "Gouvernement : propose les mesures d'économies et peut lever ou non un gage",
+     "Rapporteur spécial Stéphane Sautarel : défend la position de la commission des finances",
+     "Communes et départements : bénéficiaires ou contributeurs selon les dispositifs"
+    ],
+    "notions": [
+     {
+      "terme": "Loi de finances",
+      "def": "Loi qui prévoit et autorise chaque année les recettes et les dépenses de l'État (article 34 de la Constitution et loi organique relative aux lois de finances)."
+     },
+     {
+      "terme": "FCTVA",
+      "def": "Fonds de compensation pour la taxe sur la valeur ajoutée : remboursement forfaitaire aux collectivités de la TVA payée sur leurs investissements."
+     },
+     {
+      "terme": "DETR",
+      "def": "Dotation d'équipement des territoires ruraux : subvention d'investissement de l'État aux communes et intercommunalités rurales."
+     },
+     {
+      "terme": "Péréquation",
+      "def": "Mécanisme de redistribution qui réduit les écarts de richesse entre collectivités."
+     }
+    ],
+    "analyse": "Les choix du Parlement déterminent la marge de manœuvre des budgets locaux : capacité d'investir, niveau des dotations, soutien aux communes rurales. Les services financiers doivent préparer leurs budgets primitifs avec des hypothèses prudentes tant que la loi n'est pas définitive. Les usagers en ressentent les effets via les services et les investissements locaux.",
+    "situation": {
+     "cas": "Rédacteur au service des finances d'une commune de Guadeloupe, vous devez préparer une note sur l'impact possible du PLF 2027 sur le budget primitif.",
+     "demarche": [
+      "Recenser les dispositifs du PLF qui concernent la commune (dotations, FCTVA, péréquation)",
+      "Distinguer ce qui est voté de ce qui reste en discussion",
+      "Chiffrer plusieurs hypothèses de recettes avec le directeur financier",
+      "Rédiger une note d'une à deux pages avec recommandations de prudence",
+      "Mettre à jour la note dès l'adoption définitive de la loi"
+     ]
+    },
+    "questions": [
+     "Quelle différence entre dotation de fonctionnement et dotation d'investissement ?",
+     "Comment une loi de finances s'adopte-t-elle ?",
+     "À quoi sert le FCTVA ?"
+    ],
+    "themes": [
+     "T05",
+     "T06"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique territoriale",
+   "titre": "Rémunérations : pas de hausse du point d'indice, mais un relèvement du bas de grille en 2027",
+   "resume": "Le 13 novembre 2026, le gouvernement a refusé une hausse générale de la valeur du point d'indice, gelé depuis juillet 2023. Il propose de relever les indices des échelons les plus bas : l'indice minimum passerait de 366 à 372, voire 374 selon les pistes évoquées. Le salaire brut minimum atteindrait environ 1 840 euros, contre 1 801 euros. Le ministère estime à 1,35 million le nombre d'agents concernés, pour un gain moyen d'environ 350 euros brut par an. Une hausse de 1 % du point coûterait environ 2,4 milliards d'euros aux employeurs publics. Une réunion était prévue le 11 décembre pour officialiser les décisions ; son résultat n'a pas pu être vérifié dans les sources consultées.",
+   "enjeu": "La rémunération des agents territoriaux est une question classique de la fonction publique territoriale. Retenez le mécanisme : traitement = indice majoré × valeur du point, et le relèvement du minimum répond au fait que des traitements passent sous le Smic. Les employeurs locaux demandent des compensations financières.",
+   "sources": [
+    {
+     "nom": "Maire-info, 16 novembre 2026",
+     "url": "https://www.maire-info.com/imprimer2.php?param=31286"
+    },
+    {
+     "nom": "Localtis (Banque des Territoires), 2 octobre 2026",
+     "url": "https://www.banquedesterritoires.fr/lindice-minimum-des-agents-publics-devrait-etre-releve-le-1er-janvier-prochain"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Droit public",
+   "titre": "Conseil d'État, 4 décembre 2026 : élections municipales annulées à Vars après une vidéo générée par IA",
+   "resume": "Par une décision lue le 4 décembre 2026, le Conseil d'État a annulé les opérations électorales du 15 mars 2026 à Vars (Hautes-Alpes). Il a aussi annulé le jugement du tribunal administratif de Marseille du 7 mai 2026, qui avait rejeté la protestation. En cause : une vidéo générée par intelligence artificielle, diffusée jusqu'au jour du scrutin, qui mettait en cause la probité du maire sortant. L'écart de voix était de six. Le Conseil d'État juge que le code électoral interdit de faire surgir tardivement un élément de polémique auquel les adversaires ne peuvent répondre, et que l'origine algorithmique de la vidéo ne la soustrait pas à cette règle.",
+   "enjeu": "Le contentieux des élections municipales relève du juge administratif. Retenez le principe de sincérité du scrutin et l'appréciation du juge selon l'écart de voix. Cette décision peut nourrir une note sur le droit des élections locales ou une question d'oral sur les nouvelles technologies.",
+   "sources": [
+    {
+     "nom": "Conseil d'État, décision n° 516477, 4 décembre 2026",
+     "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-04/516477"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Guadeloupe et outre-mer",
+   "titre": "Eau en Guadeloupe : la régie Archipel'Eau doit démarrer le 1er janvier 2027",
+   "resume": "Le Syndicat mixte de gestion de l'eau et de l'assainissement de Guadeloupe (SMGEAG) met en place une régie nommée Archipel'Eau. Son conseil d'administration du 5 août 2026 a élu présidente Sylvie Gustave-dit-Duflo. Le directeur, Jean Mallory Rousseau, a pris ses fonctions le 1er septembre 2026. La régie doit démarrer le 1er janvier 2027 et reprendre la facturation, la relation clientèle, les petits travaux et la réparation des fuites. Le SMGEAG reste l'autorité organisatrice. Selon RCI du 25 septembre 2026, la facture d'eau et d'assainissement approche 5 euros par mètre cube à Pointe-Noire et le renouvellement du réseau exigerait environ 2 milliards d'euros.",
+   "enjeu": "L'eau est le grand dossier des collectivités de Guadeloupe. Retenez l'architecture : un syndicat mixte compétent, une régie opérationnelle, et l'enjeu du financement. Ce sujet convient pour une note sur les services publics locaux ou pour l'entretien. Le calendrier du 1er janvier 2027 est annoncé et reste à confirmer.",
+   "sources": [
+    {
+     "nom": "RCI Guadeloupe, 7 août 2026",
+     "url": "https://rci.fm/guadeloupe/infos/Societe/Regie-ArchipelEau-un-service-de-qualite-pour-les-usagers-promet-sa-presidente"
+    },
+    {
+     "nom": "RCI Guadeloupe, 25 septembre 2026",
+     "url": "https://rci.fm/guadeloupe/infos/Societe/Le-SMGEAG-presente-son-rapport-annuel-2025"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le Sénat a modifié le projet de loi de finances pour 2027 sur les dotations et contributions des collectivités. En tant que rédacteur territorial, comment expliqueriez-vous à votre directeur financier la différence entre le vote du Sénat et la loi définitive, et que lui recommanderiez-vous pour le budget primitif ?",
+ "genere": "2026-12-14T07:45:00+01:00"
+}
