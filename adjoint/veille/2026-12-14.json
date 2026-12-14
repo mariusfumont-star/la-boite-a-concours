@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-14",
+ "titre": "Budget 2027 : quatre motions de censure examinées ce lundi ; recensement 2027 : la collecte commence le 21 janvier ; gaz : +3,9 % au 1er janvier ; le G20 s'ouvre à Miami",
+ "chapo": "Ce lundi 14 décembre, les députés examinent quatre motions de censure contre le Gouvernement de Sébastien Lecornu, à propos des budgets 2027. Le recensement de la population aura lieu du 21 janvier au 13 mars 2027, et les mairies vont recevoir beaucoup de questions. Dans le monde, les dirigeants des grandes puissances se retrouvent au sommet du G20 près de Miami, aux États-Unis.",
+ "chiffres": [
+  {
+   "valeur": "4",
+   "libelle": "motions de censure examinées par l'Assemblée nationale le 14 décembre 2026"
+  },
+  {
+   "valeur": "5 %",
+   "libelle": "objectif de déficit public de la France en 2027"
+  },
+  {
+   "valeur": "21 janvier",
+   "libelle": "début de la collecte du recensement de la population 2027"
+  },
+  {
+   "valeur": "+3,9 %",
+   "libelle": "hausse du prix repère du gaz au 1er janvier 2027"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Institutions",
+   "titre": "Budgets 2027 : le Gouvernement face à quatre motions de censure ce lundi",
+   "resume": "Le lundi 14 décembre 2026, l'Assemblée nationale examine quatre motions de censure déposées par les partis de gauche. Deux visent la partie « recettes » du budget de la Sécurité sociale et deux la partie « recettes » du budget de l'État, adoptées sans vote grâce à l'article 49.3 de la Constitution. Sans les voix du Rassemblement national (RN), ces motions ne devraient pas atteindre la majorité absolue. Le Gouvernement vise un déficit public de 5 % en 2027 et annonce 11 milliards d'euros d'économies sur l'État, dont 1 800 postes supprimés en administration centrale et 3 000 chez les opérateurs. L'adoption définitive du budget est visée pour le vendredi 18 décembre.",
+   "enjeu": "Il faut savoir expliquer simplement l'article 49.3 et la motion de censure : ce sont des notions de culture générale souvent demandées à l'oral. Les suppressions de postes dans les administrations centrales concernent directement les futurs agents : c'est un bon sujet pour l'entretien avec le jury.",
+   "sources": [
+    {
+     "nom": "La Libre (dépêche AFP), 14 décembre 2026",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses-SDYE4GL4UJDLDAW3N6QBXEZ5NE/"
+    },
+    {
+     "nom": "Public Sénat, 8 décembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque année, le Parlement vote deux budgets : la loi de finances (budget de l'État) et la loi de financement de la Sécurité sociale. Pour 2027, les députés et les sénateurs ne se sont pas mis d'accord en commission mixte paritaire le 9 décembre. Le Gouvernement utilise donc l'article 49.3 pour faire adopter les textes sans vote, partie par partie. À chaque 49.3, les députés peuvent répondre par une motion de censure.",
+    "acteurs": [
+     "Sébastien Lecornu : Premier ministre, il engage la responsabilité du Gouvernement avec le 49.3",
+     "Assemblée nationale : elle vote les motions de censure ; il faut la majorité absolue des députés pour renverser le Gouvernement",
+     "Partis de gauche (écologistes, insoumis, communistes, socialistes) : ils ont déposé les quatre motions",
+     "Rassemblement national : ses voix sont nécessaires pour atteindre la majorité ; il a annoncé ne pas voter la censure"
+    ],
+    "notions": [
+     {
+      "terme": "Article 49.3",
+      "def": "Article de la Constitution qui permet au Gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée."
+     },
+     {
+      "terme": "Motion de censure",
+      "def": "Vote des députés pour renverser le Gouvernement. Elle doit réunir la majorité absolue des membres de l'Assemblée nationale."
+     },
+     {
+      "terme": "Commission mixte paritaire (CMP)",
+      "def": "Réunion de 7 députés et 7 sénateurs chargée de trouver un texte commun quand les deux assemblées ne sont pas d'accord."
+     },
+     {
+      "terme": "Opérateur de l'État",
+      "def": "Organisme public (souvent un établissement public) qui met en œuvre une politique de l'État, par exemple France Travail ou l'Office national des forêts."
+     }
+    ],
+    "analyse": "Si une motion était adoptée, le Gouvernement devrait démissionner et le budget serait retardé. Pour les usagers, le budget fixe les moyens des services publics : aides, effectifs, horaires d'ouverture. Pour les agents, les suppressions de postes annoncées peuvent signifier des réorganisations et plus de travail partagé entre moins de personnes. Le vote final est attendu juste avant les fêtes.",
+    "situation": {
+     "cas": "Vous êtes adjoint administratif au secrétariat d'une direction d'administration centrale. Votre chef de bureau vous demande de préparer une note d'une page qui résume le calendrier de fin d'examen du budget 2027.",
+     "demarche": [
+      "Rassembler les informations fiables : sites de l'Assemblée nationale, du Sénat, vie-publique.fr",
+      "Classer les étapes par date : motions du 14 décembre, passage au Sénat, dernier 49.3, adoption visée le 18 décembre",
+      "Rédiger des phrases courtes, développer les sigles (CMP, PLF, PLFSS)",
+      "Relire l'orthographe et les dates, puis transmettre la note au chef de bureau",
+      "Mettre à jour la note si le calendrier change et classer la version finale"
+     ]
+    },
+    "questions": [
+     "Pouvez-vous expliquer avec vos mots ce qu'est une motion de censure ?",
+     "Quelle est la différence entre le budget de l'État et le budget de la Sécurité sociale ?",
+     "Comment réagiriez-vous si votre service devait fonctionner avec moins d'agents ?"
+    ],
+    "themes": []
+   }
+  },
+  {
+   "theme": "Démarches et usagers",
+   "titre": "Recensement 2027 : la collecte aura lieu du 21 janvier au 13 mars",
+   "resume": "Service-Public rappelle que le recensement de la population 2027 se déroulera du 21 janvier au 13 mars 2027. Dans les communes de moins de 10 000 habitants, toute la population est recensée, tous les cinq ans ; dans les communes plus grandes, 8 % des adresses sont recensées chaque année. Un agent recenseur, muni d'une carte tricolore signée par le maire, remet les codes pour répondre en ligne sur le site recensement.gouv.fr ; une réponse sur papier reste possible. La réponse est obligatoire et gratuite : il ne faut jamais payer un site qui demande de l'argent. Selon l'Institut national de la statistique et des études économiques (Insee), la France comptait 69,1 millions d'habitants au 1er janvier 2026.",
+   "enjeu": "Le recensement est un sujet typique d'accueil en mairie ou au téléphone : un usager inquiet veut vérifier qu'un agent recenseur est authentique. Retenez le vocabulaire : agent recenseur, Insee, résidence principale, et le lien avec les dotations de l'État aux communes.",
+   "sources": [
+    {
+     "nom": "Service-Public.fr (DILA), 11 décembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16298"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Vie quotidienne",
+   "titre": "Gaz : le prix repère augmente de 3,9 % au 1er janvier 2027",
+   "resume": "Le 10 décembre 2026, Service-Public a annoncé que le prix repère de vente du gaz, publié par la Commission de régulation de l'énergie (CRE), augmentera de 3,9 % au 1er janvier 2027. Il passera de 206,26 euros à 214,37 euros par mégawattheure, toutes taxes comprises. Cela représente en moyenne environ 12 euros de plus sur les factures. Seuls les contrats indexés sur ce prix repère sont concernés : les offres à prix fixe ne changent pas. Cette hausse suit une première augmentation de 5,8 % en décembre.",
+   "enjeu": "Ce sujet permet de réviser les pourcentages, souvent présents dans l'épreuve de mathématiques : calculer une hausse, retrouver un prix de départ. Le sigle CRE et l'expression « toutes taxes comprises (TTC) » sont à connaître.",
+   "sources": [
+    {
+     "nom": "Service-Public.fr (DILA), 10 décembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19181"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Le sommet du G20 s'ouvre près de Miami, aux États-Unis",
+   "resume": "Le sommet du G20 se tient les lundi 14 et mardi 15 décembre 2026 au golf de Doral, près de Miami, en Floride. Le président chinois Xi Jinping, le président brésilien Lula et Emmanuel Macron, attendu depuis les Antilles, font partie des participants. Vladimir Poutine est absent et représenté par son ministre des Affaires étrangères Sergueï Lavrov ; Volodymyr Zelensky n'est pas invité. Les discussions portent notamment sur la guerre en Ukraine, le commerce mondial et la guerre en Iran. La Maison Blanche a prévenu qu'elle n'attendait pas d'annonces majeures.",
+   "enjeu": "Il faut savoir ce qu'est le G20 et le distinguer du G7 et de l'Union européenne : c'est une question classique de culture générale. Les décisions sur le commerce mondial peuvent avoir des effets sur les prix et l'emploi en France.",
+   "sources": [
+    {
+     "nom": "France 24 (reprise par Shango Media), 14 décembre 2026",
+     "url": "https://www.shango.media/france-24-le-sommet-du-g20-souvre-a-miami-sous-haute-securite-la-maison-blanche-tempere-les-attentes-12145504"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes à l'accueil d'une mairie en janvier. Un usager vous dit qu'il a reçu un courriel lui demandant 30 euros pour remplir son questionnaire de recensement en ligne. Que lui répondez-vous et que faites-vous ensuite ?",
+ "genere": "2026-12-14T07:40:00+01:00"
+}
