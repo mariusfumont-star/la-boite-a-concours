@@ -1,6 +1,239 @@
 {
- "derniere_veille": "2026-12-13",
+ "derniere_veille": "2026-12-14",
  "sujets": [
+  {
+   "id": "cae-conseil-europeen-decembre",
+   "rubrique": "Union européenne",
+   "titre": "Conseil des affaires étrangères et Conseil européen de décembre",
+   "resume": "Les ministres des affaires étrangères des Vingt-Sept se réunissent à Bruxelles le 14 décembre 2026 : Ukraine (préparation à l'hiver, pression sur Moscou, matières premières critiques) et Proche-Orient (Israël et Territoires palestiniens). Un déjeuner informel est prévu avec des ministres africains des affaires étrangères. Le 15 décembre, le Conseil des affaires générales prépare le Conseil européen des 17 et 18 décembre, centré sur le prochain cadre financier pluriannuel et sur l'Ukraine. La Commission s'est dite prête à « relancer les relations » avec Israël après l'investiture de Gadi Eisenkot.",
+   "statut": "À venir",
+   "maj": "2026-12-14",
+   "enjeu": "Illustre l'articulation entre le Conseil des affaires étrangères, présidé par le haut représentant, et le Conseil des affaires générales, qui prépare le Conseil européen. Bon exemple à mobiliser pour une question sur les formations du Conseil.",
+   "carte": {
+    "centre": "Semaine européenne du 14 au 18 déc.",
+    "branches": [
+     {
+      "t": "Conseil des affaires étrangères (14 déc.)",
+      "f": [
+       "Bruxelles",
+       "Ukraine : hiver, pression sur Moscou, matières premières critiques",
+       "Moyen-Orient : Israël et Territoires palestiniens",
+       "Déjeuner informel avec des ministres africains"
+      ]
+     },
+     {
+      "t": "Conseil des affaires générales (15 déc.)",
+      "f": [
+       "Prépare le Conseil européen"
+      ]
+     },
+     {
+      "t": "Conseil européen (17-18 déc.)",
+      "f": [
+       "Cadre financier pluriannuel",
+       "Ukraine"
+      ]
+     },
+     {
+      "t": "Israël",
+      "f": [
+       "Commission prête à « relancer les relations »",
+       "Investiture de Gadi Eisenkot"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-14",
+     "t": "Conseil des affaires étrangères à Bruxelles sur l'Ukraine et le Proche-Orient.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Conseil des affaires générales préparant le Conseil européen.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Début du Conseil européen des 17 et 18 décembre.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "cedeao-sommet-abuja",
+   "rubrique": "Organisations internationales",
+   "titre": "CEDEAO : 70e sommet d'Abuja",
+   "resume": "Les chefs d'État de la CEDEAO se sont réunis à Abuja (Nigeria) le 13 décembre 2026 pour leur 70e sommet ordinaire, ouvert par Bassirou Diomaye Faye, président en exercice, qui a plaidé pour une CEDEAO « réinventée ». Le général sénégalais Birame Diop a prêté serment comme président de la Commission, succédant au Gambien Omar Alieu Touray. Le sommet a approuvé la mise en place progressive d'une brigade antiterroriste, avec un quartier général au Nigeria, et réaffirmé l'ambition de lancer l'Eco de façon graduelle sur 2027-2030. Le dialogue avec l'Alliance des États du Sahel (AES) doit aboutir à un accord-cadre.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "La CEDEAO cherche à se relancer après le départ du Burkina Faso, du Mali et du Niger, regroupés dans l'AES. Dossier utile sur l'intégration régionale et la sécurité au Sahel pour la France et l'Union. À l'oral, distinguer CEDEAO, UEMOA et AES.",
+   "carte": {
+    "centre": "CEDEAO",
+    "branches": [
+     {
+      "t": "Sommet",
+      "f": [
+       "70e sommet ordinaire, Abuja, 13 déc. 2026",
+       "Ouvert par Bassirou Diomaye Faye, président en exercice"
+      ]
+     },
+     {
+      "t": "Commission",
+      "f": [
+       "Birame Diop prête serment comme président",
+       "Succède à Omar Alieu Touray"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "Brigade antiterroriste, quartier général au Nigeria",
+       "Eco : lancement graduel sur 2027-2030"
+      ]
+     },
+     {
+      "t": "AES",
+      "f": [
+       "Burkina Faso, Mali, Niger",
+       "Dialogue visant un accord-cadre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-13",
+     "t": "70e sommet de la CEDEAO à Abuja : brigade antiterroriste, Eco sur 2027-2030, nouveau président de la Commission.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "g20-miami",
+   "rubrique": "Organisations internationales",
+   "titre": "G20 de Miami (14-15 décembre 2026)",
+   "resume": "Le sommet des chefs d'État et de gouvernement du G20 s'ouvre le 14 décembre 2026 et se tient jusqu'au 15 au Trump National Doral, près de Miami, sous présidence américaine. L'ordre du jour porte sur la croissance économique, la dérégulation, l'énergie et l'intelligence artificielle. L'Afrique du Sud, membre du G20, n'a pas été invitée ; Vladimir Poutine a décliné l'invitation ; Volodymyr Zelensky n'est pas invité. Emmanuel Macron a achevé le 13 décembre à Saint-Martin une tournée aux Antilles (Martinique, Guadeloupe, Saint-Martin) avant de rejoindre Miami. L'Élysée avait demandé que Volodymyr Zelensky soit invité et jugé l'absence de l'Afrique du Sud inacceptable.",
+   "statut": "À venir",
+   "maj": "2026-12-14",
+   "enjeu": "Le G20 est un forum informel, sans traité constitutif ni secrétariat : son ordre du jour dépend largement de la présidence. Position française : soutien à l'Ukraine et attachement au caractère inclusif du forum, notamment vis-à-vis de l'Afrique. À l'oral, savoir distinguer G7, G20 et organisations internationales. En poste, un diplomate porte la ligne française auprès des autorités locales sans polémique, pour préserver la relation bilatérale.",
+   "carte": {
+    "centre": "G20 de Miami",
+    "branches": [
+     {
+      "t": "Sommet",
+      "f": [
+       "14-15 décembre 2026",
+       "Trump National Doral, près de Miami",
+       "Présidence américaine du G20",
+       "Dîner prévu à Mar-a-Lago",
+       "Environ 35 membres et invités attendus (AFP)"
+      ]
+     },
+     {
+      "t": "Invitations",
+      "f": [
+       "Vladimir Poutine a décliné l'invitation",
+       "Volodymyr Zelensky non invité",
+       "Afrique du Sud non invitée",
+       "Xi Jinping annoncé"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "11 déc. : Macron demande l'invitation de Zelensky",
+       "Absence de l'Afrique du Sud jugée « inacceptable » par l'Élysée",
+       "Pas de rencontre prévue avec Lavrov"
+      ]
+     },
+     {
+      "t": "Sujets attendus",
+      "f": [
+       "Croissance économique",
+       "Dérégulation",
+       "Énergie",
+       "Intelligence artificielle",
+       "Guerre en Ukraine"
+      ]
+     },
+     {
+      "t": "Macron",
+      "f": [
+       "Tournée aux Antilles du 11 au 13 déc.",
+       "Fin à Saint-Martin le 13 déc.",
+       "Arrivée à Miami pour le sommet"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-11",
+     "t": "L'Élysée demande l'invitation de Volodymyr Zelensky au G20 et juge inacceptable l'absence de l'Afrique du Sud.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-13",
+     "t": "Emmanuel Macron achève sa tournée aux Antilles à Saint-Martin avant de rejoindre Miami.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Ouverture du sommet des chefs d'État et de gouvernement du G20 à Doral (Floride), jusqu'au 15 décembre.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "L'Afrique du Sud n'est pas invitée au G20 et Vladimir Poutine a décliné l'invitation.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "serbie-explosion-baric",
+   "rubrique": "Europe et sécurité",
+   "titre": "Serbie : explosion de l'usine de Baric",
+   "resume": "Une explosion dans l'usine d'explosifs Prva Iskra, à Baric près de Belgrade, a fait au moins 14 morts et près de 1 800 blessés selon le bilan provisoire du 13 décembre 2026. Le Premier ministre par intérim Đuro Macut a décrété trois jours de deuil national, du 13 au 15 décembre. Selon la Croix-Rouge, 6 000 personnes ont été déplacées et des dizaines de maisons détruites. La cause reste inexpliquée selon l'AFP. L'État serbe détient plus de 45 % du capital de l'entreprise.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "Catastrophe de grande ampleur dans un pays candidat à l'Union : solidarité européenne et dispositif de crise des ambassades. Réflexes à avoir : recensement d'éventuelles victimes françaises, liaison avec les autorités locales, proposition d'aide.",
+   "carte": {
+    "centre": "Explosion de Baric",
+    "branches": [
+     {
+      "t": "Bilan provisoire",
+      "f": [
+       "Au moins 14 morts",
+       "Environ 1 800 blessés",
+       "6 000 déplacés (Croix-Rouge)"
+      ]
+     },
+     {
+      "t": "Réponse serbe",
+      "f": [
+       "Trois jours de deuil national, 13-15 déc.",
+       "Annonce du Premier ministre par intérim Đuro Macut"
+      ]
+     },
+     {
+      "t": "Enquête",
+      "f": [
+       "Cause inexpliquée (AFP)",
+       "État serbe : plus de 45 % du capital"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-13",
+     "t": "Explosion à l'usine Prva Iskra de Baric ; trois jours de deuil national décrétés.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
   {
    "id": "budget-ue",
    "rubrique": "Union européenne",
@@ -261,68 +494,6 @@
     {
      "d": "2026-12-10",
      "t": "Le gouvernement espagnol sortant informe Antonio Costa qu'il ne peut engager le futur exécutif sur le budget de l'Union.",
-     "v": "2026-12-13"
-    }
-   ]
-  },
-  {
-   "id": "g20-miami",
-   "rubrique": "Organisations internationales",
-   "titre": "G20 de Miami (14-15 décembre 2026)",
-   "resume": "Le sommet des chefs d'État et de gouvernement du G20 se tient les 14 et 15 décembre 2026 au Trump National Doral, près de Miami, sous présidence américaine ; un dîner est aussi prévu à Mar-a-Lago. Donald Trump a invité Vladimir Poutine, mais pas Volodymyr Zelensky. L'Afrique du Sud, pourtant membre du G20, est absente. Le 11 décembre, Emmanuel Macron a demandé que Volodymyr Zelensky soit invité ; un conseiller de l'Élysée a jugé l'absence de l'Afrique du Sud « inacceptable ». Selon la même source, le Président ne prévoit pas de rencontrer Sergueï Lavrov. L'Ukraine, l'Iran, les tensions commerciales et la sécurité énergétique figurent parmi les sujets attendus ; Xi Jinping est annoncé. Environ 35 membres et invités sont attendus, selon l'AFP.",
-   "statut": "À venir",
-   "maj": "2026-12-13",
-   "enjeu": "Le dossier illustre la place des enceintes informelles (G7, G20) dans la diplomatie multilatérale et les marges d'action d'un pays hôte dans le choix des invités. Position française : rien sur l'Ukraine sans l'Ukraine, défense du caractère inclusif du G20 (Afrique du Sud, Union africaine), pas de contact bilatéral avec la Russie à ce stade. Utile pour une composition sur la gouvernance mondiale ou une question d'oral sur la relation transatlantique. En poste, un diplomate porte la ligne française auprès des autorités locales sans polémique, pour préserver la relation bilatérale.",
-   "carte": {
-    "centre": "G20 de Miami",
-    "branches": [
-     {
-      "t": "Sommet",
-      "f": [
-       "14-15 décembre 2026",
-       "Trump National Doral, près de Miami",
-       "Présidence américaine du G20",
-       "Dîner prévu à Mar-a-Lago",
-       "Environ 35 membres et invités attendus (AFP)"
-      ]
-     },
-     {
-      "t": "Invitations",
-      "f": [
-       "Vladimir Poutine invité",
-       "Volodymyr Zelensky non invité",
-       "Afrique du Sud absente",
-       "Xi Jinping annoncé"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "11 déc. : Macron demande l'invitation de Zelensky",
-       "Absence de l'Afrique du Sud jugée « inacceptable » par l'Élysée",
-       "Pas de rencontre prévue avec Lavrov"
-      ]
-     },
-     {
-      "t": "Sujets attendus",
-      "f": [
-       "Guerre en Ukraine",
-       "Iran",
-       "Tensions commerciales",
-       "Sécurité énergétique"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-11",
-     "t": "L'Élysée demande l'invitation de Volodymyr Zelensky au G20 et juge inacceptable l'absence de l'Afrique du Sud.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Ouverture du sommet des chefs d'État et de gouvernement du G20 à Doral (Floride), jusqu'au 15 décembre.",
      "v": "2026-12-13"
     }
    ]
