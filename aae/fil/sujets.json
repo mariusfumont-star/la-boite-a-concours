@@ -1,6 +1,336 @@
 {
- "derniere_veille": "2026-12-11",
+ "derniere_veille": "2026-12-14",
  "sujets": [
+  {
+   "id": "budget-education-superieur",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
+   "carte": {
+    "centre": "Budget éducation 2027",
+    "branches": [
+     {
+      "t": "Enseignement scolaire",
+      "f": [
+       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
+       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
+       "Le ministre Geffray (21 oct.) annonçait 64 Md€ (+ 1,2 Md€) et une possible révision des 1 588 suppressions",
+       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)",
+       "Selon AEF info, la commission de l'Assemblée a rétabli les 1 588 postes ; version définitive non confirmée"
+      ]
+     },
+     {
+      "t": "Enseignement supérieur",
+      "f": [
+       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
+       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
+       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
+       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire",
+       "8 déc. : le Sénat vote 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 ; les présidents demandent 1 Md€ par an dès 2028"
+      ]
+     },
+     {
+      "t": "Une mesure retirée",
+      "f": [
+       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
+       "Annoncée, puis retirée le soir même face à la contestation",
+       "Elle devait rapporter environ 300 M€"
+      ]
+     },
+     {
+      "t": "Ce qui s'y ajoute",
+      "f": [
+       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
+       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5"
+      ]
+     },
+     {
+      "t": "Lire le budget",
+      "f": [
+       "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
+       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
+       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
+       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
+       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
+       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
+       "2 déc. : examen prévu en commission de la culture du rapport pour avis de Catherine Belrhiti ; vote en séance non confirmé",
+       "Séance sur la 2de partie du PLF (30 nov. – 9 déc.) ; résultat du vote sur la mission Recherche et supérieur non établi",
+       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
+     "v": "2026-11-07"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-21",
+     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Selon AEF info, les députés ont rétabli en commission les 1 588 postes d'enseignants titulaires supprimés dans le texte initial ; la version définitive du budget n'est pas confirmée.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le Sénat adopte un amendement du gouvernement de 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 selon L'Express Éducation ; les présidents d'université demandent 1 Md€ par an dès 2028.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "ia-seconde-programme",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Intelligence artificielle en seconde : un programme attendu pour la rentrée 2027",
+   "resume": "Le Premier ministre a annoncé le 19 juin 2026 un enseignement obligatoire d'intelligence artificielle pour tous les élèves de seconde, une heure par semaine dès la rentrée 2027. Le programme devait être prêt en décembre 2026 selon la presse ; sa publication n'est pas confirmée.",
+   "statut": "À venir",
+   "maj": "2026-12-14",
+   "enjeu": "Un programme national est préparé (Conseil supérieur des programmes, Bulletin officiel) puis déployé (formation, moyens). Un attaché doit en retenir le calendrier et les besoins de pilotage académique : formation des enseignants et équipements.",
+   "carte": {
+    "centre": "IA en seconde",
+    "branches": [
+     {
+      "t": "L'annonce",
+      "f": [
+       "19 juin 2026 : le Premier ministre annonce un enseignement obligatoire à l'IA pour tous les élèves de seconde",
+       "Une heure par semaine à partir de la rentrée 2027",
+       "Intégré à l'enseignement de sciences numériques et technologie"
+      ]
+     },
+     {
+      "t": "Élaboration du programme",
+      "f": [
+       "Le ministre Édouard Geffray a saisi le Conseil supérieur des programmes (CSP)",
+       "Selon la presse, programme attendu en décembre 2026 ; publication non confirmée à ce jour"
+      ]
+     },
+     {
+      "t": "Déploiement",
+      "f": [
+       "L'année 2026-2027 doit servir à former les enseignants",
+       "Enjeux de pilotage académique : formation et équipements"
+      ]
+     },
+     {
+      "t": "À retenir pour le concours",
+      "f": [
+       "Circuit d'un programme : CSP, puis publication au Bulletin officiel, puis mise en œuvre",
+       "Distinguer l'annonce politique, le texte réglementaire et le déploiement dans les établissements"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-06-19",
+     "t": "Le Premier ministre annonce un enseignement obligatoire d'IA en seconde, une heure par semaine à partir de la rentrée 2027.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Le programme est attendu en décembre 2026 selon la presse (Studyrama, Thotis) ; sa publication n'est pas confirmée à ce jour.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "union-europeenne",
+   "rubrique": "Europe et monde",
+   "titre": "Union européenne : énergie, commerce et budget",
+   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre. Le sommet de fin novembre s'est achevé sans accord ; les dirigeants se réunissent les 17 et 18 décembre sur le budget 2028-2034 et l'Ukraine.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif), la logique du cadre financier pluriannuel (qui détermine Erasmus+ et Horizon Europe) et la compétence commerciale de l'Union.",
+   "carte": {
+    "centre": "Union européenne",
+    "branches": [
+     {
+      "t": "Conseil européen (15-16 oct.)",
+      "f": [
+       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
+       "Soutien à l'Ukraine",
+       "Budget de l'Union et élargissement à l'ordre du jour",
+       "Énergie : Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
+       "Énergie : Première livraison annoncée : 2,25 millions de barils en octobre"
+      ]
+     },
+     {
+      "t": "Conseil européen (17-18 déc.)",
+      "f": [
+       "Le sommet de fin novembre s'était achevé sans accord sur le cadre financier 2028-2034 ni sur le prêt de 45 Md€",
+       "Selon une analyse du 10 décembre, la discussion budgétaire pourrait être reportée à un Conseil de mi-janvier",
+       "Friedrich Merz conditionne un accord budgétaire à la participation de tous les États membres au financement de l'Ukraine",
+       "Le cadre financier détermine aussi les financements européens de l'éducation et de la recherche (Erasmus+, Horizon Europe)"
+      ]
+     },
+     {
+      "t": "Commerce",
+      "f": [
+       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
+       "Hausse annuelle prévue de 6 %",
+       "Négociation menée par le commissaire Maroš Šefčovič"
+      ]
+     },
+     {
+      "t": "Ukraine et sécurité",
+      "f": [
+       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
+       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
+      ]
+     },
+     {
+      "t": "Prêt à l'Ukraine",
+      "f": [
+       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
+       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
+       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
+       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27"
+      ]
+     },
+     {
+      "t": "Avoirs russes gelés",
+      "f": [
+       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
+       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
+       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
+       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
+       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-12",
+     "t": "Accord UE-Chine sur les hybrides.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
+     "v": "2026-10-13"
+    },
+    {
+     "d": "2026-10-16",
+     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon New Union Post, la discussion sur le cadre financier 2028-2034 pourrait être reportée à un Conseil européen de mi-janvier ; Friedrich Merz lie tout accord budgétaire à une participation de tous les États membres au financement de l'Ukraine.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Conseil européen des 17 et 18 décembre : budget 2028-2034 et prêt de 45 Md€ à l'Ukraine à l'ordre du jour.",
+     "v": "2026-12-14"
+    }
+   ]
+  },
   {
    "id": "bac-controle-continu",
    "rubrique": "Éducation et jeunesse",
@@ -746,162 +1076,6 @@
    ]
   },
   {
-   "id": "budget-education-superieur",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire, mission à 90,75 Md€ ; environ + 500 M€ pour la mission Recherche et enseignement supérieur, à 31,8 Md€ selon le ministère, 32 Md€ selon le Sénat) tandis que 1 588 postes d'enseignants titulaires seraient supprimés. Le Sénat examine les crédits depuis le 30 novembre, vote d'ensemble prévu le 9 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-10",
-   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, la masse salariale et les effectifs sont deux grandeurs distinctes.",
-   "carte": {
-    "centre": "Budget éducation 2027",
-    "branches": [
-     {
-      "t": "Enseignement scolaire",
-      "f": [
-       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
-       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
-       "Autre présentation : crédits de paiement de la mission de 89,62 à 90,86 Md€ (+ 1,24 Md€, + 1,38 %), soit un périmètre différent",
-       "Selon le ministre Geffray (21 oct.) : 64 Md€, soit + 1,2 Md€ ; les 1 588 suppressions pourraient être revues à la baisse",
-       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)"
-      ]
-     },
-     {
-      "t": "Enseignement supérieur",
-      "f": [
-       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
-       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
-       "Enseignement supérieur et recherche : 29,5 Md€ selon L'Étudiant",
-       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
-       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire"
-      ]
-     },
-     {
-      "t": "Une mesure retirée",
-      "f": [
-       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
-       "Annoncée, puis retirée le soir même face à la contestation",
-       "Elle devait rapporter environ 300 M€"
-      ]
-     },
-     {
-      "t": "Ce qui s'y ajoute",
-      "f": [
-       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
-       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5"
-      ]
-     },
-     {
-      "t": "Lire le budget",
-      "f": [
-       "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
-       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
-       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
-       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
-       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
-       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
-       "2 déc. : examen prévu en commission de la culture du rapport pour avis de Catherine Belrhiti ; vote en séance non confirmé",
-       "Séance sur la 2de partie du PLF (30 nov. – 9 déc.) ; résultat du vote sur la mission Recherche et supérieur non établi",
-       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
-     "v": "2026-11-07"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
    "id": "remuneration-fonction-publique",
    "rubrique": "Fonction publique",
    "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
@@ -1228,101 +1402,6 @@
      "d": "2026-12-05",
      "t": "La première session du concours général des collèges, annoncé au printemps 2026 pour les élèves de 3e, approche : épreuves prévues en janvier et février 2027.",
      "v": "2026-12-05"
-    }
-   ]
-  },
-  {
-   "id": "union-europeenne",
-   "rubrique": "Europe et monde",
-   "titre": "Union européenne : énergie, commerce et budget",
-   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre et débat sur les avoirs russes gelés.",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif) et la compétence commerciale de l'Union, des questions fréquentes à l'oral.",
-   "carte": {
-    "centre": "Union européenne",
-    "branches": [
-     {
-      "t": "Conseil européen (15-16 oct.)",
-      "f": [
-       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
-       "Soutien à l'Ukraine",
-       "Budget de l'Union et élargissement à l'ordre du jour"
-      ]
-     },
-     {
-      "t": "Commerce",
-      "f": [
-       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
-       "Hausse annuelle prévue de 6 %",
-       "Négociation menée par le commissaire Maroš Šefčovič"
-      ]
-     },
-     {
-      "t": "Énergie",
-      "f": [
-       "Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
-       "Première livraison annoncée : 2,25 millions de barils en octobre"
-      ]
-     },
-     {
-      "t": "Ukraine et sécurité",
-      "f": [
-       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
-       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
-      ]
-     },
-     {
-      "t": "Prêt à l'Ukraine",
-      "f": [
-       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
-       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
-       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
-       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27"
-      ]
-     },
-     {
-      "t": "Avoirs russes gelés",
-      "f": [
-       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
-       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
-       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
-       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
-       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-12",
-     "t": "Accord UE-Chine sur les hybrides.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
-     "v": "2026-10-13"
-    },
-    {
-     "d": "2026-10-16",
-     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
-     "v": "2026-12-04"
     }
    ]
   },
