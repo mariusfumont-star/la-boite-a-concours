@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-14",
+ "titre": "Rassemblements interdits aux abords de 16 lycées parisiens, rappel sur les pouvoirs de police à Paris, ouverture du G20 de Miami et chute du gouvernement belge",
+ "chapo": "La préfecture de police interdit tout rassemblement non déclaré près de 16 lycées parisiens du 14 au 18 décembre, après la suspension d'un premier arrêté par le tribunal administratif en novembre. Ce dossier est l'occasion de rappeler comment les pouvoirs de police sont répartis à Paris entre le préfet de police et le maire. À l'international, le 21e sommet du G20 s'ouvre à Miami et la Belgique se retrouve sans gouvernement de plein exercice après la démission de Bart De Wever.",
+ "chiffres": [
+  {
+   "valeur": "16",
+   "libelle": "lycées parisiens aux abords desquels les rassemblements non déclarés sont interdits du 14 au 18 décembre"
+  },
+  {
+   "valeur": "21e",
+   "libelle": "sommet des chefs d'État et de gouvernement du G20, à Miami les 14 et 15 décembre"
+  },
+  {
+   "valeur": "10 Md€",
+   "libelle": "effort budgétaire visé à l'horizon 2029 par le Premier ministre belge démissionnaire"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Sécurité",
+   "titre": "Mouvement lycéen : la préfecture de police interdit les rassemblements non déclarés près de 16 lycées jusqu'aux vacances",
+   "resume": "La préfecture de police de Paris a publié le samedi 12 décembre un arrêté qui interdit « tout rassemblement non déclaré à proximité » de 16 lycées de la capitale. La mesure s'applique du lundi 14 au vendredi 18 décembre, dernière semaine avant les vacances de Noël. Elle vise les cortèges, défilés et rassemblements aux abords des établissements et sur la voie publique attenante. La préfecture invoque de graves troubles à l'ordre public depuis le début du mouvement lycéen, mi-septembre : dégradations et heurts avec les forces de l'ordre. Un premier arrêté de mi-novembre, qui visait un périmètre de 100 mètres autour de dix lycées et cinq sites universitaires, avait été suspendu par le tribunal administratif de Paris, saisi par le syndicat étudiant UNEF. L'UNEF annonce qu'elle contestera aussi le nouvel arrêté.",
+   "enjeu": "Ce dossier illustre l'équilibre entre maintien de l'ordre public et libertés fondamentales (liberté de réunion, de manifestation, d'aller et venir). Une mesure de police doit être nécessaire, adaptée et proportionnée, sous le contrôle rapide du juge des référés. Pour la Ville, l'enjeu est aussi la tranquillité des abords et l'information des familles.",
+   "sources": [
+    {
+     "nom": "Ouest-France, 12 décembre 2026",
+     "url": "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494"
+    },
+    {
+     "nom": "ICI Paris Île-de-France, décembre 2026",
+     "url": "https://www.ici.fr/ile-de-france/paris-75/paris/mouvement-des-lyceens-la-prefecture-de-paris-interdit-tout-rassemblement-pres-de-16-lycees-de-la-capitale-3128408"
+    },
+    {
+     "nom": "France 24, 15 novembre 2026",
+     "url": "https://www.france24.com/fr/france/20261115-les-rassemblements-autour-de-certains-lyc%C3%A9es-et-universit%C3%A9s-interdits-%C3%A0-paris"
+    },
+    {
+     "nom": "France 3 Paris Île-de-France, novembre 2026",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/verbaliser-a-gogo-et-mater-le-mouvement-l-unef-veut-saisir-la-justice-apres-l-interdiction-des-rassemblements-aux-abords-de-plusieurs-lycees-et-universites-3450231.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Un mouvement lycéen se poursuit à Paris depuis mi-septembre 2026, avec des blocages et des rassemblements devant certains établissements. Mi-novembre, la préfecture de police avait interdit les rassemblements dans un rayon de 100 mètres autour de dix lycées et cinq sites universitaires ; le tribunal administratif de Paris a suspendu cette mesure à la demande de l'UNEF, qui invoquait une atteinte à la liberté d'aller et venir et à la liberté de réunion. Le nouvel arrêté, publié le 12 décembre, vise 16 lycées pour une durée limitée à cinq jours. L'UNEF a annoncé un nouveau recours.",
+    "acteurs": [
+     "Préfecture de police de Paris : autorité de police administrative qui prend l'arrêté d'interdiction",
+     "Tribunal administratif de Paris : juge des référés qui contrôle la légalité et la proportionnalité de la mesure",
+     "UNEF : syndicat étudiant requérant contre les arrêtés",
+     "Lycéens et communautés éducatives : publics concernés par l'interdiction",
+     "Région Île-de-France et académie de Paris : responsables des bâtiments et de la vie scolaire des lycées"
+    ],
+    "notions": [
+     {
+      "terme": "Police administrative",
+      "def": "Activité de l'administration qui vise à prévenir les atteintes à l'ordre public (sécurité, tranquillité, salubrité publiques). Elle se distingue de la police judiciaire, qui recherche et réprime les infractions."
+     },
+     {
+      "terme": "Contrôle de proportionnalité",
+      "def": "Le juge vérifie qu'une mesure de police est nécessaire, adaptée et proportionnée à la menace. Une interdiction générale et absolue est en principe illégale (jurisprudence Benjamin, Conseil d'État, 1933)."
+     },
+     {
+      "terme": "Référé-liberté",
+      "def": "Procédure d'urgence (article L. 521-2 du code de justice administrative) permettant au juge d'ordonner toute mesure nécessaire face à une atteinte grave et manifestement illégale à une liberté fondamentale, en principe sous 48 heures."
+     },
+     {
+      "terme": "Référé-suspension",
+      "def": "Procédure (article L. 521-1 du même code) qui permet de suspendre l'exécution d'une décision en cas d'urgence et de doute sérieux sur sa légalité."
+     }
+    ],
+    "analyse": "Pour un cadre intermédiaire de la Ville, ce dossier rappelle que l'ordre public sur la voie publique relève à Paris du préfet de police, mais que les services municipaux (directions des affaires scolaires, propreté, police municipale) sont en première ligne aux abords des établissements. La limitation dans le temps et dans l'espace de la mesure montre la prise en compte de la décision du juge de novembre. Le risque est double : troubles et dégradations d'un côté, contentieux et atteinte aux libertés de l'autre. Une bonne coordination avec le commissariat, le rectorat et la mairie d'arrondissement est essentielle.",
+    "situation": {
+     "cas": "Secrétaire administratif à la mairie d'arrondissement, vous êtes informé qu'un rassemblement se forme devant un lycée de l'arrondissement visé par l'arrêté, et des parents appellent l'accueil de la mairie, inquiets. Que faites-vous ?",
+     "demarche": [
+      "Recueillir les faits précis (lieu, heure, nombre de personnes, incidents éventuels) sans se déplacer seul sur place",
+      "Alerter sans délai sa hiérarchie et le cabinet du maire d'arrondissement",
+      "Faire le lien avec le commissariat d'arrondissement, seul compétent pour faire appliquer l'arrêté préfectoral",
+      "Donner aux agents d'accueil des éléments de réponse factuels et neutres pour les familles, en renvoyant vers le lycée et le rectorat",
+      "Rédiger une courte note de synthèse après l'événement (faits, mesures prises, suites)"
+     ]
+    },
+    "questions": [
+     "Qui exerce les pouvoirs de police administrative sur la voie publique à Paris ?",
+     "À quelles conditions une interdiction de rassemblement est-elle légale ?",
+     "Quelles voies de recours d'urgence existent contre une mesure de police ?"
+    ],
+    "themes": [
+     "T01",
+     "T02",
+     "T04",
+     "T14"
+    ]
+   }
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Les pouvoirs de police à Paris : un partage original entre le préfet de police et le maire",
+   "resume": "Paris connaît un régime de police dérogatoire : le préfet de police, nommé par l'État, exerce l'essentiel des pouvoirs de police qui appartiennent ailleurs au maire, notamment le maintien de l'ordre public et la réglementation des manifestations. L'arrêté du 12 décembre sur les abords de 16 lycées en est une illustration. La loi du 28 février 2017 relative au statut de Paris a toutefois transféré au maire plusieurs polices spéciales. La Ville dispose aussi d'une police municipale, dont la doctrine de sécurité a été présentée au Conseil de Paris cet automne. Le maire conserve par ailleurs la police de la conservation de son domaine public.",
+   "enjeu": "Savoir « qui fait quoi » en matière de police est une question classique de l'oral. Un SA doit pouvoir orienter un usager ou un élu vers la bonne autorité et comprendre pourquoi la préfecture de police, et non la Ville, prend les arrêtés de maintien de l'ordre.",
+   "sources": [
+    {
+     "nom": "Ouest-France, 12 décembre 2026",
+     "url": "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494"
+    },
+    {
+     "nom": "Ville de Paris, règlement intérieur du Conseil de Paris 2026-2032",
+     "url": "https://cdn.paris.fr/paris/2026/09/23/reglement-interieur-2026-conseil-de-paris-PLAV.pdf"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Le 21e sommet du G20 s'ouvre à Miami sur fond de guerre en Ukraine et de tensions commerciales",
+   "resume": "Le 21e sommet des chefs d'État et de gouvernement du G20 se tient les lundi 14 et mardi 15 décembre au Trump National Doral, un complexe de golf appartenant au président américain, près de Miami. La présidence américaine a retenu un ordre du jour resserré en trois sessions : croissance et dérégulation, abondance énergétique et innovation. Le climat et le développement mondial n'y figurent pas. Le président chinois Xi Jinping, le président français Emmanuel Macron, le chancelier allemand Friedrich Merz et le Premier ministre indien Narendra Modi sont annoncés ; Vladimir Poutine doit participer par visioconférence, la délégation russe étant conduite par Sergueï Lavrov. Selon l'Élysée cité par Politico, le président français ne logera pas dans le complexe hôtelier ; la presse présente ce sommet comme son dernier G20.",
+   "enjeu": "Le G20 réunit les principales économies mondiales : ses orientations sur le commerce, l'énergie ou l'intelligence artificielle ont des effets sur les prix, l'emploi et les finances publiques en France. Le choix d'un ordre du jour sans le climat marque une rupture avec les sommets précédents, alors que les villes, dont Paris, portent des engagements climatiques importants.",
+   "sources": [
+    {
+     "nom": "Euronews, 13 décembre 2026",
+     "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+    },
+    {
+     "nom": "Anadolu Agency, décembre 2026",
+     "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
+    },
+    {
+     "nom": "Chicago Council on Global Affairs, décembre 2026",
+     "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    },
+    {
+     "nom": "Moneyweb (reprise de Politico), décembre 2026",
+     "url": "https://www.moneyweb.co.za/news/international/to-stay-or-not-stay-at-trumps-doral-for-the-g20-macron-says-non/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Belgique : le roi accepte la démission de Bart De Wever, faute d'accord sur le budget",
+   "resume": "Le samedi 12 décembre, le roi Philippe a accepté la démission du gouvernement fédéral belge dirigé par Bart De Wever, après l'échec des négociations budgétaires au sein de la coalition dite « Arizona », qui réunit cinq partis. Le roi avait refusé une première démission début novembre pour inciter les partis à poursuivre les discussions. Le Premier ministre plaidait pour un effort budgétaire de 10 milliards d'euros à l'horizon 2029. Le gouvernement reste en place pour expédier les affaires courantes. Sans budget adopté, l'État fédéral devrait fonctionner début 2027 avec le système des douzièmes provisoires.",
+   "enjeu": "La crise belge montre comment l'adoption du budget conditionne la stabilité d'un gouvernement, comme en France où le budget 2027 de l'État reste en discussion. Bruxelles accueille les principales institutions de l'Union européenne : l'instabilité d'un pays voisin et partenaire proche a des effets sur la coopération européenne et transfrontalière.",
+   "sources": [
+    {
+     "nom": "franceinfo, 12 décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html"
+    },
+    {
+     "nom": "La Libre Belgique, 12 décembre 2026",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/"
+    },
+    {
+     "nom": "La DH, 13 décembre 2026",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/13/les-affaires-courantes-cest-comme-les-travaux-on-ne-sait-jamais-quand-ca-se-termine-la-belgique-sengage-dans-une-longue-periode-dincertitude-F5P7QWHXGBH5DAMOTMRF2UMIA4/"
+    },
+    {
+     "nom": "RTBF, décembre 2026",
+     "url": "https://rtbf.be/article/vooruit-le-mr-bart-de-wever-ou-toute-la-coalition-qui-est-responsable-de-la-chute-du-gouvernement-federal-11829191"
+    }
+   ],
+   "fiche_enc": "TXIlRZ7vYd+5i4agUuzwk8qGbnnuOETAUrJ93VQMEAmpA8hB8sR4pwqHJXp0u1JIw1To1y8BozqghJS6jC9XFI3ZTJtcxH95Kd5q2K8O1fikAtUFOwZT7zyYAlTtGvGIZG//uFK7Goef912wreKpiXfO2w9G/WgA+c90lEw1d/LWCoN5+We6ldW2htfutXQwG/cQfM1+3tmOk/ZQiEnagDwGKkYmlnvgBXnQATrek2l9nUWOejwxASxXdXWbIf+sZHIrUPBMog5nhxbMPXW+NWOOThOdisfzUwM4dRqp7q0ZpLKL3XCSyH6hqBp6kMxrmyszubqbnq1RzQOZ3R5bSAF99hHkp4/5MlU3aCYtCSb841edqzrpMm/7H7PVZ4J4Zu5VUIk/23+UQelAfH/12pHI8rtiBvPYN5QqW3Z/nsmwHHUJ9OF5yH39rFIYW2crAim0W6HGAr/aj0I3x30LLbYJY5PXmTOHcmBxDAWiT3j21xOhQFzUmY5lNt5Mpa53H+d5fEJY6MR9xiAfRFPJDwCguLq/xG235hGCmuzxHP1h019gGLi7aLRcTbQ5OiR20jjFrook1C2TkLyihQLxloHr0S0xk4+YdbRAwksykn+EkyCe9nEEX1ccJgM1Tjvpb5RuyUrsrhTyouQlGBRjg7HKYLRfeLzW+AnQ+zGa4NtMr/q1OXDSo2CcRN8JqlPbcdjQr2JEg3py8vdRwtqXx6tnqAMNoa8m0zHI2oR1QuTbU9Apv+S6HgMQV4LVPJP2+nYMynj8JqYdkDMw9uOCtRUppr5PBxS43GDB0wBxXIuSUp918bAeClJjGZJbiDhgwuIgCpIi1df0htEwW7qwi+ljoPruUM/QKRwfNiySUV93TdnBwoFAYVd005yyHl30UdVL/y+LnZaWs4HVJitUBESiMQfEH6KJPCQYdE0WFU8AKoslvEdpePhh2r+TBjnlgXXJ4/qLtrwBlqh/5E8tJChOTsEigpfcjxqr/8ewLb0NaVtmtwgyeutpPznrIlt9Mr2/zZL7DF887qRbBKRWWjx9dmuCWcbjG57FRNkupua47wEM2lFgQ4mZMhNtx2+0R/OOhrO/a96XzEmIqISf/kfqDopwQAVo3OD8Ml9MTqLWmt0X1HqDajI4i9iL6nYY75vP6K1cWQLmzfDAGJOQEDQwpAQYS59hjigVKYVPtqxVnRelf3bwGTB3vcGYRs0KHGOj4i/vdA0b1x3CK4Lz2wi/Ldc75jdKcrJW2wQYHBLHz+AcL+lulGYG9x9ococtQq7UIQxOWgtzL4ES4yr5QVn6fqzJOLVwmdZwQ+wHqTwYM+VkkfMG2/Dq7debMN5638+OPM8Slfy4cqFG6Fx3D3et9OZZUy8/afjyUAhWa2NePRj75BCaqI7Gc9OJytGv8WsxFwIPyEkBFGB0nMqCnlZud9u3aGsrlI+YAilATlAsCyU7Axap6Ax/o6YyfTDSaCZ1Riu7F53qYMekmtS7MFiAYxdrimQ49QF+g1KtSmixV+oBdvJNR/+NTq70VAkdTWAPoXRssjl5WnmscWxy0O9uXizee264cmmrrFpnf6ptYXdsb7Usr3p0uvMj1DS11x5aviduX75/xD10uxTFy8Dd1lzPOtNTgDYC4CV8YL2X6Q17n+wuHSOB7hbuO8vCET9VTyJbSGyv33z2XqohWd4GskXYAoVNuKRx/t1Gw54wOUm+kvEPugGncxBmR4gWRhJEDFYafI/MzmW3/LYmohxnCOP30Wtwz2/q1xbt2pFyzKRSH+QSgD/mUwaztBARBVoQsx/xFSidQpV6udOPLgkKhe905b21ZrovVlgmS8eMBdbkA+IlL+1VCZ9E05a7tl6lVzzjvIrQvSKsOL44bE32pT4RtcGzlWK1KtekvqHaYWapr0Zgqijuz/muoCae16OfFlAiUFjYBRQugby3tSJbrI/VUWSoKzavW22bo2nwMnaHAbs3CNHtGg9YOXB/QdaURGEpxZUSV5IGVX6/GsywUUjGuC3P5lE5XLhOyonv+PhCdpdEXC562ISTx9kLu/TzxP75dwgiorz8GsvK2/4MWKktcwaAoCemLb2UG4+AS689lhB/OAfqI6dkfjHMd5UrH0RZKaf4GC+JAFWVwTxpms7FO0vXJlPn7cVhNhKHrUhha9wgTRgWHbaKYTk/SoeKtbwie5sO1T4QoJDeY1cPPV/LdSlsYFJ+IDWiYSJT9dBeilUJZ0VYcM2IzbE9A1eC8mzO/gKtn1iEzTvStPsnJM+4wBBFkb2v6L3zSeqMeNAuGaPJsxoJhNbI/8Wn7ka5sUBxZWTtUq07/UrseR4pogmRhwhHEwGpOA3NSLnCiSfT3LoABNIPJbInychT+cdg7vLtzamcnnqAea9OOJqfAPzS+XOlAEQBrST4ZTeOcYImKwNobe/9JL4ZivS8rGQK5syRRtbSwCAfGwC0aYPFjrpDX57CP5km0pQAYbogWMWqFjMr0Ap5lbUR0hqq6ttns0vprG7auOKDFlMqU5yzFI31kgvmFhGFNVUcIDP6C8VQrxPJQckdnET38GmXMSk4FcM5948gApRBB4AKD8ZspigFVzG5XeGncnsfrq0n8Lc7oRGZViVv+0keGtFHrNnIrymv8WrOysfDKJTLUA8sXZSRQdwHr5fT9+i1JY2qlrYU4pTt1318jPpjNhtHQFY11to9k/CNOgV9ouAxLwZ0Wr1T4p1f/tUgUm9Du9+jUPmy1rMMm8ItzHRKNqUrtVV7JXTg6xxANkDCniOz4jrW5juveVS2JwFP+WW0XI/JxyIFOJBcVUM1cXEcFAHNQbWBR66KnaNWTY6znZ9ALXGYqnqJffbvzUQc1hFWjd14GKsXdVpYRlzxHDgkI3MQxhXZtqmcy9t6zV20VqJAkXwVuYj33JPjWRUtKxVJuqr0FCX0/FE1QBJCIbgaCPZaSyDnxbbcUwx5tVVACRW0/NOz3yxOtBuIKItFweEIcwR//41Pu0n9E6yTUzHgGlDIPRVv4jQgtJvTrR5Nt9iH9Wt3y3wA9+VGb4RPnvaEEQJxPWZF7qZdD4rUPwYcjGOGpiPkfT9OwPh1PbFAfyxZtzQyaN6VRIU3pXcNvlFoZUiQXOSp+J5ZW0mqvSEavpXEFYL1bmA8DIapkYWnxxCGBr2sBrDq0CDI0rZoc8OHFJplfmJhGLje9iH2HWL81Go9K2GdkU+nKYSAX6IRm1qvdv43UWV6oqrnxhOOiccuY9IdBryppgc/12rhTfrOgXytwG0CcxsV92wkzKc3c7I2b6+h6fCXpZmM9w9HoSCUgXOrEzzMswI2y9CsWKD85hthAjksOh1hsqH/Nc1GdHte5RQElV+9yNgHUw3q1IZ0qFkwtAPeLXiL+636/KjEvzYgvzSyBxFnMKnyPiIS3TY0kEwVcFHNB6YHfBa39zwheduus3M+FKJwz9NFMAwxIoP0QD0A0jAmy3kjZypCwL/1abJnu8ouBI1mn4kb0S453swoM2lYATQQE2xqKyAGrkJAfmvZQ6kPIg/ZyTAZutUu/lINrfs3KnuWz44gzp8XkG0pjkAfsNybL1hze7V2N3H2Jqt7i+wpujRxARAygT1318Gu3xZDG4tDoB6OwrzNfY+joi7118HJiCtL5u9Tyd6foJ3YJSc7/1JtXIvdfsd+hGVzRo4zQ8n51YbJyQ2TxuO8ZzVeDDTFEp6NXc0CStScWKEkOovEQTdhK0amws+gKxmWUjiYlUfVmv6xI13LUkfAFeXQlqlNWdV4xpqYU3Qa6wxEtSVg57t88BQU8OStRLm7+/CEtHEAV2MYzzscIFEomwk9riC6OCzB2FWviu/+Lz/DOJ4hnbC1/XIPp9FCcYQ0wTsCwIlZGM9cPcXkODZPcD/O0LFvoMzSInW9IGbwXq++dQ9WWYc8+++44ck66fTCM8vuPMYjFdhSB2R3KswN27QBtXRp//fvrBXHiHWWtWZLYL+q0QvXZwZyJEsVZBirySNayr+kklN9xT1teH+JI5Wok101MUebPb2PoThUOc+I1nSKGJeL6X9w3WwrZTGu9UskAuOKfiOKYd1PFG/TSeLeYZgvZAbKQt6yVZaaEgPWX3zrzZ50fplcs7yuYMlSwOXPVrZMtyNoF06rggUp6VhGNzm3nLNjQMKqhh1NDxR+d5ElCxSRLIK4UCddZDNShoSFFDCkNuo="
+  }
+ ],
+ "question": "Secrétaire administratif en mairie d'arrondissement, des parents d'élèves vous interpellent sur l'interdiction des rassemblements aux abords du lycée de leurs enfants et vous demandent si la mairie en est responsable. Que leur répondez-vous et comment organisez-vous l'information des usagers ?",
+ "genere": "2026-12-14T06:56:07+01:00"
+}
