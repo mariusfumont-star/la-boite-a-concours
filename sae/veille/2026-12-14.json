@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-14",
+ "titre": "Semaine européenne décisive avec le Conseil des affaires étrangères et le Conseil européen, ouverture du G20 de Miami, la CEDEAO relance l'Eco et sa brigade antiterroriste, la Serbie en deuil après l'explosion de Baric",
+ "chapo": "Les ministres des affaires étrangères de l'Union se réunissent ce 14 décembre à Bruxelles sur l'Ukraine et le Proche-Orient, avant le Conseil européen des 17 et 18 décembre. Le sommet du G20 s'ouvre à Miami, sans l'Afrique du Sud ni l'Ukraine, après la tournée d'Emmanuel Macron aux Antilles. En Afrique de l'Ouest, le 70e sommet de la CEDEAO a réaffirmé le projet de monnaie unique, tandis que la Serbie observe trois jours de deuil national après une explosion meurtrière.",
+ "chiffres": [
+  {
+   "valeur": "14",
+   "libelle": "morts dans l'explosion de l'usine Prva Iskra à Baric (Serbie), bilan provisoire du 13 décembre"
+  },
+  {
+   "valeur": "1 800",
+   "libelle": "blessés environ dans cette même explosion, selon les autorités serbes"
+  },
+  {
+   "valeur": "70e",
+   "libelle": "sommet ordinaire des chefs d'État de la CEDEAO, tenu à Abuja le 13 décembre"
+  },
+  {
+   "valeur": "17-18 déc.",
+   "libelle": "dates du Conseil européen consacré au cadre financier 2028-2034 et à l'Ukraine"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Union européenne",
+   "titre": "Conseil des affaires étrangères puis Conseil européen : une semaine chargée pour l'Union",
+   "resume": "Les ministres des affaires étrangères des Vingt-Sept se réunissent à Bruxelles le 14 décembre 2026, selon le calendrier publié par le Conseil de l'UE. Ils échangeront sur la guerre d'agression de la Russie contre l'Ukraine, avec un accent sur la préparation de l'Ukraine à l'hiver, la pression sur Moscou et les matières premières critiques. Ils aborderont aussi la situation au Moyen-Orient, en particulier en Israël et dans les Territoires palestiniens. Un déjeuner informel est prévu avec des ministres des affaires étrangères de pays africains. Le 15 décembre, le Conseil des affaires générales préparera le Conseil européen des 17 et 18 décembre, centré sur le prochain cadre financier pluriannuel et sur l'Ukraine.",
+   "enjeu": "Cette séquence illustre l'articulation entre le Conseil des affaires étrangères, présidé par le haut représentant, et le Conseil des affaires générales, qui prépare le Conseil européen. Elle intervient alors que la Commission européenne s'est dite prête à « relancer les relations » avec Israël après l'investiture de Gadi Eisenkot. C'est un bon exemple à mobiliser à l'épreuve de questions européennes sur les formations du Conseil.",
+   "sources": [
+    {
+     "nom": "Conseil de l'UE, calendrier prévisionnel 14-27 décembre 2026 (11 décembre 2026)",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+    },
+    {
+     "nom": "Conseil de l'UE, calendrier prévisionnel (4 décembre 2026)",
+     "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/forward-look-2026/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le traité de Lisbonne, entré en vigueur en 2009, a distingué le Conseil des affaires étrangères, présidé par le haut représentant de l'Union pour les affaires étrangères et la politique de sécurité, des autres formations présidées par la présidence tournante. Le Conseil des affaires générales assure la cohérence des travaux et prépare les réunions du Conseil européen. Depuis février 2022, l'Ukraine est un point permanent de l'ordre du jour du Conseil des affaires étrangères. La réunion du 14 décembre 2026 précède un Conseil européen consacré au cadre financier 2028-2034, dont la négociation a été reportée à janvier.",
+    "acteurs": [
+     "Kaja Kallas : haute représentante et vice-présidente de la Commission, préside le Conseil des affaires étrangères",
+     "Présidence irlandaise du Conseil : préside le Conseil des affaires générales",
+     "Jean-Noël Barrot : ministre de l'Europe et des affaires étrangères, représente la France",
+     "Conseil européen : fixe les orientations politiques générales les 17 et 18 décembre",
+     "Ukraine : partenaire et candidat à l'adhésion soutenu par l'Union"
+    ],
+    "notions": [
+     {
+      "terme": "Conseil des affaires étrangères",
+      "def": "Formation du Conseil de l'UE réunissant les ministres des affaires étrangères, chargée de la politique étrangère, de sécurité et de défense, du commerce et du développement ; elle est présidée par le haut représentant."
+     },
+     {
+      "terme": "Unanimité en PESC",
+      "def": "Règle de principe pour les décisions de politique étrangère et de sécurité commune ; chaque État membre peut bloquer une décision, sous réserve de l'abstention constructive."
+     },
+     {
+      "terme": "Matières premières critiques",
+      "def": "Ressources minérales essentielles à l'économie et à la défense, dont l'approvisionnement présente un risque élevé ; l'Union cherche à en diversifier les sources."
+     }
+    ],
+    "analyse": "Pour la France, ces réunions sont l'occasion de défendre le soutien durable à l'Ukraine et la pression sur la Russie, notamment par les sanctions. Le volet Proche-Orient touche à la recherche d'une solution à deux États, que la France soutient. Le dialogue avec des ministres africains rejoint les priorités françaises de partenariat renouvelé avec l'Afrique. Pour le réseau, les conclusions du Conseil orientent les démarches des ambassades bilatérales auprès des pays tiers.",
+    "situation": {
+     "cas": "Rédacteur à la direction de l'Union européenne, vous devez préparer en urgence la note de cadrage du ministre pour le Conseil des affaires étrangères.",
+     "demarche": [
+      "Recueillir l'ordre du jour et les projets de conclusions auprès de la représentation permanente à Bruxelles",
+      "Consulter les directions géographiques concernées (Europe continentale, Afrique du Nord et Moyen-Orient, Afrique)",
+      "Rédiger pour chaque point les objectifs français, les éléments de langage et les lignes rouges",
+      "Identifier les alliés et les États réticents pour chaque point",
+      "Transmettre la note au cabinet dans les délais et préparer le compte rendu après la réunion"
+     ]
+    },
+    "questions": [
+     "Quelles différences entre le Conseil européen, le Conseil de l'UE et le Conseil des affaires étrangères ?",
+     "Le haut représentant est-il un ministre des affaires étrangères de l'Union ?",
+     "Faut-il étendre la majorité qualifiée à la PESC ?"
+    ],
+    "themes": [
+     "T09",
+     "T12"
+    ]
+   }
+  },
+  {
+   "theme": "Diplomatie française",
+   "titre": "Le sommet du G20 s'ouvre à Miami, Emmanuel Macron y arrive après sa tournée aux Antilles",
+   "resume": "Le sommet des chefs d'État et de gouvernement du G20 se tient les 14 et 15 décembre 2026 au Trump National Doral, à Miami, sous présidence américaine. L'ordre du jour porte sur la croissance économique, la dérégulation, l'énergie et l'intelligence artificielle. L'Afrique du Sud, membre du G20, n'a pas été invitée, et Vladimir Poutine a décliné l'invitation. Emmanuel Macron, qui a achevé le 13 décembre à Saint-Martin une tournée en Martinique, en Guadeloupe et à Saint-Martin, devait ensuite rejoindre Miami. L'Élysée avait demandé que Volodymyr Zelensky soit invité et jugé inacceptable l'absence de l'Afrique du Sud.",
+   "enjeu": "Le G20 est un forum informel sans traité constitutif ni secrétariat, dont l'ordre du jour dépend largement de la présidence. La position française combine soutien à l'Ukraine et attachement au caractère inclusif du forum, notamment vis-à-vis de l'Afrique. À l'oral, il faut savoir distinguer G7, G20 et organisations internationales.",
+   "sources": [
+    {
+     "nom": "Al Jazeera, 14 décembre 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
+    },
+    {
+     "nom": "Ahram Online, décembre 2026",
+     "url": "https://english.ahram.org.eg/NewsContent/1/1234/585803/Egypt/Foreign-Affairs/G-Miami-summit-Economic-growth,-energy-and-AI-top-.aspx"
+    },
+    {
+     "nom": "Kyiv Independent, 11 décembre 2026",
+     "url": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
+    },
+    {
+     "nom": "Journal de Saint-Barth, décembre 2026",
+     "url": "https://www.journaldesaintbarth.com/fr/actualites/politique/emmanuel-macron-en-visite-officielle-202612051744.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Afrique de l'Ouest : le 70e sommet de la CEDEAO réaffirme la monnaie unique et lance sa brigade antiterroriste",
+   "resume": "Les chefs d'État de la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) se sont réunis à Abuja (Nigeria) le 13 décembre 2026 pour leur 70e sommet ordinaire. La session a été ouverte par le président sénégalais Bassirou Diomaye Faye, président en exercice de l'organisation, qui a plaidé pour une CEDEAO « réinventée ». Le général sénégalais Birame Diop a prêté serment comme président de la Commission, succédant au Gambien Omar Alieu Touray. Le sommet a approuvé la mise en place progressive d'une brigade antiterroriste dont le quartier général sera au Nigeria. Il a réaffirmé l'ambition de lancer la monnaie unique, l'Eco, de façon graduelle sur 2027-2030, et le dialogue avec l'Alliance des États du Sahel (AES) doit aboutir à un accord-cadre.",
+   "enjeu": "La CEDEAO cherche à se relancer après le départ du Burkina Faso, du Mali et du Niger, regroupés dans l'AES. Le dossier illustre l'importance de l'intégration régionale et de la sécurité au Sahel pour la France et l'Union. À l'oral, il faut maîtriser la distinction entre CEDEAO, UEMOA et AES.",
+   "sources": [
+    {
+     "nom": "Abidjan.net, 13 décembre 2026",
+     "url": "https://news.abidjan.net/articles/750392/cedeao-monnaie-unique-brigade-antiterroriste-et-dialogue-avec-laes-au-menu-du-70e-sommet"
+    },
+    {
+     "nom": "Guinee360, 14 décembre 2026",
+     "url": "https://www.guinee360.com/14/12/2026/libre-circulation-commerce-regional-transport-aerien-eco-les-grandes-decisions-du-sommet-de-la-cedeao/"
+    },
+    {
+     "nom": "Ndarinfo, 13 décembre 2026",
+     "url": "https://www.ndarinfo.com/CEDEAO-Bassirou-Diomaye-Faye-ouvre-a-Abuja-la-70e-session-des-chefs-d-Etat_a47528.html"
+    },
+    {
+     "nom": "Sunugal24, 13 décembre 2026",
+     "url": "https://www.sunugal24.net/sommet-cedeao-abuja-diomaye-faye-cedeao-reinventee-birame-diop-serment/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Gestion de crise",
+   "titre": "Serbie : trois jours de deuil national après l'explosion de l'usine d'explosifs de Baric",
+   "resume": "Une explosion dans l'usine d'explosifs Prva Iskra, à Baric près de Belgrade, a fait au moins 14 morts et près de 1 800 blessés selon le bilan provisoire du 13 décembre 2026. Le Premier ministre serbe par intérim, Đuro Macut, a décrété trois jours de deuil national, du 13 au 15 décembre. Selon la Croix-Rouge, 6 000 personnes ont été déplacées et des dizaines de maisons détruites. La cause de l'explosion reste inexpliquée selon l'AFP. L'État serbe détient plus de 45 % du capital de l'entreprise.",
+   "enjeu": "Une catastrophe de grande ampleur dans un pays candidat à l'Union mobilise la solidarité européenne et le dispositif de crise des ambassades. Pour un futur secrétaire des affaires étrangères, elle illustre les réflexes à avoir : recensement d'éventuelles victimes françaises, liaison avec les autorités locales et proposition d'aide.",
+   "sources": [
+    {
+     "nom": "France 24, 13 décembre 2026",
+     "url": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national"
+    },
+    {
+     "nom": "Boursorama (AFP), 13 décembre 2026",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/la-serbie-en-deuil-apres-l-explosion-encore-inexpliquee-qui-a-fait-14-morts-3f0d932e0a4ce3d4a4d07a65f52859f6"
+    },
+    {
+     "nom": "RTS, 13 décembre 2026",
+     "url": "https://www.rts.ch/info/monde/2026/article/serbie-au-moins-300-blesses-dans-l-explosion-d-une-usine-29445983.html"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes secrétaire des affaires étrangères à l'ambassade de France dans un pays africain non invité à un sommet international auquel participe la France. Vos interlocuteurs locaux vous interpellent : comment présentez-vous la position française et que faites-vous remonter à Paris ?",
+ "genere": "2026-12-14T07:06:01+01:00"
+}
