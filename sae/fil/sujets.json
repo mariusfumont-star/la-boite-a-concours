@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-14",
+ "derniere_veille": "2026-12-15",
  "sujets": [
   {
    "id": "cae-conseil-europeen-decembre",
    "rubrique": "Union européenne",
    "titre": "Conseil des affaires étrangères et Conseil européen de décembre",
-   "resume": "Les ministres des affaires étrangères des Vingt-Sept se réunissent à Bruxelles le 14 décembre 2026 : Ukraine (préparation à l'hiver, pression sur Moscou, matières premières critiques) et Proche-Orient (Israël et Territoires palestiniens). Un déjeuner informel est prévu avec des ministres africains des affaires étrangères. Le 15 décembre, le Conseil des affaires générales prépare le Conseil européen des 17 et 18 décembre, centré sur le prochain cadre financier pluriannuel et sur l'Ukraine. La Commission s'est dite prête à « relancer les relations » avec Israël après l'investiture de Gadi Eisenkot.",
+   "resume": "Le Conseil des affaires étrangères s'est réuni à Bruxelles le 14 décembre 2026 sous la présidence de Kaja Kallas : accord politique sur le 22e paquet de sanctions contre la Russie, débat sur le Moyen-Orient et déjeuner avec les ministres de trois pays africains. Le Conseil des affaires générales du 15 décembre prépare le Conseil européen des 17 et 18 décembre, centré sur le prochain cadre financier pluriannuel et sur l'Ukraine.",
    "statut": "À venir",
-   "maj": "2026-12-14",
+   "maj": "2026-12-15",
    "enjeu": "Illustre l'articulation entre le Conseil des affaires étrangères, présidé par le haut représentant, et le Conseil des affaires générales, qui prépare le Conseil européen. Bon exemple à mobiliser pour une question sur les formations du Conseil.",
    "carte": {
     "centre": "Semaine européenne du 14 au 18 déc.",
@@ -15,10 +15,10 @@
      {
       "t": "Conseil des affaires étrangères (14 déc.)",
       "f": [
-       "Bruxelles",
-       "Ukraine : hiver, pression sur Moscou, matières premières critiques",
-       "Moyen-Orient : Israël et Territoires palestiniens",
-       "Déjeuner informel avec des ministres africains"
+       "Bruxelles, présidence de Kaja Kallas",
+       "Accord politique sur le 22e paquet de sanctions contre la Russie",
+       "Débat sur le Moyen-Orient",
+       "Déjeuner avec les ministres de trois pays africains"
       ]
      },
      {
@@ -50,6 +50,11 @@
      "v": "2026-12-14"
     },
     {
+     "d": "2026-12-14",
+     "t": "Le Conseil des affaires étrangères trouve un accord politique sur le 22e paquet de sanctions contre la Russie.",
+     "v": "2026-12-15"
+    },
+    {
      "d": "2026-12-15",
      "t": "Conseil des affaires générales préparant le Conseil européen.",
      "v": "2026-12-14"
@@ -62,61 +67,12 @@
    ]
   },
   {
-   "id": "cedeao-sommet-abuja",
-   "rubrique": "Organisations internationales",
-   "titre": "CEDEAO : 70e sommet d'Abuja",
-   "resume": "Les chefs d'État de la CEDEAO se sont réunis à Abuja (Nigeria) le 13 décembre 2026 pour leur 70e sommet ordinaire, ouvert par Bassirou Diomaye Faye, président en exercice, qui a plaidé pour une CEDEAO « réinventée ». Le général sénégalais Birame Diop a prêté serment comme président de la Commission, succédant au Gambien Omar Alieu Touray. Le sommet a approuvé la mise en place progressive d'une brigade antiterroriste, avec un quartier général au Nigeria, et réaffirmé l'ambition de lancer l'Eco de façon graduelle sur 2027-2030. Le dialogue avec l'Alliance des États du Sahel (AES) doit aboutir à un accord-cadre.",
-   "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "La CEDEAO cherche à se relancer après le départ du Burkina Faso, du Mali et du Niger, regroupés dans l'AES. Dossier utile sur l'intégration régionale et la sécurité au Sahel pour la France et l'Union. À l'oral, distinguer CEDEAO, UEMOA et AES.",
-   "carte": {
-    "centre": "CEDEAO",
-    "branches": [
-     {
-      "t": "Sommet",
-      "f": [
-       "70e sommet ordinaire, Abuja, 13 déc. 2026",
-       "Ouvert par Bassirou Diomaye Faye, président en exercice"
-      ]
-     },
-     {
-      "t": "Commission",
-      "f": [
-       "Birame Diop prête serment comme président",
-       "Succède à Omar Alieu Touray"
-      ]
-     },
-     {
-      "t": "Décisions",
-      "f": [
-       "Brigade antiterroriste, quartier général au Nigeria",
-       "Eco : lancement graduel sur 2027-2030"
-      ]
-     },
-     {
-      "t": "AES",
-      "f": [
-       "Burkina Faso, Mali, Niger",
-       "Dialogue visant un accord-cadre"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-13",
-     "t": "70e sommet de la CEDEAO à Abuja : brigade antiterroriste, Eco sur 2027-2030, nouveau président de la Commission.",
-     "v": "2026-12-14"
-    }
-   ]
-  },
-  {
    "id": "g20-miami",
    "rubrique": "Organisations internationales",
    "titre": "G20 de Miami (14-15 décembre 2026)",
-   "resume": "Le sommet des chefs d'État et de gouvernement du G20 s'ouvre le 14 décembre 2026 et se tient jusqu'au 15 au Trump National Doral, près de Miami, sous présidence américaine. L'ordre du jour porte sur la croissance économique, la dérégulation, l'énergie et l'intelligence artificielle. L'Afrique du Sud, membre du G20, n'a pas été invitée ; Vladimir Poutine a décliné l'invitation ; Volodymyr Zelensky n'est pas invité. Emmanuel Macron a achevé le 13 décembre à Saint-Martin une tournée aux Antilles (Martinique, Guadeloupe, Saint-Martin) avant de rejoindre Miami. L'Élysée avait demandé que Volodymyr Zelensky soit invité et jugé l'absence de l'Afrique du Sud inacceptable.",
-   "statut": "À venir",
-   "maj": "2026-12-14",
+   "resume": "Le sommet du G20 se tient les 14 et 15 décembre 2026 au Trump National Doral, à Miami, sous présidence américaine, en l'absence de l'Afrique du Sud, non conviée. Le 14 décembre, Vladimir Poutine intervient en visioconférence : il critique les sanctions « sans fin » visant la Russie et conteste le terme d'invasion. Emmanuel Macron lui répond que la levée des sanctions suppose de mettre fin à la guerre et que les trêves des fêtes pourraient ouvrir la voie à un armistice. Ursula von der Leyen déclare qu'un membre du G20 fait obstacle aux efforts de paix. La France avait demandé, sans l'obtenir, l'invitation de Volodymyr Zelensky.",
+   "statut": "En cours",
+   "maj": "2026-12-15",
    "enjeu": "Le G20 est un forum informel, sans traité constitutif ni secrétariat : son ordre du jour dépend largement de la présidence. Position française : soutien à l'Ukraine et attachement au caractère inclusif du forum, notamment vis-à-vis de l'Afrique. À l'oral, savoir distinguer G7, G20 et organisations internationales. En poste, un diplomate porte la ligne française auprès des autorités locales sans polémique, pour préserver la relation bilatérale.",
    "carte": {
     "centre": "G20 de Miami",
@@ -165,6 +121,16 @@
        "Fin à Saint-Martin le 13 déc.",
        "Arrivée à Miami pour le sommet"
       ]
+     },
+     {
+      "t": "Échange Poutine-Macron (14 déc.)",
+      "f": [
+       "Poutine, en visioconférence : critique des sanctions « sans fin », notamment énergétiques",
+       "Poutine conteste l'emploi du terme d'invasion",
+       "Macron : la levée des sanctions est « très simple », elle suppose la fin de la guerre",
+       "Macron : les trêves des fêtes pourraient ouvrir la voie à un armistice",
+       "von der Leyen : un membre du G20 fait obstacle aux efforts de paix"
+      ]
      }
     ]
    },
@@ -187,6 +153,448 @@
     {
      "d": "2026-12-14",
      "t": "L'Afrique du Sud n'est pas invitée au G20 et Vladimir Poutine a décliné l'invitation.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Vladimir Poutine intervient en visioconférence ; Emmanuel Macron lui répond que la levée des sanctions passe par la fin de la guerre.",
+     "v": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "israel-gouvernement-eisenkot",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Israël : gouvernement de Gadi Eisenkot",
+   "resume": "Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ». Kaja Kallas est attendue à Jérusalem le 15 décembre ; Jean-Noël Barrot doit y être reçu le 16 décembre par Yaïr Lapid, avec une déclaration conjointe prévue. Kaja Kallas cite l'accès de l'aide humanitaire à Gaza et la lutte contre les violences et la colonisation en Cisjordanie.",
+   "statut": "En cours",
+   "maj": "2026-12-15",
+   "enjeu": "Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure.",
+   "carte": {
+    "centre": "Israël : Eisenkot",
+    "branches": [
+     {
+      "t": "Investiture",
+      "f": [
+       "10 déc. : confiance de la Knesset, 58 voix contre 50",
+       "Fin du mandat de Netanyahou",
+       "Gouvernement minoritaire (moins de 61 sièges)",
+       "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
+      ]
+     },
+     {
+      "t": "Réactions françaises",
+      "f": [
+       "Macron : félicitations, espoir d'« un nouveau chapitre »",
+       "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
+       "Barrot : souhaite qu'il « change radicalement de cap »"
+      ]
+     },
+     {
+      "t": "Constantes françaises",
+      "f": [
+       "Solution à deux États",
+       "Droit international",
+       "Situation humanitaire à Gaza",
+       "Colonisation en Cisjordanie"
+      ]
+     },
+     {
+      "t": "Visites européennes",
+      "f": [
+       "15 déc. : Kaja Kallas attendue à Jérusalem",
+       "16 déc. : Jean-Noël Barrot reçu par Yaïr Lapid, déclaration conjointe prévue",
+       "Priorités de Kallas : aide humanitaire à Gaza, violences et colonisation en Cisjordanie",
+       "Source : presse israélienne et européenne du 14 déc."
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-08",
+     "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Kaja Kallas attendue à Jérusalem.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Jean-Noël Barrot attendu à Jérusalem, reçu par Yaïr Lapid ; déclaration conjointe prévue.",
+     "v": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "rubrique": "Organisations internationales",
+   "titre": "ONU et organisations internationales",
+   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+   "statut": "En cours",
+   "maj": "2026-12-15",
+   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée.",
+   "carte": {
+    "centre": "ONU",
+    "branches": [
+     {
+      "t": "Succession de Guterres",
+      "f": [
+       "Mandat achevé le 31 décembre 2026",
+       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+       "Décomptes différents selon les sources",
+       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+      ]
+     },
+     {
+      "t": "Autres",
+      "f": [
+       "Houngbo réélu à la tête de l'OIT",
+       "Conseil de la paix pour Gaza",
+       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+      ]
+     },
+     {
+      "t": "Sécurité alimentaire",
+      "f": [
+       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+       "16 foyers de faim aiguë, contre 13 en juin",
+       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+      ]
+     },
+     {
+      "t": "Droit de la mer",
+      "f": [
+       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+       "Cible : projet pétrolier Sea Lion, au large des Malouines",
+       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+       "Pablo Quirno juge « biaisée » la lecture britannique"
+      ]
+     },
+     {
+      "t": "Droits de l'homme (10 déc.)",
+      "f": [
+       "Journée internationale des droits de l'homme",
+       "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
+       "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
+       "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
+       "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
+      ]
+     },
+     {
+      "t": "Résolution 2840 (7 déc.)",
+      "f": [
+       "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
+       "13 voix pour ; abstentions des États-Unis et de la Russie",
+       "Prolonge la résolution 2286 de 2016",
+       "Aborde cyberattaques, drones et armes dotées d'IA",
+       "Le Conseil pourra envisager des mesures, y compris des sanctions",
+       "États-Unis : ne sont pas parties à un traité sous-jacent",
+       "Russie : appliquer les règles existantes plutôt que les réécrire"
+      ]
+     },
+     {
+      "t": "UNESCO : Biou d'Arbois",
+      "f": [
+       "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
+       "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
+       "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
+       "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
+       "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
+      ]
+     },
+     {
+      "t": "Conseil de sécurité (14 déc.)",
+      "f": [
+       "10295e séance : Ukraine, hausse des attaques contre les civils",
+       "10296e séance : examen trimestriel des armes chimiques en Syrie",
+       "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
+       "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "1948-12-10",
+     "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-09-28",
+     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Arrêt de la CIJ sur les Rohingyas.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
+     "v": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "sanctions-securite",
+   "rubrique": "Europe et sécurité",
+   "titre": "Sanctions contre la Russie et sécurité européenne",
+   "resume": "Le 14 décembre 2026, le Conseil des affaires étrangères trouve un accord politique sur le 22e paquet de sanctions contre la Russie : énergie, banques, cryptoactifs, athlètes, interdictions de visa pour les combattants russes. Les sanctions économiques sont prolongées pour trois ans au lieu de six mois. La presse européenne fait état d'environ 160 personnes et entités visées. L'adoption formelle par procédure écrite et la publication au Journal officiel de l'Union sont attendues le 17 décembre. Le 4 décembre, la France et le Royaume-Uni avaient coprésidé à Paris une conférence ministérielle contre la flotte fantôme russe.",
+   "statut": "En cours",
+   "maj": "2026-12-15",
+   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides. Le passage d'un renouvellement semestriel à trois ans est un point technique mais politiquement significatif : les sanctions exigent l'unanimité en PESC. La mesure sur les visas des combattants concerne directement les services consulaires de l'espace Schengen.",
+   "carte": {
+    "centre": "Sanctions et sécurité",
+    "branches": [
+     {
+      "t": "Accord du 14 déc.",
+      "f": [
+       "Conseil des affaires étrangères, Bruxelles, présidence de Kaja Kallas",
+       "Contenu arrêté par les ambassadeurs le 11 déc. ; proposition présentée le 23 nov.",
+       "Énergie, banques, cryptoactifs, athlètes",
+       "Interdictions de visa pour les combattants russes",
+       "Sanctions économiques prolongées pour trois ans, au lieu de six mois",
+       "Environ 160 personnes et entités visées, dont plus de 100 liées au complexe militaro-industriel (presse européenne)",
+       "Adoption formelle par procédure écrite et publication au JO attendues le 17 déc."
+      ]
+     },
+     {
+      "t": "22e paquet",
+      "f": [
+       "Annoncé le 23 nov.",
+       "Environ 60 banques visées, dont l'accès à SWIFT",
+       "Task force sur les cryptoactifs",
+       "Plus de 70 navires de la flotte fantôme",
+       "4 déc. : la France plaide pour son adoption rapide"
+      ]
+     },
+     {
+      "t": "Menaces hybrides",
+      "f": [
+       "Incident en Pologne le 20 nov.",
+       "Complot au Danemark attribué à des services russes",
+       "Proposition danoise sur les visas Schengen"
+      ]
+     },
+     {
+      "t": "Frappes sur Kiev",
+      "f": [
+       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
+       "La France demande une réunion du Conseil de sécurité de l'ONU",
+       "2 déc. : au moins 24 morts en Ukraine, dont dix à Kiev et six dans une gare routière de Kharkiv",
+       "Ambassade d'Allemagne : façade endommagée par un drone",
+       "La veille, résidence de l'ambassadeur britannique touchée par des éclats (Washington Post)",
+       "Quai d'Orsay : en ciblant les quartiers des ambassades, « la Russie fait le choix de l'escalade »"
+      ]
+     },
+     {
+      "t": "Exercice EU IR26",
+      "f": [
+       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
+       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
+       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
+       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
+       "Bilan positif selon les institutions elles-mêmes"
+      ]
+     },
+     {
+      "t": "Flotte fantôme",
+      "f": [
+       "4 déc. : conférence ministérielle à Paris, coprésidée par la France et le Royaume-Uni",
+       "Côté français : Jean-Noël Barrot et Catherine Vautrin, avec leurs homologues britanniques",
+       "Environ 40 pays et des organisations internationales ; présence de Kaja Kallas",
+       "Objectifs : coordonner les inspections, presser les États du pavillon de radier les navires suspects, renchérir l'exploitation de la flotte",
+       "Quelque 650 navires sanctionnés, selon le porte-parole du Quai d'Orsay",
+       "Initiative annoncée en juillet par le Président de la République, à une réunion de la coalition des volontaires",
+       "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
+       "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
+       "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
+      ]
+     },
+     {
+      "t": "Calendrier des sanctions",
+      "f": [
+       "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre",
+       "6 déc. : déclaration franco-balte évoquant de nouvelles sanctions contre la Russie et la Biélorussie",
+       "Barrot à Medininkai : l'Union prépare un nouveau paquet"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-19",
+     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le porte-parole du Quai d'Orsay annonce une conférence ministérielle à Paris contre la flotte fantôme russe.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Frappes russes sur Kiev ; ambassades touchées.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Incident en Pologne.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Annonce du 22e paquet de sanctions.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France condamne.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "La France et les États baltes évoquent de nouvelles sanctions contre la Russie et la Biélorussie.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Les ambassadeurs des États membres arrêtent le contenu du 22e paquet de sanctions.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Accord politique des ministres sur le 22e paquet de sanctions contre la Russie ; prolongation des sanctions économiques pour trois ans.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Adoption formelle par procédure écrite et publication au Journal officiel attendues.",
+     "v": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "cedeao-sommet-abuja",
+   "rubrique": "Organisations internationales",
+   "titre": "CEDEAO : 70e sommet d'Abuja",
+   "resume": "Les chefs d'État de la CEDEAO se sont réunis à Abuja (Nigeria) le 13 décembre 2026 pour leur 70e sommet ordinaire, ouvert par Bassirou Diomaye Faye, président en exercice, qui a plaidé pour une CEDEAO « réinventée ». Le général sénégalais Birame Diop a prêté serment comme président de la Commission, succédant au Gambien Omar Alieu Touray. Le sommet a approuvé la mise en place progressive d'une brigade antiterroriste, avec un quartier général au Nigeria, et réaffirmé l'ambition de lancer l'Eco de façon graduelle sur 2027-2030. Le dialogue avec l'Alliance des États du Sahel (AES) doit aboutir à un accord-cadre.",
+   "statut": "En cours",
+   "maj": "2026-12-14",
+   "enjeu": "La CEDEAO cherche à se relancer après le départ du Burkina Faso, du Mali et du Niger, regroupés dans l'AES. Dossier utile sur l'intégration régionale et la sécurité au Sahel pour la France et l'Union. À l'oral, distinguer CEDEAO, UEMOA et AES.",
+   "carte": {
+    "centre": "CEDEAO",
+    "branches": [
+     {
+      "t": "Sommet",
+      "f": [
+       "70e sommet ordinaire, Abuja, 13 déc. 2026",
+       "Ouvert par Bassirou Diomaye Faye, président en exercice"
+      ]
+     },
+     {
+      "t": "Commission",
+      "f": [
+       "Birame Diop prête serment comme président",
+       "Succède à Omar Alieu Touray"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "Brigade antiterroriste, quartier général au Nigeria",
+       "Eco : lancement graduel sur 2027-2030"
+      ]
+     },
+     {
+      "t": "AES",
+      "f": [
+       "Burkina Faso, Mali, Niger",
+       "Dialogue visant un accord-cadre"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-13",
+     "t": "70e sommet de la CEDEAO à Abuja : brigade antiterroriste, Eco sur 2027-2030, nouveau président de la Commission.",
      "v": "2026-12-14"
     }
    ]
@@ -795,197 +1203,6 @@
      "d": "2026-12-10",
      "t": "Le Conseil et le Parlement européen concluent un accord provisoire sur le cadre juridique de l'euro numérique.",
      "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "israel-gouvernement-eisenkot",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Israël : gouvernement de Gadi Eisenkot",
-   "resume": "Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ».",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure.",
-   "carte": {
-    "centre": "Israël : Eisenkot",
-    "branches": [
-     {
-      "t": "Investiture",
-      "f": [
-       "10 déc. : confiance de la Knesset, 58 voix contre 50",
-       "Fin du mandat de Netanyahou",
-       "Gouvernement minoritaire (moins de 61 sièges)",
-       "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
-      ]
-     },
-     {
-      "t": "Réactions françaises",
-      "f": [
-       "Macron : félicitations, espoir d'« un nouveau chapitre »",
-       "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
-       "Barrot : souhaite qu'il « change radicalement de cap »"
-      ]
-     },
-     {
-      "t": "Constantes françaises",
-      "f": [
-       "Solution à deux États",
-       "Droit international",
-       "Situation humanitaire à Gaza",
-       "Colonisation en Cisjordanie"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-08",
-     "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
-     "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "onu",
-   "rubrique": "Organisations internationales",
-   "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative.",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO.",
-   "carte": {
-    "centre": "ONU",
-    "branches": [
-     {
-      "t": "Succession de Guterres",
-      "f": [
-       "Mandat achevé le 31 décembre 2026",
-       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
-       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
-       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
-       "Décomptes différents selon les sources",
-       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
-       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
-      ]
-     },
-     {
-      "t": "Autres",
-      "f": [
-       "Houngbo réélu à la tête de l'OIT",
-       "Conseil de la paix pour Gaza",
-       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-      ]
-     },
-     {
-      "t": "Sécurité alimentaire",
-      "f": [
-       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-       "16 foyers de faim aiguë, contre 13 en juin",
-       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-      ]
-     },
-     {
-      "t": "Droit de la mer",
-      "f": [
-       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-       "Cible : projet pétrolier Sea Lion, au large des Malouines",
-       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-       "Pablo Quirno juge « biaisée » la lecture britannique"
-      ]
-     },
-     {
-      "t": "Droits de l'homme (10 déc.)",
-      "f": [
-       "Journée internationale des droits de l'homme",
-       "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
-       "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
-       "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
-       "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
-      ]
-     },
-     {
-      "t": "Résolution 2840 (7 déc.)",
-      "f": [
-       "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
-       "13 voix pour ; abstentions des États-Unis et de la Russie",
-       "Prolonge la résolution 2286 de 2016",
-       "Aborde cyberattaques, drones et armes dotées d'IA",
-       "Le Conseil pourra envisager des mesures, y compris des sanctions",
-       "États-Unis : ne sont pas parties à un traité sous-jacent",
-       "Russie : appliquer les règles existantes plutôt que les réécrire"
-      ]
-     },
-     {
-      "t": "UNESCO : Biou d'Arbois",
-      "f": [
-       "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
-       "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
-       "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
-       "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
-       "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "1948-12-10",
-     "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-09-28",
-     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ sur les Rohingyas.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
-     "v": "2026-12-11"
     }
    ]
   },
@@ -1839,143 +2056,6 @@
      "d": "2026-12-06",
      "t": "Déclaration commune de la France et des États baltes sur l'Ukraine ; mise au point du ministre sur Kaliningrad.",
      "v": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "id": "sanctions-securite",
-   "rubrique": "Europe et sécurité",
-   "titre": "Sanctions contre la Russie et sécurité européenne",
-   "resume": "Le 6 décembre, la France et les trois États baltes évoquent de nouvelles sanctions contre la Russie et la Biélorussie. Jean-Noël Barrot indique que l'Union prépare un nouveau paquet. Le 4 décembre, la France et le Royaume-Uni avaient coprésidé à Paris une conférence ministérielle contre la flotte fantôme russe, avec environ 40 pays.",
-   "statut": "En cours",
-   "maj": "2026-12-08",
-   "enjeu": "Distinguer sanctions européennes (décidées à l'unanimité) et initiatives nationales ou de coalition. La conférence de Paris illustre une diplomatie de coalition « à géométrie variable », articulée avec les sanctions de l'Union et le droit de la mer. Savoir expliquer pourquoi la pression porte sur les États du pavillon et les assureurs, plutôt que sur l'interception systématique en haute mer. Connaître l'inviolabilité des locaux diplomatiques et la gestion de crise d'une ambassade en pays en guerre. Savoir articuler réseau national, mécanismes européens et OTAN face aux crises hybrides.",
-   "carte": {
-    "centre": "Sanctions et sécurité",
-    "branches": [
-     {
-      "t": "22e paquet",
-      "f": [
-       "Annoncé le 23 nov.",
-       "Environ 60 banques visées, dont l'accès à SWIFT",
-       "Task force sur les cryptoactifs",
-       "Plus de 70 navires de la flotte fantôme",
-       "4 déc. : la France plaide pour son adoption rapide"
-      ]
-     },
-     {
-      "t": "Menaces hybrides",
-      "f": [
-       "Incident en Pologne le 20 nov.",
-       "Complot au Danemark attribué à des services russes",
-       "Proposition danoise sur les visas Schengen"
-      ]
-     },
-     {
-      "t": "Frappes sur Kiev",
-      "f": [
-       "19-20 nov. : ambassades d'Autriche et des Pays-Bas endommagées",
-       "La France demande une réunion du Conseil de sécurité de l'ONU",
-       "2 déc. : au moins 24 morts en Ukraine, dont dix à Kiev et six dans une gare routière de Kharkiv",
-       "Ambassade d'Allemagne : façade endommagée par un drone",
-       "La veille, résidence de l'ambassadeur britannique touchée par des éclats (Washington Post)",
-       "Quai d'Orsay : en ciblant les quartiers des ambassades, « la Russie fait le choix de l'escalade »"
-      ]
-     },
-     {
-      "t": "Exercice EU IR26",
-      "f": [
-       "Organisé du 19 oct. au 20 nov. 2026 par le Conseil, la Commission et le SEAE",
-       "Phase 1 : planification d'une opération militaire PSDC et coordination d'une crise consulaire",
-       "Phase 2 : scénarios hybrides (cyberincidents, désinformation, ingérences)",
-       "Coordination de la gestion de crise avec l'OTAN testée en parallèle",
-       "Bilan positif selon les institutions elles-mêmes"
-      ]
-     },
-     {
-      "t": "Flotte fantôme",
-      "f": [
-       "4 déc. : conférence ministérielle à Paris, coprésidée par la France et le Royaume-Uni",
-       "Côté français : Jean-Noël Barrot et Catherine Vautrin, avec leurs homologues britanniques",
-       "Environ 40 pays et des organisations internationales ; présence de Kaja Kallas",
-       "Objectifs : coordonner les inspections, presser les États du pavillon de radier les navires suspects, renchérir l'exploitation de la flotte",
-       "Quelque 650 navires sanctionnés, selon le porte-parole du Quai d'Orsay",
-       "Initiative annoncée en juillet par le Président de la République, à une réunion de la coalition des volontaires",
-       "Navires souvent vieillissants et mal assurés, qui exportent le pétrole russe malgré les sanctions",
-       "Premier abordage d'un pétrolier suspect par la force navale de l'UE, en mer d'Arabie (The National)",
-       "Moscou fait réimmatriculer des navires sous pavillon russe (franceinfo)"
-      ]
-     },
-     {
-      "t": "Calendrier des sanctions",
-      "f": [
-       "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre",
-       "6 déc. : déclaration franco-balte évoquant de nouvelles sanctions contre la Russie et la Biélorussie",
-       "Barrot à Medininkai : l'Union prépare un nouveau paquet"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-19",
-     "t": "Début de l'exercice de gestion de crise « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le porte-parole du Quai d'Orsay annonce une conférence ministérielle à Paris contre la flotte fantôme russe.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Frappes russes sur Kiev ; ambassades touchées.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Incident en Pologne.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Fin de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Annonce du 22e paquet de sanctions.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Conseil, la Commission et le SEAE annoncent la conclusion de l'exercice « EU Integrated Resolve 2026 ».",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Des frappes russes font au moins 24 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev ; la France condamne.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Conférence ministérielle contre la flotte fantôme russe prévue à Paris.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "La France et le Royaume-Uni coprésident à Paris une conférence ministérielle contre la flotte fantôme russe, avec des représentants d'environ 40 pays.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "La France et les États baltes évoquent de nouvelles sanctions contre la Russie et la Biélorussie.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Jean-Noël Barrot souhaite l'adoption de nouvelles sanctions lors du Conseil du 14 décembre.",
-     "v": "2026-12-06"
     }
    ]
   },
