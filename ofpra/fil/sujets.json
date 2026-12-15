@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-14",
+ "derniere_veille": "2026-12-15",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote et le Gouvernement a engagé le 49.3 le 11 décembre sur la partie recettes, avec une adoption définitive visée d'ici au 18 décembre. Le 11 décembre, l'Assemblée a rejeté deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; de nouvelles motions ont été annoncées.",
+   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote. Le 14 décembre, l'Assemblée a rejeté deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : la partie recettes est considérée comme adoptée, et le Premier ministre a engagé le 49.3 sur la partie dépenses (selon 12actu), qui sera adoptée sans vote sauf censure ; de nouvelles motions sont attendues. Une adoption définitive est visée d'ici au 18 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée, et reliez moyens de l'Office et délais d'instruction. Le 49.3 (article 49, alinéa 3) : seules les voix pour une motion comptent, et la majorité absolue des membres est requise.",
+   "maj": "2026-12-15",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile ; ces crédits se jouent dans la partie « dépenses », sous 49.3. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée. Le 49.3 (article 49, alinéa 3) : seules les voix pour une motion comptent, et la majorité absolue des membres est requise.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
@@ -17,7 +17,8 @@
       "f": [
        "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
        "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; la CMP ne trouve pas d'accord le soir du vote",
-       "11 décembre : le Premier ministre engage le 49.3 sur la partie recettes ; nouvelle motion de censure annoncée par la gauche radicale",
+       "11 décembre : 49.3 engagé sur la partie recettes selon les veilles précédentes ; motions de censure annoncées",
+       "14 décembre : motions rejetées, recettes adoptées ; 49.3 engagé sur la partie dépenses",
        "Adoption définitive visée d'ici au 18 décembre ; échéance de CMP citée plus tôt : 17 décembre"
       ]
      },
@@ -73,8 +74,8 @@
        "9 décembre : 188 voix pour, 123 contre, 32 abstentions",
        "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)",
        "Non-remplacement d'un départ à la retraite sur deux dans la fonction publique adopté",
-       "11 décembre : 49.3 sur la partie recettes ; texte non définitif",
-       "11 décembre : l'Assemblée rejette deux motions de censure (125 et 172 voix, 288 nécessaires) ; de nouvelles motions sont annoncées ; objectif de déficit de 5 % du PIB en 2027"
+       "14 décembre : deux motions de censure rejetées (125 et 166 voix, 288 nécessaires) ; recettes adoptées, 49.3 sur les dépenses (12actu)",
+       "Le matin du 14, deux motions contre le budget de la Sécurité sociale avaient échoué (130 et 172 voix) ; de nouvelles motions sont attendues"
       ]
      }
     ]
@@ -154,66 +155,100 @@
      "d": "2026-12-11",
      "t": "L'Assemblée nationale rejette deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; le Premier ministre engage la responsabilité du Gouvernement sur la partie recettes du PLF 2027 et de nouvelles motions sont annoncées.",
      "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "L'Assemblée rejette deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : les recettes du budget de l'État 2027 sont considérées comme adoptées et le Premier ministre engage le 49.3 sur les dépenses (selon 12actu). Cette veille précise les chiffres du 11 décembre : 172 voix correspondait à une motion contre le budget de la Sécurité sociale.",
+     "v": "2026-12-15"
     }
    ]
   },
   {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : bilan du premier semestre 2026",
-   "resume": "Selon l'Agence de l'Union européenne pour l'asile (bilan du 10 septembre 2026), l'UE+ a enregistré environ 332 000 demandes de protection internationale au premier semestre 2026, soit 17 % de moins qu'un an plus tôt. La France reste le premier pays de demande avec 69 000 demandes.",
-   "statut": "Rappels",
-   "maj": "2026-12-14",
-   "enjeu": "Distinguez toujours le niveau de l'UE+ de celui de la France et citez source et période. Une baisse des demandes ne réduit pas mécaniquement la charge d'instruction, qui dépend des stocks et de la complexité des dossiers.",
+   "id": "hcr-financement",
+   "rubrique": "Asile et protection",
+   "titre": "Aide humanitaire et HCR : appels 2027 et écarts de financement",
+   "resume": "Le 7 décembre 2026, l'ONU a lancé un appel humanitaire de 37 milliards de dollars pour 2027, destiné à 148 millions de personnes. Le HCR a de son côté lancé un appel de 7,1 milliards et réuni 1,587 milliard de promesses le 1er décembre. Le 11 décembre, le HCR a alerté sur le manque de fonds pour l'hiver : 50 millions de dollars recherchés pour protéger 9 millions de personnes du froid, en Ukraine, en Syrie, en Afghanistan et au Liban.",
+   "statut": "En cours",
+   "maj": "2026-12-15",
+   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
    "carte": {
-    "centre": "Demande d'asile UE+ : premier semestre 2026",
+    "centre": "Financement humanitaire et HCR",
     "branches": [
      {
-      "t": "Volume",
+      "t": "Appel global de l'ONU 2027",
       "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
+       "37 milliards de dollars pour 148 millions de personnes, soit 13 millions de plus qu'en 2026",
+       "234 millions de personnes ont besoin d'une aide d'urgence ; appel 2026 financé à 45 % seulement",
+       "Territoires palestiniens occupés : 4,6 Md$ ; Soudan : 3,3 Md$ ; Ukraine : 2,7 Md$",
+       "Syrie : 2,9 Md$, plus 2,7 Md$ pour un plan de résilience et de retour des réfugiés"
       ]
      },
      {
-      "t": "Pays de demande",
+      "t": "Appels du HCR",
       "f": [
-       "France : 69 000 demandes, environ un cinquième du total",
-       "Italie : 66 000",
-       "Espagne : 55 000 et Allemagne : 55 000"
+       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
+       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
       ]
      },
      {
-      "t": "Nationalités",
+      "t": "Promesses pour 2027",
       "f": [
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
+       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
+       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
+       "Gouvernements contributeurs : 31, contre 22 auparavant",
+       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
+       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
       ]
      },
      {
-      "t": "Lecture",
+      "t": "Déplacements forcés",
       "f": [
-       "Baisse en cours depuis fin 2024 ; l'Agence l'attribue à la composition des nationalités, à la transition fragile en Syrie et à la coopération avec les pays d'origine et de transit",
-       "UE+ : 27 États membres, Norvège et Suisse"
+       "117,8 millions de personnes déplacées de force fin 2025",
+       "Record de 123,2 millions fin 2024",
+       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
+      ]
+     },
+     {
+      "t": "Effets de la baisse et hiver 2026-2027",
+      "f": [
+       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
+       "Forte baisse de l'aide des États-Unis et d'autres donateurs",
+       "11 décembre : le HCR cherche 50 M$ pour protéger 9 millions de personnes du froid",
+       "Syrie : 2,4 millions de personnes ont besoin d'abris ; réponse hivernale du HCR réduite de 60 %",
+       "Afghanistan : 3,8 millions de personnes auront besoin d'abris d'urgence en 2027 ; programme hivernal arrêté faute de moyens"
       ]
      },
      {
       "t": "Pour l'attaché",
       "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
+       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
+       "Risque de départs accrus depuis les pays de premier asile",
+       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
+       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
+     "d": "2026-11-27",
+     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'ONU lance un appel humanitaire de 37 milliards de dollars pour 2027, pour 148 millions de personnes.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
+     "v": "2026-12-15"
     }
    ]
   },
@@ -221,10 +256,10 @@
    "id": "pacte-migration-asile",
    "rubrique": "Union européenne",
    "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires. Rappel : le projet de loi d'habilitation à transposer le Pacte par ordonnances a été adopté par le Sénat le 20 mai 2026, la directive ne pouvant être transposée avant le 12 juin 2026.",
+   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires. Rappel : le projet de loi d'habilitation à transposer le Pacte par ordonnances a été adopté par le Sénat le 20 mai 2026, la directive ne pouvant être transposée avant le 12 juin 2026. Un avis du Conseil d'État du 7 mai 2026 précise l'articulation entre les règlements du Pacte, directement applicables, et le CESEDA.",
    "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs.",
+   "maj": "2026-12-15",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs. Retenez aussi la primauté et l'applicabilité directe des règlements, et le partage entre décret, circulaire et loi (avis du Conseil d'État du 7 mai 2026).",
    "carte": {
     "centre": "Pacte sur la migration et l'asile",
     "branches": [
@@ -239,11 +274,13 @@
       ]
      },
      {
-      "t": "Outils et seuils",
+      "t": "Outils et acteurs",
       "f": [
        "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
        "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Contrepartie de 20 000 euros par relocalisation non réalisée, selon Euronews"
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité ; la France figure parmi les 15 États « exposés à un risque »",
+       "Conseil JAI du 3 décembre : réadmission (Bangladesh jugé insuffisant), mouvements secondaires, pics aux Canaries et en Crète"
       ]
      },
      {
@@ -267,16 +304,6 @@
       ]
      },
      {
-      "t": "Acteurs",
-      "f": [
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité",
-       "La France figure, avec 14 autres États, parmi ceux « exposés à un risque » de pression",
-       "Conseil JAI du 3 décembre : baisse des entrées irrégulières et des demandes d'asile, pics aux Canaries et en Crète (communiqué de Léon Gloden)",
-       "Réadmission : examen individuel des pays tiers, Bangladesh jugé insuffisant ; mouvements secondaires aussi évoqués"
-      ]
-     },
-     {
       "t": "Transposition par ordonnances",
       "f": [
        "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
@@ -284,6 +311,16 @@
        "Selon le ministre de l'Intérieur Laurent Nuñez, la date du 12 juin 2026 ne pouvait être tenue pour la directive ; la plupart des autres dispositions s'appliquent directement",
        "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
        "Plan national : mise en œuvre chiffrée à 508 M€"
+      ]
+     },
+     {
+      "t": "Avis du Conseil d'État du 7 mai 2026",
+      "f": [
+       "Rendu sur saisine du Gouvernement du 23 avril, pour préparer l'application des règlements au 12 juin 2026",
+       "Les règlements sont directement applicables : les dispositions nationales contraires cessent de s'appliquer ; une circulaire ne peut qu'interpréter le droit existant",
+       "La définition nationale des pays d'origine sûrs (article L. 531-25 du CESEDA) ne s'applique plus ; l'OFPRA garde la compétence d'une liste nationale complémentaire",
+       "Le délai d'un mois devant la CNDA est jugé incompatible avec le règlement dans certains cas",
+       "Certaines mesures, comme la retenue après la zone d'attente, exigent une loi"
       ]
      },
      {
@@ -370,6 +407,71 @@
     {
      "d": "2026-05-20",
      "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "Rappel : dans un avis rendu sur saisine du Gouvernement du 23 avril, le Conseil d'État précise l'articulation entre les règlements du Pacte et le CESEDA : applicabilité directe, fin de la définition nationale des pays d'origine sûrs (art. L. 531-25), délai d'un mois devant la CNDA incompatible dans certains cas, loi nécessaire pour certaines mesures.",
+     "v": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : bilan du premier semestre 2026",
+   "resume": "Selon l'Agence de l'Union européenne pour l'asile (bilan du 10 septembre 2026), l'UE+ a enregistré environ 332 000 demandes de protection internationale au premier semestre 2026, soit 17 % de moins qu'un an plus tôt. La France reste le premier pays de demande avec 69 000 demandes.",
+   "statut": "Rappels",
+   "maj": "2026-12-14",
+   "enjeu": "Distinguez toujours le niveau de l'UE+ de celui de la France et citez source et période. Une baisse des demandes ne réduit pas mécaniquement la charge d'instruction, qui dépend des stocks et de la complexité des dossiers.",
+   "carte": {
+    "centre": "Demande d'asile UE+ : premier semestre 2026",
+    "branches": [
+     {
+      "t": "Volume",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
+      ]
+     },
+     {
+      "t": "Pays de demande",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total",
+       "Italie : 66 000",
+       "Espagne : 55 000 et Allemagne : 55 000"
+      ]
+     },
+     {
+      "t": "Nationalités",
+      "f": [
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse en cours depuis fin 2024 ; l'Agence l'attribue à la composition des nationalités, à la transition fragile en Syrie et à la coopération avec les pays d'origine et de transit",
+       "UE+ : 27 États membres, Norvège et Suisse"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
      "v": "2026-12-14"
     }
    ]
@@ -1869,87 +1971,6 @@
     {
      "d": "2026-12-07",
      "t": "En lançant son appel 2027, l'ONU indique que 1,4 million de personnes à Gaza vivent sous tente ou en abri précaire.",
-     "v": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": "hcr-financement",
-   "rubrique": "Asile et protection",
-   "titre": "Aide humanitaire et HCR : appels 2027 et écarts de financement",
-   "resume": "Le 7 décembre 2026, l'ONU a lancé un appel humanitaire de 37 milliards de dollars pour 2027, destiné à 148 millions de personnes. Le HCR a de son côté lancé un appel de 7,1 milliards et réuni 1,587 milliard de promesses le 1er décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-07",
-   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
-   "carte": {
-    "centre": "Financement humanitaire et HCR",
-    "branches": [
-     {
-      "t": "Appel global de l'ONU 2027",
-      "f": [
-       "37 milliards de dollars pour 148 millions de personnes, soit 13 millions de plus qu'en 2026",
-       "234 millions de personnes ont besoin d'une aide d'urgence ; appel 2026 financé à 45 % seulement",
-       "Territoires palestiniens occupés : 4,6 Md$ ; Soudan : 3,3 Md$ ; Ukraine : 2,7 Md$",
-       "Syrie : 2,9 Md$, plus 2,7 Md$ pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Appels du HCR",
-      "f": [
-       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
-       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
-      ]
-     },
-     {
-      "t": "Promesses pour 2027",
-      "f": [
-       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
-       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
-       "Gouvernements contributeurs : 31, contre 22 auparavant",
-       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
-       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
-      ]
-     },
-     {
-      "t": "Déplacements forcés",
-      "f": [
-       "117,8 millions de personnes déplacées de force fin 2025",
-       "Record de 123,2 millions fin 2024",
-       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
-      ]
-     },
-     {
-      "t": "Effets de la baisse",
-      "f": [
-       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
-       "Forte baisse de l'aide des États-Unis et d'autres donateurs"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
-       "Risque de départs accrus depuis les pays de premier asile",
-       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
-       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'ONU lance un appel humanitaire de 37 milliards de dollars pour 2027, pour 148 millions de personnes.",
      "v": "2026-12-07"
     }
    ]
