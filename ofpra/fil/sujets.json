@@ -1,50 +1,48 @@
 {
- "derniere_veille": "2026-12-15",
+ "derniere_veille": "2026-12-16",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon Public Sénat, il a réduit de 79 M€ les crédits de l'OFPRA, le Gouvernement en proposant 16,8 M€ ; la veille du 10 décembre rapportait pour sa part 79 M€ sur l'asile dont 10 M€ pour l'OFPRA, et ces chiffres divergent selon les sources. La CMP n'a pas abouti le soir du vote. Le 14 décembre, l'Assemblée a rejeté deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : la partie recettes est considérée comme adoptée, et le Premier ministre a engagé le 49.3 sur la partie dépenses (selon 12actu), qui sera adoptée sans vote sauf censure ; de nouvelles motions sont attendues. Une adoption définitive est visée d'ici au 18 décembre.",
+   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon le rapport du Sénat, le projet prévoit pour l'OFPRA une subvention de 106,2 M€ (en baisse de 16,8 M€) et un plafond stable de 1 113 ETPT. Le 5 décembre, le Sénat avait voté 79 M€ de coupes sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement ; leur sort dans le texte retenu par le Gouvernement n'a pas été vérifié. Après le 49.3, deux nouvelles motions de censure doivent être examinées le 16 décembre, sans résultat connu à l'heure de la veille.",
    "statut": "En cours",
-   "maj": "2026-12-15",
+   "maj": "2026-12-16",
    "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile ; ces crédits se jouent dans la partie « dépenses », sous 49.3. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée. Le 49.3 (article 49, alinéa 3) : seules les voix pour une motion comptent, et la majorité absolue des membres est requise.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
      {
-      "t": "Calendrier",
+      "t": "Calendrier et 49.3",
       "f": [
-       "5 décembre 2026 : examen et adoption des crédits de la mission en séance publique au Sénat",
-       "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; la CMP ne trouve pas d'accord le soir du vote",
-       "11 décembre : 49.3 engagé sur la partie recettes selon les veilles précédentes ; motions de censure annoncées",
-       "14 décembre : motions rejetées, recettes adoptées ; 49.3 engagé sur la partie dépenses",
-       "Adoption définitive visée d'ici au 18 décembre ; échéance de CMP citée plus tôt : 17 décembre"
+       "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
+       "11 décembre : 49.3 sur la partie recettes ; deux motions de censure rejetées",
+       "14 décembre : motions rejetées (125 et 166 voix, 288 nécessaires), recettes adoptées, 49.3 sur les dépenses (12actu)",
+       "16 décembre : examen de deux nouvelles motions de censure à partir de 9 heures, résultat non connu",
+       "Adoption définitive visée d'ici au 18 décembre"
       ]
      },
      {
-      "t": "Rapport spécial du Sénat",
+      "t": "OFPRA au PLF 2027",
       "f": [
-       "Rapport n° 156, tome III, annexe 16, déposé le 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
-       "Crédits de paiement de la mission en baisse de 2 %",
-       "Programme 303 : légère baisse des crédits qui « masque » une forte chute des investissements",
-       "Dotation de l'OFPRA en baisse, effectifs gelés, délais d'instruction « encore élevés »",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
+       "Subvention de 106,2 M€, en baisse de 16,8 M€ (rapport du Sénat)",
+       "Plafond d'emplois stable : 1 113 équivalents temps plein travaillé",
+       "Environ 108 120 demandes d'asile anticipées au guichet unique en 2027 (+3 %)",
+       "Délai moyen d'instruction de 4,1 mois, pour un objectif de 2 mois"
       ]
      },
      {
-      "t": "Vote du 5 décembre",
+      "t": "Votes du Sénat",
       "f": [
        "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
-       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ pour l'OFPRA, 69 M€ pour l'accueil des demandeurs",
-       "Second amendement sur la durée de procédure à l'OFPRA : son auteur invoque 70 M€ d'économie pour trois semaines de moins",
+       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ visant l'OFPRA, 69 M€ pour l'accueil des demandeurs",
+       "Les 79 M€ portent sur l'asile et non sur le seul OFPRA, contrairement à la synthèse du 13 décembre",
        "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
-       "Délais d'instruction : environ 138 jours, contre 260 en 2020, selon le ministre délégué Jean-Didier Berger",
-       "Selon Public Sénat, le Sénat réduit de 79 M€ les crédits de l'OFPRA, contre 16,8 M€ proposés par le Gouvernement (chiffre divergent de celui du 5 décembre)"
+       "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)"
       ]
      },
      {
-      "t": "Amendement sur la justice administrative",
+      "t": "Justice administrative et CNDA",
       "f": [
        "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
        "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
@@ -52,12 +50,12 @@
       ]
      },
      {
-      "t": "Contenu",
+      "t": "Contenu et rapport spécial",
       "f": [
-       "Programme 303 « Immigration et asile »",
-       "Subvention de l'OFPRA et allocation pour demandeur d'asile relèvent du programme 303",
-       "145 210 demandes de protection internationale enregistrées par l'OFPRA en 2025, dont 730 demandes de statut d'apatride",
-       "Naturalisations : environ 49 000 en 2024, 42 000 en 2025 (rapport spécial du Sénat)"
+       "Programme 303 « Immigration et asile » : subvention de l'OFPRA et allocation pour demandeur d'asile",
+       "Rapport n° 156, tome III, annexe 16, du 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
+       "Crédits de paiement de la mission en baisse de 2 %",
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
       ]
      },
      {
@@ -66,16 +64,6 @@
        "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
        "Relier les moyens votés aux délais d'instruction",
        "Articuler moyens, activité et performance (indicateurs du programme 303)"
-      ]
-     },
-     {
-      "t": "Vote d'ensemble et 49.3",
-      "f": [
-       "9 décembre : 188 voix pour, 123 contre, 32 abstentions",
-       "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)",
-       "Non-remplacement d'un départ à la retraite sur deux dans la fonction publique adopté",
-       "14 décembre : deux motions de censure rejetées (125 et 166 voix, 288 nécessaires) ; recettes adoptées, 49.3 sur les dépenses (12actu)",
-       "Le matin du 14, deux motions contre le budget de la Sécurité sociale avaient échoué (130 et 172 voix) ; de nouvelles motions sont attendues"
       ]
      }
     ]
@@ -160,6 +148,265 @@
      "d": "2026-12-14",
      "t": "L'Assemblée rejette deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : les recettes du budget de l'État 2027 sont considérées comme adoptées et le Premier ministre engage le 49.3 sur les dépenses (selon 12actu). Cette veille précise les chiffres du 11 décembre : 172 voix correspondait à une motion contre le budget de la Sécurité sociale.",
      "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'Assemblée nationale doit examiner deux motions de censure contre le budget de l'État après le 49.3 ; le résultat n'est pas connu à l'heure de la veille.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Précision : les 79 M€ de coupes votés par le Sénat portaient sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement, et non sur le seul Office comme l'indiquait la synthèse du 13 décembre.",
+     "v": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le 15 décembre 2026, la CJUE a rejeté en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration. Le 3 décembre, les ministres de l'Intérieur avaient trouvé un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros) ; selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. En France, le Sénat a adopté le 20 mai 2026 l'habilitation à transposer le Pacte par ordonnances.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée : distinguez engagements et transferts effectifs. Distinguez aussi le contrôle de subsidiarité (qui doit agir ?) du débat sur l'opportunité d'une politique, et retenez l'applicabilité directe des règlements.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
+       "Bénéficiaires possibles : Espagne, Italie, Grèce et Chypre ; exemption totale pour l'Autriche, la Croatie, l'Estonie, la Pologne et la Tchéquie",
+       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
+      ]
+     },
+     {
+      "t": "Outils et acteurs",
+      "f": [
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité ; la France figure parmi les 15 États « exposés à un risque »",
+       "Conseil JAI du 3 décembre : réadmission (Bangladesh jugé insuffisant), mouvements secondaires, pics aux Canaries et en Crète"
+      ]
+     },
+     {
+      "t": "Validation par la CJUE",
+      "f": [
+       "15 décembre 2026 : recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 rejeté en totalité (affaire C-553/24)",
+       "Principe de subsidiarité respecté : sans frontières intérieures, la gestion de l'asile est par nature transnationale",
+       "Recours soutenu par Marine Le Pen et 87 autres députés (Courthouse News)",
+       "Arrêt définitif : le règlement et son mécanisme de solidarité restent pleinement applicables"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France ; 669 000 demandes d'asile dans l'UE en 2025",
+       "Pour l'attaché : distinguer seuil, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     },
+     {
+      "t": "Transposition par ordonnances",
+      "f": [
+       "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
+       "La commission des lois supprime la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée",
+       "Selon le ministre de l'Intérieur Laurent Nuñez, la date du 12 juin 2026 ne pouvait être tenue pour la directive ; la plupart des autres dispositions s'appliquent directement",
+       "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
+       "Plan national : mise en œuvre chiffrée à 508 M€"
+      ]
+     },
+     {
+      "t": "Avis du Conseil d'État du 7 mai 2026",
+      "f": [
+       "Rendu sur saisine du Gouvernement du 23 avril, pour préparer l'application des règlements au 12 juin 2026",
+       "Les règlements sont directement applicables : les dispositions nationales contraires cessent de s'appliquer ; une circulaire ne peut qu'interpréter le droit existant",
+       "La définition nationale des pays d'origine sûrs (article L. 531-25 du CESEDA) ne s'applique plus ; l'OFPRA garde la compétence d'une liste nationale complémentaire",
+       "Le délai d'un mois devant la CNDA est jugé incompatible avec le règlement dans certains cas",
+       "Certaines mesures, comme la retenue après la zone d'attente, exigent une loi"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "Rappel : dans un avis rendu sur saisine du Gouvernement du 23 avril, le Conseil d'État précise l'articulation entre les règlements du Pacte et le CESEDA : applicabilité directe, fin de la définition nationale des pays d'origine sûrs (art. L. 531-25), délai d'un mois devant la CNDA incompatible dans certains cas, loi nécessaire pour certaines mesures.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "La Cour de justice de l'Union européenne rejette en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration (affaire C-553/24).",
+     "v": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Ukraine : bilan civil et protection temporaire",
+   "resume": "Selon l'ONU, 2 087 civils ont été tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre 2026, soit 76 % de plus qu'un an plus tôt. La protection temporaire dans l'UE est prolongée jusqu'au 4 mars 2028, avec une condition nouvelle pour les demandeurs soumis à des obligations militaires.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Ne confondez pas protection temporaire, accordée collectivement, et protection internationale, examinée individuellement. Pour l'instruction, l'intensité de la violence varie selon les zones et le temps : l'information doit être récente et localisée.",
+   "carte": {
+    "centre": "Ukraine",
+    "branches": [
+     {
+      "t": "Bilan civil",
+      "f": [
+       "Du 1er juin au 30 novembre 2026 : 2 087 civils tués et environ 12 400 blessés vérifiés par l'ONU, soit 76 % de plus sur un an",
+       "Octobre 2026 : 372 civils tués et 1 981 blessés, soit 95 % de plus qu'en octobre 2025",
+       "Drones à longue portée, bombes planantes et frappes contre l'énergie, l'eau et les transports",
+       "Victimes civiles signalées par la Russie dans les territoires occupés et en Russie, non vérifiées par l'ONU faute d'accès",
+       "Alerte de Volker Türk sur les détentions de civils par la Russie et des menaces de confiscation de biens en territoire occupé"
+      ]
+     },
+     {
+      "t": "Enfants",
+      "f": [
+       "Au moins 1 144 enfants tués ou blessés de janvier à octobre 2026 (UNICEF, 20 novembre)",
+       "Données de l'UNICEF distinctes du bilan semestriel du Haut-Commissariat aux droits de l'homme"
+      ]
+     },
+     {
+      "t": "Énergie et hiver",
+      "f": [
+       "Attaques vérifiées contre l'énergie au plus haut depuis l'invasion à grande échelle",
+       "Coupures de 4 à 18 heures dans la plupart des régions",
+       "Plan hivernal de l'ONU : plus de deux millions de personnes vulnérables à aider"
+      ]
+     },
+     {
+      "t": "Protection temporaire",
+      "f": [
+       "Activée en 2022, prolongée le 30 juillet 2026 par le Conseil de l'UE jusqu'au 4 mars 2028",
+       "Nouveaux demandeurs soumis à des obligations militaires : preuve d'être en règle (autorisation de sortie, exemption)",
+       "Personnes déjà protégées de façon continue non concernées, selon les sources consultées",
+       "Impossible de la détenir dans deux États membres à la fois",
+       "Distincte du statut de réfugié et de la protection subsidiaire ; une demande d'asile reste en principe possible"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Situer la violence dans le temps et l'espace avec une information récente",
+       "La violence aveugle compte pour apprécier une atteinte grave, en plus de la situation individuelle",
+       "Données utiles pour l'information sur les pays d'origine et l'oral"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Les États membres de l'UE conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-24",
+     "t": "Kiev et Moscou se disent prêts à reprendre les pourparlers soutenus par les États-Unis ; un cycle est évoqué vers la mi-novembre à Abou Dhabi, sans rapprochement de fond.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "L'UNICEF indique qu'au moins 1 144 enfants ont été tués ou blessés en Ukraine de janvier à octobre 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "L'ONU recense 372 civils tués et 1 981 blessés en octobre 2026 et des attaques record contre les infrastructures énergétiques.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-07-30",
+     "t": "Rappel : le Conseil de l'UE prolonge la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Volker Türk présente le bilan de l'ONU : 2 087 civils tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre, soit 76 % de plus qu'un an plus tôt.",
+     "v": "2026-12-16"
     }
    ]
   },
@@ -248,170 +495,6 @@
     {
      "d": "2026-12-11",
      "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
-     "v": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 3 décembre 2026, les ministres de l'Intérieur de l'UE ont trouvé un accord politique sur la réserve de solidarité 2027, avec une référence de 30 000 relocalisations ou 600 millions d'euros ; le Conseil « Justice et affaires intérieures » a validé les décisions d'exécution du deuxième cycle de solidarité. Selon Euronews, les promesses atteignent 10 732 relocalisations et 156,6 millions d'euros. L'adoption formelle par le Conseil est prévue le 15 décembre. Le communiqué du Conseil JAI du 3 décembre évoque aussi la réadmission des pays tiers (Bangladesh jugé insuffisant) et les mouvements secondaires. Rappel : le projet de loi d'habilitation à transposer le Pacte par ordonnances a été adopté par le Sénat le 20 mai 2026, la directive ne pouvant être transposée avant le 12 juin 2026. Un avis du Conseil d'État du 7 mai 2026 précise l'articulation entre les règlements du Pacte, directement applicables, et le CESEDA.",
-   "statut": "En cours",
-   "maj": "2026-12-15",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée. Distinguer les trois formes de contribution et l'écart entre objectifs, engagements et transferts effectifs. Retenez aussi la primauté et l'applicabilité directe des règlements, et le partage entre décret, circulaire et loi (avis du Conseil d'État du 7 mai 2026).",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
-       "Bénéficiaires possibles, reconnus sous pression migratoire : Espagne, Italie, Grèce et Chypre",
-       "Exemption totale pour 2027 : Autriche, Croatie, Estonie, Pologne et Tchéquie",
-       "La Bulgarie ne doit que dix relocalisations",
-       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
-      ]
-     },
-     {
-      "t": "Outils et acteurs",
-      "f": [
-       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
-       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce bénéficient surtout de la compensation de responsabilité ; la France figure parmi les 15 États « exposés à un risque »",
-       "Conseil JAI du 3 décembre : réadmission (Bangladesh jugé insuffisant), mouvements secondaires, pics aux Canaries et en Crète"
-      ]
-     },
-     {
-      "t": "Premiers engagements 2027",
-      "f": [
-       "10 732 relocalisations promises après exemptions et déductions, et 156,6 M€ (Euronews)",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe)",
-       "Allemagne, France, Malte, Bulgarie et Roumanie ont choisi des relocalisations",
-       "Ces chiffres peuvent inclure d'autres formes d'appui",
-       "Avec les autres contributions, environ 62 % de la référence serait couverte"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 transferts attendus, dont 562 déjà réalisés depuis Chypre",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France",
-       "L'Union a enregistré 669 000 demandes d'asile en 2025"
-      ]
-     },
-     {
-      "t": "Transposition par ordonnances",
-      "f": [
-       "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
-       "La commission des lois supprime la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée",
-       "Selon le ministre de l'Intérieur Laurent Nuñez, la date du 12 juin 2026 ne pouvait être tenue pour la directive ; la plupart des autres dispositions s'appliquent directement",
-       "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
-       "Plan national : mise en œuvre chiffrée à 508 M€"
-      ]
-     },
-     {
-      "t": "Avis du Conseil d'État du 7 mai 2026",
-      "f": [
-       "Rendu sur saisine du Gouvernement du 23 avril, pour préparer l'application des règlements au 12 juin 2026",
-       "Les règlements sont directement applicables : les dispositions nationales contraires cessent de s'appliquer ; une circulaire ne peut qu'interpréter le droit existant",
-       "La définition nationale des pays d'origine sûrs (article L. 531-25 du CESEDA) ne s'applique plus ; l'OFPRA garde la compétence d'une liste nationale complémentaire",
-       "Le délai d'un mois devant la CNDA est jugé incompatible avec le règlement dans certains cas",
-       "Certaines mesures, comme la retenue après la zone d'attente, exigent une loi"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Mesurer l'écart entre les objectifs du Pacte et sa mise en œuvre",
-       "Savoir présenter avantages et limites de la solidarité flexible",
-       "Distinguer seuil réglementaire, objectif retenu, engagements pris et transferts réalisés"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "Rappel : dans un avis rendu sur saisine du Gouvernement du 23 avril, le Conseil d'État précise l'articulation entre les règlements du Pacte et le CESEDA : applicabilité directe, fin de la définition nationale des pays d'origine sûrs (art. L. 531-25), délai d'un mois devant la CNDA incompatible dans certains cas, loi nécessaire pour certaines mesures.",
      "v": "2026-12-15"
     }
    ]
@@ -2540,71 +2623,6 @@
     {
      "d": "2026-11-26",
      "t": "La CNDA met en ligne la décision n° 26006340 C au titre de son actualité jurisprudentielle.",
-     "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "ukraine",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Ukraine : bilan civil et infrastructures énergétiques visées",
-   "resume": "Selon l'ONU, 2026 est déjà plus meurtrière pour les civils que 2025, avec 372 civils tués et 1 981 blessés en octobre 2026, et les attaques contre le réseau électrique atteignent un niveau inédit à l'approche de l'hiver.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "La situation sécuritaire et humanitaire en Ukraine est un contexte central pour ses ressortissants, majoritairement couverts par la protection temporaire dans l'Union européenne ; suivre les risques pour les civils, notamment à l'est et au sud.",
-   "carte": {
-    "centre": "Ukraine",
-    "branches": [
-     {
-      "t": "Bilan civil",
-      "f": [
-       "Octobre 2026 : 372 civils tués et 1 981 blessés, soit 95 % de plus qu'en octobre 2025",
-       "Dix premiers mois de 2026 plus meurtriers pour les civils que toute l'année 2025"
-      ]
-     },
-     {
-      "t": "Enfants",
-      "f": [
-       "Au moins 1 144 enfants tués ou blessés de janvier à octobre 2026 (UNICEF, 20 novembre)"
-      ]
-     },
-     {
-      "t": "Énergie et hiver",
-      "f": [
-       "Attaques vérifiées contre l'énergie au plus haut depuis l'invasion à grande échelle",
-       "Coupures de 4 à 18 heures dans la plupart des régions",
-       "Plan hivernal de l'ONU : plus de deux millions de personnes vulnérables à aider"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Ressortissants majoritairement couverts par la protection temporaire dans l'UE",
-       "Suivre les risques pour les civils, notamment dans l'est et le sud",
-       "Données utiles pour l'information sur les pays d'origine et l'oral"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-15",
-     "t": "Les États membres de l'UE conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-24",
-     "t": "Kiev et Moscou se disent prêts à reprendre les pourparlers soutenus par les États-Unis ; un cycle est évoqué vers la mi-novembre à Abou Dhabi, sans rapprochement de fond.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "L'UNICEF indique qu'au moins 1 144 enfants ont été tués ou blessés en Ukraine de janvier à octobre 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "L'ONU recense 372 civils tués et 1 981 blessés en octobre 2026 et des attaques record contre les infrastructures énergétiques.",
      "v": "2026-11-28"
     }
    ]
