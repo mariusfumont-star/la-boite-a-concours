@@ -1,13 +1,190 @@
 {
- "derniere_veille": "2026-12-15",
+ "derniere_veille": "2026-12-16",
  "sujets": [
+  {
+   "id": "budget-education-superieur",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée. Le Sénat a aussi voté une mesure de revalorisation des enseignants en milieu de carrière ; selon Public Sénat, le projet prévoit 500 postes supplémentaires dans le second degré.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
+   "carte": {
+    "centre": "Budget éducation 2027",
+    "branches": [
+     {
+      "t": "Enseignement scolaire",
+      "f": [
+       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
+       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
+       "Le ministre Geffray (21 oct.) annonçait 64 Md€ (+ 1,2 Md€) et une possible révision des 1 588 suppressions",
+       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)",
+       "Selon AEF info, la commission de l'Assemblée a rétabli les 1 588 postes ; version définitive non confirmée"
+      ]
+     },
+     {
+      "t": "Enseignement supérieur",
+      "f": [
+       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
+       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
+       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
+       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire",
+       "8 déc. : le Sénat vote 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 ; les présidents demandent 1 Md€ par an dès 2028"
+      ]
+     },
+     {
+      "t": "Une mesure retirée",
+      "f": [
+       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
+       "Annoncée, puis retirée le soir même face à la contestation",
+       "Elle devait rapporter environ 300 M€"
+      ]
+     },
+     {
+      "t": "Ce qui s'y ajoute",
+      "f": [
+       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
+       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5",
+       "Selon Public Sénat, 500 postes supplémentaires dans le second degré, alors que les effectifs d'élèves baissent"
+      ]
+     },
+     {
+      "t": "Lire le budget",
+      "f": [
+       "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
+       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
+       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
+       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
+       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "25 nov. : Édouard Geffray défend la mission « Enseignement scolaire », premier budget de l'État, devant le Sénat",
+       "Les sénateurs ont voté une revalorisation des enseignants en milieu de carrière ; ce n'est qu'une étape avant l'adoption définitive",
+       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
+       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
+       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
+     "v": "2026-11-07"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-21",
+     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Selon AEF info, les députés ont rétabli en commission les 1 588 postes d'enseignants titulaires supprimés dans le texte initial ; la version définitive du budget n'est pas confirmée.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le Sénat adopte un amendement du gouvernement de 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 selon L'Express Éducation ; les présidents d'université demandent 1 Md€ par an dès 2028.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Entendu au Sénat sur les crédits de l'enseignement scolaire, le ministre Édouard Geffray rappelle que la mission reste le premier budget de l'État.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Les sénateurs ont voté une mesure de revalorisation des enseignants en milieu de carrière (date du vote non précisée) ; l'adoption définitive reste à venir.",
+     "v": "2026-12-16"
+    }
+   ]
+  },
   {
    "id": "elections-professionnelles",
    "rubrique": "Fonction publique",
    "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Le scrutin des élections professionnelles 2026 s'est achevé le 10 décembre (vote électronique du 3 au 10 décembre) ; environ 5,8 millions d'agents des trois versants étaient appelés à voter. Les résultats officiels n'avaient pas été retrouvés à la date de la veille du 11 décembre. Fin novembre, les huit organisations syndicales représentatives avaient quitté une réunion salariale du 27 novembre ; un rendez-vous évoqué le 11 décembre n'est pas confirmé. Un décret du 30 décembre 2025 a simplifié les modalités du scrutin, selon le site de la fonction publique.",
+   "resume": "Le scrutin s'est tenu du 3 au 10 décembre 2026 dans les trois versants. Selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique de l'État (44,9 % en 2022) ; Force ouvrière y revendique la première place, et les résultats territoriaux et hospitaliers sont attendus au plus tard le 23 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-15",
+   "maj": "2026-12-16",
    "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
    "carte": {
     "centre": "Élections professionnelles",
@@ -15,11 +192,20 @@
      {
       "t": "Les dates",
       "f": [
-       "Vote électronique du 3 déc. (9 h selon la veille du 5 déc., 8 h selon de précédentes) au 10 déc. à 17 h, fonction publique de l'État",
+       "Vote électronique du 3 au 10 déc. à 17 h dans la fonction publique de l'État (heure d'ouverture variable selon les veilles)",
        "Vote à l'urne : dérogatoire, uniquement le 10 décembre",
        "Dépôt des listes avant le 22 octobre",
-       "Arrêté du 2 juillet 2025 : renouvellement général fixé au 10 décembre 2026 ; vote en ligne à l'Éducation nationale du 3 au 10",
-       "Scrutin clos le 10 décembre ; résultats officiels non retrouvés au 11 décembre"
+       "Arrêté du 2 juillet 2025 : renouvellement général fixé au 10 décembre 2026",
+       "Résultats des versants territorial et hospitalier communiqués au plus tard le 23 décembre 2026"
+      ]
+     },
+     {
+      "t": "Premiers résultats (provisoires)",
+      "f": [
+       "Fonction publique de l'État : participation de 47,8 %, soit + 2,9 points sur 2022 (44,9 %), selon la DGAFP",
+       "Force ouvrière revendique la première place parmi les organisations syndicales de l'État",
+       "Acteurs publics évoque un podium syndical bouleversé",
+       "Ne pas confondre résultats provisoires et définitifs"
       ]
      },
      {
@@ -135,6 +321,512 @@
      "d": "2026-12-15",
      "t": "Rappel de fond : ces élections désignent les représentants du personnel et la représentativité syndicale en dépend ; le ministre David Amiel avait annoncé en janvier 2026 un cycle de discussions sur les carrières et les rémunérations (Banque des Territoires). Résultats définitifs non confirmés dans les sources consultées.",
      "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon les résultats provisoires de la DGAFP, la participation atteint 47,8 % dans la fonction publique de l'État (+ 2,9 points sur 2022) ; Force ouvrière revendique la première place.",
+     "v": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
+   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027 ; la plateforme ouvre le 17 décembre selon Service-Public.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
+   "carte": {
+    "centre": "Parcoursup",
+    "branches": [
+     {
+      "t": "Le bilan 2026",
+      "f": [
+       "1 046 000 candidats pour environ 25 000 formations",
+       "+ 66 000 candidats par rapport à 2025",
+       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
+       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
+       "33 établissements déréférencés pour difficultés économiques"
+      ]
+     },
+     {
+      "t": "Les critiques",
+      "f": [
+       "Manque de transparence des critères et des algorithmes",
+       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
+       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
+      ]
+     },
+     {
+      "t": "Les annonces du 26 octobre",
+      "f": [
+       "« Évolution forte » dès la session 2027",
+       "Remplacement de la plateforme en 2028",
+       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
+       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
+       "60 000 places annoncées, dont 30 000 dès 2027 selon le ministère (chiffres variables selon les annonces)"
+      ]
+     },
+     {
+      "t": "Le comité de réforme",
+      "f": [
+       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
+       "Première réunion le 9 nov., quittée par une partie des organisations",
+       "Premières recommandations attendues courant novembre",
+       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
+       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
+      ]
+     },
+     {
+      "t": "Les trois volets (ministre)",
+      "f": [
+       "L'avant : orientation et choix des spécialités",
+       "L'outil : amélioration de la plateforme",
+       "L'après : réponses données aux candidats",
+       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur lancée à l'automne, présidée par Gilles Roussel",
+       "Projet de loi attendu d'ici la mi-janvier 2027, puis consultation en vue de la campagne 2028"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
+       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-14",
+     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
+     "v": "2026-10-24"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Premier comité de réforme, dans un climat tendu.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Publication de la carte des formations pour la session 2027.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon le ministère de l'Enseignement supérieur, 60 000 places supplémentaires seront créées (dont 30 000 dès 2027) et un projet de loi remplaçant Parcoursup serait prêt d'ici la première quinzaine de janvier 2027 ; aides des Crous renforcées et 1 Md€ pour l'immobilier universitaire sont aussi annoncés.",
+     "v": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 4 décembre, Européens, OTAN et Ukraine ont appelé Moscou à négocier sans délai ; le Kremlin juge « problématique » une participation européenne et demande aux Européens de clarifier leur position. Selon un projet de conclusions, le Conseil européen de décembre demanderait un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire. Selon Eurointegration, des dirigeants de l'UE comptaient proposer le 8 décembre un cessez-le-feu énergétique, et la décision sur le financement 2027 est reportée au sommet de janvier.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
+       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
+       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
+       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "16 nov. : Européens divisés à Bruxelles ; Kallas sans grandes attentes. Commission : 45 Md€ proposés pour 2027",
+       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
+       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
+      ]
+     },
+     {
+      "t": "Conseil européen de décembre",
+      "f": [
+       "Date du sommet variable selon les sources : 16 ou 17-18 déc.",
+       "Projet de conclusions : cessez-le-feu sur les infrastructures énergétiques ukrainiennes et navigation civile sûre en mer Noire",
+       "8 déc. : cessez-le-feu énergétique que des dirigeants de l'UE comptaient proposer comme première étape (Eurointegration)",
+       "10 déc. : décision sur le financement 2027 de l'Ukraine reportée au sommet de janvier (Eurointegration)",
+       "4 déc. : les États-Unis ont participé aux consultations sans signer la déclaration (Conseil de l'UE)"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
+       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
+       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
+       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias",
+       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
+      ]
+     },
+     {
+      "t": "Flotte fantôme et sanctions",
+      "f": [
+       "4 déc. : 40 pays, surtout européens, réunis à Paris contre la flotte fantôme russe",
+       "Extension envisagée des sanctions aux services maritimes et aux capitaines (J.-N. Barrot)",
+       "677 navires sanctionnés par l'UE, 655 par le Royaume-Uni",
+       "Marco Rubio : la Russie ne prend pas les négociations au sérieux (selon le Wall Street Journal)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Quarante pays réunis à Paris affichent leur détermination à durcir la lutte contre la « flotte fantôme » russe ; Jean-Noël Barrot veut étendre les sanctions aux services maritimes et aux capitaines. L'UE a sanctionné 677 navires, le Royaume-Uni 655 ; Marco Rubio juge, selon le Wall Street Journal, que la Russie ne prend pas les négociations au sérieux.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'UE, l'OTAN, l'Ukraine et les E5 (France, Allemagne, Italie, Pologne, Royaume-Uni) demandent à Moscou de fixer une date de pourparlers entre envoyés ukrainien, russe, américain et européens ; selon le Conseil de l'UE, les États-Unis ont participé aux consultations sans signer la déclaration.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Avant le Conseil européen de décembre (16 ou 17-18 déc. selon les sources), un projet de conclusions prévoit de demander un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire ; la presse économique note que Moscou ne montre pas de volonté nette de négocier.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Selon Eurointegration, des dirigeants de l'UE comptent proposer un cessez-le-feu énergétique comme première étape vers la fin de la guerre.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
+     "v": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "union-europeenne",
+   "rubrique": "Europe et monde",
+   "titre": "Union européenne : énergie, commerce et budget",
+   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre. Le sommet de fin novembre s'est achevé sans accord ; les dirigeants se réunissent les 17 et 18 décembre sur le budget 2028-2034 et l'Ukraine. Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet de janvier.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif), la logique du cadre financier pluriannuel (qui détermine Erasmus+ et Horizon Europe) et la compétence commerciale de l'Union.",
+   "carte": {
+    "centre": "Union européenne",
+    "branches": [
+     {
+      "t": "Conseil européen (15-16 oct.)",
+      "f": [
+       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
+       "Soutien à l'Ukraine",
+       "Budget de l'Union et élargissement à l'ordre du jour",
+       "Énergie : Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
+       "Énergie : Première livraison annoncée : 2,25 millions de barils en octobre"
+      ]
+     },
+     {
+      "t": "Conseil européen (17-18 déc.)",
+      "f": [
+       "Le sommet de fin novembre s'était achevé sans accord sur le cadre financier 2028-2034 ni sur le prêt de 45 Md€",
+       "Selon une analyse du 10 décembre, la discussion budgétaire pourrait être reportée à un Conseil de mi-janvier",
+       "Friedrich Merz conditionne un accord budgétaire à la participation de tous les États membres au financement de l'Ukraine",
+       "Le cadre financier détermine aussi les financements européens de l'éducation et de la recherche (Erasmus+, Horizon Europe)"
+      ]
+     },
+     {
+      "t": "Commerce",
+      "f": [
+       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
+       "Hausse annuelle prévue de 6 %",
+       "Négociation menée par le commissaire Maroš Šefčovič"
+      ]
+     },
+     {
+      "t": "Ukraine et sécurité",
+      "f": [
+       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
+       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
+      ]
+     },
+     {
+      "t": "Prêt à l'Ukraine",
+      "f": [
+       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
+       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
+       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
+       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27",
+       "10 déc. : décision sur le financement 2027 reportée au sommet européen de janvier, selon Eurointegration"
+      ]
+     },
+     {
+      "t": "Avoirs russes gelés",
+      "f": [
+       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
+       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
+       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
+       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
+       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-12",
+     "t": "Accord UE-Chine sur les hybrides.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
+     "v": "2026-10-13"
+    },
+    {
+     "d": "2026-10-16",
+     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon New Union Post, la discussion sur le cadre financier 2028-2034 pourrait être reportée à un Conseil européen de mi-janvier ; Friedrich Merz lie tout accord budgétaire à une participation de tous les États membres au financement de l'Ukraine.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Conseil européen des 17 et 18 décembre : budget 2028-2034 et prêt de 45 Md€ à l'Ukraine à l'ordre du jour.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
+     "v": "2026-12-16"
     }
    ]
   },
@@ -344,402 +1036,6 @@
    ]
   },
   {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 4 décembre, Européens, OTAN et Ukraine ont appelé Moscou à négocier sans délai ; le Kremlin juge « problématique » une participation européenne et demande aux Européens de clarifier leur position. Selon un projet de conclusions, le Conseil européen de décembre demanderait un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire.",
-   "statut": "En cours",
-   "maj": "2026-12-15",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
-       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
-       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
-       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "16 nov. : Européens divisés à Bruxelles ; Kallas sans grandes attentes. Commission : 45 Md€ proposés pour 2027",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
-       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
-       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
-      ]
-     },
-     {
-      "t": "Conseil européen de décembre",
-      "f": [
-       "Date du sommet variable selon les sources : 16 ou 17-18 déc.",
-       "Projet de conclusions : cessez-le-feu sur les infrastructures énergétiques ukrainiennes",
-       "Demande aussi une navigation civile sûre en mer Noire",
-       "4 déc. : les États-Unis ont participé aux consultations sans signer la déclaration (Conseil de l'UE)",
-       "Selon la presse économique, Moscou ne montre pas de volonté nette de négocier"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
-       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
-       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias",
-       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
-      ]
-     },
-     {
-      "t": "Flotte fantôme et sanctions",
-      "f": [
-       "4 déc. : 40 pays, surtout européens, réunis à Paris contre la flotte fantôme russe",
-       "Extension envisagée des sanctions aux services maritimes et aux capitaines (J.-N. Barrot)",
-       "677 navires sanctionnés par l'UE, 655 par le Royaume-Uni",
-       "Marco Rubio : la Russie ne prend pas les négociations au sérieux (selon le Wall Street Journal)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Quarante pays réunis à Paris affichent leur détermination à durcir la lutte contre la « flotte fantôme » russe ; Jean-Noël Barrot veut étendre les sanctions aux services maritimes et aux capitaines. L'UE a sanctionné 677 navires, le Royaume-Uni 655 ; Marco Rubio juge, selon le Wall Street Journal, que la Russie ne prend pas les négociations au sérieux.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'UE, l'OTAN, l'Ukraine et les E5 (France, Allemagne, Italie, Pologne, Royaume-Uni) demandent à Moscou de fixer une date de pourparlers entre envoyés ukrainien, russe, américain et européens ; selon le Conseil de l'UE, les États-Unis ont participé aux consultations sans signer la déclaration.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Avant le Conseil européen de décembre (16 ou 17-18 déc. selon les sources), un projet de conclusions prévoit de demander un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire ; la presse économique note que Moscou ne montre pas de volonté nette de négocier.",
-     "v": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "budget-education-superieur",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée.",
-   "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
-   "carte": {
-    "centre": "Budget éducation 2027",
-    "branches": [
-     {
-      "t": "Enseignement scolaire",
-      "f": [
-       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
-       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
-       "Le ministre Geffray (21 oct.) annonçait 64 Md€ (+ 1,2 Md€) et une possible révision des 1 588 suppressions",
-       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)",
-       "Selon AEF info, la commission de l'Assemblée a rétabli les 1 588 postes ; version définitive non confirmée"
-      ]
-     },
-     {
-      "t": "Enseignement supérieur",
-      "f": [
-       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
-       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
-       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
-       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire",
-       "8 déc. : le Sénat vote 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 ; les présidents demandent 1 Md€ par an dès 2028"
-      ]
-     },
-     {
-      "t": "Une mesure retirée",
-      "f": [
-       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
-       "Annoncée, puis retirée le soir même face à la contestation",
-       "Elle devait rapporter environ 300 M€"
-      ]
-     },
-     {
-      "t": "Ce qui s'y ajoute",
-      "f": [
-       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
-       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5"
-      ]
-     },
-     {
-      "t": "Lire le budget",
-      "f": [
-       "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
-       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
-       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
-       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
-       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
-       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
-       "2 déc. : examen prévu en commission de la culture du rapport pour avis de Catherine Belrhiti ; vote en séance non confirmé",
-       "Séance sur la 2de partie du PLF (30 nov. – 9 déc.) ; résultat du vote sur la mission Recherche et supérieur non établi",
-       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
-     "v": "2026-11-07"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Selon AEF info, les députés ont rétabli en commission les 1 588 postes d'enseignants titulaires supprimés dans le texte initial ; la version définitive du budget n'est pas confirmée.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le Sénat adopte un amendement du gouvernement de 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 selon L'Express Éducation ; les présidents d'université demandent 1 Md€ par an dès 2028.",
-     "v": "2026-12-14"
-    }
-   ]
-  },
-  {
    "id": "ia-seconde-programme",
    "rubrique": "Éducation et jeunesse",
    "titre": "Intelligence artificielle en seconde : un programme attendu pour la rentrée 2027",
@@ -790,115 +1086,6 @@
     {
      "d": "2026-12-14",
      "t": "Le programme est attendu en décembre 2026 selon la presse (Studyrama, Thotis) ; sa publication n'est pas confirmée à ce jour.",
-     "v": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "union-europeenne",
-   "rubrique": "Europe et monde",
-   "titre": "Union européenne : énergie, commerce et budget",
-   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre. Le sommet de fin novembre s'est achevé sans accord ; les dirigeants se réunissent les 17 et 18 décembre sur le budget 2028-2034 et l'Ukraine.",
-   "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif), la logique du cadre financier pluriannuel (qui détermine Erasmus+ et Horizon Europe) et la compétence commerciale de l'Union.",
-   "carte": {
-    "centre": "Union européenne",
-    "branches": [
-     {
-      "t": "Conseil européen (15-16 oct.)",
-      "f": [
-       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
-       "Soutien à l'Ukraine",
-       "Budget de l'Union et élargissement à l'ordre du jour",
-       "Énergie : Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
-       "Énergie : Première livraison annoncée : 2,25 millions de barils en octobre"
-      ]
-     },
-     {
-      "t": "Conseil européen (17-18 déc.)",
-      "f": [
-       "Le sommet de fin novembre s'était achevé sans accord sur le cadre financier 2028-2034 ni sur le prêt de 45 Md€",
-       "Selon une analyse du 10 décembre, la discussion budgétaire pourrait être reportée à un Conseil de mi-janvier",
-       "Friedrich Merz conditionne un accord budgétaire à la participation de tous les États membres au financement de l'Ukraine",
-       "Le cadre financier détermine aussi les financements européens de l'éducation et de la recherche (Erasmus+, Horizon Europe)"
-      ]
-     },
-     {
-      "t": "Commerce",
-      "f": [
-       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
-       "Hausse annuelle prévue de 6 %",
-       "Négociation menée par le commissaire Maroš Šefčovič"
-      ]
-     },
-     {
-      "t": "Ukraine et sécurité",
-      "f": [
-       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
-       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
-      ]
-     },
-     {
-      "t": "Prêt à l'Ukraine",
-      "f": [
-       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
-       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
-       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
-       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27"
-      ]
-     },
-     {
-      "t": "Avoirs russes gelés",
-      "f": [
-       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
-       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
-       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
-       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
-       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-12",
-     "t": "Accord UE-Chine sur les hybrides.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
-     "v": "2026-10-13"
-    },
-    {
-     "d": "2026-10-16",
-     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon New Union Post, la discussion sur le cadre financier 2028-2034 pourrait être reportée à un Conseil européen de mi-janvier ; Friedrich Merz lie tout accord budgétaire à une participation de tous les États membres au financement de l'Ukraine.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Conseil européen des 17 et 18 décembre : budget 2028-2034 et prêt de 45 Md€ à l'Ukraine à l'ordre du jour.",
      "v": "2026-12-14"
     }
    ]
@@ -967,146 +1154,6 @@
     {
      "d": "2026-12-07",
      "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
-     "v": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "id": "parcoursup",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit connaître une « évolution forte » à la session 2027 avant d'être remplacé en 2028, ce qui nécessiterait une nouvelle loi. Selon Service-Public, la plateforme ouvre le jeudi 17 décembre 2026 ; les universités attendent encore des consignes sur les nouveautés. Le gouvernement promet un « droit à l'erreur » pour réduire le stress des candidats.",
-   "statut": "En cours",
-   "maj": "2026-12-11",
-   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
-   "carte": {
-    "centre": "Parcoursup",
-    "branches": [
-     {
-      "t": "Le bilan 2026",
-      "f": [
-       "1 046 000 candidats pour environ 25 000 formations",
-       "+ 66 000 candidats par rapport à 2025",
-       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
-       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
-       "33 établissements déréférencés pour difficultés économiques"
-      ]
-     },
-     {
-      "t": "Les critiques",
-      "f": [
-       "Manque de transparence des critères et des algorithmes",
-       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
-       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
-      ]
-     },
-     {
-      "t": "Les annonces du 26 octobre",
-      "f": [
-       "« Évolution forte » dès la session 2027",
-       "Remplacement de la plateforme en 2028",
-       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
-       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
-       "7 déc. : 60 000 places de plus annoncées (2028 ou 2029 selon les sources) ; travaux conclus en janvier selon le ministre"
-      ]
-     },
-     {
-      "t": "Le comité de réforme",
-      "f": [
-       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
-       "Première réunion le 9 nov., quittée par une partie des organisations",
-       "Premières recommandations attendues courant novembre",
-       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
-       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
-      ]
-     },
-     {
-      "t": "Les trois volets (ministre)",
-      "f": [
-       "L'avant : orientation et choix des spécialités",
-       "L'outil : amélioration de la plateforme",
-       "L'après : réponses données aux candidats",
-       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur, présidée par Gilles Roussel"
-      ]
-     },
-     {
-      "t": "À savoir",
-      "f": [
-       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
-       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-14",
-     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
-     "v": "2026-10-24"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Premier comité de réforme, dans un climat tendu.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Publication de la carte des formations pour la session 2027.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
      "v": "2026-12-11"
     }
    ]
