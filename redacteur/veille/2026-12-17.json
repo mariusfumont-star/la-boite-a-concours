@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-17",
+ "titre": "Budget 2027 après les derniers 49.3, plan anti-fuites en Guadeloupe, RSA, inéligibilités et contrôle de légalité",
+ "chapo": "Le 16 décembre, le Premier ministre a engagé les deux derniers 49.3 de la séquence budgétaire, et les élus locaux contestent l'effort demandé aux collectivités. En Guadeloupe, le plan anti-fuites de 150 millions d'euros vise 10 000 fuites réparées en 2027. La veille revient aussi sur les ressources prises en compte pour le RSA, sur une décision du Conseil constitutionnel et sur un rapport de la Cour des comptes.",
+ "chiffres": [
+  {
+   "valeur": "2,4 Md €",
+   "libelle": "contribution progressive à l'effort budgétaire demandée aux collectivités en 2027"
+  },
+  {
+   "valeur": "150 M€",
+   "libelle": "besoin évalué pour le plan anti-fuites en Guadeloupe"
+  },
+  {
+   "valeur": "10 000",
+   "libelle": "fuites à réparer en 2027, contre 2 500 en 2026"
+  },
+  {
+   "valeur": "152,45 €",
+   "libelle": "prime de Noël 2026 pour un allocataire du RSA seul sans enfant"
+  },
+  {
+   "valeur": "232",
+   "libelle": "sous-préfectures en France"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 : derniers 49.3 et colère des élus locaux",
+   "resume": "Le mercredi 16 décembre, l'Assemblée nationale a rejeté quatre motions de censure sur le budget de l'État et celui de la Sécurité sociale. Le soir même, le Premier ministre, Sébastien Lecornu, a de nouveau engagé la responsabilité du Gouvernement (article 49, alinéa 3, de la Constitution) sur les deux textes. La gauche prévoit des motions de censure, qui seront débattues vendredi 18 décembre. La version retenue par le Gouvernement fixe la contribution progressive à l'effort budgétaire (CPEB) à 2,4 milliards d'euros, contre 1,5 milliard dans la version du Sénat. Elle baisse aussi de 5 points le taux du fonds de compensation pour la TVA (FCTVA) pour les investissements non prioritaires. L'Association des maires de France (AMF) dénonce ces choix ; l'élu Jean-François Debat évalue la facture totale à environ 9 milliards d'euros.",
+   "enjeu": "Distinguez la loi de finances votée de la loi adoptée sans vote par le 49.3. Pour la note, sachez expliquer l'effet d'une ponction sur la section de fonctionnement, sur l'autofinancement et donc sur l'investissement.",
+   "sources": [
+    {
+     "nom": "LCP, 16 décembre 2026",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire"
+    },
+    {
+     "nom": "LCP, 16 décembre 2026",
+     "url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l"
+    },
+    {
+     "nom": "Banque des Territoires (Localtis), 14 décembre 2026",
+     "url": "https://www.banquedesterritoires.fr/budget-2027-dans-la-derniere-ligne-droite-le-gouvernement-fixe-un-effort-eleve-pour-les"
+    },
+    {
+     "nom": "Maire-info, 16 décembre 2026",
+     "url": "https://www.maire-info.com/2026/budget/budget-pour-2027-la-colere-des-elus-art26-31403"
+    }
+   ],
+   "fiche_enc": "3xcx26bVYlh57QsmfIbD8MhoSNwagRmmmSuPUjQgqqLKS03MmKd5rhNX/0A/Tl1xVIPTtRKV2pu78hrn51dFsSdBd9KHt5YoLrB2ixVoXeaufbejZ77BoYkDSWlTTIPn1+aGLjOZj9+6llkyyhEGwKQKTS2CAcriSo7T5mSgw0Xv6k/qov66Gnj5cIU7UjLVd+NJCw0yCQtUWj3DxwjO9YqWMurMKi9CciMsh8ZKKCyRZnr+jhI405Y388+3iZgg6ePGrDgqK4SvDLtcJ4dGZm4MxQ++Zb0afA3gyubYMJs0dwtd7zL6EOueaaE7dqm7LXPb9WK5Z1LWLt9Ssd9FhdWdh0Ou44Y6Hlrap/6MBhab0eJgOK+DDPMVXsLdS9KSpbHx3NopaotXkdK2BWZejHU3nHxylkHOTnU2+Q/lWbEpoCfsdavJOdLYm1xpsjxR/J9dHfb5p6MZQCAirVkRndAuyj1MjvheEDqGyvkgUCn21RV8Hhhu5VuJJeng00CMHEuSoPFtctlfFXK9PYo7oIupaBA6YJyHZRr1rmWHhxy0ZtkV8+6tmq9sNGJAQQmsTAYQr8tRTaSSDERuQ90v/sPO02R4rvvpDWtVLirUkV7EKb0mEGVqITkQ30CvS8GFRzufECaqVVNhkhKv/LvzEdWk8U7ci9EAbx5ZU6KSSdDiF7vUO27ijkzvCwksI+uPoHfmfmk6dQZ7dBdV3oNoetUSCRwVmK6Y1ZYahyedbQJW/R/EiI6WWpJuonFaOqmc/k041AzVsmTxfNcnMctEKsretcsJy3K5aviElYajs8GOM3UnoYHfmgVSuyRlHN7w5x+8eg8qSWkQ9EiADuiUyLHIoirkyiznBP8d38sYLik//vaVq8W+eVV6F11hheqrFZy0RK0CRVilBG3MbICcC6+wFeqCd+agQFTxOT+aItFXP6RIFosLIZOLmNM48S5qMhmF6e2sWGD4UbkqWmGBDOhthDKNDa2lh/Y7cJi5rNt18TDAyVrkWukEyM/5YOYnB/LxUvqeHdGWb1I3g9XJgHSFrah0RmYOelUliCViOLydfah4jVUtAHziY8kkqRY5zhGl5e0IKBXt43gAXAxgmrTg0+am377OeljJMl/yXZOmmTKbn5/Y27maGv/TAY7pUThLvKb7g+RocntkR2UP+lVsWRhRp0+mt5qTOgihlVpw3inZGyFpWk5y28g7cxVZYLjpVA822KY5641s84lm2CC0p7/LkOFbNuHdKCWqqMioWW+94iZXuLp2GEWOLc0Pf5lUIiIVTIuQla5GernwbpyotBNBofu+ZcB08O+iFtAUNwZCU24q/tQK56VHY1CUesRP3VDAZ0+rK2ABSNX/dslYMEPBhEC9Qt0kGoRtHGCX/FxpB7JLosc4Bh3DZz7WcYbsSiaTAEr6KKvsT1gtVW2PQ8XnGk+sZGUPy5gzYO4D2xbmIIIenhW7HQmzqQQB4z4YjwA3tAXD6l022pGP+pb1dYOlXRluypkEueMfZ4IHPZF1FUkpOnCveyxkaC1Xjk/1dIpaqaoiG8b4GcHVc0gJ7dDEdVbOUgGT98NBHnnwH67eNgJQsLjZYgm8hSD77kgoJd6IkpTijRo46yHhK0O0z+lmvuwCeL98yZB1ypRhF2iEeVBSJT1YSTuSeeJp+a2f1Z9HiiIDrsrQXLqYnlxbjwDpubam0U3G6JNXwfw7y54XICCGAZDL6m57CSeL3SEuR5p35FQY1HeXAScmMEoFrgRDrk1NWBhRLvkLM1RizczyoKDYxswJVPnvepcZmmpa81djXJy5avVV65u3LI0gNQiY5k4O+62UaJM/TSpF2qlgtvoxKMDWAc8Z4Tnbp0P3iB8FA/JtZRXGkE0MCWzg0HGYFsE/LlGQ4vyl1LLvseWJ2mcvdZLKin9LPDG7DQw6b3UCgIMnm8CSXQa8mzaTrhvZTDhRS2jpJNumXTK3bAl6P3CviMz0r6ePMuhQmmvclxsB5q3JE/yYUGsvHzUNIm5PvBkWE53OyXp/bzRYOWUQsyCQTZgfiJP6qMO2QiSjSW44IC361glyiraNa14U4F1j4J5PyQfjleByw88NmhY+JdzhP4nIqxYp6KabaBDJ2J5mUG57mCu9/lZ/7ygMaKio1YJF53Wh9Vo5Pe6jNd0PwNm8XQgWo/5RI8WOm6GG7oHtAkO59w07G6MLhh5ZsUPoZPBfmb46aEnxf8MtQylhgzWJfWA6XwC2eG5K/U66T5PwzLTMUKnVAMCFfn1fsJq029W/S6akjKcyjiuXh9mwaKBUeNo2t4PnAR/J61KYnxJmaW5CgB4UFGSkLsgsVY7xW/v5YKOulCd1vNzsEL8eR8YV7K2zNpi4+f1d9Fts6WXYkvUgMICgiyJL5yXWAlq3bIXwxhyLyXbUq6XWAqlxtmSIgNgT4tWI88PUJgVRzgrLvNX/eGx9b4ETXXAET3CH226K1DP4Ld6k9HQ77C34rO5X/q7968WvSu2MYIT3tV4YJMG7YR87E+dRR6Z6QTBauIRcfY9C7/V9SMdBKrMKSvhv0W2zCFiFF/UOXKdJmH0GvmkzEKPufvidgoldw9rT0CLPmQVZ3ynfK59QA1W1U+0plob+E1oTvb7sDfbd6FAjla91VG+1quLensgvPWoeCTGR2Tf5SyUDxmvG9hkDWuMd6cbH/ghj71/IORwtOwQOxmG6qkV6/bseVjsepSTW46U+oi47LV1Zz16fmbytiwOHjnGyarcIaN1ANu1M7jINZcqdgoCGp2bqp7w2M0bwF4hkE1b1hVr7fT6FOmUJBnEw6AeSE/KedfaRMeLJgywntBEExXYVyHStrYA0g8+EpEPuHnKrIAFtZw1BGzqdvvIzu63cwTNIMa3zhdSYHW6o3x22jvYoU+eVib892fteEiobKJMqN52b2lQN5QeTSMBrfWSpL7FbxfPYvPjVqP/98Mee7q31juCngo90nB4wQDcFqe6G0qt/zVav5xHCeFLPVHNaOLbgj6X2NgrwtPVpIpzZhXU9KJUMNT1CaxUvitN8lQODDzR+3k4HXCiLax+d0ZluyX5CjXPk"
+  },
+  {
+   "theme": "Guadeloupe et outre-mer",
+   "titre": "Eau : le plan anti-fuites prend forme sur le terrain",
+   "resume": "Le Conseil départemental de la Guadeloupe a rendu compte d'une visite de terrain du 11 décembre sur son plan anti-fuites, évalué à 150 millions d'euros et mené avec le Syndicat mixte de gestion de l'eau et de l'assainissement de Guadeloupe (SMGEAG). Sept entreprises peuvent mobiliser 20 équipes, avec une capacité maximale de 600 fuites réparées par mois. L'objectif est de 10 000 fuites réparées en 2027, contre 2 500 en 2026. La première campagne, à Sainte-Anne, porte sur 160 fuites depuis le 1er décembre. Des campagnes sont prévues à partir de mi-janvier 2027 à Capesterre-Belle-Eau et Gourbeyre, puis à Sainte-Rose et Baie-Mahault. Le Département mène aussi un programme de renouvellement des réseaux de plus de 27 millions d'euros hors taxes.",
+   "enjeu": "Sujet local probable à l'oral. Retenez la répartition des rôles : le SMGEAG exploite le service, le Département intervient par une convention de transfert de maîtrise d'ouvrage.",
+   "sources": [
+    {
+     "nom": "Conseil départemental de la Guadeloupe, 12 décembre 2026",
+     "url": "https://www.cg971.fr/plan-anti-fuites-visite-de-terrain-du-11-decembre-2026/"
+    },
+    {
+     "nom": "Conseil départemental de la Guadeloupe, 3 décembre 2026",
+     "url": "https://www.cg971.fr/le-departement-lance-les-travaux-du-plan-anti-fuites/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Action sanitaire et sociale",
+   "titre": "RSA : prime de Noël versée et nouvelle règle sur les ressources en 2027",
+   "resume": "La prime de Noël 2026 est versée à partir du 15 décembre aux allocataires du revenu de solidarité active (RSA), de l'allocation de solidarité spécifique et de l'allocation équivalent retraite, soit plus de 2,3 millions de foyers. Pour le RSA, elle s'élève à 152,45 euros pour une personne seule sans enfant et 228,67 euros pour un couple sans enfant. Elle est en principe automatique et non imposable. Par ailleurs, le décret n° 2026-1129 du 2 décembre 2026 modifie le calcul du RSA et de la prime d'activité. La contribution de l'employeur à la complémentaire santé ou à la prévoyance collective des salariés peut désormais entrer dans les revenus professionnels pris en compte. La règle s'applique aux ressources perçues à compter du 1er janvier 2027.",
+   "enjeu": "Retenez que le RSA est une prestation sous conditions de ressources, pilotée par le département. Une modification de la base de calcul peut changer les droits sans changer le barème.",
+   "sources": [
+    {
+     "nom": "La finance pour tous, 27 novembre 2026",
+     "url": "https://www.lafinancepourtous.com/2026/11/27/prime-de-noel-2026-152-euros-minimum-verses-a-partir-du-15-decembre/"
+    },
+    {
+     "nom": "SocialMag, 6 décembre 2026",
+     "url": "https://www.socialmag.news/06/12/2026/rsa-prime-activite-prevoyance-patronale-janvier-2027/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Droit public",
+   "titre": "Conseil constitutionnel : l'inéligibilité des entrepreneurs de services municipaux est conforme",
+   "resume": "Par sa décision n° 2026-1239 QPC (question prioritaire de constitutionnalité) du 10 décembre 2026, le Conseil constitutionnel a validé l'inéligibilité des entrepreneurs de services municipaux au conseil municipal des communes où ils exercent, ou ont exercé depuis moins de six mois. Le requérant, chargé du déneigement d'une commune, avait été élu en mars 2026 puis maire. Le tribunal administratif avait annulé son élection le 22 mai 2026. Le Conseil juge la notion assez précise : elle vise une participation régulière à l'exécution d'un service municipal, avec un rôle prépondérant si l'activité passe par une société. Il estime la règle limitée dans l'espace et dans le temps.",
+   "enjeu": "Bon exemple pour expliquer la question prioritaire de constitutionnalité et le contentieux électoral. Retenez le but de l'inéligibilité : protéger la liberté de l'électeur et l'indépendance de l'élu.",
+   "sources": [
+    {
+     "nom": "Conseil constitutionnel, 10 décembre 2026",
+     "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1239-qpc-du-10-decembre-2026"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Collectivités territoriales",
+   "titre": "Cour des comptes : réduire le réseau des sous-préfectures et achever la centralisation du contrôle de légalité",
+   "resume": "Dans un rapport présenté par Maire-info le 16 décembre, la Cour des comptes juge surdimensionné le réseau des 232 sous-préfectures, qui emploie environ 3 600 agents. Elle en estime le coût à 275 millions d'euros par an, dont 90 % de masse salariale. Elle recommande d'en réduire le nombre et les effectifs, et de revoir la carte des arrondissements selon les intercommunalités et les bassins de vie. Elle demande d'achever d'ici fin 2028 la centralisation du contrôle de légalité en préfecture, engagée en 2009. En 2025, près des trois quarts des sous-préfectures gardaient une activité liée à ce contrôle. Le sous-préfet conserverait un rôle de conseil auprès des élus.",
+   "enjeu": "Thème classique : le contrôle de légalité s'exerce après coup et non sur l'opportunité. Ce sont des recommandations, pas encore des décisions.",
+   "sources": [
+    {
+     "nom": "Maire-info, 16 décembre 2026",
+     "url": "https://www.maire-info.com/2026/amenagement-du-territoire/la-cour-des-comptes-preconise-une-diminution-du-nombre-de-sous-prefectures-art26-31399"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Votre maire vous demande une courte note : la contribution demandée aux collectivités dans le budget 2027 et la baisse du FCTVA menacent un projet d'investissement. Comment l'analysez-vous et quelles options proposez-vous ?",
+ "genere": "2026-12-17T07:21:44+01:00"
+}
