@@ -1,16 +1,238 @@
 {
- "derniere_veille": "2026-12-16",
+ "derniere_veille": "2026-12-17",
  "sujets": [
+  {
+   "id": "bce-presidence",
+   "rubrique": "Union européenne",
+   "titre": "Présidence de la Banque centrale européenne",
+   "resume": "Le 16 décembre, le Conseil européen nomme l'Espagnol Pablo Hernández de Cos, directeur général de la Banque des règlements internationaux, à la présidence de la BCE à compter du 8 février 2027. Il succède à Christine Lagarde. Le Conseil européen approuve aussi l'arrivée au directoire de la Française Laurence Boone et de l'Allemand Markus Brunnermeier.",
+   "statut": "Terminé",
+   "maj": "2026-12-17",
+   "enjeu": "Cas d'école de procédure : recommandation du Conseil, avis du Parlement européen et du conseil des gouverneurs de la BCE, nomination par le Conseil européen à la majorité qualifiée.",
+   "carte": {
+    "centre": "Présidence de la BCE",
+    "branches": [
+     {
+      "t": "Le candidat",
+      "f": [
+       "Pablo Hernández de Cos, Espagnol",
+       "Gouverneur de la Banque d'Espagne de 2018 à juin 2024",
+       "Dirige la BRI depuis le 1er juillet 2025"
+      ]
+     },
+     {
+      "t": "Désignation",
+      "f": [
+       "Conseil européen extraordinaire, 26-27 nov., Bruxelles",
+       "Choix annoncé par Emmanuel Macron sur X le 26 nov.",
+       "Christine Lagarde quitte ses fonctions le 7 février 2027"
+      ]
+     },
+     {
+      "t": "Prochaines étapes",
+      "f": [
+       "16 déc. : nomination par le Conseil européen",
+       "8 févr. 2027 : entrée en fonctions"
+      ]
+     },
+     {
+      "t": "Directoire",
+      "f": [
+       "Laurence Boone (France)",
+       "Markus Brunnermeier (Allemagne)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-26",
+     "t": "Le Conseil européen désigne Pablo Hernández de Cos pour présider la BCE.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Audition prévue devant la commission ECON du Parlement européen.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Le Conseil européen nomme Pablo Hernández de Cos à la présidence de la BCE et approuve deux arrivées au directoire.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2027-02-08",
+     "t": "Entrée en fonctions annoncée de Pablo Hernández de Cos à la présidence de la BCE.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "budget-ue",
+   "rubrique": "Union européenne",
+   "titre": "Budget de l'Union européenne",
+   "resume": "Le Conseil européen du 16 décembre renvoie au 21 janvier les négociations sur le cadre financier pluriannuel 2028-2034 et les décisions sur le financement de l'Ukraine en 2027, dont la suite du prêt de 90 Md€. Le Conseil européen du 26 novembre s'était séparé sans accord. Le 4 décembre, la Commission avait versé 1,79 Md€ à l'Ukraine pour sa défense au titre de ce prêt.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Distinguer budget annuel et cadre financier pluriannuel, et la procédure d'adoption (règlement adopté à l'unanimité par le Conseil après approbation du Parlement). Comprendre la « boîte de négociation », la logique des paquets de compromis et les camps traditionnels (contributeurs nets, bénéficiaires de la cohésion et de la PAC). Distinguer Conseil européen, Conseil de l'UE et sommet de la zone euro. Illustrer le rôle croissant du budget et de l'emprunt de l'Union dans le soutien militaire à un pays tiers, et la « préférence européenne » pour la base industrielle de défense. Le report de décembre à janvier rappelle que l'adoption du cadre exige l'unanimité : un seul État empêché suffit à bloquer, et les calendriers politiques nationaux pèsent sur l'agenda européen.",
+   "carte": {
+    "centre": "Budget de l'UE",
+    "branches": [
+     {
+      "t": "Budget annuel 2027",
+      "f": [
+       "Accord : 199,7 Md€ en engagements, 211,5 Md€ en paiements",
+       "Conseil : approbation le 23 nov.",
+       "Parlement européen : vote le 24 nov."
+      ]
+     },
+     {
+      "t": "Cadre 2028-2034",
+      "f": [
+       "Boîte de négociation d'António Costa (21 nov.) : 1 582,5 Md€ d'engagements (prix 2025)",
+       "204 Md€ de moins (prix courants) que la proposition de la Commission de juillet 2025",
+       "23 nov., Bratislava : Visegrád et Autriche rejettent la proposition",
+       "Friedrich Merz : « un premier pas », volume encore trop élevé",
+       "Élysée : « très décevante », notamment pour l'agriculture",
+       "Négociateur du Parlement européen : proposition inacceptable",
+       "26 nov. : sommet écourté, journée du 27 nov. annulée, pas d'accord",
+       "Merz : « beaucoup trop de travail préparatoire » restant",
+       "Allemagne, Autriche, Pays-Bas, Danemark, Finlande, Suède, Belgique : coupes plus fortes demandées",
+       "Pays de la cohésion et de la PAC opposés aux coupes",
+       "Macron : « erreur stratégique », pas de « coupes additionnelles », pas d'« accord déséquilibré »",
+       "Parlement européen : environ 2 200 Md€ demandés",
+       "10 déc. : Antonio Costa reporte la négociation à la seconde moitié de janvier 2027",
+       "Motif : le gouvernement espagnol sortant s'estime juridiquement empêché de s'engager",
+       "Une proposition budgétaire actualisée est aussi repoussée",
+       "Porte-parole de Costa : un accord reste « plus urgent que jamais »"
+      ]
+     },
+     {
+      "t": "Ukraine 2027",
+      "f": [
+       "18 nov. : la Commission propose un prêt de 45 Md€ par emprunt commun (environ 20 Md€ budgétaires, 25 Md€ défense)",
+       "S'ajoute au prêt de 90 Md€ pour 2026-2027",
+       "Remboursement conditionné aux réparations de guerre russes",
+       "Besoin estimé : 70 Md€",
+       "24 nov. : les ambassadeurs s'accordent sur le principe, pas sur les modalités",
+       "Bulgarie, Tchéquie, Hongrie et Slovaquie pas encore ralliées",
+       "26 nov. : opposition de la Hongrie, de la Slovaquie et d'autres ; dossier lié au CFP",
+       "Dossier renvoyé au Conseil européen de janvier 2027"
+      ]
+     },
+     {
+      "t": "Prêt de 90 Md€ à l'Ukraine",
+      "f": [
+       "Créé par le règlement (UE) 2026/467 de février 2026",
+       "20 nov. : versement de 7,9 Md€ pour les besoins financiers généraux",
+       "4 déc. : versement de 1,79 Md€ pour la défense",
+       "Drones, munitions, défense aérienne et antimissile, dont le système SAMP/T",
+       "Environ 70 % des contrats portent sur des produits fabriqués dans l'Union",
+       "Neuvième versement du volet défense, selon le Kyiv Post"
+      ]
+     },
+     {
+      "t": "Conseil européen du 16 déc.",
+      "f": [
+       "Cadre 2028-2034 : négociations renvoyées au 21 janvier",
+       "Financement de l'Ukraine en 2027 : reporté à la même date"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-18",
+     "t": "La Commission propose jusqu'à 45 Md€ supplémentaires pour l'Ukraine en 2027.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "La Commission verse 7,9 Md€ à l'Ukraine pour ses besoins financiers généraux au titre du prêt de soutien.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-21",
+     "t": "António Costa présente sa boîte de négociation : 1 582,5 Md€ pour 2028-2034.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Le Conseil approuve le budget annuel 2027.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "À Bratislava, le groupe de Visegrád et l'Autriche rejettent la proposition de Costa.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Parlement européen se prononce sur le budget 2027.",
+     "v": "2026-11-24"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Costa publie sa lettre d'invitation au Conseil européen extraordinaire ; les ambassadeurs ne s'accordent pas sur les modalités du prêt.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Conseil européen extraordinaire sur le cadre 2028-2034.",
+     "v": "2026-11-24"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Ouverture du Conseil européen extraordinaire sur une proposition contestée, dont par Paris et le Parlement européen.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Le Conseil européen extraordinaire se sépare sans accord sur le cadre 2028-2034 ; la journée du 27 novembre est annulée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Emmanuel Macron juge les coupes proposées « erreur stratégique » et refuse « un accord déséquilibré ».",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Le prêt de 45 Md€ à l'Ukraine pour 2027 se heurte à l'opposition de la Hongrie, de la Slovaquie et d'autres États membres.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "La Commission verse 1,79 Md€ à l'Ukraine pour sa défense au titre du prêt de soutien de 90 Md€.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Antonio Costa reporte à la seconde moitié de janvier 2027 la négociation du cadre financier 2028-2034, prévue les 17 et 18 décembre.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Le Conseil européen renvoie au 21 janvier le cadre 2028-2034 et le financement de l'Ukraine.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2027-01-21",
+     "t": "Reprise prévue des discussions sur le financement de l'Ukraine et le cadre 2028-2034.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
   {
    "id": "cae-conseil-europeen-decembre",
    "rubrique": "Union européenne",
    "titre": "Conseil des affaires étrangères et Conseil européen de décembre",
-   "resume": "Le Conseil des affaires étrangères s'est réuni à Bruxelles le 14 décembre 2026 sous la présidence de Kaja Kallas : accord politique sur le 22e paquet de sanctions contre la Russie, débat sur le Moyen-Orient et déjeuner avec les ministres de trois pays africains. Le Conseil des affaires générales du 15 décembre prépare le Conseil européen des 17 et 18 décembre, centré sur le prochain cadre financier pluriannuel et sur l'Ukraine. Le 15 décembre, le Conseil des affaires générales adopte ses conclusions annuelles sur l'élargissement, qui seront reprises par le Conseil européen.",
-   "statut": "À venir",
-   "maj": "2026-12-16",
-   "enjeu": "Illustre l'articulation entre le Conseil des affaires étrangères, présidé par le haut représentant, et le Conseil des affaires générales, qui prépare le Conseil européen. Bon exemple à mobiliser pour une question sur les formations du Conseil.",
+   "resume": "Le Conseil européen s'est réuni à Bruxelles le 16 décembre 2026, sur une seule journée. Il a soutenu l'ouverture, d'ici la fin de l'année, des derniers groupes de chapitres d'adhésion de l'Ukraine et de la Moldavie, et nommé Pablo Hernández de Cos à la présidence de la BCE. La suite du prêt à l'Ukraine et le cadre financier 2028-2034 sont renvoyés au 21 janvier. Il avait été précédé du Conseil des affaires étrangères du 14 décembre (accord politique sur le 22e paquet de sanctions contre la Russie) et du Conseil des affaires générales du 15 décembre (conclusions sur l'élargissement).",
+   "statut": "Terminé",
+   "maj": "2026-12-17",
+   "enjeu": "Illustre l'articulation entre Conseil des affaires étrangères, Conseil des affaires générales et Conseil européen. Distinguer la décision politique du Conseil européen de la décision juridique d'ouverture des clusters, prise en conférence intergouvernementale à l'unanimité.",
    "carte": {
-    "centre": "Semaine européenne du 14 au 18 déc.",
+    "centre": "Semaine européenne de mi-décembre",
     "branches": [
      {
       "t": "Conseil des affaires étrangères (14 déc.)",
@@ -29,10 +251,13 @@
       ]
      },
      {
-      "t": "Conseil européen (17-18 déc.)",
+      "t": "Conseil européen (16 déc.)",
       "f": [
-       "Cadre financier pluriannuel",
-       "Ukraine"
+       "Bruxelles, une seule journée",
+       "Soutien à l'ouverture des derniers clusters Ukraine et Moldavie",
+       "Hernández de Cos nommé à la BCE",
+       "Intégrité territoriale de l'Ukraine réaffirmée",
+       "Prêt à l'Ukraine et budget renvoyés au 21 janvier"
       ]
      },
      {
@@ -66,9 +291,650 @@
      "v": "2026-12-16"
     },
     {
-     "d": "2026-12-17",
-     "t": "Début du Conseil européen des 17 et 18 décembre.",
-     "v": "2026-12-14"
+     "d": "2026-12-16",
+     "t": "Conseil européen à Bruxelles : soutien aux derniers clusters de l'Ukraine et de la Moldavie, nomination à la BCE, budget renvoyé au 21 janvier.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "elargissement-ukraine-moldavie",
+   "rubrique": "Union européenne",
+   "titre": "Élargissement : Ukraine et Moldavie",
+   "resume": "Le 16 décembre, le Conseil européen soutient l'ouverture, d'ici la fin de l'année, des derniers groupes de chapitres (« clusters ») de négociation d'adhésion avec l'Ukraine et la Moldavie. Selon la presse, les réserves de la Hongrie et de la Slovaquie ont été levées. António Costa juge l'Union « sur la bonne voie » pour que tous les clusters soient ouverts au 31 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Distinguer la décision politique du Conseil européen de la décision juridique d'ouverture des clusters, qui relève d'une conférence intergouvernementale à l'unanimité.",
+   "carte": {
+    "centre": "Adhésion Ukraine et Moldavie",
+    "branches": [
+     {
+      "t": "Conseil européen (16 déc.)",
+      "f": [
+       "Soutien à l'ouverture des derniers clusters",
+       "Réserves hongroises et slovaques levées, selon la presse"
+      ]
+     },
+     {
+      "t": "Calendrier",
+      "f": [
+       "Objectif : tous les clusters ouverts au 31 décembre"
+      ]
+     },
+     {
+      "t": "Procédure",
+      "f": [
+       "Conférence intergouvernementale",
+       "Unanimité des États membres"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-16",
+     "t": "Le Conseil européen soutient l'ouverture des derniers clusters d'adhésion de l'Ukraine et de la Moldavie.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "golan-fnuod",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Golan : FNUOD et sécurité des Casques bleus",
+   "resume": "Le 16 décembre, un obus d'artillerie israélien frappe une position de la FNUOD près du mont Hermon, dans la zone de séparation du plateau du Golan. Des Casques bleus népalais sont tués. Le bilan varie : deux morts et au moins douze blessés selon António Guterres, quatre morts et une quinzaine de blessés selon d'autres sources. L'armée israélienne reconnaît un tir « par inadvertance », exprime ses regrets et ouvre une enquête. Le Népal juge l'attaque inacceptable et réclame une enquête ; Damas la condamne.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Sécurité des Casques bleus et inviolabilité des locaux et du personnel de l'ONU. La FNUOD est une opération ancienne, héritée de la guerre de 1973. Présenter les faits avec prudence quand les bilans divergent et rappeler l'attachement de la France à la protection des personnels onusiens.",
+   "carte": {
+    "centre": "FNUOD (Golan)",
+    "branches": [
+     {
+      "t": "Incident du 16 déc.",
+      "f": [
+       "Obus israélien sur une position près du mont Hermon",
+       "Bilan : deux à quatre Casques bleus népalais tués selon les sources"
+      ]
+     },
+     {
+      "t": "Réactions",
+      "f": [
+       "Israël : tir « par inadvertance », regrets, enquête",
+       "Népal : attaque inacceptable, enquête réclamée",
+       "Syrie : condamnation"
+      ]
+     },
+     {
+      "t": "La force",
+      "f": [
+       "Chargée d'observer le dégagement",
+       "Contingents notamment du Népal, de l'Inde, des Fidji et de l'Uruguay"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-16",
+     "t": "Un obus israélien frappe une position de la FNUOD sur le Golan et tue des Casques bleus népalais.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "golfe-ormuz",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Golfe, Ormuz et Asie-Pacifique",
+   "resume": "Les incidents se multiplient dans le détroit d'Ormuz et le golfe d'Oman. Début décembre, plusieurs pétroliers sont attaqués près de Fujaïrah. Le 12 décembre, un navire-citerne est touché par un projectile inconnu près de Khasab, sans victime, selon l'agence britannique UKMTO. Le 13, les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; le commandement américain dément et le centre maritime conjoint (JMIC) ne peut corroborer. Avant la guerre déclenchée le 28 février, environ un cinquième du pétrole et du gaz naturel liquéfié mondial transitait par Ormuz.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien. La crise mobilise aussi les outils de gestion de crise : conseils aux voyageurs, suivi des communautés françaises dans le Golfe, coordination avec les armateurs.",
+   "carte": {
+    "centre": "Golfe et Asie-Pacifique",
+    "branches": [
+     {
+      "t": "Golfe et Ormuz",
+      "f": [
+       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
+       "Attaques contre les navires à un niveau record",
+       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
+       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
+       "Reuters n'a pas pu vérifier ces affirmations",
+       "JMIC : sept pétroliers touchés depuis le 16 nov.",
+       "Téhéran exige la levée du blocus naval américain des ports iraniens"
+      ]
+     },
+     {
+      "t": "Asie-Pacifique",
+      "f": [
+       "APEC à Shenzhen",
+       "ASEAN à Manille, 15-17 novembre"
+      ]
+     },
+     {
+      "t": "Koweït",
+      "f": [
+       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
+       "Cible : station de surveillance de la défense aérienne ; deux blessés",
+       "Koweït dénonce une « agression iranienne »",
+       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
+       "Abbas Araghchi dément toute implication"
+      ]
+     },
+     {
+      "t": "Yémen et Houthis",
+      "f": [
+       "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
+       "Cibles : notamment des infrastructures civiles à Riyad",
+       "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
+       "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
+      ]
+     },
+     {
+      "t": "Incidents de décembre",
+      "f": [
+       "6 déc. : deux navires touchés selon l'AFP ; les Gardiens évoquent ensuite quatre navires en feu",
+       "Gardiens : localisation coupée et route non autorisée",
+       "Affirmations non vérifiées de source indépendante",
+       "Forces américaines : principales routes déminées",
+       "Enjeux : liberté de navigation, approvisionnements, protection des marins et ressortissants"
+      ]
+     },
+     {
+      "t": "Point du 13 décembre",
+      "f": [
+       "Début déc. : pétroliers attaqués près de Fujaïrah",
+       "12 déc. : navire-citerne touché près de Khasab, sans victime (UKMTO)",
+       "13 déc. : les Gardiens annoncent cinq pétroliers sur des mines",
+       "Démenti américain ; JMIC : pas de corroboration"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-15",
+     "t": "Sommet de l'ASEAN à Manille.",
+     "v": "2026-11-16"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Frappe américaine sur l'île de Qeshm.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "L'Iran affirme que des pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-12",
+     "t": "Un navire-citerne est touché par un projectile inconnu près de Khasab, à l'entrée du détroit d'Ormuz.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-13",
+     "t": "Les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; les États-Unis démentent.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "rubrique": "Organisations internationales",
+   "titre": "ONU et organisations internationales",
+   "resume": "Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire.",
+   "carte": {
+    "centre": "ONU",
+    "branches": [
+     {
+      "t": "Succession de Guterres",
+      "f": [
+       "Mandat achevé le 31 décembre 2026",
+       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+       "Décomptes différents selon les sources",
+       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+      ]
+     },
+     {
+      "t": "Autres",
+      "f": [
+       "Houngbo réélu à la tête de l'OIT",
+       "Conseil de la paix pour Gaza",
+       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+      ]
+     },
+     {
+      "t": "Sécurité alimentaire",
+      "f": [
+       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+       "16 foyers de faim aiguë, contre 13 en juin",
+       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+      ]
+     },
+     {
+      "t": "Droit de la mer",
+      "f": [
+       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+       "Cible : projet pétrolier Sea Lion, au large des Malouines",
+       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+       "Pablo Quirno juge « biaisée » la lecture britannique"
+      ]
+     },
+     {
+      "t": "Droits de l'homme (10 déc.)",
+      "f": [
+       "Journée internationale des droits de l'homme",
+       "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
+       "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
+       "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
+       "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
+      ]
+     },
+     {
+      "t": "Résolution 2840 (7 déc.)",
+      "f": [
+       "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
+       "13 voix pour ; abstentions des États-Unis et de la Russie",
+       "Prolonge la résolution 2286 de 2016",
+       "Aborde cyberattaques, drones et armes dotées d'IA",
+       "Le Conseil pourra envisager des mesures, y compris des sanctions",
+       "États-Unis : ne sont pas parties à un traité sous-jacent",
+       "Russie : appliquer les règles existantes plutôt que les réécrire"
+      ]
+     },
+     {
+      "t": "UNESCO : Biou d'Arbois",
+      "f": [
+       "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
+       "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
+       "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
+       "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
+       "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
+      ]
+     },
+     {
+      "t": "Conseil de sécurité (14 déc.)",
+      "f": [
+       "10295e séance : Ukraine, hausse des attaques contre les civils",
+       "10296e séance : examen trimestriel des armes chimiques en Syrie",
+       "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
+       "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
+      ]
+     },
+     {
+      "t": "11e tour (16 déc.)",
+      "f": [
+       "Pas d'accord au Conseil de sécurité",
+       "Selon la presse : Grynspan 10 encouragements, deux oppositions de membres permanents",
+       "Nusseibeh : une seule opposition de membre permanent",
+       "Grossi : 8 votes favorables",
+       "Intérim envisagé à partir du 1er janvier",
+       "Barrot au Sénat : rotation en faveur de l'Amérique latine ; solidarité avec le peuple soudanais"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "1948-12-10",
+     "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-09-28",
+     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Arrêt de la CIJ sur les Rohingyas.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "11e scrutin indicatif sans accord sur le successeur de Guterres ; Jean-Noël Barrot défend au Sénat la rotation en faveur de l'Amérique latine.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-garanties",
+   "rubrique": "Europe et sécurité",
+   "titre": "Ukraine : négociations et garanties de sécurité",
+   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour. Le 16 décembre, les conclusions du Conseil européen réaffirment l'intégrité territoriale de l'Ukraine et le principe que la paix ne peut être décidée sans elle. La suite du prêt de 90 Md€ est renvoyée au 21 janvier. Selon plusieurs médias, Volodymyr Zelensky a été invité au sommet au dernier moment, à la demande d'Emmanuel Macron.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Négociations",
+      "f": [
+       "10-11 nov. : réunion à Abou Dhabi",
+       "12 nov. : rencontre au Kremlin avec les émissaires américains",
+       "Échange de prisonniers annoncé",
+       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
+       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
+       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
+       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
+       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés",
+       "11 déc. : Paris demande l'invitation de Zelensky au G20 de Miami"
+      ]
+     },
+     {
+      "t": "Consultations de Washington",
+      "f": [
+       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
+       "Witkoff : réunion productive",
+       "Kushner : échanges « très constructifs »",
+       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
+       "4 déc. : entretien prévu avec Marco Rubio",
+       "Commission, 3 déc. : aucune date pour un nouveau cycle"
+      ]
+     },
+     {
+      "t": "Les Européens",
+      "f": [
+       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
+       "Conditions posées par Kaja Kallas à toute négociation",
+       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
+      ]
+     },
+     {
+      "t": "Garanties de sécurité",
+      "f": [
+       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
+       "Trois piliers de la réflexion",
+       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
+       "Kushner évoque des garanties de type article 5"
+      ]
+     },
+     {
+      "t": "Position française",
+      "f": [
+       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
+       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
+       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
+       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
+      ]
+     },
+     {
+      "t": "Bilan humain",
+      "f": [
+       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
+      ]
+     },
+     {
+      "t": "Appel du 4 décembre",
+      "f": [
+       "Visioconférence avec Witkoff et Kushner, puis déclaration commune",
+       "Signataires : Ukraine, E5, Union européenne, OTAN ; pas les États-Unis",
+       "Russie appelée à s'engager « sans plus tarder »",
+       "Première étape proposée : réunion des envoyés (Ukraine, Russie, États-Unis, Européens)",
+       "Ni date ni lieu fixés",
+       "Kushner : session hebdomadaire de coordination, notamment sur les garanties de sécurité",
+       "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
+       "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
+      ]
+     },
+     {
+      "t": "Point du 7 décembre",
+      "f": [
+       "Peskov : pas d'accord sur un nouveau cycle avant le Nouvel An",
+       "Peskov : prématuré de parler d'un processus bloqué",
+       "Kiev attendait une rencontre dans la semaine, sans date",
+       "Précédent cycle d'Abou Dhabi conclu sans percée majeure",
+       "Format trilatéral sous médiation américaine ; les Européens demandent à y être associés"
+      ]
+     },
+     {
+      "t": "Menace de Trump du 7 décembre",
+      "f": [
+       "Message sur Truth Social : retrait de troupes d'Asie, d'Europe et d'Afrique et suspension de l'aide à l'Ukraine en cas de « shutdown » provoqué par les démocrates",
+       "Échéance budgétaire : 11 déc. à minuit, heure de Washington (La Libre)",
+       "Alliés de l'OTAN dans l'attente d'un réexamen du Pentagone sur les forces américaines en Europe (Euronews)",
+       "Al Jazeera : pas établi que le Président puisse supprimer l'aide sans le Congrès",
+       "Démocrates vainqueurs de la Chambre et du Sénat aux élections de mi-mandat du 3 nov. (AFP)"
+      ]
+     },
+     {
+      "t": "Point du 9 décembre",
+      "f": [
+       "Poutine à Guerassimov : la Russie prendra à terme toute la région de Zaporijia (Al Jazeera)",
+       "NBC News : Moscou prépare une opération pour s'emparer de la ville de Zaporijia",
+       "L'armée ukrainienne indique repousser les attaques dans ce secteur",
+       "Taganrog (Rostov) : attaque de drones ukrainiens, au moins 8 morts et 77 blessés selon les autorités russes",
+       "Marco Rubio : risque d'extension de la guerre au territoire de l'OTAN",
+       "Kremlin : aucun nouveau cycle de négociation convenu avant le Nouvel An"
+      ]
+     },
+     {
+      "t": "Point du 11 décembre",
+      "f": [
+       "10 déc. : Poutine refuse de fixer une date pour la fin de la guerre, conférence de presse annuelle",
+       "16 missiles balistiques sur Kiev et Dnipro selon Zelensky",
+       "Pont Sud sur le Dniepr touché, dégâts sur le métro (autorités de Kiev)",
+       "Zelensky demande davantage de missiles intercepteurs",
+       "Kremlin : aucune session trilatérale prévue d'ici à la fin de l'année",
+       "11 déc. : Barrot demande à Pékin d'aider à éviter une escalade",
+       "Conseil européen des 17 et 18 décembre à venir"
+      ]
+     },
+     {
+      "t": "Point du 12 décembre",
+      "f": [
+       "11 déc. : Trump annonce que Poutine accepte deux trêves des fêtes",
+       "31 déc.-2 janv., puis 6-8 janv. (Noël orthodoxe) ; pause 24-26 déc. à l'étude",
+       "Échange annoncé de 3 404 prisonniers, pour moitié de chaque camp",
+       "Ouchakov (Kremlin) : la proposition venait de Poutine",
+       "Zelensky : l'Ukraine soutient la proposition américaine",
+       "Frappes contre deux bus à Zaporijia : au moins 25 morts selon Kiev ; Moscou sans commentaire",
+       "Trêve limitée ≠ cessez-le-feu général ni accord de paix"
+      ]
+     },
+     {
+      "t": "Coalition antibalistique (16 déc.)",
+      "f": [
+       "Créée à Paris le 13 juillet, en marge d'une réunion de la Coalition des volontaires",
+       "Zelensky reçu par Macron, puis réunion de la coalition",
+       "Objectif : un système européen de défense antimissile",
+       "Financement à l'ordre du jour",
+       "Au lendemain d'un G20 auquel l'Ukraine n'était pas invitée"
+      ]
+     },
+     {
+      "t": "Conseil européen (16 déc.)",
+      "f": [
+       "Intégrité territoriale de l'Ukraine réaffirmée",
+       "Pas de paix décidée sans l'Ukraine",
+       "Suite du prêt de 90 Md€ renvoyée au 21 janvier",
+       "Zelensky invité au dernier moment, selon plusieurs médias"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "Début de l'exercice « Koalicja ».",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunion à Abou Dhabi.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Cinq pays désignés pour représenter l'Europe.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Coalition des volontaires réunie à Berlin.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'Ukraine, l'E5, l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation ; le Kremlin juge « problématique » la participation européenne.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Kremlin indique qu'aucun accord n'existe sur un nouveau cycle de négociations trilatérales avant le Nouvel An.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe en cas de paralysie budgétaire aux États-Unis.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vladimir Poutine affirme que la Russie prendra l'ensemble de la région ukrainienne de Zaporijia.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Une attaque de drones ukrainiens à Taganrog (Russie) fait au moins huit morts et 77 blessés selon les autorités russes.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Vladimir Poutine refuse de fixer une date pour la fin de la guerre lors de sa conférence de presse annuelle.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Volodymyr Zelensky, la Russie tire 16 missiles balistiques sur Kiev et Dnipro dans la soirée.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Donald Trump annonce que Vladimir Poutine accepte deux trêves, du 31 décembre au 2 janvier puis du 6 au 8 janvier, et un échange de 3 404 prisonniers.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon les autorités ukrainiennes.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "L'Élysée demande l'invitation de Volodymyr Zelensky au G20 de Miami, où Vladimir Poutine est invité.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Volodymyr Zelensky attendu à Paris pour un entretien avec Emmanuel Macron et une réunion de la coalition antibalistique.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Le Conseil européen réaffirme que la paix en Ukraine ne peut être décidée sans elle.",
+     "v": "2026-12-17"
     }
    ]
   },
@@ -342,435 +1208,6 @@
    ]
   },
   {
-   "id": "onu",
-   "rubrique": "Organisations internationales",
-   "titre": "ONU et organisations internationales",
-   "resume": "Course à la succession d'António Guterres : Rebeca Grynspan reste en tête du dixième scrutin indicatif et Lana Nusseibeh progresse. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior. Le 16 décembre, le Conseil de sécurité doit tenir un 11e scrutin indicatif ; la présidence libérienne doit annoncer sa tenue sans donner les résultats. Au 10e tour, le 30 novembre, Rebeca Grynspan était seule à recueillir plus de neuf encouragements, mais avec deux découragements de membres permanents. María Fernanda Espinosa Garcés s'est retirée le 1er décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-16",
-   "enjeu": "Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire.",
-   "carte": {
-    "centre": "ONU",
-    "branches": [
-     {
-      "t": "Succession de Guterres",
-      "f": [
-       "Mandat achevé le 31 décembre 2026",
-       "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
-       "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
-       "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
-       "Décomptes différents selon les sources",
-       "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
-       "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
-      ]
-     },
-     {
-      "t": "Autres",
-      "f": [
-       "Houngbo réélu à la tête de l'OIT",
-       "Conseil de la paix pour Gaza",
-       "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-      ]
-     },
-     {
-      "t": "Sécurité alimentaire",
-      "f": [
-       "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-       "16 foyers de faim aiguë, contre 13 en juin",
-       "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-       "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-       "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-       "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-      ]
-     },
-     {
-      "t": "Droit de la mer",
-      "f": [
-       "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-       "Cible : projet pétrolier Sea Lion, au large des Malouines",
-       "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-       "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-       "Pablo Quirno juge « biaisée » la lecture britannique"
-      ]
-     },
-     {
-      "t": "Droits de l'homme (10 déc.)",
-      "f": [
-       "Journée internationale des droits de l'homme",
-       "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
-       "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
-       "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
-       "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
-      ]
-     },
-     {
-      "t": "Résolution 2840 (7 déc.)",
-      "f": [
-       "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
-       "13 voix pour ; abstentions des États-Unis et de la Russie",
-       "Prolonge la résolution 2286 de 2016",
-       "Aborde cyberattaques, drones et armes dotées d'IA",
-       "Le Conseil pourra envisager des mesures, y compris des sanctions",
-       "États-Unis : ne sont pas parties à un traité sous-jacent",
-       "Russie : appliquer les règles existantes plutôt que les réécrire"
-      ]
-     },
-     {
-      "t": "UNESCO : Biou d'Arbois",
-      "f": [
-       "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
-       "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
-       "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
-       "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
-       "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
-      ]
-     },
-     {
-      "t": "Conseil de sécurité (14 déc.)",
-      "f": [
-       "10295e séance : Ukraine, hausse des attaques contre les civils",
-       "10296e séance : examen trimestriel des armes chimiques en Syrie",
-       "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
-       "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
-      ]
-     },
-     {
-      "t": "11e tour (16 déc.)",
-      "f": [
-       "10e tour (30 nov.) : Grynspan seule au-dessus de neuf encouragements",
-       "Deux découragements de membres permanents contre elle",
-       "1er déc. : retrait de María Fernanda Espinosa Garcés",
-       "Présidence du Conseil en décembre : Liberia",
-       "Résultats non annoncés par la présidence"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "1948-12-10",
-     "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-09-28",
-     "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Arrêt de la CIJ sur les Rohingyas.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "11e scrutin indicatif prévu au Conseil de sécurité pour désigner le prochain Secrétaire général.",
-     "v": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-garanties",
-   "rubrique": "Europe et sécurité",
-   "titre": "Ukraine : négociations et garanties de sécurité",
-   "resume": "Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour.",
-   "statut": "En cours",
-   "maj": "2026-12-16",
-   "enjeu": "La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Négociations",
-      "f": [
-       "10-11 nov. : réunion à Abou Dhabi",
-       "12 nov. : rencontre au Kremlin avec les émissaires américains",
-       "Échange de prisonniers annoncé",
-       "Sommet de l'APEC à Shenzhen : Trump, Xi et Poutine au cœur du jeu",
-       "Kremlin : date de la prochaine session à Abou Dhabi non fixée ; Washington viserait une session avant le 25 déc.",
-       "30 nov. : Peskov juge possible et souhaitable un nouveau cycle trilatéral d'ici la fin de l'année ; aucune date, Abou Dhabi envisagé",
-       "Zelensky prêt à un cessez-le-feu sur la ligne de front actuelle",
-       "Bilan des cycles précédents : échanges de prisonniers et de dépouilles ; blocage sur les territoires occupés",
-       "11 déc. : Paris demande l'invitation de Zelensky au G20 de Miami"
-      ]
-     },
-     {
-      "t": "Consultations de Washington",
-      "f": [
-       "3 déc. : conseillers français, allemand et britannique reçus par Witkoff et Kushner",
-       "Witkoff : réunion productive",
-       "Kushner : échanges « très constructifs »",
-       "Européens à associer sur l'architecture de sécurité européenne, message américain à Moscou selon Witkoff",
-       "4 déc. : entretien prévu avec Marco Rubio",
-       "Commission, 3 déc. : aucune date pour un nouveau cycle"
-      ]
-     },
-     {
-      "t": "Les Européens",
-      "f": [
-       "13 nov. : cinq pays désignés pour parler au nom de l'Europe (France, Allemagne, Royaume-Uni, Pologne, Italie), annonce de António Costa",
-       "Conditions posées par Kaja Kallas à toute négociation",
-       "24 nov. : Peskov ne voit « aucune valeur ajoutée » à une participation européenne ; l'Ukraine et l'Europe demandent un format à quatre"
-      ]
-     },
-     {
-      "t": "Garanties de sécurité",
-      "f": [
-       "Coalition des volontaires, 18e réunion à Berlin le 19 nov.",
-       "Trois piliers de la réflexion",
-       "Force multinationale en Ukraine (MNF-U) ; exercice « Koalicja » depuis le 9 nov.",
-       "Kushner évoque des garanties de type article 5"
-      ]
-     },
-     {
-      "t": "Position française",
-      "f": [
-       "26 nov. : Jean-Noël Barrot répond à Teddy Riner : « tout est faux »",
-       "« Le combat des Ukrainiens est aussi le nôtre : c'est un combat pour la sécurité de l'Europe »",
-       "Emmanuel Macron : ne pas « créer de doute » ni « de trouble » sur l'aide",
-       "Prêt européen de 45 Md€ pour 2027 en suspens (voir Budget de l'UE)"
-      ]
-     },
-     {
-      "t": "Bilan humain",
-      "f": [
-       "ONU : au moins 2 957 civils tués sur les dix premiers mois de 2026"
-      ]
-     },
-     {
-      "t": "Appel du 4 décembre",
-      "f": [
-       "Visioconférence avec Witkoff et Kushner, puis déclaration commune",
-       "Signataires : Ukraine, E5, Union européenne, OTAN ; pas les États-Unis",
-       "Russie appelée à s'engager « sans plus tarder »",
-       "Première étape proposée : réunion des envoyés (Ukraine, Russie, États-Unis, Européens)",
-       "Ni date ni lieu fixés",
-       "Kushner : session hebdomadaire de coordination, notamment sur les garanties de sécurité",
-       "Peskov : participation européenne « problématique », mais pas de règlement de la sécurité européenne sans les Européens",
-       "Ambassadeur de France à Moscou : « il est temps que les Européens participent »"
-      ]
-     },
-     {
-      "t": "Point du 7 décembre",
-      "f": [
-       "Peskov : pas d'accord sur un nouveau cycle avant le Nouvel An",
-       "Peskov : prématuré de parler d'un processus bloqué",
-       "Kiev attendait une rencontre dans la semaine, sans date",
-       "Précédent cycle d'Abou Dhabi conclu sans percée majeure",
-       "Format trilatéral sous médiation américaine ; les Européens demandent à y être associés"
-      ]
-     },
-     {
-      "t": "Menace de Trump du 7 décembre",
-      "f": [
-       "Message sur Truth Social : retrait de troupes d'Asie, d'Europe et d'Afrique et suspension de l'aide à l'Ukraine en cas de « shutdown » provoqué par les démocrates",
-       "Échéance budgétaire : 11 déc. à minuit, heure de Washington (La Libre)",
-       "Alliés de l'OTAN dans l'attente d'un réexamen du Pentagone sur les forces américaines en Europe (Euronews)",
-       "Al Jazeera : pas établi que le Président puisse supprimer l'aide sans le Congrès",
-       "Démocrates vainqueurs de la Chambre et du Sénat aux élections de mi-mandat du 3 nov. (AFP)"
-      ]
-     },
-     {
-      "t": "Point du 9 décembre",
-      "f": [
-       "Poutine à Guerassimov : la Russie prendra à terme toute la région de Zaporijia (Al Jazeera)",
-       "NBC News : Moscou prépare une opération pour s'emparer de la ville de Zaporijia",
-       "L'armée ukrainienne indique repousser les attaques dans ce secteur",
-       "Taganrog (Rostov) : attaque de drones ukrainiens, au moins 8 morts et 77 blessés selon les autorités russes",
-       "Marco Rubio : risque d'extension de la guerre au territoire de l'OTAN",
-       "Kremlin : aucun nouveau cycle de négociation convenu avant le Nouvel An"
-      ]
-     },
-     {
-      "t": "Point du 11 décembre",
-      "f": [
-       "10 déc. : Poutine refuse de fixer une date pour la fin de la guerre, conférence de presse annuelle",
-       "16 missiles balistiques sur Kiev et Dnipro selon Zelensky",
-       "Pont Sud sur le Dniepr touché, dégâts sur le métro (autorités de Kiev)",
-       "Zelensky demande davantage de missiles intercepteurs",
-       "Kremlin : aucune session trilatérale prévue d'ici à la fin de l'année",
-       "11 déc. : Barrot demande à Pékin d'aider à éviter une escalade",
-       "Conseil européen des 17 et 18 décembre à venir"
-      ]
-     },
-     {
-      "t": "Point du 12 décembre",
-      "f": [
-       "11 déc. : Trump annonce que Poutine accepte deux trêves des fêtes",
-       "31 déc.-2 janv., puis 6-8 janv. (Noël orthodoxe) ; pause 24-26 déc. à l'étude",
-       "Échange annoncé de 3 404 prisonniers, pour moitié de chaque camp",
-       "Ouchakov (Kremlin) : la proposition venait de Poutine",
-       "Zelensky : l'Ukraine soutient la proposition américaine",
-       "Frappes contre deux bus à Zaporijia : au moins 25 morts selon Kiev ; Moscou sans commentaire",
-       "Trêve limitée ≠ cessez-le-feu général ni accord de paix"
-      ]
-     },
-     {
-      "t": "Coalition antibalistique (16 déc.)",
-      "f": [
-       "Créée à Paris le 13 juillet, en marge d'une réunion de la Coalition des volontaires",
-       "Zelensky reçu par Macron, puis réunion de la coalition",
-       "Objectif : un système européen de défense antimissile",
-       "Financement à l'ordre du jour",
-       "Au lendemain d'un G20 auquel l'Ukraine n'était pas invitée"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "Début de l'exercice « Koalicja ».",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunion à Abou Dhabi.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Cinq pays désignés pour représenter l'Europe.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Coalition des volontaires réunie à Berlin.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Kremlin juge sans valeur ajoutée la participation européenne aux pourparlers d'Abou Dhabi.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Jean-Noël Barrot et Emmanuel Macron réaffirment le soutien de la France à l'Ukraine, au nom de la sécurité européenne.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Kremlin espère un nouveau cycle de pourparlers trilatéraux d'ici la fin de l'année ; aucune date arrêtée.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les conseillers à la sécurité nationale français, allemand et britannique rencontrent à Washington les émissaires américains Witkoff et Kushner sur l'Ukraine.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Les trois conseillers européens doivent être reçus par Marco Rubio, secrétaire d'État et conseiller à la sécurité nationale.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'Ukraine, l'E5, l'Union européenne et l'OTAN appellent la Russie à fixer « sans plus tarder » une date de négociation ; le Kremlin juge « problématique » la participation européenne.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "L'ONU recense au moins 2 957 civils tués en Ukraine sur les dix premiers mois de 2026.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le Kremlin indique qu'aucun accord n'existe sur un nouveau cycle de négociations trilatérales avant le Nouvel An.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe en cas de paralysie budgétaire aux États-Unis.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vladimir Poutine affirme que la Russie prendra l'ensemble de la région ukrainienne de Zaporijia.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Une attaque de drones ukrainiens à Taganrog (Russie) fait au moins huit morts et 77 blessés selon les autorités russes.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Vladimir Poutine refuse de fixer une date pour la fin de la guerre lors de sa conférence de presse annuelle.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon Volodymyr Zelensky, la Russie tire 16 missiles balistiques sur Kiev et Dnipro dans la soirée.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Donald Trump annonce que Vladimir Poutine accepte deux trêves, du 31 décembre au 2 janvier puis du 6 au 8 janvier, et un échange de 3 404 prisonniers.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon les autorités ukrainiennes.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "L'Élysée demande l'invitation de Volodymyr Zelensky au G20 de Miami, où Vladimir Poutine est invité.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Volodymyr Zelensky attendu à Paris pour un entretien avec Emmanuel Macron et une réunion de la coalition antibalistique.",
-     "v": "2026-12-16"
-    }
-   ]
-  },
-  {
    "id": "sanctions-securite",
    "rubrique": "Europe et sécurité",
    "titre": "Sanctions contre la Russie et sécurité européenne",
@@ -1023,150 +1460,6 @@
      "d": "2026-12-13",
      "t": "Explosion à l'usine Prva Iskra de Baric ; trois jours de deuil national décrétés.",
      "v": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "budget-ue",
-   "rubrique": "Union européenne",
-   "titre": "Budget de l'Union européenne",
-   "resume": "Le 4 décembre, la Commission verse 1,79 Md€ à l'Ukraine pour des drones, des munitions et la défense aérienne et antimissile, au titre du prêt de soutien de 90 Md€. Sur le cadre 2028-2034 et le prêt de 45 Md€ à l'Ukraine, le Conseil européen du 26 novembre s'est séparé sans accord ; le 10 décembre, Antonio Costa a reporté la négociation à la seconde moitié de janvier 2027 : le gouvernement espagnol sortant, chargé des affaires courantes, s'estime juridiquement empêché de s'engager. Le financement de l'Ukraine pour 2027, lié au dossier, sera traité au Conseil européen de janvier.",
-   "statut": "En cours",
-   "maj": "2026-12-13",
-   "enjeu": "Distinguer budget annuel et cadre financier pluriannuel, et la procédure d'adoption (règlement adopté à l'unanimité par le Conseil après approbation du Parlement). Comprendre la « boîte de négociation », la logique des paquets de compromis et les camps traditionnels (contributeurs nets, bénéficiaires de la cohésion et de la PAC). Distinguer Conseil européen, Conseil de l'UE et sommet de la zone euro. Illustrer le rôle croissant du budget et de l'emprunt de l'Union dans le soutien militaire à un pays tiers, et la « préférence européenne » pour la base industrielle de défense. Le report de décembre à janvier rappelle que l'adoption du cadre exige l'unanimité : un seul État empêché suffit à bloquer, et les calendriers politiques nationaux pèsent sur l'agenda européen.",
-   "carte": {
-    "centre": "Budget de l'UE",
-    "branches": [
-     {
-      "t": "Budget annuel 2027",
-      "f": [
-       "Accord : 199,7 Md€ en engagements, 211,5 Md€ en paiements",
-       "Conseil : approbation le 23 nov.",
-       "Parlement européen : vote le 24 nov."
-      ]
-     },
-     {
-      "t": "Cadre 2028-2034",
-      "f": [
-       "Boîte de négociation d'António Costa (21 nov.) : 1 582,5 Md€ d'engagements (prix 2025)",
-       "204 Md€ de moins (prix courants) que la proposition de la Commission de juillet 2025",
-       "23 nov., Bratislava : Visegrád et Autriche rejettent la proposition",
-       "Friedrich Merz : « un premier pas », volume encore trop élevé",
-       "Élysée : « très décevante », notamment pour l'agriculture",
-       "Négociateur du Parlement européen : proposition inacceptable",
-       "26 nov. : sommet écourté, journée du 27 nov. annulée, pas d'accord",
-       "Merz : « beaucoup trop de travail préparatoire » restant",
-       "Allemagne, Autriche, Pays-Bas, Danemark, Finlande, Suède, Belgique : coupes plus fortes demandées",
-       "Pays de la cohésion et de la PAC opposés aux coupes",
-       "Macron : « erreur stratégique », pas de « coupes additionnelles », pas d'« accord déséquilibré »",
-       "Parlement européen : environ 2 200 Md€ demandés",
-       "10 déc. : Antonio Costa reporte la négociation à la seconde moitié de janvier 2027",
-       "Motif : le gouvernement espagnol sortant s'estime juridiquement empêché de s'engager",
-       "Une proposition budgétaire actualisée est aussi repoussée",
-       "Porte-parole de Costa : un accord reste « plus urgent que jamais »"
-      ]
-     },
-     {
-      "t": "Ukraine 2027",
-      "f": [
-       "18 nov. : la Commission propose un prêt de 45 Md€ par emprunt commun (environ 20 Md€ budgétaires, 25 Md€ défense)",
-       "S'ajoute au prêt de 90 Md€ pour 2026-2027",
-       "Remboursement conditionné aux réparations de guerre russes",
-       "Besoin estimé : 70 Md€",
-       "24 nov. : les ambassadeurs s'accordent sur le principe, pas sur les modalités",
-       "Bulgarie, Tchéquie, Hongrie et Slovaquie pas encore ralliées",
-       "26 nov. : opposition de la Hongrie, de la Slovaquie et d'autres ; dossier lié au CFP",
-       "Dossier renvoyé au Conseil européen de janvier 2027"
-      ]
-     },
-     {
-      "t": "Prêt de 90 Md€ à l'Ukraine",
-      "f": [
-       "Créé par le règlement (UE) 2026/467 de février 2026",
-       "20 nov. : versement de 7,9 Md€ pour les besoins financiers généraux",
-       "4 déc. : versement de 1,79 Md€ pour la défense",
-       "Drones, munitions, défense aérienne et antimissile, dont le système SAMP/T",
-       "Environ 70 % des contrats portent sur des produits fabriqués dans l'Union",
-       "Neuvième versement du volet défense, selon le Kyiv Post"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-18",
-     "t": "La Commission propose jusqu'à 45 Md€ supplémentaires pour l'Ukraine en 2027.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "La Commission verse 7,9 Md€ à l'Ukraine pour ses besoins financiers généraux au titre du prêt de soutien.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "António Costa présente sa boîte de négociation : 1 582,5 Md€ pour 2028-2034.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Le Conseil approuve le budget annuel 2027.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "À Bratislava, le groupe de Visegrád et l'Autriche rejettent la proposition de Costa.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Parlement européen se prononce sur le budget 2027.",
-     "v": "2026-11-24"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Costa publie sa lettre d'invitation au Conseil européen extraordinaire ; les ambassadeurs ne s'accordent pas sur les modalités du prêt.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Conseil européen extraordinaire sur le cadre 2028-2034.",
-     "v": "2026-11-24"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Ouverture du Conseil européen extraordinaire sur une proposition contestée, dont par Paris et le Parlement européen.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Le Conseil européen extraordinaire se sépare sans accord sur le cadre 2028-2034 ; la journée du 27 novembre est annulée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Emmanuel Macron juge les coupes proposées « erreur stratégique » et refuse « un accord déséquilibré ».",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Le prêt de 45 Md€ à l'Ukraine pour 2027 se heurte à l'opposition de la Hongrie, de la Slovaquie et d'autres États membres.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "La Commission verse 1,79 Md€ à l'Ukraine pour sa défense au titre du prêt de soutien de 90 Md€.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Antonio Costa reporte à la seconde moitié de janvier 2027 la négociation du cadre financier 2028-2034, prévue les 17 et 18 décembre.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Conseil européen des 17 et 18 décembre : accord espéré sur le cadre 2028-2034 et le prêt à l'Ukraine.",
-     "v": "2026-11-27"
     }
    ]
   },
@@ -2020,100 +2313,6 @@
    ]
   },
   {
-   "id": "golfe-ormuz",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Golfe, Ormuz et Asie-Pacifique",
-   "resume": "Depuis le 4 décembre, les Gardiens de la révolution iraniens font état de pétroliers touchés par des mines dans le détroit d'Ormuz ; ces affirmations ne sont pas vérifiées de source indépendante. Les forces américaines disent avoir déminé les principales routes. Avant la guerre déclenchée fin février, le détroit voyait transiter environ un cinquième du pétrole et du gaz mondiaux.",
-   "statut": "En cours",
-   "maj": "2026-12-08",
-   "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien.",
-   "carte": {
-    "centre": "Golfe et Asie-Pacifique",
-    "branches": [
-     {
-      "t": "Golfe et Ormuz",
-      "f": [
-       "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
-       "Attaques contre les navires à un niveau record",
-       "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
-       "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
-       "Reuters n'a pas pu vérifier ces affirmations",
-       "JMIC : sept pétroliers touchés depuis le 16 nov.",
-       "Téhéran exige la levée du blocus naval américain des ports iraniens"
-      ]
-     },
-     {
-      "t": "Asie-Pacifique",
-      "f": [
-       "APEC à Shenzhen",
-       "ASEAN à Manille, 15-17 novembre"
-      ]
-     },
-     {
-      "t": "Koweït",
-      "f": [
-       "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
-       "Cible : station de surveillance de la défense aérienne ; deux blessés",
-       "Koweït dénonce une « agression iranienne »",
-       "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
-       "Abbas Araghchi dément toute implication"
-      ]
-     },
-     {
-      "t": "Yémen et Houthis",
-      "f": [
-       "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
-       "Cibles : notamment des infrastructures civiles à Riyad",
-       "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
-       "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
-      ]
-     },
-     {
-      "t": "Incidents de décembre",
-      "f": [
-       "6 déc. : deux navires touchés selon l'AFP ; les Gardiens évoquent ensuite quatre navires en feu",
-       "Gardiens : localisation coupée et route non autorisée",
-       "Affirmations non vérifiées de source indépendante",
-       "Forces américaines : principales routes déminées",
-       "Enjeux : liberté de navigation, approvisionnements, protection des marins et ressortissants"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-15",
-     "t": "Sommet de l'ASEAN à Manille.",
-     "v": "2026-11-16"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Frappe américaine sur l'île de Qeshm.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "L'Iran affirme que des pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz.",
-     "v": "2026-12-08"
-    }
-   ]
-  },
-  {
    "id": "pays-baltes-frontiere-russe",
    "rubrique": "Europe et sécurité",
    "titre": "Pays baltes : frontière russe et solidarité française",
@@ -2823,60 +3022,6 @@
      "d": "2027-09-11",
      "t": "Nouvelle date fixée pour les élections législatives et présidentielle palestiniennes.",
      "v": "2026-11-29"
-    }
-   ]
-  },
-  {
-   "id": "bce-presidence",
-   "rubrique": "Union européenne",
-   "titre": "Présidence de la Banque centrale européenne",
-   "resume": "Le Conseil européen extraordinaire des 26 et 27 novembre a désigné l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde, qui part le 7 février 2027. Audition au Parlement européen le 7 décembre, nomination formelle attendue les 17 et 18 décembre.",
-   "statut": "En cours",
-   "maj": "2026-11-28",
-   "enjeu": "Illustre la procédure de nomination aux postes de direction de l'Union, souvent négociée en « paquet ». Distinguer la recommandation du Conseil, la consultation du Parlement européen et de la BCE, et la décision du Conseil européen.",
-   "carte": {
-    "centre": "Présidence de la BCE",
-    "branches": [
-     {
-      "t": "Le candidat",
-      "f": [
-       "Pablo Hernández de Cos, Espagnol",
-       "Gouverneur de la Banque d'Espagne de 2018 à juin 2024",
-       "Dirige la BRI depuis le 1er juillet 2025"
-      ]
-     },
-     {
-      "t": "Désignation",
-      "f": [
-       "Conseil européen extraordinaire, 26-27 nov., Bruxelles",
-       "Choix annoncé par Emmanuel Macron sur X le 26 nov.",
-       "Christine Lagarde quitte ses fonctions le 7 février 2027"
-      ]
-     },
-     {
-      "t": "Prochaines étapes",
-      "f": [
-       "7 déc. : audition devant la commission ECON du Parlement européen",
-       "17-18 déc. : nomination formelle attendue au Conseil européen"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-26",
-     "t": "Le Conseil européen désigne Pablo Hernández de Cos pour présider la BCE.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Audition prévue devant la commission ECON du Parlement européen.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Nomination formelle attendue au Conseil européen des 17 et 18 décembre.",
-     "v": "2026-11-28"
     }
    ]
   },
