@@ -1,5 +1,5 @@
 {
- "derniere_veille": "2026-12-16",
+ "derniere_veille": "2026-12-17",
  "sujets": [
   {
    "id": "budget-education-superieur",
@@ -7,7 +7,7 @@
    "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
    "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée. Le Sénat a aussi voté une mesure de revalorisation des enseignants en milieu de carrière ; selon Public Sénat, le projet prévoit 500 postes supplémentaires dans le second degré.",
    "statut": "En cours",
-   "maj": "2026-12-16",
+   "maj": "2026-12-17",
    "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
    "carte": {
     "centre": "Budget éducation 2027",
@@ -51,11 +51,11 @@
      {
       "t": "Lire le budget",
       "f": [
-       "Mission « Enseignement scolaire » : plusieurs programmes ; près de 9 € sur 10 y sont des dépenses de personnel",
+       "LOLF (1er août 2001) : missions, programmes, actions ; crédits votés par mission, gestion par programme",
+       "Programmes : notamment 1er degré public, 2nd degré public, enseignement privé, vie de l'élève ; 9 € sur 10 vont au personnel",
+       "Pilotage : responsable de programme, puis budgets opérationnels de programme (BOP) et unités opérationnelles (UO)",
        "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
-       "Moyens du supérieur stabilisés : les universités doivent arbitrer entre masse salariale et investissement",
-       "Distinguer le rapport de la commission des finances (crédits) et l'avis de la commission des affaires culturelles (politique éducative)",
-       "LOLF : mission, programme, action ; les commissions rendent rapports et avis, le vote se joue ensuite en séance publique"
+       "Commission des finances (crédits) et commission des affaires culturelles (politique éducative) ; vote en séance publique"
       ]
      },
      {
@@ -175,6 +175,54 @@
      "d": "2026-12-16",
      "t": "Les sénateurs ont voté une mesure de revalorisation des enseignants en milieu de carrière (date du vote non précisée) ; l'adoption définitive reste à venir.",
      "v": "2026-12-16"
+    },
+    {
+     "d": "2001-08-01",
+     "t": "Rappel de fond : la LOLF organise le budget de l'État en missions, programmes et actions ; les crédits sont votés par mission et gérés par programme.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "campus-promoteur-sante",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Santé étudiante : le projet pilote « Campus promoteur de santé »",
+   "resume": "Huit universités sont engagées dans le projet pilote « Campus promoteur de santé », doté de 800 000 € de financements du ministère de l'Enseignement supérieur, pour intégrer les enjeux de santé dans toutes les activités des établissements.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Illustration de la politique de santé et de vie étudiante : l'État impulse et finance une démarche, les universités autonomes la mettent en œuvre.",
+   "carte": {
+    "centre": "Campus promoteur de santé",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Huit universités pilotes, dans l'Hexagone et en Guyane, réparties sur sept régions académiques",
+       "Objectif : intégrer les enjeux de santé dans l'ensemble des activités des établissements"
+      ]
+     },
+     {
+      "t": "Financement",
+      "f": [
+       "800 000 € du ministère de l'Enseignement supérieur",
+       "Complément de la direction des sports au titre du volet « Campus actif »"
+      ]
+     },
+     {
+      "t": "Calendrier et cadre",
+      "f": [
+       "9 déc. 2026 : réunion nationale de lancement, démarches et programme de travail 2027",
+       "Appui sur la Charte d'Okanagan de 2015",
+       "Charte déjà signée par les universités de Bordeaux, Côte d'Azur et Clermont Auvergne"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-09",
+     "t": "Réunion nationale de lancement du projet pilote « Campus promoteur de santé », présentant les démarches et le programme de travail de 2027.",
+     "v": "2026-12-17"
     }
    ]
   },
@@ -182,9 +230,9 @@
    "id": "elections-professionnelles",
    "rubrique": "Fonction publique",
    "titre": "Élections professionnelles 2026 dans la fonction publique",
-   "resume": "Le scrutin s'est tenu du 3 au 10 décembre 2026 dans les trois versants. Selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique de l'État (44,9 % en 2022) ; Force ouvrière y revendique la première place, et les résultats territoriaux et hospitaliers sont attendus au plus tard le 23 décembre.",
+   "resume": "Le scrutin s'est tenu du 3 au 10 décembre 2026 dans les trois versants. Selon les résultats provisoires dans la fonction publique de l'État, FO arrive en tête (17,2 %) devant la FSU (16,7 %), avec une participation de 47,8 % ; les résultats territoriaux et hospitaliers sont attendus au plus tard le 23 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-16",
+   "maj": "2026-12-17",
    "enjeu": "Ces élections désignent les représentants du personnel et fixent la représentativité des syndicats pour quatre ans ; elles pèsent sur les négociations salariales à venir et sur le fonctionnement des comités sociaux.",
    "carte": {
     "centre": "Élections professionnelles",
@@ -202,10 +250,11 @@
      {
       "t": "Premiers résultats (provisoires)",
       "f": [
-       "Fonction publique de l'État : participation de 47,8 %, soit + 2,9 points sur 2022 (44,9 %), selon la DGAFP",
-       "Force ouvrière revendique la première place parmi les organisations syndicales de l'État",
-       "Acteurs publics évoque un podium syndical bouleversé",
-       "Ne pas confondre résultats provisoires et définitifs"
+       "Participation dans la fonction publique de l'État : 47,8 %, soit + 2,9 points sur 2022 (44,9 %), selon la DGAFP",
+       "État (11 déc.) : FO 17,2 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %",
+       "CFE-CGC et Solidaires : 6,7 % chacun",
+       "CSA de l'Éducation nationale : FSU 143 458 voix, UNSA Éducation 85 829, FNEC FP-FO 57 735",
+       "Chiffres provisoires : ne pas les confondre avec les résultats définitifs"
       ]
      },
      {
@@ -238,10 +287,11 @@
      {
       "t": "Enjeux",
       "f": [
-       "Représentativité des organisations syndicales",
+       "Représentativité et moyens des organisations syndicales, donc leur place dans les négociations",
        "Composition des instances de dialogue social, notamment les comités sociaux d'administration",
        "Pèse sur la négociation salariale et les carrières ; l'intersyndicale réclame le dégel du point et la fin du jour de carence",
-       "Janv. 2026 : le ministre Amiel annonce un cycle de discussions carrières et rémunérations ; rendez-vous du 11 déc. non confirmé"
+       "Janv. 2026 : le ministre Amiel annonce un cycle de discussions carrières et rémunérations ; rendez-vous du 11 déc. non confirmé",
+       "Le Premier ministre a annoncé vouloir revoir les organisations syndicales après le scrutin"
       ]
      }
     ]
@@ -326,152 +376,11 @@
      "d": "2026-12-16",
      "t": "Selon les résultats provisoires de la DGAFP, la participation atteint 47,8 % dans la fonction publique de l'État (+ 2,9 points sur 2022) ; Force ouvrière revendique la première place.",
      "v": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "id": "parcoursup",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027 ; la plateforme ouvre le 17 décembre selon Service-Public.",
-   "statut": "En cours",
-   "maj": "2026-12-16",
-   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
-   "carte": {
-    "centre": "Parcoursup",
-    "branches": [
-     {
-      "t": "Le bilan 2026",
-      "f": [
-       "1 046 000 candidats pour environ 25 000 formations",
-       "+ 66 000 candidats par rapport à 2025",
-       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
-       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
-       "33 établissements déréférencés pour difficultés économiques"
-      ]
-     },
-     {
-      "t": "Les critiques",
-      "f": [
-       "Manque de transparence des critères et des algorithmes",
-       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
-       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
-      ]
-     },
-     {
-      "t": "Les annonces du 26 octobre",
-      "f": [
-       "« Évolution forte » dès la session 2027",
-       "Remplacement de la plateforme en 2028",
-       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
-       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
-       "60 000 places annoncées, dont 30 000 dès 2027 selon le ministère (chiffres variables selon les annonces)"
-      ]
-     },
-     {
-      "t": "Le comité de réforme",
-      "f": [
-       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
-       "Première réunion le 9 nov., quittée par une partie des organisations",
-       "Premières recommandations attendues courant novembre",
-       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
-       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
-      ]
-     },
-     {
-      "t": "Les trois volets (ministre)",
-      "f": [
-       "L'avant : orientation et choix des spécialités",
-       "L'outil : amélioration de la plateforme",
-       "L'après : réponses données aux candidats",
-       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur lancée à l'automne, présidée par Gilles Roussel",
-       "Projet de loi attendu d'ici la mi-janvier 2027, puis consultation en vue de la campagne 2028"
-      ]
-     },
-     {
-      "t": "À savoir",
-      "f": [
-       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
-       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-14",
-     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
-     "v": "2026-10-15"
     },
     {
-     "d": "2026-10-15",
-     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
-     "v": "2026-10-24"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Premier comité de réforme, dans un climat tendu.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Publication de la carte des formations pour la session 2027.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Selon le ministère de l'Enseignement supérieur, 60 000 places supplémentaires seront créées (dont 30 000 dès 2027) et un projet de loi remplaçant Parcoursup serait prêt d'ici la première quinzaine de janvier 2027 ; aides des Crous renforcées et 1 Md€ pour l'immobilier universitaire sont aussi annoncés.",
-     "v": "2026-12-16"
+     "d": "2026-12-11",
+     "t": "Résultats provisoires dans la fonction publique de l'État : FO 17,2 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %, CFE-CGC et Solidaires 6,7 % chacun.",
+     "v": "2026-12-17"
     }
    ]
   },
@@ -479,9 +388,9 @@
    "id": "ukraine-negociations",
    "rubrique": "Europe et monde",
    "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Après Abou Dhabi (10-11 novembre), Moscou dit attendre un nouveau cycle de pourparlers trilatéraux avant la fin de 2026, sans date fixée, tandis que Kyiv souhaite un format à quatre avec les Européens. Le 4 décembre, Européens, OTAN et Ukraine ont appelé Moscou à négocier sans délai ; le Kremlin juge « problématique » une participation européenne et demande aux Européens de clarifier leur position. Selon un projet de conclusions, le Conseil européen de décembre demanderait un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire. Selon Eurointegration, des dirigeants de l'UE comptaient proposer le 8 décembre un cessez-le-feu énergétique, et la décision sur le financement 2027 est reportée au sommet de janvier.",
+   "resume": "Le 8 décembre, le Kremlin a indiqué qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'était prévue d'ici la fin de 2026. Le 4 décembre, Européens, OTAN et Ukraine avaient appelé Moscou à négocier sans délai. La décision sur le financement 2027 de l'Ukraine, pour lequel la Commission propose un prêt supplémentaire de 45 Md€, est reportée au sommet européen de janvier (Eurointegration).",
    "statut": "En cours",
-   "maj": "2026-12-16",
+   "maj": "2026-12-17",
    "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
    "carte": {
     "centre": "Ukraine : négociations",
@@ -492,8 +401,8 @@
        "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
        "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
        "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
-       "30 nov. : selon Dmitri Peskov, Moscou attend un nouveau cycle trilatéral avant fin 2026, sans date fixée",
-       "1er déc. : le Kremlin salue l'ouverture de Giorgia Meloni à des négociations, sans que cela vaille blanc-seing"
+       "8 déc. : selon Peskov, pas de nouvelle session trilatérale d'ici la fin de l'année (il l'attendait encore le 30 nov.)",
+       "Trêves de Nouvel An et de Noël orthodoxe évoquées : sources divergentes sur leur contenu et leur acceptation par Kyiv"
       ]
      },
      {
@@ -510,8 +419,8 @@
       "t": "La place de l'Europe",
       "f": [
        "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "16 nov. : Européens divisés à Bruxelles ; Kallas sans grandes attentes. Commission : 45 Md€ proposés pour 2027",
-       "19 nov. : Coalition des volontaires réunie à Berlin sur la paix et les garanties de sécurité",
+       "18 nov. : la Commission propose un prêt de 45 Md€ pour 2027, en plus des 90 Md€ convenus en décembre 2025",
+       "19 nov. : Coalition des volontaires réunie à Berlin ; 16 nov., Européens divisés à Bruxelles",
        "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
        "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
       ]
@@ -711,6 +620,162 @@
     {
      "d": "2026-12-10",
      "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le porte-parole du Kremlin, Dmitri Peskov, indique qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'est prévue d'ici la fin de l'année.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose pour 2027 un prêt supplémentaire de 45 Md€ à l'Ukraine, en plus du prêt de 90 Md€ convenu en décembre 2025.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
+   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027 ; la plateforme ouvre le 17 décembre selon Service-Public.",
+   "statut": "En cours",
+   "maj": "2026-12-16",
+   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
+   "carte": {
+    "centre": "Parcoursup",
+    "branches": [
+     {
+      "t": "Le bilan 2026",
+      "f": [
+       "1 046 000 candidats pour environ 25 000 formations",
+       "+ 66 000 candidats par rapport à 2025",
+       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
+       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
+       "33 établissements déréférencés pour difficultés économiques"
+      ]
+     },
+     {
+      "t": "Les critiques",
+      "f": [
+       "Manque de transparence des critères et des algorithmes",
+       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
+       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
+      ]
+     },
+     {
+      "t": "Les annonces du 26 octobre",
+      "f": [
+       "« Évolution forte » dès la session 2027",
+       "Remplacement de la plateforme en 2028",
+       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
+       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
+       "60 000 places annoncées, dont 30 000 dès 2027 selon le ministère (chiffres variables selon les annonces)"
+      ]
+     },
+     {
+      "t": "Le comité de réforme",
+      "f": [
+       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
+       "Première réunion le 9 nov., quittée par une partie des organisations",
+       "Premières recommandations attendues courant novembre",
+       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (Service-public.fr)",
+       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
+      ]
+     },
+     {
+      "t": "Les trois volets (ministre)",
+      "f": [
+       "L'avant : orientation et choix des spécialités",
+       "L'outil : amélioration de la plateforme",
+       "L'après : réponses données aux candidats",
+       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur lancée à l'automne, présidée par Gilles Roussel",
+       "Projet de loi attendu d'ici la mi-janvier 2027, puis consultation en vue de la campagne 2028"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
+       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-14",
+     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
+     "v": "2026-10-24"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Premier comité de réforme, dans un climat tendu.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Publication de la carte des formations pour la session 2027.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon le ministère de l'Enseignement supérieur, 60 000 places supplémentaires seront créées (dont 30 000 dès 2027) et un projet de loi remplaçant Parcoursup serait prêt d'ici la première quinzaine de janvier 2027 ; aides des Crous renforcées et 1 Md€ pour l'immobilier universitaire sont aussi annoncés.",
      "v": "2026-12-16"
     }
    ]
