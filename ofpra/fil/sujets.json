@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-16",
+ "derniere_veille": "2026-12-17",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le Sénat a adopté en première lecture le PLF 2027 le 9 décembre 2026 (188 voix contre 123, 32 abstentions). Selon le rapport du Sénat, le projet prévoit pour l'OFPRA une subvention de 106,2 M€ (en baisse de 16,8 M€) et un plafond stable de 1 113 ETPT. Le 5 décembre, le Sénat avait voté 79 M€ de coupes sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement ; leur sort dans le texte retenu par le Gouvernement n'a pas été vérifié. Après le 49.3, deux nouvelles motions de censure doivent être examinées le 16 décembre, sans résultat connu à l'heure de la veille.",
+   "resume": "Le 16 décembre 2026, l'Assemblée nationale a rejeté les motions de censure (134 et 167 voix sur le budget de l'État) et le Premier ministre a engagé un dernier 49.3 en lecture définitive ; de nouvelles motions doivent être examinées le 18 décembre. Selon le rapport du Sénat, le projet initial prévoit pour l'OFPRA une subvention de 106,2 M€ (-16,8 M€) et 1 113 ETPT. Le sort des 79 M€ de coupes sur l'asile votées par le Sénat n'a pas été vérifié.",
    "statut": "En cours",
-   "maj": "2026-12-16",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile », dont relèvent la subvention de l'OFPRA et l'allocation pour demandeur d'asile ; ces crédits se jouent dans la partie « dépenses », sous 49.3. Le texte n'est pas définitif : distinguez projet du Gouvernement, texte du Sénat et loi promulguée. Le 49.3 (article 49, alinéa 3) : seules les voix pour une motion comptent, et la majorité absolue des membres est requise.",
+   "maj": "2026-12-17",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Le budget n'est définitif qu'après rejet des motions, décision du Conseil constitutionnel et promulgation : c'est cette version qui fixera les moyens de l'Office.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
@@ -16,10 +16,10 @@
       "t": "Calendrier et 49.3",
       "f": [
        "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
-       "11 décembre : 49.3 sur la partie recettes ; deux motions de censure rejetées",
-       "14 décembre : motions rejetées (125 et 166 voix, 288 nécessaires), recettes adoptées, 49.3 sur les dépenses (12actu)",
-       "16 décembre : examen de deux nouvelles motions de censure à partir de 9 heures, résultat non connu",
-       "Adoption définitive visée d'ici au 18 décembre"
+       "11 et 14 décembre : 49.3 sur les recettes puis sur les dépenses, motions de censure rejetées",
+       "16 décembre : motions rejetées (134 et 167 voix), dernier 49.3 en lecture définitive",
+       "18 décembre : examen des nouvelles motions, échec attendu selon LCP",
+       "Ensuite : Conseil constitutionnel, puis promulgation d'ici la fin de l'année"
       ]
      },
      {
@@ -158,6 +158,449 @@
      "d": "2026-12-05",
      "t": "Précision : les 79 M€ de coupes votés par le Sénat portaient sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement, et non sur le seul Office comme l'indiquait la synthèse du 13 décembre.",
      "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'Assemblée nationale rejette les motions de censure sur le budget de l'État (134 et 167 voix) ; Sébastien Lecornu engage un dernier 49.3, en lecture définitive (LCP).",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Examen annoncé des motions de censure déposées après le dernier 49.3 ; leur échec est attendu selon LCP.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "convention-ofii-ofpra-victimes-violences",
+   "rubrique": "Asile et protection",
+   "titre": "Vulnérabilité dans la demande d'asile : charte OFPRA-OFII et mineurs non accompagnés",
+   "resume": "Signée le 25 novembre 2026 par les directeurs généraux de l'OFPRA et de l'OFII, la charte de coopération, publiée le 30 novembre, fixe quatre priorités et des engagements chiffrés : évaluation sous 72 heures des conditions matérielles d'accueil après un signalement de l'OFPRA et 400 places dédiées aux femmes victimes début 2027. Le HCR alerte parallèlement sur la fermeture, faute de financements, d'espaces sûrs pour les femmes réfugiées.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "La vulnérabilité se repère à tous les stades, de l'accueil par l'OFII à l'entretien à l'OFPRA : l'attaché doit savoir articuler les deux offices et connaître les garanties procédurales propres aux personnes vulnérables.",
+   "carte": {
+    "centre": "Protection des demandeurs d'asile vulnérables",
+    "branches": [
+     {
+      "t": "Charte : signature et acteurs",
+      "f": [
+       "Signée le 25 novembre 2026, Journée internationale pour l'élimination de la violence à l'égard des femmes",
+       "Annoncée par l'OFPRA le 9 novembre ; contenu publié le 30 novembre 2026",
+       "Alain Espinasse (directeur général de l'OFPRA) et Didier Leschi (directeur général de l'OFII)",
+       "En présence de la directrice de l'asile de la DGEF, de la représentante du HCR en France et de l'Amicale du Nid"
+      ]
+     },
+     {
+      "t": "Quatre priorités",
+      "f": [
+       "Repérer plus tôt les vulnérabilités",
+       "Faciliter le partage d'informations entre les deux offices",
+       "Adapter les réponses aux situations",
+       "Accompagner les personnes tout au long du parcours"
+      ]
+     },
+     {
+      "t": "Engagements et cadre",
+      "f": [
+       "Après un signalement de l'OFPRA, l'OFII évalue sous 72 heures l'éligibilité aux conditions matérielles d'accueil",
+       "350 places dédiées aux femmes victimes, plus 50 places spécialisées début 2027 (400 au total)",
+       "246 places labellisées pour les personnes LGBT+ vulnérables",
+       "Au moins une session d'information réciproque par an et un bilan au moins tous les deux ans",
+       "S'inscrit dans le troisième plan national contre l'exploitation et la traite des êtres humains (2024-2027)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Un repérage de vulnérabilité en entretien doit déboucher sur un signalement utile à l'hébergement et à la sécurité",
+       "Exemple de coopération entre opérateurs de l'État au service de l'usager, à présenter à l'oral",
+       "Adapter l'entretien aux violences de genre subies au pays ou sur le parcours migratoire"
+      ]
+     },
+     {
+      "t": "Contexte international (HCR)",
+      "f": [
+       "27 novembre 2026 : rapport du HCR sur les violences de genre, pendant les 16 jours d'activisme (25 novembre - 10 décembre)",
+       "171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, 203 restants",
+       "Programmes contre les violences de genre financés à moins d'un tiers des besoins en 2025",
+       "Seules 9 % des survivantes orientées vers des services juridiques"
+      ]
+     },
+     {
+      "t": "Mineurs non accompagnés (rappel)",
+      "f": [
+       "Sans représentant légal, pas de demande seul : le procureur, informé, désigne un administrateur ad hoc",
+       "Si le juge a confié la tutelle à l'ASE, celle-ci accomplit les démarches",
+       "Entretien à l'OFPRA en présence du représentant légal, adapté à l'âge, à la maturité et à la vulnérabilité",
+       "Décision envoyée au représentant (copie au mineur) ; recours CNDA par le représentant, ou par l'intéressé à sa majorité",
+       "Septembre 2026 : 1 405 premières demandes de mineurs non accompagnés dans l'UE, dont 150 en France (Eurostat)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-09",
+     "t": "L'OFPRA annonce la signature prochaine d'une convention avec l'OFII sur la protection des victimes de violences et de traite.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Date prévue de signature de la convention OFII-OFPRA au siège de l'Amicale du Nid à Paris.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Signature de la charte de coopération OFPRA-OFII par Alain Espinasse et Didier Leschi, en présence de la DGEF, du HCR et de l'Amicale du Nid.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR présente son rapport sur les violences de genre : 171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, faute de financements.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
+     "v": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (16 décembre), l'UE a enregistré 37 035 premières demandes d'asile en septembre 2026 (-37 % sur un an, +7 % sur août), dont 10 255 en France, premier pays de destination. Au premier semestre, l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ (-17 %), dont 69 000 en France.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
+      ]
+     },
+     {
+      "t": "Pays de demande (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total",
+       "Italie : 66 000",
+       "Espagne : 55 000 et Allemagne : 55 000"
+      ]
+     },
+     {
+      "t": "Nationalités (1er semestre)",
+      "f": [
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870",
+       "3e trimestre : 33 % de décisions positives sur 160 970 décisions de première instance"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "fonction-publique-remunerations",
+   "rubrique": "Fonction publique et État",
+   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
+   "resume": "Le scrutin des élections professionnelles s'est clos le 10 décembre 2026 : selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique d'État (44,9 % en 2022). Au Conseil supérieur de la fonction publique de l'État, FO reste en tête (17,2 %) devant l'Unsa (17,1 %) et la FSU (16,7 %). Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
+   "carte": {
+    "centre": "Salaires des agents publics",
+    "branches": [
+     {
+      "t": "Annonces et calendrier salarial",
+      "f": [
+       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
+       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
+       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
+       "Après les élections : discussion de cinq réformes des grilles"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
+       "Refonte des grilles et fin de leur tassement face au Smic",
+       "Égalité salariale entre femmes et hommes",
+       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
+      ]
+     },
+     {
+      "t": "Mobilisation",
+      "f": [
+       "29 septembre : 200 000 manifestants selon LCP",
+       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
+       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
+       "1er décembre : la CGT revendique plus de 100 000 manifestants"
+      ]
+     },
+     {
+      "t": "Budget 2027 : votes du Sénat",
+      "f": [
+       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
+       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes, jusqu'à 700 M€ par an",
+       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
+       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
+       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Élections professionnelles",
+      "f": [
+       "Vote du 3 au 10 décembre 2026 ; instances renouvelées pour quatre ans (comités sociaux, CAP, CCP)",
+       "Environ 5,8 millions d'agents des trois versants appelés à voter",
+       "Participation provisoire dans l'État : 47,8 % (+2,9 points sur 2022 : 44,9 %), fin du recul depuis 2012",
+       "CSFPE (provisoire) : FO 17,2 %, Unsa 17,1 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %",
+       "Trois versants : la CGT conserverait la 1re place (non consolidé) ; territoriale et hospitalière attendues le 23 décembre"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir distinguer traitement et indemnité",
+       "Assurer la continuité du service les jours de grève",
+       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
+       "Connaître les règles du droit de grève dans la fonction publique",
+       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin des élections professionnelles : participation provisoire de 47,8 % dans la fonction publique d'État, contre 44,9 % en 2022 ; FO (17,2 %), Unsa (17,1 %) et FSU (16,7 %) en tête au CSFPE.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote électronique connaît des difficultés d'accès le premier jour dans six ministères.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Résultats consolidés des élections professionnelles attendus pour les versants territorial et hospitalier.",
+     "v": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "haiti",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Haïti : violences des gangs, déplacements massifs et retours forcés",
+   "resume": "Selon un décompte partiel de l'ONU publié le 16 décembre 2026, plus de 30 000 personnes ont fui les violences dans la région de Port-au-Prince depuis le 30 novembre. Début décembre, l'OIM annonçait un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
+   "statut": "En cours",
+   "maj": "2026-12-17",
+   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
+   "carte": {
+    "centre": "Haïti",
+    "branches": [
+     {
+      "t": "Déplacements",
+      "f": [
+       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
+       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
+       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
+      ]
+     },
+     {
+      "t": "Violences de décembre 2026",
+      "f": [
+       "Plus de 30 000 déplacés depuis le 30 novembre, surtout de Carrefour, contrôlée par des groupes armés depuis plus de deux ans",
+       "2-10 décembre : opération anti-gangs (police haïtienne, soldats salvadoriens), 297 morts et 150 blessés selon le BINUH",
+       "Volker Türk, Haut-Commissaire aux droits de l'homme, demande une enquête indépendante",
+       "14 décembre : environ 90 % des écoles de Carrefour fermées",
+       "Environ 6,4 millions de personnes, plus de la moitié de la population, ont besoin d'aide humanitaire"
+      ]
+     },
+     {
+      "t": "Facteurs de crise",
+      "f": [
+       "Violence des gangs",
+       "Déclin économique et instabilité politique",
+       "Catastrophes naturelles répétées"
+      ]
+     },
+     {
+      "t": "Retours forcés",
+      "f": [
+       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
+       "Presque tous depuis la République dominicaine",
+       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "31 juillet 2026 (n° 25020168) : rejet du recours d'un Haïtien originaire de Saint-Louis-du-Sud",
+       "Zone de retour fixée selon le centre des intérêts, malgré un séjour à Port-au-Prince",
+       "Violence dans cette région jugée sans intensité exceptionnelle ; pas d'exposition particulière établie",
+       "Trajet examiné (CE, Stanikzai, 16 octobre 2017) : liaison aérienne Cap-Haïtien – Les Cayes"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
+       "Dater et localiser l'information sur le pays d'origine",
+       "Ordre : zone de retour, niveau de violence, éléments personnels, sécurité du trajet",
+       "Ne pas confondre examen du trajet de retour et alternative de protection interne"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-31",
+     "t": "La CNDA rejette le recours d'un ressortissant haïtien originaire de Saint-Louis-du-Sud, après avoir déterminé la zone de retour, évalué la violence puis examiné le trajet pour la rejoindre (n° 25020168).",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Fin d'une opération anti-gangs menée depuis le 2 décembre par la police haïtienne et des soldats salvadoriens : 297 morts et 150 blessés selon le BINUH.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'ONU fait état, sur un décompte partiel, de plus de 30 000 personnes déplacées dans la région de Port-au-Prince depuis le 30 novembre.",
+     "v": "2026-12-17"
     }
    ]
   },
@@ -500,66 +943,6 @@
    ]
   },
   {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : bilan du premier semestre 2026",
-   "resume": "Selon l'Agence de l'Union européenne pour l'asile (bilan du 10 septembre 2026), l'UE+ a enregistré environ 332 000 demandes de protection internationale au premier semestre 2026, soit 17 % de moins qu'un an plus tôt. La France reste le premier pays de demande avec 69 000 demandes.",
-   "statut": "Rappels",
-   "maj": "2026-12-14",
-   "enjeu": "Distinguez toujours le niveau de l'UE+ de celui de la France et citez source et période. Une baisse des demandes ne réduit pas mécaniquement la charge d'instruction, qui dépend des stocks et de la complexité des dossiers.",
-   "carte": {
-    "centre": "Demande d'asile UE+ : premier semestre 2026",
-    "branches": [
-     {
-      "t": "Volume",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
-      ]
-     },
-     {
-      "t": "Pays de demande",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total",
-       "Italie : 66 000",
-       "Espagne : 55 000 et Allemagne : 55 000"
-      ]
-     },
-     {
-      "t": "Nationalités",
-      "f": [
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse en cours depuis fin 2024 ; l'Agence l'attribue à la composition des nationalités, à la transition fragile en Syrie et à la coopération avec les pays d'origine et de transit",
-       "UE+ : 27 États membres, Norvège et Suisse"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    }
-   ]
-  },
-  {
    "id": "syrie",
    "rubrique": "Asile et protection",
    "titre": "Syrie : le guide européen d'analyse actualisé",
@@ -858,176 +1241,6 @@
      "d": "2026-12-03",
      "t": "ONU Info rappelle un rapport de février 2026 du HCDH et de la mission des Nations unies en Libye décrivant enlèvements, torture et extorsion contre les migrants, à l'occasion du prix Nansen 2026 décerné à un défenseur libyen.",
      "v": "2026-12-13"
-    }
-   ]
-  },
-  {
-   "id": "fonction-publique-remunerations",
-   "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
-   "resume": "Le scrutin des élections professionnelles s'est clos le 10 décembre 2026 : selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique d'État (44,9 % en 2022). Au Conseil supérieur de la fonction publique de l'État, FO reste en tête (17,2 %) devant l'Unsa (17,1 %) et la FSU (16,7 %). Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence.",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
-   "carte": {
-    "centre": "Salaires des agents publics",
-    "branches": [
-     {
-      "t": "Annonces et calendrier salarial",
-      "f": [
-       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
-       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
-       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
-       "Après les élections : discussion de cinq réformes des grilles"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Dégel du point d'indice : le projet de budget 2027 écarte toute hausse générale, 4e année de suite",
-       "Refonte des grilles et fin de leur tassement face au Smic",
-       "Égalité salariale entre femmes et hommes",
-       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
-      ]
-     },
-     {
-      "t": "Mobilisation",
-      "f": [
-       "29 septembre : 200 000 manifestants selon LCP",
-       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
-       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
-       "1er décembre : la CGT revendique plus de 100 000 manifestants"
-      ]
-     },
-     {
-      "t": "Budget 2027 : votes du Sénat",
-      "f": [
-       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
-       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes visés",
-       "Économie annoncée jusqu'à 700 millions d'euros en année pleine",
-       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
-       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
-       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Élections professionnelles",
-      "f": [
-       "Vote du 3 au 10 décembre 2026 ; par internet, en règle, dans la fonction publique de l'État",
-       "Environ 5,8 millions d'agents des trois versants appelés à voter",
-       "Près de 20 000 instances renouvelées pour quatre ans : comités sociaux, CAP, CCP notamment",
-       "Participation provisoire dans l'État : 47,8 % (+2,9 points sur 2022 : 44,9 %), fin du recul depuis 2012",
-       "CSFPE : FO 17,2 %, Unsa 17,1 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir distinguer traitement et indemnité",
-       "Assurer la continuité du service les jours de grève",
-       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
-       "Connaître les règles du droit de grève dans la fonction publique",
-       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-29",
-     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Clôture du scrutin des élections professionnelles : participation provisoire de 47,8 % dans la fonction publique d'État, contre 44,9 % en 2022 ; FO (17,2 %), Unsa (17,1 %) et FSU (16,7 %) en tête au CSFPE.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote électronique connaît des difficultés d'accès le premier jour dans six ministères.",
-     "v": "2026-12-12"
     }
    ]
   },
@@ -2229,74 +2442,6 @@
    ]
   },
   {
-   "id": "haiti",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Haïti : record de déplacés internes et retours forcés massifs",
-   "resume": "Le 1er décembre 2026, l'OIM a annoncé un record de près de 1,5 million de déplacés internes en Haïti, où la violence des gangs continue de déraciner la population ; plus de 283 000 Haïtiens ont été renvoyés de force depuis janvier.",
-   "statut": "En cours",
-   "maj": "2026-12-05",
-   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
-   "carte": {
-    "centre": "Haïti",
-    "branches": [
-     {
-      "t": "Déplacements",
-      "f": [
-       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
-       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
-       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
-      ]
-     },
-     {
-      "t": "Facteurs de crise",
-      "f": [
-       "Violence des gangs",
-       "Déclin économique et instabilité politique",
-       "Catastrophes naturelles répétées"
-      ]
-     },
-     {
-      "t": "Retours forcés",
-      "f": [
-       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
-       "Presque tous depuis la République dominicaine",
-       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "31 juillet 2026 (n° 25020168) : rejet du recours d'un Haïtien originaire de Saint-Louis-du-Sud",
-       "Zone de retour fixée selon le centre des intérêts, malgré un séjour à Port-au-Prince",
-       "Violence dans cette région jugée sans intensité exceptionnelle ; pas d'exposition particulière établie",
-       "Trajet examiné (CE, Stanikzai, 16 octobre 2017) : liaison aérienne Cap-Haïtien – Les Cayes"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
-       "Dater et localiser l'information sur le pays d'origine",
-       "Ordre : zone de retour, niveau de violence, éléments personnels, sécurité du trajet",
-       "Ne pas confondre examen du trajet de retour et alternative de protection interne"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-31",
-     "t": "La CNDA rejette le recours d'un ressortissant haïtien originaire de Saint-Louis-du-Sud, après avoir déterminé la zone de retour, évalué la violence puis examiné le trajet pour la rejoindre (n° 25020168).",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
-     "v": "2026-12-02"
-    }
-   ]
-  },
-  {
    "id": "pays-origine-surs-bangladesh",
    "rubrique": "Droit et contentieux",
    "titre": "Pays d'origine sûrs de l'UE et retours : le cas du Bangladesh",
@@ -2447,99 +2592,6 @@
      "d": "2026-11-12",
      "t": "La CJUE juge les affaires jointes C-7/25 et C-8/25 sur le devoir de coopération dans l'établissement des faits et le contrôle complet du juge de l'asile.",
      "v": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "convention-ofii-ofpra-victimes-violences",
-   "rubrique": "Asile et protection",
-   "titre": "Charte OFPRA-OFII pour la protection des demandeurs d'asile victimes de violences et de traite",
-   "resume": "Signée le 25 novembre 2026 par les directeurs généraux de l'OFPRA et de l'OFII, la charte de coopération, publiée le 30 novembre, fixe quatre priorités et des engagements chiffrés : évaluation sous 72 heures des conditions matérielles d'accueil après un signalement de l'OFPRA et 400 places dédiées aux femmes victimes début 2027. Le HCR alerte parallèlement sur la fermeture, faute de financements, d'espaces sûrs pour les femmes réfugiées.",
-   "statut": "En cours",
-   "maj": "2026-12-01",
-   "enjeu": "La vulnérabilité se repère à tous les stades, de l'accueil par l'OFII à l'entretien à l'OFPRA : l'attaché doit savoir articuler les deux offices et connaître les garanties procédurales propres aux personnes vulnérables.",
-   "carte": {
-    "centre": "Charte OFPRA-OFII (25 novembre 2026)",
-    "branches": [
-     {
-      "t": "Signature",
-      "f": [
-       "Signée le 25 novembre 2026, Journée internationale pour l'élimination de la violence à l'égard des femmes",
-       "Annoncée par l'OFPRA le 9 novembre ; contenu publié par l'OFPRA le 30 novembre 2026",
-       "En présence de la directrice de l'asile de la DGEF, de la représentante du HCR en France et de l'Amicale du Nid"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Alain Espinasse, directeur général de l'OFPRA",
-       "Didier Leschi, directeur général de l'OFII",
-       "Association Amicale du Nid, DGEF et HCR présents à la signature"
-      ]
-     },
-     {
-      "t": "Quatre priorités",
-      "f": [
-       "Repérer plus tôt les vulnérabilités",
-       "Faciliter le partage d'informations entre les deux offices",
-       "Adapter les réponses aux situations",
-       "Accompagner les personnes tout au long du parcours"
-      ]
-     },
-     {
-      "t": "Engagements et cadre",
-      "f": [
-       "Après un signalement de l'OFPRA, l'OFII évalue sous 72 heures l'éligibilité aux conditions matérielles d'accueil",
-       "350 places dédiées aux femmes victimes, plus 50 places spécialisées début 2027 (400 au total)",
-       "246 places labellisées pour les personnes LGBT+ vulnérables",
-       "Au moins une session d'information réciproque par an et un bilan au moins tous les deux ans",
-       "S'inscrit dans le troisième plan national contre l'exploitation et la traite des êtres humains (2024-2027)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Un repérage de vulnérabilité en entretien doit déboucher sur un signalement utile à l'hébergement et à la sécurité",
-       "Exemple de coopération entre opérateurs de l'État au service de l'usager, à présenter à l'oral",
-       "Adapter l'entretien aux violences de genre subies au pays ou sur le parcours migratoire"
-      ]
-     },
-     {
-      "t": "Contexte international (HCR)",
-      "f": [
-       "27 novembre 2026 : rapport du HCR sur les violences de genre, pendant les 16 jours d'activisme (25 novembre - 10 décembre)",
-       "171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, 203 restants",
-       "Programmes contre les violences de genre financés à moins d'un tiers des besoins en 2025",
-       "Seules 9 % des survivantes orientées vers des services juridiques"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-09",
-     "t": "L'OFPRA annonce la signature prochaine d'une convention avec l'OFII sur la protection des victimes de violences et de traite.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Date prévue de signature de la convention OFII-OFPRA au siège de l'Amicale du Nid à Paris.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Signature de la charte de coopération OFPRA-OFII par Alain Espinasse et Didier Leschi, en présence de la DGEF, du HCR et de l'Amicale du Nid.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR présente son rapport sur les violences de genre : 171 espaces sûrs pour femmes et filles fermés en 2025 dans 14 opérations, faute de financements.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
-     "v": "2026-12-01"
     }
    ]
   },
