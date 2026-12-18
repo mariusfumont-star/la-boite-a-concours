@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-17",
+ "derniere_veille": "2026-12-18",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le 16 décembre 2026, l'Assemblée nationale a rejeté les motions de censure (134 et 167 voix sur le budget de l'État) et le Premier ministre a engagé un dernier 49.3 en lecture définitive ; de nouvelles motions doivent être examinées le 18 décembre. Selon le rapport du Sénat, le projet initial prévoit pour l'OFPRA une subvention de 106,2 M€ (-16,8 M€) et 1 113 ETPT. Le sort des 79 M€ de coupes sur l'asile votées par le Sénat n'a pas été vérifié.",
+   "resume": "Le Premier ministre Sébastien Lecornu a déclenché deux derniers 49.3 le 16 décembre 2026 pour les budgets de l'État et de la Sécurité sociale ; quatre motions de censure de la gauche ont été écartées le même jour. Selon l'AFP, l'adoption définitive est prévue vendredi 18 décembre au soir si de nouvelles motions sont rejetées, le RN et l'UDR ayant annoncé qu'ils ne censureraient pas. Suivront le Conseil constitutionnel et la promulgation avant le 31 décembre. Les coupes votées par le Sénat (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 15 M€ pour la justice administrative) n'étaient pas définitives ; leur sort final reste à vérifier dans le texte définitif.",
    "statut": "En cours",
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Le budget n'est définitif qu'après rejet des motions, décision du Conseil constitutionnel et promulgation : c'est cette version qui fixera les moyens de l'Office.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
@@ -17,9 +17,9 @@
       "f": [
        "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
        "11 et 14 décembre : 49.3 sur les recettes puis sur les dépenses, motions de censure rejetées",
-       "16 décembre : motions rejetées (134 et 167 voix), dernier 49.3 en lecture définitive",
-       "18 décembre : examen des nouvelles motions, échec attendu selon LCP",
-       "Ensuite : Conseil constitutionnel, puis promulgation d'ici la fin de l'année"
+       "16 décembre : deux derniers 49.3 (État et Sécurité sociale) ; motions de gauche rejetées (134 et 167 voix sur le budget de l'État)",
+       "18 décembre : adoption définitive prévue le soir si les nouvelles motions sont rejetées ; RN et UDR n'ont pas annoncé de censure (AFP)",
+       "Ensuite : Conseil constitutionnel, puis promulgation avant le 31 décembre"
       ]
      },
      {
@@ -28,7 +28,8 @@
        "Subvention de 106,2 M€, en baisse de 16,8 M€ (rapport du Sénat)",
        "Plafond d'emplois stable : 1 113 équivalents temps plein travaillé",
        "Environ 108 120 demandes d'asile anticipées au guichet unique en 2027 (+3 %)",
-       "Délai moyen d'instruction de 4,1 mois, pour un objectif de 2 mois"
+       "Délai moyen d'instruction de 4,1 mois, pour un objectif de 2 mois",
+       "Délai d'instruction stabilisé à 138 jours, contre 260 en 2020, selon le ministre devant le Sénat (autre mesure que le délai moyen de 4,1 mois du rapport)"
       ]
      },
      {
@@ -63,7 +64,8 @@
       "f": [
        "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
        "Relier les moyens votés aux délais d'instruction",
-       "Articuler moyens, activité et performance (indicateurs du programme 303)"
+       "Articuler moyens, activité et performance (indicateurs du programme 303)",
+       "Ne pas avancer de chiffre final sans vérifier le texte définitif"
       ]
      }
     ]
@@ -168,6 +170,267 @@
      "d": "2026-12-18",
      "t": "Examen annoncé des motions de censure déposées après le dernier 49.3 ; leur échec est attendu selon LCP.",
      "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon l'AFP, quatre motions de censure de la gauche sont écartées et deux derniers 49.3 sont engagés (budgets de l'État et de la Sécurité sociale) ; l'adoption définitive est attendue vendredi soir, le RN et l'UDR ayant annoncé qu'ils ne censureraient pas.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "Échéance de promulgation des budgets, après passage devant le Conseil constitutionnel (selon l'AFP).",
+     "v": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "cnda-grande-formation-cisjordanie",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : statut de réfugié accordé à un Palestinien de Cisjordanie (grande formation)",
+   "resume": "Le 10 décembre 2026, la CNDA, en grande formation de neuf juges, a reconnu la qualité de réfugié à un Palestinien originaire de la région de Jénine, non enregistré auprès de l'UNRWA, au titre de la « nationalité » : elle a apprécié les craintes au regard de la Cisjordanie et jugé la protection de l'Autorité palestinienne non effective. Selon les commentaires publiés, ce n'est pas une reconnaissance automatique : chaque demande suppose un examen individuel. Le statut avait été accordé en juillet 2025 à une ressortissante de Gaza.",
+   "statut": "Terminé",
+   "maj": "2026-12-18",
+   "enjeu": "Une décision de grande formation fixe la jurisprudence que l'OFPRA doit intégrer dans ses lignes directrices, mais elle repose sur des faits personnels documentés et sur le lieu de vie, non sur la seule appartenance à un groupe : chaque dossier reste instruit individuellement. Un pourvoi devant le Conseil d'État reste possible ; rester prudent sur la suite.",
+   "carte": {
+    "centre": "CNDA, décisions de principe",
+    "branches": [
+     {
+      "t": "Office du juge",
+      "f": [
+       "7 octobre : précisions pour les recours formés à la frontière",
+       "Lien avec la procédure à la frontière du Pacte"
+      ]
+     },
+     {
+      "t": "Grande formation",
+      "f": [
+       "Annoncée le 13 novembre ; audience le 19 novembre",
+       "Décision du 10 décembre 2026, après trois semaines de délibéré",
+       "Recours d'un Palestinien de la région de Jénine, non enregistré auprès de l'UNRWA ; formation de neuf juges"
+      ]
+     },
+     {
+      "t": "Solution retenue",
+      "f": [
+       "Qualité de réfugié reconnue : première fois pour un Palestinien de Cisjordanie",
+       "Requérant sans protection de l'UNRWA : accès au statut de droit commun",
+       "Risque de persécutions en raison de la « nationalité »",
+       "Juillet 2025 : statut déjà accordé à une ressortissante de Gaza",
+       "Craintes appréciées au regard de la Cisjordanie, lieu de résidence habituelle ; protection de l'Autorité palestinienne non effective"
+      ]
+     },
+     {
+      "t": "Changement de pratique",
+      "f": [
+       "Auparavant, l'OFPRA et la CNDA refusaient ce statut aux Palestiniens de Cisjordanie",
+       "Source : Le Club des Juristes, 10 décembre 2026"
+      ]
+     },
+     {
+      "t": "Rappel : réexamen et éléments nouveaux",
+      "f": [
+       "Une demande d'asile définitivement rejetée peut être renouvelée (réexamen), mais seulement sur des éléments nouveaux",
+       "Ici : recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie",
+       "Faits antérieurs utiles seulement s'ils ne pouvaient pas être invoqués plus tôt ; faits volontairement dissimulés écartés",
+       "Distinguer recevabilité (élément nouveau) et fond (crainte fondée) ; irrecevabilité possible à l'OFPRA, annulation possible par la CNDA"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Suivre la jurisprudence et adapter l'instruction",
+       "Informer les équipes et ajuster les lignes directrices",
+       "Examen individuel de chaque demande",
+       "Ne pas déduire de la décision un octroi automatique à tous les demandeurs de même origine",
+       "Pourvoi possible devant le Conseil d'État : rester prudent sur la suite"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-07",
+     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "La CNDA siège en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie (trois semaines de délibéré avant la décision).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "La CNDA, en grande formation, reconnaît la qualité de réfugié à un Palestinien de Cisjordanie sans protection de l'UNRWA, pour un risque de persécution en raison de sa « nationalité » ; c'est une première pour la Cisjordanie.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon les commentaires publiés (Kohen Avocats, Club des juristes), la demande de réexamen est jugée recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie ; la Cour apprécie les craintes au regard de la Cisjordanie et écarte l'effectivité de la protection de l'Autorité palestinienne.",
+     "v": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones et demandé d'étendre l'embargo sur les armes, limité au Darfour. Le 17 décembre, le Secrétaire général de l'ONU, António Guterres, s'est dit très préoccupé par la détérioration de la sécurité et craint une escalade régionale dans la Corne de l'Afrique. Selon l'ONU (3 décembre), la guerre a déplacé environ 14 millions de personnes depuis 2023.",
+   "statut": "En cours",
+   "maj": "2026-12-18",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
+       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan",
+       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU)",
+       "MSF (citant l'OIM) : plus de 443 000 personnes déracinées dans l'État du Nil Bleu (périmètre distinct des chiffres OIM ci-dessus)",
+       "ONU (3 décembre 2026) : environ 14 millions de personnes déplacées depuis 2023 (périmètre distinct des chiffres de fin octobre ci-dessus)"
+      ]
+     },
+     {
+      "t": "État du Nil-Bleu",
+      "f": [
+       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
+       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
+       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
+       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
+       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
+      ]
+     },
+     {
+      "t": "Bilan civil et Kordofan",
+      "f": [
+       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
+       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
+       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
+       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
+       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
+       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent",
+       "17 décembre : Guterres craint une escalade régionale, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
+       "Examiner la région d'origine, le trajet de retour et la date de la décision",
+       "Chiffres divergents : citer la source, la période et le périmètre de chacun",
+       "Retenir l'effet régional : déplacements vers les pays voisins, pression sur l'aide humanitaire ; ne pas extrapoler un chiffre global à un cas individuel"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "L'ONU indique que la guerre, commencée en 2023, a déplacé environ 14 millions de personnes et que plus de 19 millions sont en insécurité alimentaire aiguë.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "António Guterres se dit très préoccupé par la détérioration de la sécurité au Soudan et craint une escalade régionale du conflit, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info).",
+     "v": "2026-12-18"
     }
    ]
   },
@@ -1404,227 +1667,6 @@
      "d": "2026-12-09",
      "t": "À Genève, le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée des groupes armés vers Uvira ; plus de 260 000 personnes ont fui depuis octobre dans le Nord-Kivu et l'Ituri.",
      "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones, qui pourraient causer plus de 70 % des victimes cette année, et demandé d'étendre l'embargo sur les armes, aujourd'hui limité au Darfour. Les combats se poursuivent aussi dans l'État du Nil-Bleu.",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit et crise humanitaire",
-      "f": [
-       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
-       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
-       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan",
-       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU)",
-       "MSF (citant l'OIM) : plus de 443 000 personnes déracinées dans l'État du Nil Bleu (périmètre distinct des chiffres OIM ci-dessus)"
-      ]
-     },
-     {
-      "t": "État du Nil-Bleu",
-      "f": [
-       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
-       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
-       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
-       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
-       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
-      ]
-     },
-     {
-      "t": "Bilan civil et Kordofan",
-      "f": [
-       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
-       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
-       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
-       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
-       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
-       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
-       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
-       "Examiner la région d'origine, le trajet de retour et la date de la décision",
-       "Chiffres divergents : citer la source, la période et le périmètre de chacun"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
-     "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "cnda-grande-formation-cisjordanie",
-   "rubrique": "Droit et contentieux",
-   "titre": "CNDA : statut de réfugié accordé à un Palestinien de Cisjordanie (grande formation)",
-   "resume": "Le 10 décembre 2026, la CNDA, en grande formation, a reconnu la qualité de réfugié à un Palestinien de Cisjordanie qui ne bénéficiait pas de la protection de l'UNRWA, en retenant un risque de persécution en raison de sa « nationalité ». C'est une première pour la Cisjordanie ; le statut avait été accordé en juillet 2025 à une ressortissante de Gaza.",
-   "statut": "Terminé",
-   "maj": "2026-12-11",
-   "enjeu": "Une décision de grande formation fixe la jurisprudence que l'OFPRA doit intégrer dans ses lignes directrices et son instruction. Retenir l'articulation entre l'UNRWA, le motif de « nationalité » de la Convention de Genève et l'examen individuel de chaque demande.",
-   "carte": {
-    "centre": "CNDA, décisions de principe",
-    "branches": [
-     {
-      "t": "Office du juge",
-      "f": [
-       "7 octobre : précisions pour les recours formés à la frontière",
-       "Lien avec la procédure à la frontière du Pacte"
-      ]
-     },
-     {
-      "t": "Grande formation",
-      "f": [
-       "Annoncée le 13 novembre ; audience le 19 novembre",
-       "Décision du 10 décembre 2026, après trois semaines de délibéré",
-       "Recours d'un ressortissant palestinien de Cisjordanie"
-      ]
-     },
-     {
-      "t": "Solution retenue",
-      "f": [
-       "Qualité de réfugié reconnue : première fois pour un Palestinien de Cisjordanie",
-       "Requérant sans protection de l'UNRWA : accès au statut de droit commun",
-       "Risque de persécutions en raison de la « nationalité »",
-       "Juillet 2025 : statut déjà accordé à une ressortissante de Gaza"
-      ]
-     },
-     {
-      "t": "Changement de pratique",
-      "f": [
-       "Auparavant, l'OFPRA et la CNDA refusaient ce statut aux Palestiniens de Cisjordanie",
-       "Source : Le Club des Juristes, 10 décembre 2026"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Suivre la jurisprudence et adapter l'instruction",
-       "Informer les équipes et ajuster les lignes directrices",
-       "Examen individuel de chaque demande"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-07",
-     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "La CNDA siège en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie (trois semaines de délibéré avant la décision).",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "La CNDA, en grande formation, reconnaît la qualité de réfugié à un Palestinien de Cisjordanie sans protection de l'UNRWA, pour un risque de persécution en raison de sa « nationalité » ; c'est une première pour la Cisjordanie.",
-     "v": "2026-12-11"
     }
    ]
   },
