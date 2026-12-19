@@ -1,14 +1,14 @@
 {
- "derniere_veille": "2026-12-18",
+ "derniere_veille": "2026-12-19",
  "sujets": [
   {
    "id": "budget-2027-mission-immigration-asile-integration",
    "rubrique": "Finances publiques",
    "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le Premier ministre Sébastien Lecornu a déclenché deux derniers 49.3 le 16 décembre 2026 pour les budgets de l'État et de la Sécurité sociale ; quatre motions de censure de la gauche ont été écartées le même jour. Selon l'AFP, l'adoption définitive est prévue vendredi 18 décembre au soir si de nouvelles motions sont rejetées, le RN et l'UDR ayant annoncé qu'ils ne censureraient pas. Suivront le Conseil constitutionnel et la promulgation avant le 31 décembre. Les coupes votées par le Sénat (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 15 M€ pour la justice administrative) n'étaient pas définitives ; leur sort final reste à vérifier dans le texte définitif.",
+   "resume": "Le vendredi 18 décembre 2026, l'Assemblée nationale a rejeté les quatre dernières motions de censure de la gauche : le budget de l'État pour 2027 est définitivement adopté, après celui de la Sécurité sociale (Ouest-France). Le Gouvernement a recouru sept fois à l'article 49.3 en moins de deux semaines. Le texte n'est pas encore une loi : des élus annoncent saisir le Conseil constitutionnel, puis viendront la promulgation et la publication au Journal officiel. Les coupes votées par le Sénat (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 15 M€ pour la justice administrative) n'étaient pas définitives ; leur sort final reste à vérifier dans le texte définitif.",
    "statut": "En cours",
-   "maj": "2026-12-18",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Le budget n'est définitif qu'après rejet des motions, décision du Conseil constitutionnel et promulgation : c'est cette version qui fixera les moyens de l'Office.",
+   "maj": "2026-12-19",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Retenez la différence entre adoption par le Parlement, contrôle éventuel du Conseil constitutionnel (article 61), promulgation et publication : les moyens de l'Office ne s'appliqueront qu'une fois la loi de finances publiée.",
    "carte": {
     "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
     "branches": [
@@ -18,8 +18,9 @@
        "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
        "11 et 14 décembre : 49.3 sur les recettes puis sur les dépenses, motions de censure rejetées",
        "16 décembre : deux derniers 49.3 (État et Sécurité sociale) ; motions de gauche rejetées (134 et 167 voix sur le budget de l'État)",
-       "18 décembre : adoption définitive prévue le soir si les nouvelles motions sont rejetées ; RN et UDR n'ont pas annoncé de censure (AFP)",
-       "Ensuite : Conseil constitutionnel, puis promulgation avant le 31 décembre"
+       "Au total, sept recours à l'article 49.3 en moins de deux semaines",
+       "18 décembre : quatre dernières motions de censure rejetées ; budget de l'État 2027 définitivement adopté (Ouest-France)",
+       "Ensuite : saisine annoncée du Conseil constitutionnel, promulgation et publication (avant le 31 décembre selon l'AFP)"
       ]
      },
      {
@@ -56,7 +57,8 @@
        "Programme 303 « Immigration et asile » : subvention de l'OFPRA et allocation pour demandeur d'asile",
        "Rapport n° 156, tome III, annexe 16, du 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
        "Crédits de paiement de la mission en baisse de 2 %",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030"
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030",
+       "Déficit public 2027 : cible de 5 % du PIB ; 5,4 % prévus par la Banque de France"
       ]
      },
      {
@@ -180,6 +182,190 @@
      "d": "2026-12-31",
      "t": "Échéance de promulgation des budgets, après passage devant le Conseil constitutionnel (selon l'AFP).",
      "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "L'Assemblée nationale rejette les quatre dernières motions de censure de la gauche : le budget de l'État 2027 est définitivement adopté (Ouest-France). Le texte n'est pas encore promulgué ; des élus annoncent saisir le Conseil constitutionnel.",
+     "v": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "pays-origine-surs-bangladesh",
+   "rubrique": "Droit et contentieux",
+   "titre": "Pays d'origine sûrs de l'UE : liste européenne, listes nationales et cas du Bangladesh",
+   "resume": "Depuis le 12 juin 2026, l'essentiel du Pacte européen sur la migration et l'asile s'applique ; l'UE dispose pour la première fois d'une liste commune de pays d'origine sûrs (Bangladesh, Colombie, Égypte, Inde, Kosovo, Maroc, Tunisie, selon Toute l'Europe). Elle permet une procédure accélérée sans supprimer l'examen individuel. Les États peuvent garder des listes nationales : la France en compte quatre (Arménie, Cap-Vert, Maurice, Mongolie). Selon l'Agence Europe, les ministres de l'Intérieur devaient aussi discuter le 3 décembre 2026 de la réadmission, en particulier vers le Bangladesh.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "Un pays jugé sûr n'interdit jamais l'examen : la demande reste examinée individuellement et le demandeur peut renverser la présomption. Sachez distinguer pays d'origine sûr, pays tiers sûr et procédure accélérée, séparer réadmission (politique des retours) et examen de la demande (OFPRA), et évitez tout jugement général sur un pays dans une note.",
+   "carte": {
+    "centre": "Bangladesh et pays d'origine sûrs",
+    "branches": [
+     {
+      "t": "Liste commune de l'UE",
+      "f": [
+       "Pays cités par Touteleurope : Bangladesh, Colombie, Égypte, Inde, Kosovo, Maroc et Tunisie",
+       "Les demandes concernées peuvent suivre une procédure accélérée",
+       "Application depuis le 12 juin 2026 du Pacte européen : première liste commune de l'UE",
+       "Pays candidats rattachés, sauf conflit armé, sanctions ou taux de reconnaissance supérieur à 20 %"
+      ]
+     },
+     {
+      "t": "Listes nationales",
+      "f": [
+       "Les États peuvent conserver des listes nationales",
+       "France : quatre pays, Arménie, Cap-Vert, Maurice et Mongolie",
+       "Règlement sur les retours adopté définitivement par le Conseil le 1er octobre 2026"
+      ]
+     },
+     {
+      "t": "Garanties maintenues",
+      "f": [
+       "Droit de demander l'asile",
+       "Examen individuel de chaque demande",
+       "Principe de non-refoulement"
+      ]
+     },
+     {
+      "t": "Réadmission",
+      "f": [
+       "Au menu des ministres de l'Intérieur le 3 décembre 2026 (Agence Europe)",
+       "Taux de retour vers le Bangladesh : 18,6 % au premier semestre 2026",
+       "Objectif annoncé : définir des incitations pour renforcer la coopération avec Dacca"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Ne jamais rejeter une demande au seul motif que le pays figure sur la liste",
+       "Distinguer politique des retours et examen de la demande d'asile par l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE devaient discuter de la réadmission des personnes en situation irrégulière, en particulier vers le Bangladesh, selon l'Agence Europe.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Application de l'essentiel du Pacte européen sur la migration et l'asile ; l'UE dispose d'une liste commune de pays d'origine sûrs (rappel de fond, Toute l'Europe).",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-10-01",
+     "t": "Le Conseil adopte définitivement le règlement sur les retours.",
+     "v": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Selon le HCR, près de 4 millions de Syriens sont rentrés depuis le 8 décembre 2024 (dont 1,86 million de réfugiés revenus de l'étranger d'après le point de presse du 18 décembre), mais son budget pour la Syrie est passé de 789 M$ en 2024 à 420 M$ en 2026. Le 11 décembre, selon ONU Info, le Conseil de sécurité fait le point : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire n'est financé qu'à 34,4 %.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Retours (HCR)",
+      "f": [
+       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
+       "Point du 18 décembre : 1,86 million de réfugiés revenus et 2,11 millions de déplacés internes (1,68 million le 8 décembre)",
+       "Environ 5,54 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
+       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
+       "Budget du HCR pour la Syrie : 420 M$ en 2026, contre 789 M$ en 2024",
+       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
+      ]
+     },
+     {
+      "t": "Aide humanitaire 2027",
+      "f": [
+       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
+       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Conseil de sécurité (11 décembre)",
+      "f": [
+       "Près de 4 millions de réfugiés et déplacés rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays",
+       "15,6 millions de personnes ont besoin d'aide humanitaire ; appel financé à 34,4 % fin 2026",
+       "Mines et restes explosifs : 2 740 victimes depuis décembre 2024, dont plus de 950 morts",
+       "Le représentant spécial adjoint Claudio Cordone appelle à des élections libres et à une constitution permanente"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Séance du Conseil de sécurité sur la Syrie deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire est financé à 34,4 %.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Point de presse de l'ONU à Genève : près de 4 millions de retours depuis le 8 décembre 2024 (1,86 million de réfugiés, 2,11 millions de déplacés internes) ; le HCR alerte sur la baisse de ses financements (420 M$ en 2026 contre 789 M$ en 2024).",
+     "v": "2026-12-19"
     }
    ]
   },
@@ -1202,108 +1388,6 @@
      "d": "2026-12-11",
      "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
      "v": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "syrie",
-   "rubrique": "Asile et protection",
-   "titre": "Syrie : le guide européen d'analyse actualisé",
-   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Le HCR indique le 8 décembre que près de 4 millions de Syriens sont rentrés en deux ans, tout en soulignant les obstacles au retour. Le 11 décembre, selon ONU Info, le Conseil de sécurité fait le point deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire n'est financé qu'à 34,4 %.",
-   "statut": "En cours",
-   "maj": "2026-12-14",
-   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
-   "carte": {
-    "centre": "Syrie : guide de l'AUEA",
-    "branches": [
-     {
-      "t": "La mise à jour",
-      "f": [
-       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
-       "Les États membres doivent en tenir compte dans l'examen des demandes",
-       "Le guide n'impose pas le sens d'une décision"
-      ]
-     },
-     {
-      "t": "Profils",
-      "f": [
-       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
-       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
-       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
-      ]
-     },
-     {
-      "t": "Sécurité et territoire",
-      "f": [
-       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
-       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
-       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
-      ]
-     },
-     {
-      "t": "Chiffres (AUEA)",
-      "f": [
-       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
-       "Demandes en baisse de plus de moitié",
-       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
-       "Environ 66 000 dossiers en attente en première instance début septembre"
-      ]
-     },
-     {
-      "t": "Retours (HCR)",
-      "f": [
-       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
-       "Environ 1,68 million de réfugiés revenus de l'étranger et plus de 2 millions de déplacés internes",
-       "Plus de 5,5 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
-       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
-       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
-      ]
-     },
-     {
-      "t": "Aide humanitaire 2027",
-      "f": [
-       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
-       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Conseil de sécurité (11 décembre)",
-      "f": [
-       "Près de 4 millions de réfugiés et déplacés rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays",
-       "15,6 millions de personnes ont besoin d'aide humanitaire ; appel financé à 34,4 % fin 2026",
-       "Mines et restes explosifs : 2 740 victimes depuis décembre 2024, dont plus de 950 morts",
-       "Le représentant spécial adjoint Claudio Cordone appelle à des élections libres et à une constitution permanente"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
-       "S'appuyer sur une information actualisée sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-04",
-     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Séance du Conseil de sécurité sur la Syrie deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire est financé à 34,4 %.",
-     "v": "2026-12-14"
     }
    ]
   },
@@ -2480,57 +2564,6 @@
      "d": "2026-12-07",
      "t": "Début annoncé des onze rotations aériennes pour rapatrier environ 2 800 Sénégalais de Dakhla.",
      "v": "2026-12-06"
-    }
-   ]
-  },
-  {
-   "id": "pays-origine-surs-bangladesh",
-   "rubrique": "Droit et contentieux",
-   "titre": "Pays d'origine sûrs de l'UE et retours : le cas du Bangladesh",
-   "resume": "Le Bangladesh figure sur la liste commune des pays d'origine sûrs de l'UE, ce qui permet une procédure accélérée sans supprimer l'examen individuel. Selon l'Agence Europe, les ministres de l'Intérieur devaient aussi discuter le 3 décembre 2026 de la réadmission, en particulier vers ce pays.",
-   "statut": "En cours",
-   "maj": "2026-12-04",
-   "enjeu": "Il faut séparer la réadmission, qui relève de la politique des retours, de l'examen de la demande, qui relève de l'OFPRA. L'inscription d'un pays sur une liste ne préjuge jamais de la décision individuelle.",
-   "carte": {
-    "centre": "Bangladesh et pays d'origine sûrs",
-    "branches": [
-     {
-      "t": "Liste commune de l'UE",
-      "f": [
-       "Pays cités par Touteleurope : Bangladesh, Colombie, Égypte, Inde, Kosovo, Maroc et Tunisie",
-       "Les demandes concernées peuvent suivre une procédure accélérée"
-      ]
-     },
-     {
-      "t": "Garanties maintenues",
-      "f": [
-       "Droit de demander l'asile",
-       "Examen individuel de chaque demande",
-       "Principe de non-refoulement"
-      ]
-     },
-     {
-      "t": "Réadmission",
-      "f": [
-       "Au menu des ministres de l'Intérieur le 3 décembre 2026 (Agence Europe)",
-       "Taux de retour vers le Bangladesh : 18,6 % au premier semestre 2026",
-       "Objectif annoncé : définir des incitations pour renforcer la coopération avec Dacca"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Ne jamais rejeter une demande au seul motif que le pays figure sur la liste",
-       "Distinguer politique des retours et examen de la demande d'asile par l'OFPRA"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE devaient discuter de la réadmission des personnes en situation irrégulière, en particulier vers le Bangladesh, selon l'Agence Europe.",
-     "v": "2026-12-04"
     }
    ]
   },
