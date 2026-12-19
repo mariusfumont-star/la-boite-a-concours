@@ -1,6 +1,390 @@
 {
- "derniere_veille": "2026-12-18",
+ "derniere_veille": "2026-12-19",
  "sujets": [
+  {
+   "id": "espagne-legislatives",
+   "rubrique": "Union européenne",
+   "titre": "Espagne : législatives anticipées et alternance",
+   "resume": "Le 29 novembre, le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées (132 à 134 sièges). Avec Vox (52 à 53 sièges), le bloc de droite dépasse la majorité absolue de 176 sièges. Pedro Sánchez reconnaît sa défaite après huit ans au pouvoir. Emmanuel Macron félicite le vainqueur. Le 10 décembre, Pedro Sánchez, à la tête d'un gouvernement chargé des affaires courantes, écrit à Antonio Costa que le droit espagnol l'empêche d'engager substantiellement le futur exécutif ; Alberto Núñez Feijóo négocie une coalition. Le 17 décembre, le Parquet européen fait perquisitionner le siège de Vox à Madrid dans une enquête sur des fonds européens ; il demande la levée de l'immunité de l'eurodéputé Jorge Buxadé. Vox dénonce une démarche politique ; aucune mise en examen n'est annoncée.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "L'Espagne est la quatrième économie de la zone euro et un partenaire central de la France au Conseil européen (Méditerranée, migration, budget). Une nouvelle majorité peut modifier les équilibres au Conseil pendant la négociation du cadre financier 2028-2034. Savoir expliquer ce qu'engage un message de félicitations d'un chef d'État. L'interrègne espagnol a des effets directs : il a fait reporter à janvier la négociation du cadre financier européen. Sur l'affaire Vox, s'en tenir aux faits et à la présomption d'innocence ; rappeler le rôle du Parquet européen et la procédure de levée d'immunité.",
+   "carte": {
+    "centre": "Législatives espagnoles",
+    "branches": [
+     {
+      "t": "Résultats",
+      "f": [
+       "Vote le 29 nov., après dissolution des Cortes le 6 oct.",
+       "PP : 132 à 134 sièges",
+       "PSOE : environ 115 à 117 sièges",
+       "Vox : 52 à 53 sièges, contre 33 auparavant",
+       "Majorité absolue : 176 sièges sur 350",
+       "Participation : environ 79 %"
+      ]
+     },
+     {
+      "t": "Acteurs",
+      "f": [
+       "Alberto Núñez Feijóo (PP) : « changement radical »",
+       "Pedro Sánchez (PSOE) reconnaît sa défaite",
+       "Santiago Abascal (Vox)",
+       "Feijóo négocie une coalition"
+      ]
+     },
+     {
+      "t": "Réactions",
+      "f": [
+       "Emmanuel Macron félicite Feijóo et remercie Sánchez",
+       "« Pour une Europe plus forte et plus souveraine »",
+       "Ursula von der Leyen félicite Feijóo",
+       "Giorgia Meloni félicite Feijóo et Abascal"
+      ]
+     },
+     {
+      "t": "Enjeux européens",
+      "f": [
+       "Équilibres au Conseil européen",
+       "Négociation du cadre financier 2028-2034",
+       "Continuité de la relation franco-espagnole",
+       "10 déc. : gouvernement sortant jugé empêché de négocier le budget de l'Union",
+       "Négociation du cadre financier reportée à janvier 2027"
+      ]
+     },
+     {
+      "t": "Vox et Parquet européen (17 déc.)",
+      "f": [
+       "Perquisition au siège de Vox, à Madrid",
+       "Soupçons : fraude aux fonds européens, détournement de fonds publics, faux",
+       "Contrats d'assistants locaux de la délégation au Parlement européen",
+       "Levée de l'immunité de Jorge Buxadé demandée",
+       "Vox dénonce une démarche politique et affirme que ses contrats sont légaux",
+       "Aucune mise en examen annoncée"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-06",
+     "t": "Dissolution des Cortes et convocation d'élections anticipées en Espagne.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Le PP remporte les législatives ; avec Vox, il dépasse la majorité absolue.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Emmanuel Macron félicite Alberto Núñez Feijóo et remercie Pedro Sánchez.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Le gouvernement espagnol sortant informe Antonio Costa qu'il ne peut engager le futur exécutif sur le budget de l'Union.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Le Parquet européen fait perquisitionner le siège de Vox à Madrid.",
+     "v": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "finul-resolution-france",
+   "rubrique": "Organisations internationales",
+   "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
+   "resume": "Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place.",
+   "carte": {
+    "centre": "FINUL après 2026",
+    "branches": [
+     {
+      "t": "Cadre",
+      "f": [
+       "Résolution 2790 (août 2025)",
+       "Fin du mandat le 31 décembre 2026",
+       "Retrait échelonné en 2027"
+      ]
+     },
+     {
+      "t": "Résolution 2844 (18 déc.)",
+      "f": [
+       "Rédigée par la France",
+       "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
+       "Déminage et enlèvement des munitions non explosées pendant le retrait",
+       "Escorte de convois humanitaires",
+       "Pas de force de relève",
+       "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
+      ]
+     },
+     {
+      "t": "Réactions",
+      "f": [
+       "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
+       "Jean-Noël Barrot : pas de vide sécuritaire",
+       "Joseph Aoun et Nawaf Salam saluent le vote",
+       "Hezbollah : pas d'appel explicite au retrait israélien"
+      ]
+     },
+     {
+      "t": "Négociation",
+      "f": [
+       "Texte remanié après des objections américaines",
+       "Médiation militaire entre les deux armées retirée"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-17",
+     "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
+     "v": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "golan-fnuod",
+   "rubrique": "Moyen-Orient et Asie-Pacifique",
+   "titre": "Golan : FNUOD et sécurité des Casques bleus",
+   "resume": "Le 16 décembre, un obus d'artillerie israélien frappe une position de la FNUOD près du mont Hermon, dans la zone de séparation du plateau du Golan. Des Casques bleus népalais sont tués. Le bilan varie : deux morts et au moins douze blessés selon António Guterres, quatre morts et une quinzaine de blessés selon d'autres sources. L'armée israélienne reconnaît un tir « par inadvertance », exprime ses regrets et ouvre une enquête. Le Népal juge l'attaque inacceptable et réclame une enquête ; Damas la condamne. Le 18 décembre, des dizaines de personnes manifestent devant l'ambassade d'Israël à Katmandou ; les forces antiémeutes népalaises bloquent l'accès à l'ambassade. Le ministre népalais des affaires étrangères, Shisir Khanal, doit se rendre en Syrie et en Israël. Israël ordonne une enquête et exprime ses regrets pour une frappe qualifiée d'involontaire.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "Sécurité des Casques bleus et inviolabilité des locaux et du personnel de l'ONU. La FNUOD est une opération ancienne, héritée de la guerre de 1973. Présenter les faits avec prudence quand les bilans divergent et rappeler l'attachement de la France à la protection des personnels onusiens. La conduite des autorités népalaises illustre l'obligation spéciale de protection des locaux diplomatiques par l'État hôte (convention de Vienne de 1961).",
+   "carte": {
+    "centre": "FNUOD (Golan)",
+    "branches": [
+     {
+      "t": "Incident du 16 déc.",
+      "f": [
+       "Obus israélien sur une position près du mont Hermon",
+       "Bilan : deux à quatre Casques bleus népalais tués selon les sources"
+      ]
+     },
+     {
+      "t": "Réactions",
+      "f": [
+       "Israël : tir « par inadvertance », regrets, enquête",
+       "Népal : attaque inacceptable, enquête réclamée",
+       "Syrie : condamnation"
+      ]
+     },
+     {
+      "t": "La force",
+      "f": [
+       "Chargée d'observer le dégagement",
+       "Contingents notamment du Népal, de l'Inde, des Fidji et de l'Uruguay"
+      ]
+     },
+     {
+      "t": "Katmandou (18 déc.)",
+      "f": [
+       "Manifestation devant l'ambassade d'Israël",
+       "Forces antiémeutes : accès à l'ambassade bloqué",
+       "Népal : enquête approfondie, aucune impunité",
+       "Shisir Khanal attendu en Syrie et en Israël",
+       "Obligation de l'État hôte de protéger les locaux diplomatiques"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-16",
+     "t": "Un obus israélien frappe une position de la FNUOD sur le Golan et tue des Casques bleus népalais.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Manifestation devant l'ambassade d'Israël à Katmandou ; les forces népalaises protègent les lieux.",
+     "v": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "ue-legislation",
+   "rubrique": "Union européenne",
+   "titre": "Les Conseils de l'UE et les textes en cours",
+   "resume": "Avant le Conseil européen des 17 et 18 décembre, un Conseil des affaires étrangères se tient le 14 décembre à Bruxelles. Le 3 décembre, la Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses ; Meta conteste. Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification ». Le 10 décembre, le Conseil arrête sa position sur le règlement relatif aux tarifs de réseau électrique. Le 17 décembre, la Commission inflige à TikTok une amende de 1,91 milliard d'euros au titre du DSA pour la conception addictive de son application ; c'est la plus lourde sanction prononcée à ce jour au titre de ce règlement.",
+   "statut": "En cours",
+   "maj": "2026-12-19",
+   "enjeu": "Connaître le fonctionnement des formations du Conseil : le Conseil des affaires étrangères est présidé par le haut représentant, et non par la présidence tournante. Savoir expliquer l'unanimité, l'articulation avec le Conseil européen et la procédure de trilogue. La régulation numérique (règlement sur l'IA, DSA) touche à la souveraineté numérique, à la protection des consommateurs et aux tensions avec les États-Unis. L'amende contre TikTok illustre le rôle de la Commission comme autorité de contrôle des très grandes plateformes et l'« effet Bruxelles ».",
+   "carte": {
+    "centre": "Textes européens",
+    "branches": [
+     {
+      "t": "Paquet réseaux",
+      "f": [
+       "Accord provisoire entre Conseil et Parlement le 18 nov."
+      ]
+     },
+     {
+      "t": "Conseils",
+      "f": [
+       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
+       "Conseil Affaires générales",
+       "Cour pénale internationale : réunion de Dublin, 12 nov."
+      ]
+     },
+     {
+      "t": "Règlement méthane",
+      "f": [
+       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
+      ]
+     },
+     {
+      "t": "Services numériques (DSA)",
+      "f": [
+       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
+       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
+       "Signalements de contenus illicites séparés de ceux sur les règles internes",
+       "Délai de 4 mois pour la mise en œuvre",
+       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
+      ]
+     },
+     {
+      "t": "Règlement sur l'IA",
+      "f": [
+       "2 déc. : interdiction des systèmes de « nudification » applicable",
+       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
+       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
+       "Contrôle : autorités nationales et Bureau européen de l'IA",
+       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
+       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
+      ]
+     },
+     {
+      "t": "Semaine du 7 au 13 décembre",
+      "f": [
+       "7 déc. : ministres de l'emploi, position commune sur le passeport de sécurité sociale (ESSPASS)",
+       "10 déc. : Eurogroupe, projets de budgets nationaux 2027 de la zone euro",
+       "11 déc. : Conseil Affaires économiques et financières ; Conseil Environnement",
+       "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
+       "17-18 déc. : Conseil européen à Bruxelles"
+      ]
+     },
+     {
+      "t": "Publicités frauduleuses (Meta)",
+      "f": [
+       "3 déc. : conclusions préliminaires de la Commission au titre du DSA",
+       "Risques liés aux publicités frauduleuses sur Facebook et Instagram insuffisamment évalués et atténués",
+       "Procédure ouverte en avril 2024",
+       "Meta peut consulter le dossier et répondre ; il conteste",
+       "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel"
+      ]
+     },
+     {
+      "t": "Affaires étrangères du 14 décembre",
+      "f": [
+       "Bâtiment Europa, à Bruxelles",
+       "Ministres des affaires étrangères des 27, environ une fois par mois",
+       "Présidé par le haut représentant",
+       "Prépare notamment le Conseil européen des 17-18 déc."
+      ]
+     },
+     {
+      "t": "Tarifs de réseau électrique (10 déc.)",
+      "f": [
+       "Position du Conseil arrêtée par les ministres de l'énergie à Bruxelles",
+       "Proposition de la Commission du 17 juillet 2026",
+       "Tarifs de réseau : environ un quart de la facture des ménages",
+       "Tarifs transparents et comparables ; l'ACER élabore un modèle de publication",
+       "« Premier prêt, premier servi » possible à la place de « premier arrivé, premier servi » pour le raccordement",
+       "Objectifs de compteurs intelligents maintenus",
+       "Suite : trilogues avec le Parlement européen ; présidence lituanienne au 1er janvier 2027"
+      ]
+     },
+     {
+      "t": "TikTok (17 déc.)",
+      "f": [
+       "Amende de 1,91 Md€ : la plus lourde au titre du DSA",
+       "Conception addictive : défilement infini, lecture automatique, fils très personnalisés, surtout pour les mineurs",
+       "Manquements aux articles 34 (évaluation des risques) et 35 (atténuation des risques)",
+       "Plan correctif attendu d'ici fin mai 2027",
+       "Henna Virkkunen : le profit ne doit pas primer sur le bien-être des utilisateurs",
+       "TikTok conteste et annonce un recours devant les juridictions de l'Union"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-12",
+     "t": "Réunion de Dublin sur la Cour pénale internationale.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Conseil Affaires étrangères en format défense.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Accord provisoire sur le paquet réseaux.",
+     "v": "2026-11-19"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "La Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "L'Eurogroupe examine les projets de budgets nationaux 2027 des États de la zone euro.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Le Conseil de l'UE arrête sa position de négociation sur le règlement relatif aux tarifs de réseau électrique.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Conseil Affaires économiques et financières.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Conseil des affaires étrangères de l'Union à Bruxelles.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "La Commission inflige à TikTok une amende de 1,91 milliard d'euros au titre du DSA.",
+     "v": "2026-12-19"
+    }
+   ]
+  },
   {
    "id": "cuba-pression-americaine",
    "rubrique": "Action extérieure de la France",
@@ -87,52 +471,6 @@
     {
      "d": "2026-12-17",
      "t": "Volodymyr Zelensky rencontre Costa et von der Leyen à Bruxelles au lendemain du Conseil européen, qui salue l'ouverture prévue des derniers groupes de chapitres d'ici fin 2026.",
-     "v": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "id": "finul-resolution-france",
-   "rubrique": "Organisations internationales",
-   "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
-   "resume": "La résolution 2790, adoptée en août 2025, fixe au 31 décembre 2026 la fin des opérations de la FINUL, suivie d'un retrait échelonné. La France, porte-plume sur ce dossier au Conseil de sécurité, a préparé un projet de résolution pour encadrer ce retrait. Selon la presse libanaise, le texte maintiendrait certaines missions pendant le retrait, dont le déminage, et renforcerait le bureau du coordonnateur spécial des Nations unies pour le Liban. Il renverrait au 31 mars 2027 la décision sur un futur soutien multilatéral. Paris a modifié son texte pour répondre à des objections américaines : la médiation militaire entre les deux armées en a été retirée. Au 17 décembre, aucun vote ne figurait au programme public du Conseil.",
-   "statut": "En cours",
-   "maj": "2026-12-18",
-   "enjeu": "Rôle de la France, membre permanent et « porte-plume » au Conseil de sécurité : un texte est négocié et amendé pour éviter un veto. Retenir la place historique de la France au Liban et dans la FINUL.",
-   "carte": {
-    "centre": "FINUL après 2026",
-    "branches": [
-     {
-      "t": "Cadre",
-      "f": [
-       "Résolution 2790 (août 2025)",
-       "Fin des opérations le 31 décembre 2026",
-       "Retrait échelonné ensuite"
-      ]
-     },
-     {
-      "t": "Projet français",
-      "f": [
-       "La France, porte-plume au Conseil de sécurité",
-       "Maintien de certaines missions pendant le retrait, dont le déminage (presse libanaise)",
-       "Bureau du coordonnateur spécial de l'ONU renforcé",
-       "Décision sur un futur soutien multilatéral renvoyée au 31 mars 2027"
-      ]
-     },
-     {
-      "t": "Négociation",
-      "f": [
-       "Texte remanié après des objections américaines",
-       "Médiation militaire entre les deux armées retirée",
-       "Aucun vote au programme public au 17 déc."
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-17",
-     "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
      "v": "2026-12-18"
     }
    ]
@@ -905,49 +1243,6 @@
    ]
   },
   {
-   "id": "golan-fnuod",
-   "rubrique": "Moyen-Orient et Asie-Pacifique",
-   "titre": "Golan : FNUOD et sécurité des Casques bleus",
-   "resume": "Le 16 décembre, un obus d'artillerie israélien frappe une position de la FNUOD près du mont Hermon, dans la zone de séparation du plateau du Golan. Des Casques bleus népalais sont tués. Le bilan varie : deux morts et au moins douze blessés selon António Guterres, quatre morts et une quinzaine de blessés selon d'autres sources. L'armée israélienne reconnaît un tir « par inadvertance », exprime ses regrets et ouvre une enquête. Le Népal juge l'attaque inacceptable et réclame une enquête ; Damas la condamne.",
-   "statut": "En cours",
-   "maj": "2026-12-17",
-   "enjeu": "Sécurité des Casques bleus et inviolabilité des locaux et du personnel de l'ONU. La FNUOD est une opération ancienne, héritée de la guerre de 1973. Présenter les faits avec prudence quand les bilans divergent et rappeler l'attachement de la France à la protection des personnels onusiens.",
-   "carte": {
-    "centre": "FNUOD (Golan)",
-    "branches": [
-     {
-      "t": "Incident du 16 déc.",
-      "f": [
-       "Obus israélien sur une position près du mont Hermon",
-       "Bilan : deux à quatre Casques bleus népalais tués selon les sources"
-      ]
-     },
-     {
-      "t": "Réactions",
-      "f": [
-       "Israël : tir « par inadvertance », regrets, enquête",
-       "Népal : attaque inacceptable, enquête réclamée",
-       "Syrie : condamnation"
-      ]
-     },
-     {
-      "t": "La force",
-      "f": [
-       "Chargée d'observer le dégagement",
-       "Contingents notamment du Népal, de l'Inde, des Fidji et de l'Uruguay"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-16",
-     "t": "Un obus israélien frappe une position de la FNUOD sur le Golan et tue des Casques bleus népalais.",
-     "v": "2026-12-17"
-    }
-   ]
-  },
-  {
    "id": "golfe-ormuz",
    "rubrique": "Moyen-Orient et Asie-Pacifique",
    "titre": "Golfe, Ormuz et Asie-Pacifique",
@@ -1636,81 +1931,6 @@
    ]
   },
   {
-   "id": "espagne-legislatives",
-   "rubrique": "Union européenne",
-   "titre": "Espagne : législatives anticipées et alternance",
-   "resume": "Le 29 novembre, le Parti populaire d'Alberto Núñez Feijóo remporte les législatives anticipées (132 à 134 sièges). Avec Vox (52 à 53 sièges), le bloc de droite dépasse la majorité absolue de 176 sièges. Pedro Sánchez reconnaît sa défaite après huit ans au pouvoir. Emmanuel Macron félicite le vainqueur. Le 10 décembre, Pedro Sánchez, à la tête d'un gouvernement chargé des affaires courantes, écrit à Antonio Costa que le droit espagnol l'empêche d'engager substantiellement le futur exécutif ; Alberto Núñez Feijóo négocie une coalition.",
-   "statut": "En cours",
-   "maj": "2026-12-13",
-   "enjeu": "L'Espagne est la quatrième économie de la zone euro et un partenaire central de la France au Conseil européen (Méditerranée, migration, budget). Une nouvelle majorité peut modifier les équilibres au Conseil pendant la négociation du cadre financier 2028-2034. Savoir expliquer ce qu'engage un message de félicitations d'un chef d'État. L'interrègne espagnol a des effets directs : il a fait reporter à janvier la négociation du cadre financier européen.",
-   "carte": {
-    "centre": "Législatives espagnoles",
-    "branches": [
-     {
-      "t": "Résultats",
-      "f": [
-       "Vote le 29 nov., après dissolution des Cortes le 6 oct.",
-       "PP : 132 à 134 sièges",
-       "PSOE : environ 115 à 117 sièges",
-       "Vox : 52 à 53 sièges, contre 33 auparavant",
-       "Majorité absolue : 176 sièges sur 350",
-       "Participation : environ 79 %"
-      ]
-     },
-     {
-      "t": "Acteurs",
-      "f": [
-       "Alberto Núñez Feijóo (PP) : « changement radical »",
-       "Pedro Sánchez (PSOE) reconnaît sa défaite",
-       "Santiago Abascal (Vox)",
-       "Feijóo négocie une coalition"
-      ]
-     },
-     {
-      "t": "Réactions",
-      "f": [
-       "Emmanuel Macron félicite Feijóo et remercie Sánchez",
-       "« Pour une Europe plus forte et plus souveraine »",
-       "Ursula von der Leyen félicite Feijóo",
-       "Giorgia Meloni félicite Feijóo et Abascal"
-      ]
-     },
-     {
-      "t": "Enjeux européens",
-      "f": [
-       "Équilibres au Conseil européen",
-       "Négociation du cadre financier 2028-2034",
-       "Continuité de la relation franco-espagnole",
-       "10 déc. : gouvernement sortant jugé empêché de négocier le budget de l'Union",
-       "Négociation du cadre financier reportée à janvier 2027"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-06",
-     "t": "Dissolution des Cortes et convocation d'élections anticipées en Espagne.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Le PP remporte les législatives ; avec Vox, il dépasse la majorité absolue.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Emmanuel Macron félicite Alberto Núñez Feijóo et remercie Pedro Sánchez.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Le gouvernement espagnol sortant informe Antonio Costa qu'il ne peut engager le futur exécutif sur le budget de l'Union.",
-     "v": "2026-12-13"
-    }
-   ]
-  },
-  {
    "id": "euro-numerique",
    "rubrique": "Union européenne",
    "titre": "Euro numérique : accord provisoire",
@@ -1906,164 +2126,6 @@
      "d": "2027-02-01",
      "t": "Conférence internationale annoncée à Paris sur la protection des enfants dans les conflits armés (mois de février ; jour non précisé).",
      "v": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": "ue-legislation",
-   "rubrique": "Union européenne",
-   "titre": "Les Conseils de l'UE et les textes en cours",
-   "resume": "Avant le Conseil européen des 17 et 18 décembre, un Conseil des affaires étrangères se tient le 14 décembre à Bruxelles. Le 3 décembre, la Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses ; Meta conteste. Depuis le 2 décembre, le règlement sur l'IA interdit les systèmes de « nudification ». Le 10 décembre, le Conseil arrête sa position sur le règlement relatif aux tarifs de réseau électrique.",
-   "statut": "En cours",
-   "maj": "2026-12-11",
-   "enjeu": "Connaître le fonctionnement des formations du Conseil : le Conseil des affaires étrangères est présidé par le haut représentant, et non par la présidence tournante. Savoir expliquer l'unanimité, l'articulation avec le Conseil européen et la procédure de trilogue. La régulation numérique (règlement sur l'IA, DSA) touche à la souveraineté numérique, à la protection des consommateurs et aux tensions avec les États-Unis.",
-   "carte": {
-    "centre": "Textes européens",
-    "branches": [
-     {
-      "t": "Paquet réseaux",
-      "f": [
-       "Accord provisoire entre Conseil et Parlement le 18 nov."
-      ]
-     },
-     {
-      "t": "Conseils",
-      "f": [
-       "Conseil Affaires étrangères les 16 et 17 nov., format défense le 17",
-       "Conseil Affaires générales",
-       "Cour pénale internationale : réunion de Dublin, 12 nov."
-      ]
-     },
-     {
-      "t": "Règlement méthane",
-      "f": [
-       "Suivi de la mise en œuvre du règlement sur les émissions de méthane"
-      ]
-     },
-     {
-      "t": "Services numériques (DSA)",
-      "f": [
-       "30 nov. : engagements de Meta rendus juridiquement contraignants, sans amende",
-       "Signalement d'un contenu illicite en 2 clics sur Facebook et Instagram, contre 11 à 20",
-       "Signalements de contenus illicites séparés de ceux sur les règles internes",
-       "Délai de 4 mois pour la mise en œuvre",
-       "Deux autres enquêtes en cours : publicité trompeuse et désinformation, visibilité des contenus politiques"
-      ]
-     },
-     {
-      "t": "Règlement sur l'IA",
-      "f": [
-       "2 déc. : interdiction des systèmes de « nudification » applicable",
-       "Vise les images, vidéos ou sons intimes ou sexuels réalistes d'une personne identifiable sans consentement, et les contenus pédocriminels",
-       "Interdiction ajoutée à l'article 5 par une modification adoptée en 2026",
-       "Contrôle : autorités nationales et Bureau européen de l'IA",
-       "Amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (presse spécialisée)",
-       "Demandes d'information de la Commission à des magasins d'applications et plateformes"
-      ]
-     },
-     {
-      "t": "Semaine du 7 au 13 décembre",
-      "f": [
-       "7 déc. : ministres de l'emploi, position commune sur le passeport de sécurité sociale (ESSPASS)",
-       "10 déc. : Eurogroupe, projets de budgets nationaux 2027 de la zone euro",
-       "11 déc. : Conseil Affaires économiques et financières ; Conseil Environnement",
-       "15 déc. : Conseil Affaires générales, préparation du Conseil européen",
-       "17-18 déc. : Conseil européen à Bruxelles"
-      ]
-     },
-     {
-      "t": "Publicités frauduleuses (Meta)",
-      "f": [
-       "3 déc. : conclusions préliminaires de la Commission au titre du DSA",
-       "Risques liés aux publicités frauduleuses sur Facebook et Instagram insuffisamment évalués et atténués",
-       "Procédure ouverte en avril 2024",
-       "Meta peut consulter le dossier et répondre ; il conteste",
-       "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel"
-      ]
-     },
-     {
-      "t": "Affaires étrangères du 14 décembre",
-      "f": [
-       "Bâtiment Europa, à Bruxelles",
-       "Ministres des affaires étrangères des 27, environ une fois par mois",
-       "Présidé par le haut représentant",
-       "Prépare notamment le Conseil européen des 17-18 déc."
-      ]
-     },
-     {
-      "t": "Tarifs de réseau électrique (10 déc.)",
-      "f": [
-       "Position du Conseil arrêtée par les ministres de l'énergie à Bruxelles",
-       "Proposition de la Commission du 17 juillet 2026",
-       "Tarifs de réseau : environ un quart de la facture des ménages",
-       "Tarifs transparents et comparables ; l'ACER élabore un modèle de publication",
-       "« Premier prêt, premier servi » possible à la place de « premier arrivé, premier servi » pour le raccordement",
-       "Objectifs de compteurs intelligents maintenus",
-       "Suite : trilogues avec le Parlement européen ; présidence lituanienne au 1er janvier 2027"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-12",
-     "t": "Réunion de Dublin sur la Cour pénale internationale.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Conseil Affaires étrangères en format défense.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Accord provisoire sur le paquet réseaux.",
-     "v": "2026-11-19"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "La Commission rend contraignants les engagements de Meta sur le signalement des contenus illicites au titre du DSA.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "L'interdiction des systèmes d'IA de « nudification » s'applique ; la Commission adresse des demandes d'information à des magasins d'applications et plateformes.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "La Commission estime à titre préliminaire que Meta enfreint le DSA face aux publicités frauduleuses.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Les ministres de l'emploi doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale (ESSPASS).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "L'Eurogroupe examine les projets de budgets nationaux 2027 des États de la zone euro.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Le Conseil de l'UE arrête sa position de négociation sur le règlement relatif aux tarifs de réseau électrique.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Conseil Affaires économiques et financières.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Conseil des affaires étrangères de l'Union à Bruxelles.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Le Conseil Affaires générales prépare les conclusions du Conseil européen des 17 et 18 décembre.",
-     "v": "2026-12-06"
     }
    ]
   },
