@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-21",
+ "titre": "Lycée et spécialités, France Universités, PLF 2027 et Conseil européen",
+ "chapo": "Le ministre précise ses annonces sur les spécialités et le contrôle continu au lycée, en vue d'un débat syndical en janvier. Dean Lewis est élu président de France Universités et huit universités lancent un pilote de campus promoteur de santé. Le PLF 2027 prévoit une hausse nette d'emplois publics, et le Conseil européen réaffirme son soutien à l'Ukraine sans régler son financement.",
+ "chiffres": [
+  {
+   "valeur": "20",
+   "libelle": "combinaisons de spécialités envisagées au lycée général"
+  },
+  {
+   "valeur": "8 025",
+   "libelle": "créations nettes d'ETP prévues dans la fonction publique d'État (PLF 2027)"
+  },
+  {
+   "valeur": "8",
+   "libelle": "universités du pilote « Campus promoteur de santé »"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Éducation nationale",
+   "titre": "Lycée : limitation des combinaisons de spécialités et contrôle continu allégé annoncés par le ministre",
+   "resume": "Le ministre de l'Éducation nationale, Édouard Geffray, a annoncé le 7 décembre une limitation à 20 combinaisons de spécialités au lycée général et une baisse du poids du contrôle continu. Ces 20 combinaisons concerneraient les élèves de seconde dès janvier. Dans un entretien à L'Étudiant le 15 décembre, il a précisé ses annonces. Selon cet article, ces questions doivent être débattues en janvier avec les organisations syndicales. Les détails réglementaires n'ont pas pu être vérifiés dans le texte même des annonces.",
+   "enjeu": "Un attaché doit savoir que toute évolution du lycée passe par la concertation (comité social, conseil supérieur de l'éducation) avant un texte réglementaire. La mise en œuvre repose ensuite sur les rectorats et les EPLE : emplois du temps, carte des spécialités, information des familles.",
+   "sources": [
+    {
+     "nom": "L'Étudiant",
+     "url": "https://www.letudiant.fr/lycee/moins-de-spe-pause-dej-garantie-controle-continu-allege-ce-qui-attend-les-futurs-eleves-de-1re.html"
+    },
+    {
+     "nom": "L'Étudiant (entretien Édouard Geffray)",
+     "url": "https://www.letudiant.fr/lycee/edouard-geffray-sur-la-mobilisation-lyceenne-j-aurais-peut-etre-manifeste-je-comprends-ces-jeunes.html"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le baccalauréat général repose depuis la réforme du lycée de 2019 sur des enseignements de spécialité choisis par les élèves, avec une part de contrôle continu. Le ministre annonce de nouveaux ajustements : limiter les combinaisons possibles à 20 et réduire le poids du contrôle continu. Les annonces sont récentes et doivent être discutées en janvier avec les syndicats. Les textes d'application (arrêtés, circulaires) restent à venir.",
+    "acteurs": [
+     "Ministre de l'Éducation nationale : décide des orientations et porte les textes",
+     "DGESCO : conçoit les programmes et l'organisation des enseignements",
+     "Rectorats : traduisent les décisions dans l'offre de formation académique",
+     "Chefs d'établissement et secrétaires généraux d'EPLE : organisent les emplois du temps et les moyens",
+     "Organisations syndicales et représentants des lycéens : consultés lors de la concertation"
+    ],
+    "notions": [
+     {
+      "terme": "Enseignement de spécialité",
+      "def": "Discipline approfondie choisie par l'élève de lycée général, qui compte pour le baccalauréat."
+     },
+     {
+      "terme": "Contrôle continu",
+      "def": "Part de la note du baccalauréat issue des évaluations réalisées durant l'année, par opposition aux épreuves terminales."
+     },
+     {
+      "terme": "Dotation horaire globale (DHG)",
+      "def": "Enveloppe d'heures d'enseignement attribuée à un établissement par le rectorat."
+     }
+    ],
+    "analyse": "Réduire les combinaisons simplifie la carte des spécialités mais pose la question de l'équité territoriale : un petit lycée rural n'offre pas le même choix qu'un grand lycée urbain. Le pilotage suppose d'articuler décision nationale, arbitrages académiques et contraintes locales de moyens.",
+    "situation": {
+     "cas": "Secrétaire général d'EPLE, le conseil d'administration vous interroge sur l'impact de la limitation des combinaisons sur la structure de la rentrée prochaine. Que faites-vous ?",
+     "demarche": [
+      "Prendre connaissance des textes officiels dès leur publication et des consignes du rectorat",
+      "Recenser les combinaisons actuellement offertes et les vœux des élèves de seconde",
+      "Simuler l'impact sur les groupes, les emplois du temps et la DHG avec le chef d'établissement",
+      "Informer le conseil d'administration et les familles avec un calendrier clair",
+      "Remonter au rectorat les difficultés (petits effectifs, mutualisation entre lycées)"
+     ]
+    },
+    "questions": [
+     "Quelles sont les principales mesures annoncées pour le lycée ?",
+     "Comment un EPLE met-il en œuvre une réforme annoncée en cours d'année ?"
+    ],
+    "themes": [
+     "T01",
+     "T02",
+     "T10",
+     "T12"
+    ]
+   }
+  },
+  {
+   "theme": "Enseignement supérieur",
+   "titre": "France Universités : Dean Lewis élu président le 17 décembre",
+   "resume": "Dean Lewis, président de l'université de Bordeaux, a été élu le 17 décembre président de France Universités, l'association qui représente les universités. Dans un entretien à L'Étudiant, il évoque le financement des universités et l'ouverture de places. Le même entretien aborde le débat sur la sélection à l'université. Les chiffres précis n'ont pas pu être vérifiés dans l'article complet.",
+   "enjeu": "France Universités est l'interlocuteur régulier du ministère sur les moyens et l'autonomie des établissements (loi LRU de 2007). Le futur attaché doit connaître ce jeu d'acteurs entre l'État et les présidents d'université.",
+   "sources": [
+    {
+     "nom": "L'Étudiant EducPros",
+     "url": "https://www.letudiant.fr/educpros/entretiens/dean-lewis-france-universites-chaque-etablissement-regardera-la-possibilite-d-ouvrir-les-places-et-les-moyens-associes.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Enseignement supérieur",
+   "titre": "Huit universités dans le projet pilote « Campus promoteur de santé »",
+   "resume": "Le ministère de l'Enseignement supérieur a annoncé le 14 décembre que huit universités s'engagent dans le projet pilote « Campus promoteur de santé ». Le site du ministère présente cette actualité sans que le détail des objectifs ait pu être consulté ici. Il s'inscrit dans les politiques de vie étudiante et de santé des jeunes.",
+   "enjeu": "La santé étudiante est un volet de la politique de vie étudiante, qui mobilise les services de santé universitaires et les Crous. Un attaché doit savoir distinguer expérimentation (pilote) et généralisation.",
+   "sources": [
+    {
+     "nom": "Ministère de l'Enseignement supérieur et de la Recherche",
+     "url": "https://www.enseignementsup-recherche.gouv.fr/fr/recherche-1"
+    }
+   ],
+   "fiche_enc": "kfIG4GYHHTkC+5mYwUiXjQ/n65SIe+Wi1AkygIWIiUARWnNfGWrH8sZdIKqsWDar3TnVUSXybQQqSvqeT+aU8LDIIc3XhsZR2UReSr+Fk8c4MDUwMbgT8kqOMAvUlFUaOfzacxoJadNXxiMx6nKTpT1fh+ww21YwCBy0SwuunwZeb6kD/BPFRN4C8qfdTPkyke/wmo+2Ww2MeecNRA2SN2CzkI1cKMgZ0biFKqJJdpkMh5QvN3+SaM+tx9X2xzd6aRRjBEQzUEcn3ds9ayDVPwXXQCgzk2kqudCdkI95Gtb0VQFVlM8Wv+dkmiReawfjHRimawg6+wfGJSzjIcruHPFx5tW2PndHWPlrjF4JEE8gze1N4eejYRzPrJnm/lZR5E8oXfG4Ebm2ZArqZOP1UhWMadZxtblGZt1JR6AYm362OuCdRxI+tKdHKhVPRm3JZIgdGpFxosVXvioZ4XpfJzZZScTd6epLXuQu4rM7SXKI8wjNaoSBOewjf9TlA2b05CRBS2WSG6j3uxHke8SRjszzvOlgilTfkINanYnFBjsX91ooKDySWfIaraVY2iwOw5YNJ765WrvsV6qFZ1JGYt6lrIfG9GZpZtqIm0SmAEJ2P/AUvQ57zMwfhaK2Hc+b3y4STrrsSlZu5zeILwYgSrvR4+d7iI/Lr6vy6hsnn/BVAOHnPglCRD0J1HJNyn4wDlC6jMyHuOnkj+vMgIjIz0yfGCo/4W0LtItDFEWca84btDyk7I9HCh13K0qlSvvXtbwGRHs4Kj1MK1V+wFHvqM5hcQ6KzOAK4bumuEdXCYNw4JTq+ItU7H6C6GKPi4Q8+2hI0WVwOLK8uqwYUxnhjIthXxm9YwTAp2cTCexxd/kTaQDrBv9zlMcp7ivvfmx4514WQQ07bFG/KqZCX8haLTwZZ/5xvkn1g1a/o8SdPIQ7fZobW9Q42BFKSbjlLgqc9ObSIZszk06MIXzIbNaVYsSXwxdHkxsS4IutJhX/fMxSOL84SeiqfvXZ7lS5kxuxJuzzhdaO/TiREMYfTYvKs6M4/C/21oj/Y8qYU+chGNCt6qUsZ7gtp9seVLYi/XvUv9ahPUgN9S23R0Bf1icSBsiFA/grU1IsEMB8A/9YylevBqojjgpvFk3ryC7bTl22nXFIEqQKR1qa48C9O+OfK0I1UwGBrpPWNdlE6AssjuBGaHNJe61Ac85hYhkwcMTlOKXW0pItKQo4I/Lm5xGoi94557pKbRLMkU5MgrM8fKHexekpZErgR59yLHlvu4zBVR5EiHwUquuCskNfxuNJiJ3WLjUFtR4/jLcCDSL1b8dJU+QRfIcasL3FbocUWhoCz3mI4iQiPRBqxoOOoapRxo2Vj2JV/voZ/1TD5VMyQ022qU4qQ68DlWLlOhCoqfZzSwCAT8lKXvNTSQVPLuiD4Ta2GVhODgMmXtDiGdc8f53RS07UUa0r3D4Vsel6zdQ9BGp6B9zohTrch5o8sQPSk7pdw+lhgaFkW7tbYeISHLhZEhuwNg5TRh59W/fJec4duHt9rZge+hh/4Wv3VRZx2wteTWSPhYY3uuwH4FRAZoNH/9SXKLOBKb6/f74kWFwXphyVpqow9VgeeQi24V0qBKqzm3/eDUK2155xag5KDOodoGPC4m/SPihOvE6UDduQL6YFrfbTbxzlGJt29bKeoADxs+XmEOM7f6iPrmgjDr3r+V182fhv5roFcTIoQMoxPnF2Wq+BCV2f72pLX5rj1ehjV6tVdlG4qv2rc3DBf2rl/lsgGU9DZ7jmKc9o3Qt9XLTSG24lPzosQkwp5fpDUeL4o+d89qRYHT4odwRdbMQ7V9kIlEdCPb+PAiZaL3wKf0vObr+UkYu53ZvbOowe9nvmXRfte/azSfoP6Efj4KCRlpitjSsVKJw5XArQQuiKuqC7P3Zdh7ijTNawv6gm4XndaSuiI9GoCAWtCnV2DM9BSgxuQItqgCE2slPtY0Ibh+UW"
+  },
+  {
+   "theme": "Finances publiques",
+   "titre": "PLF 2027 : une création nette d'environ 8 000 emplois dans la fonction publique d'État",
+   "resume": "Le projet de loi de finances pour 2027 prévoit une création nette de 8 025 équivalents temps plein dans la fonction publique d'État, selon Acteurs publics. Cette hausse s'accompagne d'efforts annoncés sur la masse salariale. Les syndicats dénoncent un « appauvrissement » des agents et le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique. L'issue des débats n'a pas pu être vérifiée.",
+   "enjeu": "Le budget de l'État conditionne l'emploi public et les rémunérations. Un attaché doit maîtriser la logique LOLF : missions, programmes, plafond d'emplois, titre 2 (dépenses de personnel).",
+   "sources": [
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-gouvernement-projette-la-creation-nette-de-8-000-postes-de-fonctionnaires-de-letat/"
+    },
+    {
+     "nom": "Acteurs publics (Sénat)",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-senat-rabote-le-supplement-familial-de-traitement-et-le-temps-partiel-therapeutique-des-fonctionnaires/"
+    },
+    {
+     "nom": "Weka",
+     "url": "https://www.weka.fr/actualite/remuneration/article/budget-2027-les-fonctionnaires-a-nouveau-mis-a-contribution-denoncent-leur-appauvrissement-218940/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Conseil européen du 16 décembre : soutien à l'Ukraine et financement encore en suspens",
+   "resume": "Les dirigeants de l'UE, réunis à Bruxelles le 16 décembre, ont réaffirmé leur soutien politique, financier, humanitaire et militaire à l'Ukraine, selon les conclusions du Conseil européen. Le texte évoque des garanties de sécurité solides et crédibles et un renforcement de la participation européenne aux efforts diplomatiques. Le financement futur de Kiev n'est pas encore validé, car lié aux négociations sur le prochain budget européen. Un article d'AP du 17 décembre décrit des dirigeants européens se rangeant derrière Zelensky alors que les États-Unis se rapprocheraient de Moscou. Ces points relèvent de positions différentes des parties.",
+   "enjeu": "Un futur attaché doit connaître le rôle du Conseil européen (orientations politiques) et la règle de l'unanimité en politique étrangère. Les répercussions pour la France touchent l'accueil des élèves allophones, la coopération universitaire et le budget européen, dont Erasmus+.",
+   "sources": [
+    {
+     "nom": "Conseil de l'UE (conclusions)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/fr/pdf"
+    },
+    {
+     "nom": "AP / WSB-TV",
+     "url": "https://www.wsbtv.com/news/business/european-union/UGGP4TBGYU4PPMQSI73MKRPNKQ/"
+    },
+    {
+     "nom": "Noovo (AFP)",
+     "url": "https://www.noovo.info/nouvelles/international/article/entoure-des-europeens-zelensky-reclame-la-paix-pour-2027/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le ministre souhaite limiter les combinaisons de spécialités au lycée : quels effets pour l'équité territoriale et comment un EPLE s'y prépare-t-il ?",
+ "genere": "2026-12-21T08:10:00+01:00"
+}
