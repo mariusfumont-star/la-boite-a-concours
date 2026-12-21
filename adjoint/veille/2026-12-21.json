@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-21",
+ "titre": "Fin de l'ancienne carte d'invalidité le 31 décembre ; manifestations contre la vie chère du 19 décembre ; fin de la hausse des indemnités kilométriques des agents ; Yémen : nouvelles frappes saoudiennes sur Sanaa",
+ "chapo": "Dans dix jours, l'ancienne carte d'invalidité ne sera plus valable : il faut demander la carte mobilité inclusion. Samedi 19 décembre, environ 73 000 personnes ont manifesté en France contre la vie chère, avec 662 interpellations selon le ministère de l'Intérieur. Au Yémen, le conflit entre l'Arabie saoudite et les Houthis continue, avec 10 morts annoncés à Sanaa.",
+ "chiffres": [
+  {
+   "valeur": "31/12/2026",
+   "libelle": "dernier jour de validité de l'ancienne carte d'invalidité"
+  },
+  {
+   "valeur": "73 000",
+   "libelle": "manifestants en France le 19 décembre, selon le ministère de l'Intérieur"
+  },
+  {
+   "valeur": "662",
+   "libelle": "interpellations en France le 19 décembre, selon le ministre de l'Intérieur"
+  },
+  {
+   "valeur": "+3,2 %",
+   "libelle": "hausse temporaire des indemnités kilométriques des agents de l'État, jusqu'au 31 décembre 2026"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Démarches et usagers",
+   "titre": "Carte d'invalidité : plus que dix jours pour passer à la carte mobilité inclusion (CMI)",
+   "resume": "L'ancienne carte d'invalidité ne pourra plus être utilisée après le 31 décembre 2026. Elle est remplacée par la carte mobilité inclusion (CMI) mention « Invalidité », qui existe depuis le 1er janvier 2017. Cette carte est accordée notamment aux personnes qui ont un taux d'incapacité d'au moins 80 %. La demande se fait auprès de la maison départementale des personnes handicapées (MDPH), sur papier ou en ligne, avec le formulaire Cerfa n° 15692*01. La carte est gratuite et donne par exemple une priorité dans les files d'attente et les transports.",
+   "enjeu": "À l'accueil, un usager peut présenter une ancienne carte d'invalidité début janvier : il faut savoir l'orienter vers la MDPH avec calme. Vocabulaire à connaître : MDPH, CMI, taux d'incapacité, Cerfa. Retenez aussi que la priorité d'accès dans les files d'attente des établissements recevant du public est un droit lié à cette carte.",
+   "sources": [
+    {
+     "nom": "Service-Public.gouv.fr, 28 septembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19074"
+    },
+    {
+     "nom": "Service-Public.gouv.fr, agenda des échéances",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/agenda"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La carte mobilité inclusion (CMI) a été créée pour remplacer plusieurs anciennes cartes, dont la carte d'invalidité. Elle est en place depuis le 1er janvier 2017, mais les anciennes cartes sont restées valables pendant une période de transition. Cette période se termine le 31 décembre 2026. Après cette date, seule la CMI mention « Invalidité » sera acceptée.",
+    "acteurs": [
+     "MDPH (maison départementale des personnes handicapées) : reçoit et instruit les demandes de CMI",
+     "Usager en situation de handicap : demande la carte et en profite",
+     "Établissements recevant du public (administrations, gares, commerces) : doivent respecter la priorité d'accès",
+     "Agent d'accueil : informe, oriente et applique la priorité dans la file d'attente"
+    ],
+    "notions": [
+     {
+      "terme": "CMI (carte mobilité inclusion)",
+      "def": "Carte gratuite pour les personnes handicapées. Elle existe en trois versions : Invalidité, Priorité et Stationnement."
+     },
+     {
+      "terme": "MDPH",
+      "def": "Maison départementale des personnes handicapées. C'est le guichet unique du département pour les droits liés au handicap."
+     },
+     {
+      "terme": "Taux d'incapacité",
+      "def": "Pourcentage qui mesure les difficultés d'une personne dans sa vie quotidienne. Il est fixé par la MDPH."
+     },
+     {
+      "terme": "Cerfa",
+      "def": "Formulaire administratif officiel, identifié par un numéro, utilisé pour faire une démarche."
+     }
+    ],
+    "analyse": "Pour les usagers concernés, l'enjeu est de ne pas perdre leurs droits au 1er janvier, par exemple la priorité dans les files d'attente ou certaines réductions dans les transports. Pour les agents d'accueil, il faut savoir reconnaître la CMI et expliquer simplement la démarche sans juger la situation de la personne. Début janvier, des usagers peuvent arriver avec une ancienne carte : l'agent doit rester courtois, appliquer les consignes de son service et orienter vers la MDPH.",
+    "situation": {
+     "cas": "Adjoint administratif à l'accueil d'une préfecture, un usager âgé présente sa carte d'invalidité et vous demande s'il doit faire quelque chose avant la fin de l'année.",
+     "demarche": [
+      "Accueillir l'usager avec courtoisie et lui proposer de s'asseoir si nécessaire",
+      "Vérifier sa carte et lui expliquer qu'elle ne sera plus valable après le 31 décembre 2026",
+      "L'orienter vers la MDPH de son département et lui indiquer qu'il peut faire la demande en ligne ou sur papier (Cerfa n° 15692*01)",
+      "Lui remettre par écrit les coordonnées de la MDPH et l'adresse du site service-public.gouv.fr",
+      "Lui proposer, s'il le souhaite, l'aide d'un conseiller France Services pour remplir le formulaire"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que la carte mobilité inclusion et qui la délivre ?",
+     "Comment accueillez-vous une personne en situation de handicap au guichet ?",
+     "Un usager se plaint de ne pas être prioritaire dans la file d'attente malgré sa carte : que faites-vous ?"
+    ],
+    "themes": []
+   }
+  },
+  {
+   "theme": "Organisation de l'État",
+   "titre": "Manifestations du 19 décembre contre la vie chère : 73 000 personnes selon l'Intérieur, 662 interpellations",
+   "resume": "Samedi 19 décembre 2026, une nouvelle journée de mobilisation contre la vie chère a eu lieu en France sous le slogan « Le Noël du peuple ». Le ministère de l'Intérieur a compté 73 000 manifestants, dont 5 500 à Paris ; l'organisation Union étudiante en annonce plus de 100 000. Le ministre de l'Intérieur, Laurent Nuñez, a fait état de 662 interpellations, avec 70 000 policiers et gendarmes mobilisés. Des cortèges avaient été interdits dans plusieurs centres-villes, et des incidents ont eu lieu, notamment une intrusion dans un bâtiment de France Travail à Nancy. Le ministre a annoncé de nouvelles interdictions dans les centres-villes en cas de nouvelle mobilisation.",
+   "enjeu": "Ce sujet montre le rôle du préfet dans l'ordre public : c'est lui qui peut interdire une manifestation par arrêté. Vocabulaire à connaître : arrêté préfectoral, ordre public, déclaration de manifestation. À l'oral, on peut vous demander comment réagir si l'accueil d'un service public est perturbé.",
+   "sources": [
+    {
+     "nom": "Ouest-France, 19 décembre 2026",
+     "url": "https://ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-3-600-manifestants-en-france-a-14-h-selon-le-ministere-de-l-interieur-dont-600-a-paris-90c87ac9-c15e-43d5-9335-ebc98875a123"
+    },
+    {
+     "nom": "Euronews, 20 décembre 2026",
+     "url": "https://fr.euronews.com/video/2026/12/20/linfo-du-jour-20-decembre-2026-soir"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Agents de l'État : la hausse temporaire des indemnités kilométriques prend fin le 31 décembre",
+   "resume": "Depuis le 1er juin 2026, les agents de l'État qui utilisent leur voiture personnelle pour le travail bénéficient d'indemnités kilométriques augmentées de 3,2 %. Cette hausse, fixée par un arrêté du 29 mai 2026, représente environ 0,20 euro par litre de carburant. Elle devait compenser la hausse du prix du carburant. Elle s'applique aux déplacements faits jusqu'au 31 décembre 2026. Le montant remboursé dépend de la puissance du véhicule et du nombre de kilomètres parcourus.",
+   "enjeu": "Au secrétariat, vous pourrez préparer des ordres de mission et des états de frais de déplacement : il faut connaître ces mots. Pensez à dire aux agents de déclarer rapidement leurs trajets de 2026. Un tableau de remboursement de frais est un bon exemple d'épreuve écrite de la voie interne.",
+   "sources": [
+    {
+     "nom": "Service-Public.gouv.fr, 3 juin 2026, mise à jour le 18 septembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18943"
+    },
+    {
+     "nom": "Service-Public.gouv.fr, agenda des échéances",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/agenda"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Yémen : les Houthis annoncent 10 morts dans des frappes saoudiennes à Sanaa",
+   "resume": "Samedi 19 décembre 2026, les rebelles houthis du Yémen ont annoncé que des frappes de l'aviation saoudienne avaient fait 10 morts et 33 blessés au nord de Sanaa, la capitale. La coalition dirigée par l'Arabie saoudite n'a pas parlé de frappes à Sanaa : elle dit avoir visé des entrepôts houthis dans le port de Ras Isa et trois navires de contrebande. Les combats ont repris cet été : l'Arabie saoudite bombarde les positions houthies, et les Houthis visent des installations d'énergie et des aéroports saoudiens. Les Houthis affirment avoir frappé des centrales électriques dans la région de Jazan et ont appelé à évacuer les ports saoudiens de la mer Rouge.",
+   "enjeu": "Il faut savoir situer le Yémen (péninsule Arabique, au bord de la mer Rouge) et comprendre pourquoi ce conflit compte pour l'Europe : beaucoup de navires de commerce passent par cette mer. Vocabulaire : coalition, rebelles, bilan non vérifié. À l'oral, retenez qu'il faut toujours citer la source d'un chiffre dans une guerre.",
+   "sources": [
+    {
+     "nom": "La Libre Belgique (AFP), 19 décembre 2026",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/conflit-au-yemen-les-houthis-font-etat-de-10-morts-dans-des-frappes-saoudiennes-a-sanaa-65NNHXP5ONG37NSDVC3BC23ATM/"
+    },
+    {
+     "nom": "Euronews, 20 décembre 2026",
+     "url": "https://fr.euronews.com/video/2026/12/20/linfo-du-jour-20-decembre-2026-soir"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes à l'accueil d'une préfecture le 2 janvier 2027. Un usager vous montre son ancienne carte d'invalidité et s'étonne qu'on ne lui donne plus la priorité dans la file d'attente. Comment lui répondez-vous ?",
+ "genere": "2026-12-21T07:25:00+01:00"
+}
