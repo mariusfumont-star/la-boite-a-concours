@@ -1,6 +1,473 @@
 {
- "derniere_veille": "2026-12-20",
+ "derniere_veille": "2026-12-21",
  "sujets": [
+  {
+   "id": "bac-controle-continu",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Lycées et bac : mesures annoncées le 7 décembre",
+   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère.",
+   "statut": "À venir",
+   "maj": "2026-12-21",
+   "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
+   "carte": {
+    "centre": "Bac et accès au supérieur",
+    "branches": [
+     {
+      "t": "L'annonce",
+      "f": [
+       "7 déc. 2026 : Sébastien Lecornu et Édouard Geffray présentent les mesures",
+       "Fait suite à plus de deux mois de mobilisation lycéenne",
+       "Réponses opérationnelles promises dès la rentrée prochaine"
+      ]
+     },
+     {
+      "t": "Organisation des lycées",
+      "f": [
+       "Plafond de 28 élèves par classe de seconde",
+       "Combinaisons de spécialités limitées à 20 par lycée à la rentrée 2027, contre 420 l'an dernier",
+       "Exceptions pour les spécialités rares (arts, langues régionales, langues anciennes)",
+       "Création d'un observatoire du bâti scolaire",
+       "Pause déjeuner d'au moins une heure garantie"
+      ]
+     },
+     {
+      "t": "Évaluation et bac",
+      "f": [
+       "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
+       "« Droit à l'erreur » promis aux élèves",
+       "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
+       "Source secondaire : à confirmer par les textes officiels",
+       "Selon L'Étudiant (15 déc.), le poids du contrôle continu baisserait ; détails réglementaires non vérifiés"
+      ]
+     },
+     {
+      "t": "Accès au supérieur",
+      "f": [
+       "60 000 places annoncées d'ici 2028 (selon L'Étudiant)",
+       "Rappel d'une promesse de 15 000 places supplémentaires",
+       "Réforme de Parcoursup annoncée pour 2028"
+      ]
+     },
+     {
+      "t": "Mise en œuvre",
+      "f": [
+       "Distinguer annonce, texte réglementaire et moyens budgétaires",
+       "Postes et dotations horaires à traduire localement",
+       "Impact territorial pour les académies et établissements",
+       "Concertation à conclure en janvier ; mobilisation possiblement poursuivie par les organisations lycéennes et étudiantes (selon la presse)",
+       "Débat avec les organisations syndicales en janvier, avant tout texte réglementaire (L'Étudiant)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-07",
+     "t": "Annonce de mesures sur le bac (part réduite du contrôle continu dès la première année de lycée) et de 60 000 places dans le supérieur d'ici 2028, selon L'Étudiant.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le ministre précise les mesures sur le lycée général : 20 combinaisons de spécialités maximum à la rentrée 2027 (exceptions pour les spécialités rares), contrôle continu rééquilibré sans suppression en première, pause déjeuner d'au moins une heure ; concertation attendue en janvier (L'Étudiant, Éducation nationale).",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Dans un entretien à L'Étudiant, le ministre précise ses annonces : 20 combinaisons de spécialités et contrôle continu allégé, à débattre en janvier avec les organisations syndicales (détails réglementaires non vérifiés).",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "campus-promoteur-sante",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Santé étudiante : le projet pilote « Campus promoteur de santé »",
+   "resume": "Huit universités sont engagées dans le projet pilote « Campus promoteur de santé », doté de 800 000 € de financements du ministère de l'Enseignement supérieur, pour intégrer les enjeux de santé dans toutes les activités des établissements.",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "Illustration de la politique de santé et de vie étudiante : l'État impulse et finance une démarche, les universités autonomes la mettent en œuvre.",
+   "carte": {
+    "centre": "Campus promoteur de santé",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Huit universités pilotes, dans l'Hexagone et en Guyane, réparties sur sept régions académiques",
+       "Objectif : intégrer les enjeux de santé dans l'ensemble des activités des établissements"
+      ]
+     },
+     {
+      "t": "Financement",
+      "f": [
+       "800 000 € du ministère de l'Enseignement supérieur",
+       "Complément de la direction des sports au titre du volet « Campus actif »"
+      ]
+     },
+     {
+      "t": "Calendrier et cadre",
+      "f": [
+       "9 déc. 2026 : réunion nationale de lancement, démarches et programme de travail 2027",
+       "Appui sur la Charte d'Okanagan de 2015",
+       "Charte déjà signée par les universités de Bordeaux, Côte d'Azur et Clermont Auvergne",
+       "Annonce du ministère le 14 déc. ; le pilote relève des politiques de vie étudiante et de santé des jeunes"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-09",
+     "t": "Réunion nationale de lancement du projet pilote « Campus promoteur de santé », présentant les démarches et le programme de travail de 2027.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Le ministère de l'Enseignement supérieur annonce que huit universités s'engagent dans le projet pilote « Campus promoteur de santé ».",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "france-universites-presidence",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "France Universités : Dean Lewis élu président",
+   "resume": "Dean Lewis, président de l'université de Bordeaux, a été élu le 17 décembre président de France Universités, l'association qui représente les universités. Dans un entretien à L'Étudiant, il évoque le financement des universités, l'ouverture de places et le débat sur la sélection. Les chiffres précis n'ont pas pu être vérifiés.",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "France Universités est l'interlocuteur régulier du ministère sur les moyens et l'autonomie des établissements (loi LRU de 2007). Un attaché doit connaître ce jeu d'acteurs entre l'État et les présidents d'université.",
+   "carte": {
+    "centre": "France Universités",
+    "branches": [
+     {
+      "t": "L'élection",
+      "f": [
+       "Dean Lewis, président de l'université de Bordeaux, élu le 17 décembre",
+       "Il préside l'association qui représente les universités"
+      ]
+     },
+     {
+      "t": "Sujets évoqués",
+      "f": [
+       "Financement des universités",
+       "Ouverture de places et moyens associés, établissement par établissement",
+       "Débat sur la sélection à l'université"
+      ]
+     },
+     {
+      "t": "Cadre institutionnel",
+      "f": [
+       "Interlocuteur régulier du ministère sur les moyens et l'autonomie",
+       "Autonomie des universités issue de la loi LRU de 2007"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-17",
+     "t": "Dean Lewis, président de l'université de Bordeaux, est élu président de France Universités (L'Étudiant EducPros).",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "plf-2027",
+   "rubrique": "Finances publiques",
+   "titre": "Le projet de loi de finances 2027",
+   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre. Le Sénat l'examine à son tour : recettes du 20 au 29 novembre, puis dépenses du 30 novembre au 9 décembre, date du vote solennel prévu. Le PLFSS, distinct, est passé en CMP le 26 novembre. Le 9 décembre, le Premier ministre a demandé une commission mixte paritaire, réunie le jour même ; son issue n'est pas confirmée. Selon Acteurs publics, le texte prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique, et les syndicats dénoncent un « appauvrissement » des agents (issue non vérifiée).",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
+   "carte": {
+    "centre": "PLF 2027",
+    "branches": [
+     {
+      "t": "Le texte",
+      "f": [
+       "Déposé le 1er octobre 2026 (projet n° 3210)",
+       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026",
+       "Selon Acteurs publics : création nette de 8 025 ETP dans la fonction publique d'État, avec des efforts sur la masse salariale"
+      ]
+     },
+     {
+      "t": "Le parcours à l'Assemblée",
+      "f": [
+       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
+       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
+       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
+       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
+      ]
+     },
+     {
+      "t": "Conséquence",
+      "f": [
+       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
+       "Il part au Sénat dans la version initiale du Gouvernement",
+       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
+      ]
+     },
+     {
+      "t": "Les règles du jeu",
+      "f": [
+       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
+       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
+       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
+       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
+       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
+       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
+       "Recettes examinées du 20 au 29 nov. ; dépenses (2de partie) du 30 nov. au 9 déc., vote solennel prévu le 9 déc.",
+       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
+       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
+      ]
+     },
+     {
+      "t": "Autour du budget",
+      "f": [
+       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
+       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
+       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
+       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
+       "9 déc. : commission mixte paritaire demandée par le Premier ministre et réunie le jour même ; issue non confirmée"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-09",
+     "t": "La commission des finances rejette la partie recettes.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
+     "v": "2026-10-28"
+    },
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le vote solennel prévu n'a pas lieu.",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
+     "v": "2026-11-09"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Le Sénat commence l'examen du PLF 2027.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique ; issue non vérifiée.",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "union-europeenne",
+   "rubrique": "Europe et monde",
+   "titre": "Union européenne : énergie, commerce et budget",
+   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre. Le sommet de fin novembre s'est achevé sans accord ; selon Euro Integration, le Conseil européen des 17 et 18 décembre est reporté : les dirigeants tiennent une réunion de quelques heures le soir du 16 décembre, consacrée à la seule Ukraine, et le budget pluriannuel est repoussé à la seconde moitié de janvier 2027. Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet de janvier. Selon les conclusions du Conseil européen du 16 décembre, les dirigeants réaffirment leur soutien à l'Ukraine ; son financement futur n'est pas validé car lié aux négociations sur le budget européen.",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif), la logique du cadre financier pluriannuel (qui détermine Erasmus+ et Horizon Europe) et la compétence commerciale de l'Union.",
+   "carte": {
+    "centre": "Union européenne",
+    "branches": [
+     {
+      "t": "Conseil européen (15-16 oct.)",
+      "f": [
+       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
+       "Soutien à l'Ukraine",
+       "Budget de l'Union et élargissement à l'ordre du jour",
+       "Énergie : Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
+       "Énergie : Première livraison annoncée : 2,25 millions de barils en octobre"
+      ]
+     },
+     {
+      "t": "Sommet de décembre",
+      "f": [
+       "Le sommet de fin novembre s'était achevé sans accord sur le cadre financier 2028-2034 ni sur le prêt de 45 Md€",
+       "Selon Euro Integration, le Conseil européen des 17-18 déc. est reporté ; budget pluriannuel repoussé à la seconde moitié de janvier 2027",
+       "Réunion de quelques heures le soir du 16 déc., Ukraine seul point à l'ordre du jour, après un dîner avec Narendra Modi ; Zelensky non invité à la date de l'article",
+       "Friedrich Merz conditionne un accord budgétaire à la participation de tous les États membres au financement de l'Ukraine",
+       "Le cadre financier détermine aussi les financements européens de l'éducation et de la recherche (Erasmus+, Horizon Europe)"
+      ]
+     },
+     {
+      "t": "Commerce",
+      "f": [
+       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
+       "Hausse annuelle prévue de 6 %",
+       "Négociation menée par le commissaire Maroš Šefčovič"
+      ]
+     },
+     {
+      "t": "Ukraine et sécurité",
+      "f": [
+       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
+       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)",
+       "Conclusions du 16 déc. : soutien réaffirmé à l'Ukraine et garanties de sécurité « solides et crédibles »"
+      ]
+     },
+     {
+      "t": "Prêt à l'Ukraine",
+      "f": [
+       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
+       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
+       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
+       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27",
+       "10 déc. : décision sur le financement 2027 reportée au sommet européen de janvier, selon Eurointegration"
+      ]
+     },
+     {
+      "t": "Avoirs russes gelés",
+      "f": [
+       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
+       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
+       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
+       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
+       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-12",
+     "t": "Accord UE-Chine sur les hybrides.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
+     "v": "2026-10-13"
+    },
+    {
+     "d": "2026-10-16",
+     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon New Union Post, la discussion sur le cadre financier 2028-2034 pourrait être reportée à un Conseil européen de mi-janvier ; Friedrich Merz lie tout accord budgétaire à une participation de tous les États membres au financement de l'Ukraine.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Conseil européen des 17 et 18 décembre : budget 2028-2034 et prêt de 45 Md€ à l'Ukraine à l'ordre du jour.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon Euro Integration, réunion des dirigeants européens consacrée à l'Ukraine à la place du sommet des 17-18 décembre, reporté ; budget pluriannuel repoussé à la seconde moitié de janvier 2027. Issue non vérifiée.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon les conclusions du Conseil européen, les dirigeants réaffirment leur soutien politique, financier, humanitaire et militaire à l'Ukraine et évoquent des garanties de sécurité ; le financement futur reste lié au budget européen.",
+     "v": "2026-12-21"
+    }
+   ]
+  },
   {
    "id": "budget-education-superieur",
    "rubrique": "Éducation et jeunesse",
@@ -346,166 +813,6 @@
     {
      "d": "2026-12-17",
      "t": "Le ministère de l'Intérieur annonce la mobilisation de 70 000 policiers et gendarmes pour les 19 et 20 décembre (selon Euronews).",
-     "v": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "plf-2027",
-   "rubrique": "Finances publiques",
-   "titre": "Le projet de loi de finances 2027",
-   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre. Le Sénat l'examine à son tour : recettes du 20 au 29 novembre, puis dépenses du 30 novembre au 9 décembre, date du vote solennel prévu. Le PLFSS, distinct, est passé en CMP le 26 novembre. Le 9 décembre, le Premier ministre a demandé une commission mixte paritaire, réunie le jour même ; son issue n'est pas confirmée.",
-   "statut": "En cours",
-   "maj": "2026-12-20",
-   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
-   "carte": {
-    "centre": "PLF 2027",
-    "branches": [
-     {
-      "t": "Le texte",
-      "f": [
-       "Déposé le 1er octobre 2026 (projet n° 3210)",
-       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026"
-      ]
-     },
-     {
-      "t": "Le parcours à l'Assemblée",
-      "f": [
-       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
-       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
-       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
-       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
-      ]
-     },
-     {
-      "t": "Conséquence",
-      "f": [
-       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
-       "Il part au Sénat dans la version initiale du Gouvernement",
-       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
-      ]
-     },
-     {
-      "t": "Les règles du jeu",
-      "f": [
-       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
-       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
-       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
-       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
-       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
-       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
-       "Recettes examinées du 20 au 29 nov. ; dépenses (2de partie) du 30 nov. au 9 déc., vote solennel prévu le 9 déc.",
-       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
-       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
-      ]
-     },
-     {
-      "t": "Autour du budget",
-      "f": [
-       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
-       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
-       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
-       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
-       "9 déc. : commission mixte paritaire demandée par le Premier ministre et réunie le jour même ; issue non confirmée"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "La commission des finances rejette la partie recettes.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-10-27",
-     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
-     "v": "2026-10-28"
-    },
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le vote solennel prévu n'a pas lieu.",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
-     "v": "2026-11-09"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Le Sénat commence l'examen du PLF 2027.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
      "v": "2026-12-20"
     }
    ]
@@ -1193,81 +1500,6 @@
    ]
   },
   {
-   "id": "bac-controle-continu",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Lycées et bac : mesures annoncées le 7 décembre",
-   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère.",
-   "statut": "À venir",
-   "maj": "2026-12-18",
-   "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
-   "carte": {
-    "centre": "Bac et accès au supérieur",
-    "branches": [
-     {
-      "t": "L'annonce",
-      "f": [
-       "7 déc. 2026 : Sébastien Lecornu et Édouard Geffray présentent les mesures",
-       "Fait suite à plus de deux mois de mobilisation lycéenne",
-       "Réponses opérationnelles promises dès la rentrée prochaine"
-      ]
-     },
-     {
-      "t": "Organisation des lycées",
-      "f": [
-       "Plafond de 28 élèves par classe de seconde",
-       "Combinaisons de spécialités limitées à 20 par lycée à la rentrée 2027, contre 420 l'an dernier",
-       "Exceptions pour les spécialités rares (arts, langues régionales, langues anciennes)",
-       "Création d'un observatoire du bâti scolaire",
-       "Pause déjeuner d'au moins une heure garantie"
-      ]
-     },
-     {
-      "t": "Évaluation et bac",
-      "f": [
-       "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
-       "« Droit à l'erreur » promis aux élèves",
-       "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
-       "Source secondaire : à confirmer par les textes officiels"
-      ]
-     },
-     {
-      "t": "Accès au supérieur",
-      "f": [
-       "60 000 places annoncées d'ici 2028 (selon L'Étudiant)",
-       "Rappel d'une promesse de 15 000 places supplémentaires",
-       "Réforme de Parcoursup annoncée pour 2028"
-      ]
-     },
-     {
-      "t": "Mise en œuvre",
-      "f": [
-       "Distinguer annonce, texte réglementaire et moyens budgétaires",
-       "Postes et dotations horaires à traduire localement",
-       "Impact territorial pour les académies et établissements",
-       "Concertation à conclure en janvier ; mobilisation possiblement poursuivie par les organisations lycéennes et étudiantes (selon la presse)"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-07",
-     "t": "Annonce de mesures sur le bac (part réduite du contrôle continu dès la première année de lycée) et de 60 000 places dans le supérieur d'ici 2028, selon L'Étudiant.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le ministre précise les mesures sur le lycée général : 20 combinaisons de spécialités maximum à la rentrée 2027 (exceptions pour les spécialités rares), contrôle continu rééquilibré sans suppression en première, pause déjeuner d'au moins une heure ; concertation attendue en janvier (L'Étudiant, Éducation nationale).",
-     "v": "2026-12-18"
-    }
-   ]
-  },
-  {
    "id": "mouvement-lyceen",
    "rubrique": "Éducation et jeunesse",
    "titre": "Le mouvement lycéen et étudiant",
@@ -1559,170 +1791,6 @@
      "d": "2026-12-02",
      "t": "Un décret crée une délégation à l'aménagement du territoire rattachée au secrétariat général des ministères éducatifs ; missions à consulter au Journal officiel.",
      "v": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "id": "union-europeenne",
-   "rubrique": "Europe et monde",
-   "titre": "Union européenne : énergie, commerce et budget",
-   "resume": "Le Conseil européen des 15 et 16 octobre, l'accord avec la Chine sur les hybrides, les inquiétudes sur l'énergie et le financement de l'Ukraine : prêt de 90 Md€ décidé fin 2025, nouveau prêt de 45 Md€ proposé le 18 novembre. Le sommet de fin novembre s'est achevé sans accord ; selon Euro Integration, le Conseil européen des 17 et 18 décembre est reporté : les dirigeants tiennent une réunion de quelques heures le soir du 16 décembre, consacrée à la seule Ukraine, et le budget pluriannuel est repoussé à la seconde moitié de janvier 2027. Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet de janvier.",
-   "statut": "En cours",
-   "maj": "2026-12-18",
-   "enjeu": "Savoir présenter le rôle du Conseil européen (orientations, sans pouvoir législatif), la logique du cadre financier pluriannuel (qui détermine Erasmus+ et Horizon Europe) et la compétence commerciale de l'Union.",
-   "carte": {
-    "centre": "Union européenne",
-    "branches": [
-     {
-      "t": "Conseil européen (15-16 oct.)",
-      "f": [
-       "Énergie : une « réponse européenne coordonnée », avec des mesures ciblées et temporaires",
-       "Soutien à l'Ukraine",
-       "Budget de l'Union et élargissement à l'ordre du jour",
-       "Énergie : Accord Trump-Poutine sur le diesel russe : il inquiète les alliés européens",
-       "Énergie : Première livraison annoncée : 2,25 millions de barils en octobre"
-      ]
-     },
-     {
-      "t": "Sommet de décembre",
-      "f": [
-       "Le sommet de fin novembre s'était achevé sans accord sur le cadre financier 2028-2034 ni sur le prêt de 45 Md€",
-       "Selon Euro Integration, le Conseil européen des 17-18 déc. est reporté ; budget pluriannuel repoussé à la seconde moitié de janvier 2027",
-       "Réunion de quelques heures le soir du 16 déc., Ukraine seul point à l'ordre du jour, après un dîner avec Narendra Modi ; Zelensky non invité à la date de l'article",
-       "Friedrich Merz conditionne un accord budgétaire à la participation de tous les États membres au financement de l'Ukraine",
-       "Le cadre financier détermine aussi les financements européens de l'éducation et de la recherche (Erasmus+, Horizon Europe)"
-      ]
-     },
-     {
-      "t": "Commerce",
-      "f": [
-       "12 oct. : accord UE-Chine limitant à 350 000 par an les importations de véhicules hybrides chinois",
-       "Hausse annuelle prévue de 6 %",
-       "Négociation menée par le commissaire Maroš Šefčovič"
-      ]
-     },
-     {
-      "t": "Ukraine et sécurité",
-      "f": [
-       "13 nov. : Conseil européen informel à Dublin sur la place de l'Europe dans les négociations",
-       "Cinq pays européens associés aux prochains échanges (annonce d'António Costa)"
-      ]
-     },
-     {
-      "t": "Prêt à l'Ukraine",
-      "f": [
-       "18 nov. : Ursula von der Leyen propose un prêt de 45 Md€ adossé à une dette commune, versé en 2027 (Euronews)",
-       "20 Md€ d'aide financière et 25 Md€ pour l'achat d'armements",
-       "S'ajoute au prêt de 90 Md€ approuvé fin 2025 ; remboursement lié aux réparations russes (Toute l'Europe)",
-       "Avoirs russes gelés écartés (opposition de plusieurs États dont la Belgique) ; texte à négocier à 27",
-       "10 déc. : décision sur le financement 2027 reportée au sommet européen de janvier, selon Eurointegration"
-      ]
-     },
-     {
-      "t": "Avoirs russes gelés",
-      "f": [
-       "Environ 210 Md€ d'avoirs russes immobilisés dans l'UE, principalement chez Euroclear en Belgique (Toute l'Europe)",
-       "Déc. 2025 : faute d'accord sur leur utilisation, le Conseil européen débloque un prêt de 90 Md€ pour l'Ukraine",
-       "La Belgique a demandé des garanties de partage des risques ; les États membres sont divisés",
-       "L'UE a consolidé juridiquement le gel de ces avoirs ; la Russie rejette toute indemnisation",
-       "Échéance du 18 déc. 2026 évoquée, mais non confirmée par une source fiable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-12",
-     "t": "Accord UE-Chine sur les hybrides.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Inquiétude européenne sur l'accord Trump-Poutine sur le diesel.",
-     "v": "2026-10-13"
-    },
-    {
-     "d": "2026-10-16",
-     "t": "Conclusions du Conseil européen sur l'énergie et l'Ukraine.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La Commission européenne propose un prêt de 45 Md€ à l'Ukraine adossé à une dette commune (20 Md€ d'aide financière, 25 Md€ pour l'armement).",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Le financement de l'Ukraine par les avoirs russes gelés reste en débat : selon Toute l'Europe, environ 210 Md€ sont immobilisés dans l'Union et, faute d'accord sur leur usage, un prêt de 90 Md€ avait été débloqué en décembre 2025.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon New Union Post, la discussion sur le cadre financier 2028-2034 pourrait être reportée à un Conseil européen de mi-janvier ; Friedrich Merz lie tout accord budgétaire à une participation de tous les États membres au financement de l'Ukraine.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Conseil européen des 17 et 18 décembre : budget 2028-2034 et prêt de 45 Md€ à l'Ukraine à l'ordre du jour.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Selon Euro Integration, réunion des dirigeants européens consacrée à l'Ukraine à la place du sommet des 17-18 décembre, reporté ; budget pluriannuel repoussé à la seconde moitié de janvier 2027. Issue non vérifiée.",
-     "v": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "id": "campus-promoteur-sante",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Santé étudiante : le projet pilote « Campus promoteur de santé »",
-   "resume": "Huit universités sont engagées dans le projet pilote « Campus promoteur de santé », doté de 800 000 € de financements du ministère de l'Enseignement supérieur, pour intégrer les enjeux de santé dans toutes les activités des établissements.",
-   "statut": "En cours",
-   "maj": "2026-12-17",
-   "enjeu": "Illustration de la politique de santé et de vie étudiante : l'État impulse et finance une démarche, les universités autonomes la mettent en œuvre.",
-   "carte": {
-    "centre": "Campus promoteur de santé",
-    "branches": [
-     {
-      "t": "Le projet",
-      "f": [
-       "Huit universités pilotes, dans l'Hexagone et en Guyane, réparties sur sept régions académiques",
-       "Objectif : intégrer les enjeux de santé dans l'ensemble des activités des établissements"
-      ]
-     },
-     {
-      "t": "Financement",
-      "f": [
-       "800 000 € du ministère de l'Enseignement supérieur",
-       "Complément de la direction des sports au titre du volet « Campus actif »"
-      ]
-     },
-     {
-      "t": "Calendrier et cadre",
-      "f": [
-       "9 déc. 2026 : réunion nationale de lancement, démarches et programme de travail 2027",
-       "Appui sur la Charte d'Okanagan de 2015",
-       "Charte déjà signée par les universités de Bordeaux, Côte d'Azur et Clermont Auvergne"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-09",
-     "t": "Réunion nationale de lancement du projet pilote « Campus promoteur de santé », présentant les démarches et le programme de travail de 2027.",
-     "v": "2026-12-17"
     }
    ]
   },
