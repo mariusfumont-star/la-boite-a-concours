@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-21",
+ "titre": "Budget 2027 : colère des élus et saisine du Conseil constitutionnel, hébergement d'urgence et octroi de mer",
+ "chapo": "Les élus locaux dénoncent le retour du texte initial du budget 2027 par le 49.3, tandis que les sénateurs préparent une saisine du Conseil constitutionnel. Le Conseil d'État précise, dans une décision du 17 novembre 2026, les limites de l'indemnisation des collectivités qui financent l'hébergement d'urgence. Rappel de fond sur l'octroi de mer, ressource propre aux outre-mer.",
+ "chiffres": [
+  {
+   "valeur": "≈ 9 Md€",
+   "libelle": "Facture estimée pour les collectivités par l'AMF"
+  },
+  {
+   "valeur": "119",
+   "libelle": "Maires des Bouches-du-Rhône signataires d'une lettre ouverte"
+  },
+  {
+   "valeur": "836 740,58 €",
+   "libelle": "Somme réclamée à l'État par la CA du Pays basque"
+  },
+  {
+   "valeur": "550 000 €",
+   "libelle": "Seuil d'immatriculation à l'octroi de mer"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 : la colère des élus après le retour du texte initial par le 49.3",
+   "resume": "Le Bureau de l'Association des maires de France (AMF) s'est réuni le 15 décembre 2026. Ses dirigeants ont dénoncé la décision du gouvernement de rétablir, par le 49.3, la version initiale du projet de loi de finances pour 2027 et d'écarter les amendements votés au Sénat. Selon Jean-François Debat, premier vice-président délégué de l'AMF, la facture pour les collectivités atteindrait environ 9 milliards d'euros. Le texte prévoit de nouveaux prélèvements, contributions et cotisations. La commune de Lannion a voté une motion le 14 décembre, avec un impact estimé à environ 500 000 euros. Les 119 maires des Bouches-du-Rhône ont adressé une lettre ouverte au Premier ministre.",
+   "enjeu": "Un rédacteur doit savoir expliquer comment l'État associe les collectivités au redressement des comptes publics et en quoi cela pèse sur leur budget : moindre autofinancement, arbitrages sur l'investissement, recours accru à l'emprunt. Le sujet est central pour la note sur dossier consacrée aux finances locales. Reste neutre : exposez les positions de chacun sans prendre parti.",
+   "sources": [
+    {
+     "nom": "Maire-info, 16 décembre 2026",
+     "url": "https://www.maire-info.com/article.php?param=31403"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La loi de finances fixe chaque année les recettes et les dépenses de l'État. Elle détermine aussi les concours financiers aux collectivités (dotations, compensations) et leur contribution à l'effort de redressement. Pour 2027, le texte initial du gouvernement a été rétabli en nouvelle lecture par l'article 49, alinéa 3, de la Constitution, ce qui écarte les amendements du Sénat. Les associations d'élus contestent l'ampleur de l'effort demandé.",
+    "acteurs": [
+     "Gouvernement : élabore le projet de loi de finances et engage sa responsabilité par le 49.3",
+     "AMF : association représentant les maires, qui défend les intérêts des communes",
+     "Parlement (Assemblée nationale, Sénat) : examine et vote le budget",
+     "Conseil constitutionnel : contrôle la conformité de la loi à la Constitution",
+     "Communes et intercommunalités : subissent les prélèvements et ajustent leur budget"
+    ],
+    "notions": [
+     {
+      "terme": "Loi de finances",
+      "def": "Loi qui prévoit et autorise, pour une année, les ressources et les charges de l'État."
+     },
+     {
+      "terme": "Article 49, alinéa 3",
+      "def": "Procédure par laquelle le Premier ministre engage la responsabilité du Gouvernement sur un texte, adopté sauf motion de censure."
+     },
+     {
+      "terme": "Dotations de l'État",
+      "def": "Concours financiers versés aux collectivités, dont la dotation globale de fonctionnement (DGF)."
+     },
+     {
+      "terme": "Autofinancement",
+      "def": "Part de l'épargne qui finance les investissements sans recourir à l'emprunt."
+     }
+    ],
+    "analyse": "Moins de recettes ou davantage de prélèvements réduisent la capacité d'épargne des collectivités. Les services financiers doivent préparer des budgets prudents, hiérarchiser les investissements et expliquer les choix aux élus. Pour les usagers, les effets possibles portent sur le rythme des travaux et le niveau de certains services.",
+    "situation": {
+     "cas": "Rédacteur au service des finances d'une commune de Guadeloupe, vous préparez le budget 2027 alors que la loi de finances n'est pas encore promulguée.",
+     "demarche": [
+      "Recenser les recettes dépendant de l'État (DGF, compensations, FCTVA)",
+      "Établir des hypothèses prudentes et les chiffrer",
+      "Mesurer l'effet sur l'épargne et les projets d'investissement",
+      "Rédiger une note d'aide à la décision pour l'élu et le directeur général des services",
+      "Prévoir un ajustement par décision modificative une fois la loi publiée"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que la loi de finances et que contient-elle pour les collectivités ?",
+     "Comment une commune peut-elle voter son budget avant la promulgation de la loi de finances ?",
+     "Que signifie l'autonomie financière des collectivités ?"
+    ],
+    "themes": [
+     "T05",
+     "T06"
+    ]
+   }
+  },
+  {
+   "theme": "Institutions",
+   "titre": "Loi de finances 2027 : les sénateurs s'apprêtent à saisir le Conseil constitutionnel",
+   "resume": "Selon Public Sénat (17 décembre 2026), la majorité sénatoriale s'apprête à contester plusieurs mesures du budget devant le Conseil constitutionnel. Sont visés le plafonnement de l'exonération des indemnités de rupture de contrat (seuil de 48 060 euros), la réforme des locations meublées et la résiliation anticipée de contrats de soutien au photovoltaïque conclus entre 2006 et 2010. Des articles « cavaliers » sont aussi mis en cause, au regard de la règle de l'entonnoir. Le gouvernement a opéré plus de 200 modifications en nouvelle lecture. Sébastien Lecornu a justifié l'écriture du texte par un avis du Conseil d'État.",
+   "enjeu": "Retenez le rôle du Conseil constitutionnel dans la procédure budgétaire : il vérifie la conformité des lois à la Constitution et peut censurer les « cavaliers ». C'est une question classique de culture institutionnelle, utile pour l'entretien et pour comprendre pourquoi la date de promulgation conditionne les budgets locaux.",
+   "sources": [
+    {
+     "nom": "Public Sénat, 17 décembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Droit public",
+   "titre": "Hébergement d'urgence : le Conseil d'État ferme l'indemnisation fondée sur la seule carence de l'État",
+   "resume": "Dans une décision du 17 novembre 2026 (n° 503471, publiée au recueil Lebon), le Conseil d'État a censuré un arrêt de la cour administrative d'appel de Bordeaux. La communauté d'agglomération du Pays basque réclamait à l'État 836 740,58 euros pour l'accueil d'urgence de migrants sans abri en 2018. Selon l'analyse publiée le 11 décembre 2026 par le cabinet Landot et associés, le Conseil d'État rappelle que l'hébergement d'urgence relève en principe de l'État. Il admet qu'une collectivité agisse au titre de sa compétence d'action sociale facultative, mais en déduit que les charges ainsi assumées ne constituent pas un préjudice causé par une carence de l'État.",
+   "enjeu": "Cette décision illustre la répartition des compétences entre l'État et les collectivités en matière d'action sociale et la notion de clause de compétence facultative. Elle est utile pour une note sur les moyens d'action des collectivités ou pour l'option action sanitaire et sociale. Une collectivité qui agit hors de ses compétences obligatoires doit anticiper son financement.",
+   "sources": [
+    {
+     "nom": "Landot et associés, 11 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/11/hebergement-durgence-departements-metropoles-et-ccas-peuvent-ils-se-retourner-contre-letat-video-et-article/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "L'octroi de mer : une taxe propre aux départements d'outre-mer",
+   "resume": "L'octroi de mer est une imposition spécifique aux départements d'outre-mer, perçue depuis 1670 en Martinique selon la direction générale des douanes. Elle concerne la Guadeloupe, la Guyane, la Martinique, Mayotte et La Réunion. Elle s'applique aux importations de biens et aux livraisons de biens produits localement par des assujettis, mais pas aux services. L'immatriculation est obligatoire à partir de 550 000 euros de chiffre d'affaires de production. Les taux sont fixés par délibération des conseils régionaux, qui peuvent aussi décider certaines exonérations facultatives. Le cadre légal est la loi du 2 juillet 2004, modifiée par la loi du 29 juin 2015.",
+   "enjeu": "L'octroi de mer est une ressource clé des collectivités ultramarines et un classique des sujets sur la Guadeloupe. Sachez le définir, citer ses redevables et expliquer pourquoi il distingue produits importés et produits locaux. Il peut nourrir une question de finances locales ou d'intervention économique.",
+   "sources": [
+    {
+     "nom": "Direction générale des douanes, consulté le 21 décembre 2026",
+     "url": "https://www.douane.gouv.fr/fiche/fiscalite-douaniere-dans-les-departements-doutre-mer"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Rédacteur au service des finances d'une commune de Guadeloupe, vous apprenez que la loi de finances 2027 est contestée devant le Conseil constitutionnel alors que le budget primitif doit être préparé. Comment informez-vous votre direction et organisez-vous votre travail ?",
+ "genere": "2026-12-21T07:45:00+01:00"
+}
