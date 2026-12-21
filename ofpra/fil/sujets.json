@@ -1,6 +1,382 @@
 {
- "derniere_veille": "2026-12-20",
+ "derniere_veille": "2026-12-21",
  "sujets": [
+  {
+   "id": "convention-geneve-1951",
+   "rubrique": "Asile et protection",
+   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
+   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967.",
+   "statut": "Rappels",
+   "maj": "2026-12-21",
+   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
+   "carte": {
+    "centre": "Convention de Genève de 1951",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Convention du 28 juillet 1951 relative au statut des réfugiés",
+       "Complétée par le protocole de New York de 1967"
+      ]
+     },
+     {
+      "t": "Notions clés",
+      "f": [
+       "Définition du réfugié : crainte fondée de persécution",
+       "Principe de non-refoulement",
+       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
+      ]
+     },
+     {
+      "t": "Réfugié ou protection subsidiaire",
+      "f": [
+       "L'OFPRA examine d'abord le statut de réfugié, puis la protection subsidiaire si le statut ne peut être accordé",
+       "Réfugié : carte de résident de dix ans ; protection subsidiaire : carte de séjour pluriannuelle",
+       "Titre de séjour et titre de voyage à demander dans les deux cas",
+       "Rejet : recours devant la CNDA dans un délai d'un mois après notification ; droit de travailler pendant l'instruction"
+      ]
+     },
+     {
+      "t": "Actualité des 75 ans",
+      "f": [
+       "Prix Nansen du HCR, créé en 1954",
+       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
+       "Remise prévue le 8 décembre 2026 à Genève"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Rappel (Service-public.gouv.fr) : l'OFPRA examine le statut de réfugié avant la protection subsidiaire ; les titres de séjour diffèrent et le recours devant la CNDA s'exerce dans un mois.",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (16 décembre), l'UE a enregistré 37 035 premières demandes d'asile en septembre 2026 (-37 % sur un an), dont 10 255 en France, et rendu 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; la France accorde le plus de protections (16 075). Au premier semestre, l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ (-17 %), dont 69 000 en France.",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
+      ]
+     },
+     {
+      "t": "Pays et nationalités (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
+      ]
+     },
+     {
+      "t": "Décisions du 3e trimestre 2026",
+      "f": [
+       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
+       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
+       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
+       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
+     "v": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "dgafp-reorganisation-rh-etat",
+   "rubrique": "Fonction publique et État",
+   "titre": "DGAFP : nouvelle organisation des ressources humaines de l'État",
+   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié le 1er décembre, réorganise au 1er janvier 2027 la direction générale de l'administration et de la fonction publique, avec une direction de la fonction publique et une direction des ressources humaines de l'État qui fixe les orientations du corps des attachés. Il crée aussi un collège des employeurs publics ; un arrêté du même jour précise l'organisation de la DGAFP.",
+   "statut": "À venir",
+   "maj": "2026-12-21",
+   "enjeu": "Un candidat attaché doit savoir qui pilote son futur corps et distinguer ce pilotage interministériel de la gestion assurée par l'administration d'emploi.",
+   "carte": {
+    "centre": "Réorganisation de la DGAFP",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel le 1er décembre",
+       "Entrée en vigueur le 1er janvier 2027 ; remplace un décret du 22 décembre 2016",
+       "Un arrêté du même jour précise l'organisation de la DGAFP"
+      ]
+     },
+     {
+      "t": "Deux directions",
+      "f": [
+       "Direction de la fonction publique, compétente pour les trois versants",
+       "Direction des ressources humaines de l'État"
+      ]
+     },
+     {
+      "t": "Ressources humaines de l'État",
+      "f": [
+       "Coordonne recrutement, mobilité, parcours et pratiques managériales",
+       "Définit avec la direction du budget la politique salariale de l'État",
+       "Gère le corps des administrateurs de l'État et fixe les orientations pour celui des attachés"
+      ]
+     },
+     {
+      "t": "Pilotage",
+      "f": [
+       "Stratégie interministérielle des ressources humaines arrêtée tous les cinq ans par le Premier ministre",
+       "Plateformes régionales d'appui placées sous l'autorité des préfets de région",
+       "Collège des employeurs publics créé par le décret"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer pilotage interministériel du corps et gestion par l'administration d'emploi",
+       "À l'oral : mobilité, parcours professionnels, attractivité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Signature du décret n° 2026-1107 réorganisant la DGAFP.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Un arrêté du même jour précise l'organisation de la DGAFP ; le décret crée un collège des employeurs publics.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Publication du décret au Journal officiel.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur prévue de la nouvelle organisation.",
+     "v": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones et demandé d'étendre l'embargo sur les armes, limité au Darfour. Le 17 décembre, le Secrétaire général de l'ONU, António Guterres, s'est dit très préoccupé par la détérioration de la sécurité et craint une escalade régionale dans la Corne de l'Afrique. Le 19 décembre, des agences de l'ONU et des ONG ont lancé un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans le Nil Bleu. Selon l'ONU (3 décembre), la guerre a déplacé environ 14 millions de personnes depuis 2023.",
+   "statut": "En cours",
+   "maj": "2026-12-21",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
+       "Appel de l'ONU pour 2027 : 3,3 milliards de dollars ; appel conjoint ONU-ONG du 19 décembre : 1,35 milliard pour 3,7 millions de personnes (Darfour, Kordofan, Nil Bleu), sans montant promis à ce stade",
+       "Malnutrition infantile au-dessus des seuils d'urgence dans près de la moitié des zones évaluées ; sécheresse décrite comme l'une des pires depuis près de quatre décennies",
+       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU) ; ONU (3 décembre 2026) : environ 14 millions de personnes déplacées depuis 2023, périmètres distincts"
+      ]
+     },
+     {
+      "t": "État du Nil-Bleu",
+      "f": [
+       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
+       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
+       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
+       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
+       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
+      ]
+     },
+     {
+      "t": "Bilan civil et Kordofan",
+      "f": [
+       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
+       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
+       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
+       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
+       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Médiations et diplomatie",
+      "f": [
+       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
+       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
+       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent",
+       "17 décembre : Guterres craint une escalade régionale, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
+       "Examiner la région d'origine, le trajet de retour et la date de la décision",
+       "Chiffres divergents : citer la source, la période et le périmètre de chacun ; une situation humanitaire grave ne fonde pas à elle seule une protection individuelle",
+       "Retenir l'effet régional : déplacements vers les pays voisins, pression sur l'aide humanitaire ; ne pas extrapoler un chiffre global à un cas individuel"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "L'ONU indique que la guerre, commencée en 2023, a déplacé environ 14 millions de personnes et que plus de 19 millions sont en insécurité alimentaire aiguë.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "António Guterres se dit très préoccupé par la détérioration de la sécurité au Soudan et craint une escalade régionale du conflit, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info).",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Des agences de l'ONU et des ONG internationales lancent un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans l'État du Nil Bleu.",
+     "v": "2026-12-21"
+    }
+   ]
+  },
   {
    "id": "afghanistan",
    "rubrique": "Pays d'origine et géopolitique",
@@ -760,165 +1136,6 @@
    ]
   },
   {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones et demandé d'étendre l'embargo sur les armes, limité au Darfour. Le 17 décembre, le Secrétaire général de l'ONU, António Guterres, s'est dit très préoccupé par la détérioration de la sécurité et craint une escalade régionale dans la Corne de l'Afrique. Selon l'ONU (3 décembre), la guerre a déplacé environ 14 millions de personnes depuis 2023.",
-   "statut": "En cours",
-   "maj": "2026-12-18",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit et crise humanitaire",
-      "f": [
-       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
-       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
-       "Appel humanitaire de l'ONU pour 2027 : 3,3 milliards de dollars pour le Soudan",
-       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU)",
-       "MSF (citant l'OIM) : plus de 443 000 personnes déracinées dans l'État du Nil Bleu (périmètre distinct des chiffres OIM ci-dessus)",
-       "ONU (3 décembre 2026) : environ 14 millions de personnes déplacées depuis 2023 (périmètre distinct des chiffres de fin octobre ci-dessus)"
-      ]
-     },
-     {
-      "t": "État du Nil-Bleu",
-      "f": [
-       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
-       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre (selon Darfur24)",
-       "Emergency Lawyers : au moins 200 000 personnes en fuite en quelques jours, autre périmètre de mesure",
-       "OIM : d'environ 120 000 déplacés mi-octobre à plus de 257 000 au 25 novembre",
-       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent"
-      ]
-     },
-     {
-      "t": "Bilan civil et Kordofan",
-      "f": [
-       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
-       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
-       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
-       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
-       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Médiations et diplomatie",
-      "f": [
-       "24 novembre 2026 : Abiy Ahmed propose un dialogue national inclusif à Addis-Abeba",
-       "Le gouvernement lié à l'armée (Abdel Fattah al-Burhan) rejette l'offre, l'administration soutenue par les FSR l'accueille",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
-       "2 décembre : les Émirats arabes unis quittent le « Quad » (avec États-Unis, Arabie saoudite, Égypte)",
-       "Motif : absence de consensus sur les priorités ; Khartoum les accuse de soutenir les FSR, ils démentent",
-       "17 décembre : Guterres craint une escalade régionale, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
-       "Examiner la région d'origine, le trajet de retour et la date de la décision",
-       "Chiffres divergents : citer la source, la période et le périmètre de chacun",
-       "Retenir l'effet régional : déplacements vers les pays voisins, pression sur l'aide humanitaire ; ne pas extrapoler un chiffre global à un cas individuel"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "L'ONU indique que la guerre, commencée en 2023, a déplacé environ 14 millions de personnes et que plus de 19 millions sont en insécurité alimentaire aiguë.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "António Guterres se dit très préoccupé par la détérioration de la sécurité au Soudan et craint une escalade régionale du conflit, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info).",
-     "v": "2026-12-18"
-    }
-   ]
-  },
-  {
    "id": "convention-ofii-ofpra-victimes-violences",
    "rubrique": "Asile et protection",
    "titre": "Vulnérabilité dans la demande d'asile : charte OFPRA-OFII et mineurs non accompagnés",
@@ -1011,81 +1228,6 @@
      "d": "2026-11-30",
      "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
      "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
-   "resume": "Selon Eurostat (16 décembre), l'UE a enregistré 37 035 premières demandes d'asile en septembre 2026 (-37 % sur un an, +7 % sur août), dont 10 255 en France, premier pays de destination. Au premier semestre, l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ (-17 %), dont 69 000 en France.",
-   "statut": "En cours",
-   "maj": "2026-12-17",
-   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions.",
-   "carte": {
-    "centre": "Demande d'asile dans l'UE en 2026",
-    "branches": [
-     {
-      "t": "Premier semestre (UE+)",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
-      ]
-     },
-     {
-      "t": "Pays de demande (1er semestre)",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total",
-       "Italie : 66 000",
-       "Espagne : 55 000 et Allemagne : 55 000"
-      ]
-     },
-     {
-      "t": "Nationalités (1er semestre)",
-      "f": [
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Septembre 2026 (Eurostat)",
-      "f": [
-       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
-       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
-       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870",
-       "3e trimestre : 33 % de décisions positives sur 160 970 décisions de première instance"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
-       "UE+ : 27 États membres, Norvège et Suisse",
-       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
-     "v": "2026-12-17"
     }
    ]
   },
@@ -1526,50 +1668,6 @@
      "d": "2026-12-11",
      "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
      "v": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "convention-geneve-1951",
-   "rubrique": "Asile et protection",
-   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
-   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967.",
-   "statut": "Rappels",
-   "maj": "2026-12-13",
-   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
-   "carte": {
-    "centre": "Convention de Genève de 1951",
-    "branches": [
-     {
-      "t": "Texte",
-      "f": [
-       "Convention du 28 juillet 1951 relative au statut des réfugiés",
-       "Complétée par le protocole de New York de 1967"
-      ]
-     },
-     {
-      "t": "Notions clés",
-      "f": [
-       "Définition du réfugié : crainte fondée de persécution",
-       "Principe de non-refoulement",
-       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
-      ]
-     },
-     {
-      "t": "Actualité des 75 ans",
-      "f": [
-       "Prix Nansen du HCR, créé en 1954",
-       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
-       "Remise prévue le 8 décembre 2026 à Genève"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-03",
-     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
-     "v": "2026-12-13"
     }
    ]
   },
@@ -2393,73 +2491,6 @@
     {
      "d": "2026-12-04",
      "t": "La CNDA met en ligne la décision.",
-     "v": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "id": "dgafp-reorganisation-rh-etat",
-   "rubrique": "Fonction publique et État",
-   "titre": "DGAFP : nouvelle organisation des ressources humaines de l'État",
-   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié le 1er décembre, réorganise au 1er janvier 2027 la direction générale de l'administration et de la fonction publique, avec notamment une direction des ressources humaines de l'État qui orientera le corps des attachés.",
-   "statut": "À venir",
-   "maj": "2026-12-08",
-   "enjeu": "Un candidat attaché doit savoir qui pilote son futur corps et distinguer ce pilotage interministériel de la gestion assurée par l'administration d'emploi.",
-   "carte": {
-    "centre": "Réorganisation de la DGAFP",
-    "branches": [
-     {
-      "t": "Texte",
-      "f": [
-       "Décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel le 1er décembre",
-       "Entrée en vigueur le 1er janvier 2027 ; remplace un décret du 22 décembre 2016"
-      ]
-     },
-     {
-      "t": "Deux directions",
-      "f": [
-       "Direction de la fonction publique, compétente pour les trois versants",
-       "Direction des ressources humaines de l'État"
-      ]
-     },
-     {
-      "t": "Ressources humaines de l'État",
-      "f": [
-       "Coordonne recrutement, mobilité, parcours et pratiques managériales",
-       "Définit avec la direction du budget la politique salariale de l'État",
-       "Gère le corps des administrateurs de l'État et fixe les orientations pour celui des attachés"
-      ]
-     },
-     {
-      "t": "Pilotage",
-      "f": [
-       "Stratégie interministérielle des ressources humaines arrêtée tous les cinq ans par le Premier ministre",
-       "Plateformes régionales d'appui placées sous l'autorité des préfets de région"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer pilotage interministériel du corps et gestion par l'administration d'emploi",
-       "À l'oral : mobilité, parcours professionnels, attractivité"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Signature du décret n° 2026-1107 réorganisant la DGAFP.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Publication du décret au Journal officiel.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2027-01-01",
-     "t": "Entrée en vigueur prévue de la nouvelle organisation.",
      "v": "2026-12-08"
     }
    ]
