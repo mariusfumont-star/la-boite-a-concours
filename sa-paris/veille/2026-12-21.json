@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-21",
+ "titre": "Budget 2027 de l'État adopté et un effort maintenu pour les collectivités, 300 personnes mises à l'abri par la Ville de Paris, rappel sur le contrôle du Conseil constitutionnel, pont de Kertch frappé avant les trêves et explosion mortelle près de Téhéran",
+ "chapo": "Le budget de l'État pour 2027 a été définitivement adopté le 18 décembre, après sept recours à l'article 49.3, et plusieurs saisines du Conseil constitutionnel sont annoncées. Le texte maintient un effort important demandé aux collectivités, dont la Ville de Paris. À Paris, la municipalité a transformé la Halle des Blancs-Manteaux en hébergement d'urgence pour environ 220 personnes ; à l'international, l'Ukraine a de nouveau frappé le pont de Crimée et une explosion a tué deux spécialistes près de Téhéran.",
+ "chiffres": [
+  {
+   "valeur": "7",
+   "libelle": "recours à l'article 49.3 pour faire adopter le budget 2027 de l'État"
+  },
+  {
+   "valeur": "2,4 Md€",
+   "libelle": "contribution progressive à l'effort budgétaire (CPEB) demandée aux collectivités en 2027"
+  },
+  {
+   "valeur": "5,938 Md€",
+   "libelle": "montant du fonds de compensation pour la TVA (FCTVA) prévu en 2027"
+  },
+  {
+   "valeur": "300",
+   "libelle": "personnes mises à l'abri par la Ville de Paris le 16 décembre, dont environ 220 à la Halle des Blancs-Manteaux"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "Budget 2027 de l'État définitivement adopté : l'effort demandé aux collectivités est maintenu",
+   "resume": "Le projet de loi de finances (PLF) pour 2027 a été définitivement adopté le vendredi 18 décembre 2026, sans vote des députés sur le texte. Le Gouvernement de Sébastien Lecornu a engagé sa responsabilité à sept reprises au titre de l'article 49.3 de la Constitution, et les motions de censure ont été rejetées. Pour les collectivités, le texte rétablit la contribution progressive à l'effort budgétaire (CPEB) à 2,4 milliards d'euros, contre 1,5 milliard dans la version du Sénat, selon la Banque des Territoires. Le fonds de compensation pour la TVA (FCTVA) est fixé à 5,938 milliards d'euros en 2027, soit environ 2 milliards de moins que dans le texte sénatorial. Les associations d'élus et le Sénat se sont dits « trahis » par ces arbitrages. La loi doit encore passer devant le Conseil constitutionnel avant sa promulgation.",
+   "enjeu": "Ces mesures pèsent directement sur les marges de manœuvre de la Ville de Paris, qui vient d'adopter son propre budget 2027. Un secrétaire administratif doit savoir que le budget local dépend en partie des décisions de l'État (dotations, prélèvements, FCTVA) et que ces décisions peuvent obliger à revoir des prévisions en cours d'année.",
+   "sources": [
+    {
+     "nom": "NosParlementaires, décembre 2026",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    },
+    {
+     "nom": "Banque des Territoires (Localtis), décembre 2026",
+     "url": "https://www.banquedesterritoires.fr/budget-2027-dans-la-derniere-ligne-droite-le-gouvernement-fixe-un-effort-eleve-pour-les"
+    },
+    {
+     "nom": "Maire-info, décembre 2026",
+     "url": "https://www.maire-info.com/imprimer2.php?param=31398"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque année, la loi de finances fixe les recettes et les dépenses de l'État, mais aussi les concours financiers aux collectivités territoriales. Depuis 2025, l'État demande aux collectivités de participer au redressement des comptes publics par des prélèvements sur leurs recettes. Pour 2027, le Gouvernement a remplacé le dispositif de lissage conjoncturel (DILICO) par une contribution progressive à l'effort budgétaire (CPEB) et a réduit le FCTVA. Faute de majorité à l'Assemblée nationale, le texte a été adopté par l'article 49.3, et le Sénat a vu une partie de ses modifications écartées.",
+    "acteurs": [
+     "Gouvernement (Premier ministre Sébastien Lecornu) : auteur du projet et de l'engagement de responsabilité (49.3)",
+     "Assemblée nationale : peut renverser le Gouvernement par une motion de censure",
+     "Sénat : représentant des collectivités, a voté une version plus favorable aux collectivités",
+     "Associations d'élus (AMF, Départements de France, Régions de France) : contestent l'ampleur de l'effort",
+     "Conseil constitutionnel : contrôle la conformité de la loi avant promulgation"
+    ],
+    "notions": [
+     {
+      "terme": "Article 49.3",
+      "def": "Procédure qui permet au Premier ministre d'engager la responsabilité du Gouvernement sur un texte ; celui-ci est considéré comme adopté sauf si une motion de censure est votée."
+     },
+     {
+      "terme": "FCTVA",
+      "def": "Fonds de compensation pour la TVA : il rembourse aux collectivités une partie de la TVA payée sur leurs dépenses d'investissement."
+     },
+     {
+      "terme": "Péréquation",
+      "def": "Mécanisme de redistribution des ressources entre collectivités pour réduire les inégalités de richesse."
+     },
+     {
+      "terme": "Libre administration",
+      "def": "Principe constitutionnel (article 72) selon lequel les collectivités s'administrent librement par des conseils élus, dans les conditions prévues par la loi."
+     }
+    ],
+    "analyse": "Pour un encadrant intermédiaire, ces décisions se traduisent par des budgets de service plus contraints et une exigence accrue de priorisation. La baisse du FCTVA renchérit indirectement les investissements (équipements, travaux), ce qui peut décaler des projets. Il faut savoir expliquer aux agents et aux usagers que certains arbitrages relèvent de l'État et non de la seule Ville. La rigueur dans le suivi des crédits et la justification des dépenses devient un enjeu quotidien.",
+    "situation": {
+     "cas": "Secrétaire administratif à la direction des affaires culturelles, votre chef de bureau vous indique qu'une enveloppe de travaux prévue en 2027 pourrait être réduite à la suite de la loi de finances. Il vous demande une note sur les conséquences pour les établissements de votre secteur.",
+     "demarche": [
+      "Recenser les opérations prévues en 2027 et leur état d'avancement (engagées ou non)",
+      "Classer les opérations selon l'urgence (sécurité, accessibilité, obligations légales) et l'impact pour les usagers",
+      "Chiffrer plusieurs scénarios de réduction avec les services financiers",
+      "Rédiger une note synthétique avec des propositions de report ou d'étalement",
+      "Prévoir l'information des établissements concernés une fois l'arbitrage rendu"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que l'article 49.3 et pourquoi est-il souvent utilisé pour les lois de finances ?",
+     "Comment l'État peut-il influer sur les finances de la Ville de Paris ?",
+     "Que signifie le principe d'autonomie financière des collectivités ?"
+    ],
+    "themes": [
+     "T06",
+     "T14",
+     "T12"
+    ]
+   }
+  },
+  {
+   "theme": "Solidarités",
+   "titre": "Hébergement d'urgence : la Ville de Paris met 300 personnes à l'abri et ouvre la Halle des Blancs-Manteaux",
+   "resume": "Le mercredi 16 décembre 2026, la Ville de Paris a mis à l'abri près de 300 personnes, essentiellement des familles migrantes avec de nombreux enfants en bas âge, après une brève occupation du parvis de l'Hôtel de Ville. Environ 220 d'entre elles ont été installées à la Halle des Blancs-Manteaux, dans le Marais, transformée provisoirement en lieu d'hébergement d'urgence. La Ville indique que les places déjà ouvertes étaient saturées et que les personnes y resteront jusqu'à ce qu'une solution pérenne leur soit proposée. La programmation culturelle de la halle a été annulée. Il s'agit de la huitième opération de ce type depuis avril 2026. Le 7 décembre, le maire Emmanuel Grégoire avait présenté un plan visant 4 000 places, dont 1 800 déjà ouvertes à cette date.",
+   "enjeu": "L'hébergement d'urgence est une compétence de l'État, mais la Ville intervient au titre de la solidarité et de l'ordre public. Le sujet illustre la mobilisation de locaux municipaux, la coordination avec la Protection civile et les associations, et les arbitrages entre usages d'un équipement.",
+   "sources": [
+    {
+     "nom": "Ville de Paris (paris.fr), décembre 2026",
+     "url": "https://www.paris.fr/pages/hebergement-d-urgence-paris-met-300-personnes-a-l-abri-et-ouvre-la-halle-des-blancs-manteaux-37729"
+    },
+    {
+     "nom": "franceinfo, décembre 2026",
+     "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/la-mairie-de-paris-heberge-en-urgence-plus-de-200-sans-abri-a-la-halle-des-blancs-manteaux_8332926.html"
+    },
+    {
+     "nom": "Ouest-France, 16 décembre 2026",
+     "url": "https://www.ouest-france.fr/societe/logement/la-ville-de-paris-met-a-labri-pres-de-300-personnes-dont-de-nombreux-enfants-apres-une-breve-occupation-du-parvis-de-lhotel-de-ville-a60bad2e-f9ad-11f1-bc35-f5b0b2963f67"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Le contrôle de constitutionnalité a priori : ce qui se passe entre le vote d'une loi et sa promulgation",
+   "resume": "Après l'adoption définitive du budget 2027 le 18 décembre, le Premier ministre Sébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel. Les députés du groupe Ensemble pour la République (EPR) et la majorité sénatoriale ont aussi annoncé des saisines. Les mesures contestées portent notamment sur des dispositions fiscales jugées rétroactives et sur la résiliation de contrats de soutien au photovoltaïque. Le Conseil dispose d'un mois pour statuer, ramené à huit jours en cas d'urgence demandée par le Gouvernement, et sa saisine suspend le délai de promulgation. Si la loi ne peut être promulguée avant le 31 décembre, une loi spéciale permettrait de continuer à percevoir les impôts, comme fin 2024 et fin 2025.",
+   "enjeu": "Le jury peut interroger sur la hiérarchie des normes et le rôle du juge constitutionnel. Il faut savoir distinguer le contrôle a priori (avant promulgation) de la question prioritaire de constitutionnalité (QPC, après) et comprendre les effets d'une censure partielle.",
+   "sources": [
+    {
+     "nom": "NosParlementaires, décembre 2026",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+    },
+    {
+     "nom": "Public Sénat, décembre 2026",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
+    },
+    {
+     "nom": "franceinfo, décembre 2026",
+     "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : nouvelle attaque contre le pont de Crimée et frappes meurtrières à Zaporijjia avant les trêves de fin d'année",
+   "resume": "Le 20 décembre 2026, l'Ukraine a de nouveau attaqué le pont de Kertch, qui relie la Crimée annexée à la Russie, pour la deuxième fois en quelques jours. Le responsable installé par Moscou en Crimée, Sergueï Aksionov, a affirmé que plus de 200 drones et missiles avaient été tirés et que la circulation avait été suspendue. Selon le président Volodymyr Zelensky, des frappes russes sur Zaporijjia ont fait quatre morts et 65 blessés ; une sous-station électrique endommagée a privé d'électricité environ 40 000 foyers. Ces combats interviennent alors que des trêves ont été convenues autour de Noël, du Nouvel An et du Noël orthodoxe, entre le 24 décembre et le 8 janvier, après des échanges avec le président américain Donald Trump. Selon NBC News, l'attaque contre le pont n'a pas conduit la Russie à se retirer de cet accord.",
+   "enjeu": "La guerre en Ukraine reste un sujet majeur de culture générale : soutien européen, accueil de déplacés ukrainiens en France, prix de l'énergie. Pour l'oral, il faut savoir présenter de façon neutre l'état du conflit et les efforts diplomatiques en cours.",
+   "sources": [
+    {
+     "nom": "France 24, 20 décembre 2026",
+     "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
+    },
+    {
+     "nom": "NBC News, 20 décembre 2026",
+     "url": "https://www.nbcnews.com/world/russia/russia-ukraine-war-putin-crimea-kerch-bridge-attack-ceasefires-rcna615307"
+    },
+    {
+     "nom": "The Spokesman-Review (AP), 20 décembre 2026",
+     "url": "https://www.spokesman.com/stories/2026/dec/20/ukraine-attacks-key-crimean-bridge-for-second-time/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Iran : une explosion tue deux spécialistes près de Téhéran, les autorités évoquent un assassinat ciblé",
+   "resume": "Le dimanche 20 décembre 2026, vers 8 h 30 heure locale, une explosion visant un véhicule a tué deux hommes à Safadasht, à l'ouest de Téhéran. Selon l'agence iranienne Tasnim, les victimes sont un « expert senior » d'une entreprise de l'économie du savoir et son chauffeur. Des médias iraniens et israéliens ont présenté l'attaque comme un assassinat ciblé lié à des programmes stratégiques, mais les autorités n'ont pas officiellement donné l'identité des victimes. Le lien avec le programme nucléaire n'est pas confirmé par Téhéran, et un responsable local a mis en doute la thèse de l'assassinat. L'événement intervient dans un contexte de fortes tensions entre l'Iran, les États-Unis et Israël.",
+   "enjeu": "Les tensions autour de l'Iran pèsent sur la sécurité régionale, sur le trafic maritime dans le golfe Persique et donc sur les prix de l'énergie en France. Il faut savoir distinguer les faits établis des accusations non confirmées.",
+   "sources": [
+    {
+     "nom": "The Times of Israel, 20 décembre 2026",
+     "url": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
+    },
+    {
+     "nom": "Rudaw, 20 décembre 2026",
+     "url": "https://rudaw.net/english/categories/iran/1080689/two-scientists-killed-in-car-explosion-near-tehran-iranian-media"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "L'État vient d'adopter une loi de finances qui réduit certaines ressources des collectivités, alors que la Ville mobilise ses équipements pour l'hébergement d'urgence. Secrétaire administratif, comment expliqueriez-vous à votre équipe la répartition des compétences entre l'État et la Ville, et comment organiseriez-vous votre service face à des moyens plus contraints ?",
+ "genere": "2026-12-21T06:55:43+01:00"
+}
