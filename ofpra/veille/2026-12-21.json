@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-21",
+ "titre": "Asile dans l'UE : 33 % de décisions positives au T3 ; nouveau décret DGAFP ; Soudan : appel de 1,35 milliard de dollars",
+ "chapo": "Eurostat publie les décisions d'asile du troisième trimestre 2026 : un tiers sont positives, et la France accorde le plus de protections. Un décret du 27 novembre redéfinit la DGAFP, dont la direction des ressources humaines de l'État fixe les orientations du corps des attachés. Au Soudan, des agences de l'ONU et des ONG demandent 1,35 milliard de dollars contre la faim en 2027.",
+ "chiffres": [
+  {
+   "valeur": "160 970",
+   "libelle": "décisions de première instance dans l'UE au troisième trimestre 2026 (Eurostat)"
+  },
+  {
+   "valeur": "33 %",
+   "libelle": "part de décisions positives au troisième trimestre 2026"
+  },
+  {
+   "valeur": "16 075",
+   "libelle": "protections accordées par la France au troisième trimestre 2026"
+  },
+  {
+   "valeur": "1,35 milliard de dollars",
+   "libelle": "appel pour le Soudan, 19 décembre 2026"
+  },
+  {
+   "valeur": "3,7 millions",
+   "libelle": "personnes visées par cet appel au Soudan"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Asile et protection",
+   "titre": "Eurostat : 33 % de décisions positives au troisième trimestre 2026, la France première pour les protections accordées",
+   "resume": "Eurostat a publié le 16 décembre 2026 les décisions de première instance sur l'asile dans l'Union européenne pour le troisième trimestre 2026 (juillet à septembre). Il y a eu 160 970 décisions, soit 23 % de moins qu'un an plus tôt (209 950) et 11 % de moins qu'au deuxième trimestre (181 045). Environ un tiers sont positives (52 855), soit 33 %, ce qui signifie que deux demandes sur trois ont été rejetées en première instance. La France accorde le plus grand nombre de protections (16 075), devant l'Italie (10 920) et l'Allemagne (10 275). Les principales nationalités protégées sont les Afghans (8 520), les Syriens (4 505) et les Haïtiens (3 380). Pour septembre, 37 035 premières demandes ont été enregistrées dans l'Union (-37 % sur un an), dont 10 255 en France.",
+   "enjeu": "Retenez qu'un taux de protection se calcule sur les décisions de première instance et varie fortement selon la nationalité : ne comparez jamais deux pays sans préciser le périmètre. Pour une note, distinguez demandes, décisions et protections accordées. À l'oral, montrez que vous savez lire une statistique sans en tirer de conclusion hâtive.",
+   "sources": [
+    {
+     "nom": "EUnews d'après Eurostat, 16 décembre 2026",
+     "url": "https://www.eunews.it/en/2026/12/16/the-eu-says-no-to-asylum-seekers-two-out-of-three-first-instance-decisions-negative-in-the-third-quarter/"
+    },
+    {
+     "nom": "Agence Lusa (DNoticias) d'après Eurostat, 16 décembre 2026",
+     "url": "https://www.dnoticias.pt/2026/12/16/516516-pedidos-de-asilo-na-ue-caem-37-em-setembro-com-afegaos-em-primeiro-lugar/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Eurostat publie chaque trimestre les décisions de première instance sur les demandes d'asile dans les États membres, et chaque mois les premières demandes. Ces séries permettent de suivre la pression sur les systèmes d'asile et la répartition des protections entre pays. Le Pacte sur la migration et l'asile, applicable depuis juin 2026, vise à harmoniser les procédures et à mieux partager les responsabilités. En France, l'OFPRA décide en première instance et la CNDA statue en appel.",
+    "acteurs": [
+     "Eurostat : office statistique de l'Union européenne, il publie les données transmises par les États",
+     "OFPRA : décide en première instance des demandes d'asile en France",
+     "CNDA : juge les recours contre les décisions de l'OFPRA",
+     "Agence de l'Union européenne pour l'asile (AUEA) : analyse les tendances et soutient les États membres",
+     "Commission européenne : suit la mise en œuvre du Pacte"
+    ],
+    "notions": [
+     {
+      "terme": "Décision de première instance",
+      "def": "Décision rendue par l'autorité chargée de l'examen initial de la demande, avant tout recours."
+     },
+     {
+      "terme": "Taux de protection",
+      "def": "Part des décisions accordant le statut de réfugié, la protection subsidiaire ou une protection humanitaire parmi les décisions rendues."
+     },
+     {
+      "terme": "Première demande",
+      "def": "Demande déposée par une personne qui n'a pas déjà demandé l'asile dans le pays concerné ; elle se distingue de la demande ultérieure (réexamen)."
+     }
+    ],
+    "analyse": "Ces chiffres montrent un recul du nombre de décisions et des demandes dans l'Union, mais une concentration de la demande sur quelques pays dont la France. Pour l'OFPRA, ils rappellent que la charge de travail dépend à la fois des flux et des nationalités, qui déterminent la complexité de l'instruction. Les statistiques servent aussi à piloter les délais et les effectifs, sans jamais préjuger de l'examen individuel d'une demande.",
+    "situation": {
+     "cas": "Attaché à l'OFPRA, vous préparez pour votre chef de division une note de deux pages sur l'évolution des décisions d'asile en Europe au troisième trimestre 2026.",
+     "demarche": [
+      "Identifier la source (Eurostat), la période et le périmètre des chiffres",
+      "Distinguer demandes, décisions et protections accordées, et vérifier les définitions",
+      "Comparer la France aux principaux autres pays en précisant les limites de la comparaison",
+      "Formuler deux ou trois enseignements neutres pour l'activité de l'Office",
+      "Proposer des vérifications complémentaires auprès du service statistique de l'OFPRA"
+     ]
+    },
+    "questions": [
+     "Que mesure un taux de protection et quelles sont ses limites ?",
+     "Pourquoi ne peut-on pas comparer directement les taux de protection de deux pays ?",
+     "Comment une administration utilise-t-elle les statistiques sans que l'examen individuel en soit affecté ?"
+    ],
+    "themes": [
+     "T08",
+     "T10"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "DGAFP : un nouveau décret redéfinit les missions et l'organisation de la politique de ressources humaines de l'État",
+   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel du 1er décembre, remplace le décret de 2016 relatif à la direction générale de l'administration et de la fonction publique (DGAFP). Il entrera en vigueur le 1er janvier 2027. La DGAFP comprend désormais une direction de la fonction publique, compétente pour les trois versants, et une direction des ressources humaines de l'État. Cette dernière coordonne le recrutement, la mobilité et les parcours, gère le corps des administrateurs de l'État et fixe les orientations du corps des attachés d'administration. Le texte crée un collège des employeurs publics, une stratégie interministérielle de ressources humaines arrêtée tous les cinq ans et des plateformes régionales d'appui placées sous l'autorité du préfet de région. Un arrêté du même jour précise l'organisation de la DGAFP.",
+   "enjeu": "Ce décret vous concerne directement : la direction des ressources humaines de l'État fixe les orientations du corps des attachés d'administration. Pour l'écrit comme pour l'oral, retenez la logique de stratégie interministérielle déclinée en lignes directrices de gestion par ministère. Sur le plan professionnel, il éclaire le cadre dans lequel se construisent mobilité et carrière.",
+   "sources": [
+    {
+     "nom": "Landot & associés, 3 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/03/dgafp-un-nouveau-decret-fixe-ses-missions-et-lorganisation-de-la-politique-de-ressources-humaines-de-letat/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : réfugié ou protection subsidiaire, deux protections distinctes",
+   "resume": "Quand il examine une demande, l'OFPRA vérifie d'abord si le demandeur peut obtenir le statut de réfugié. Si ce statut ne peut pas être accordé, il examine l'octroi de la protection subsidiaire. Un réfugié reçoit une carte de résident de dix ans ; un bénéficiaire de la protection subsidiaire reçoit une carte de séjour pluriannuelle. Dans les deux cas, il faut demander un titre de séjour et un titre de voyage. En cas de rejet, un recours est possible devant la CNDA dans un délai d'un mois après la notification. Pendant l'instruction, le demandeur a le droit de travailler.",
+   "enjeu": "Maîtrisez l'ordre d'examen : le statut de réfugié d'abord, la protection subsidiaire ensuite. À l'écrit, citez la Convention de Genève de 1951 pour le statut de réfugié. À l'oral, soyez capable d'expliquer la différence de fondement entre les deux protections sans confondre leurs titres de séjour.",
+   "sources": [
+    {
+     "nom": "Service-public.gouv.fr, fiche « Demande d'asile », consultée le 21 décembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15374"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Pays d'origine et géopolitique",
+   "titre": "Soudan : appel de 1,35 milliard de dollars pour éviter une aggravation de la faim en 2027",
+   "resume": "Le 19 décembre 2026, un groupe d'agences de l'ONU et d'ONG internationales, coordonné autour du plan de préparation du Soudan pour les crises alimentaires, a lancé un appel de 1,35 milliard de dollars américains. Il vise 3,7 millions de personnes aux besoins les plus urgents au Darfour, au Kordofan et dans l'État du Nil Bleu. La malnutrition infantile dépasse les seuils d'urgence dans près de la moitié des zones évaluées. La sécheresse est décrite comme l'une des pires depuis près de quatre décennies. L'armée soudanaise et les Forces de soutien rapide sont en guerre depuis avril 2023. Il s'agit d'une demande de fonds : aucun montant promis n'est annoncé.",
+   "enjeu": "Le Soudan figure parmi les premiers pays d'origine des demandeurs d'asile dans l'Union (3 415 premières demandes en septembre selon Eurostat). Retenez que la crise combine conflit armé, déplacements et famine, et qu'il faut documenter chaque élément avec des sources datées. À l'oral, sachez dire pourquoi une situation humanitaire grave ne suffit pas, à elle seule, à fonder une protection individuelle.",
+   "sources": [
+    {
+     "nom": "Rio Times d'après le communiqué conjoint du 19 décembre 2026",
+     "url": "https://www.riotimesonline.com/sudan-appeal-1-35-billion-avert-hunger-2027"
+    },
+    {
+     "nom": "Afreeque, 21 décembre 2026",
+     "url": "https://afreeque.com/fr/news/appel-humanitaire-de-1-35-milliard-de-dollars-contre-la-faim-au-soudan"
+    },
+    {
+     "nom": "Agence Lusa (DNoticias) d'après Eurostat, 16 décembre 2026",
+     "url": "https://www.dnoticias.pt/2026/12/16/516516-pedidos-de-asilo-na-ue-caem-37-em-setembro-com-afegaos-em-primeiro-lugar/"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Attaché à l'OFPRA, vous présentez à votre chef de division les décisions d'asile du troisième trimestre 2026 : comment expliquez-vous qu'un taux de protection ne se compare pas directement d'un pays à l'autre, et quelles précautions prenez-vous ?",
+ "genere": "2026-12-21T07:45:00+01:00"
+}
