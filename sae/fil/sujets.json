@@ -1,89 +1,94 @@
 {
-  "derniere_veille": "2026-12-21",
+  "derniere_veille": "2026-12-22",
   "sujets": [
     {
-      "id": "dissuasion-avancee-france-belgique",
+      "id": "barrot-israel-palestine-gaza",
       "rubrique": "Action extérieure de la France",
-      "titre": "Dissuasion avancée : cadre franco-belge",
-      "resume": "Le 16 décembre 2026, Emmanuel Macron et le Premier ministre belge Bart De Wever adoptent une déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée, publiée par l'Élysée. Le texte rappelle que la dissuasion élargie des États-Unis et les forces stratégiques indépendantes de la France et du Royaume-Uni demeurent des piliers de la sécurité européenne, et réaffirme le respect du traité sur la non-prolifération (TNP). Selon plusieurs médias, la décision nucléaire reste du seul ressort du Président de la République et le rôle de la Belgique dans l'OTAN est inchangé. La Belgique fait partie des huit pays européens ayant accepté en mars 2026 de coopérer à la dissuasion avancée proposée par la France.",
+      "titre": "Jean-Noël Barrot à Jérusalem, Ramallah et Gaza",
+      "resume": "Le 20 décembre 2026, Jean-Noël Barrot rencontre à Jérusalem son homologue israélien Yaïr Lapid. Il demande le retrait des forces israéliennes du sud du Liban et condamne la « progression effrénée de la colonisation » en Cisjordanie ainsi que les actes de colons extrémistes. Yaïr Lapid qualifie d'erreur la reconnaissance de l'État de Palestine par la France. Le ministre voit ensuite à Ramallah Hussein al-Sheikh, vice-président palestinien, notamment sur les élections, reportées à septembre 2027. Le 21 décembre, il entre brièvement à Gaza par Kerem Shalom avec un convoi de sept camions de tentes fournies par la France. Selon La Libre, il est le premier ministre des affaires étrangères à y entrer depuis le début de la guerre ; Médecins du monde juge l'aide insuffisante.",
       "statut": "En cours",
-      "maj": "2026-12-21",
-      "enjeu": "Dimension européenne de la dissuasion française et articulation avec l'OTAN. Retenir que la décision d'emploi reste strictement nationale et que la coopération s'inscrit dans le respect du TNP. Utile pour une composition sur l'autonomie stratégique européenne ou à l'oral.",
+      "maj": "2026-12-22",
+      "enjeu": "Une visite ministérielle combine dialogue bilatéral, rappel de positions de principe et action humanitaire. À l'oral, savoir exposer les positions de chaque partie et celle de la France sans les confondre.",
       "carte": {
-        "centre": "Dissuasion avancée",
+        "centre": "Visite de Barrot",
         "branches": [
           {
-            "t": "Déclaration du 16 déc.",
+            "t": "Jérusalem (20 déc.)",
             "f": [
-              "Macron et De Wever",
-              "Publiée par l'Élysée",
-              "Cadre de coopération franco-belge"
+              "Entretien avec Yaïr Lapid",
+              "Demande de retrait israélien du sud du Liban",
+              "Condamnation de la colonisation et des violences de colons",
+              "Lapid : la reconnaissance de la Palestine par la France est une erreur"
             ]
           },
           {
-            "t": "Principes",
+            "t": "Ramallah (20 déc.)",
             "f": [
-              "Dissuasion élargie américaine et forces françaises et britanniques : piliers de la sécurité européenne",
-              "Respect du TNP",
-              "Décision nucléaire française : Président de la République seul (selon les médias)",
-              "Rôle de la Belgique dans l'OTAN inchangé"
+              "Entretien avec Hussein al-Sheikh",
+              "Élections : législatives du 28 nov. reportées à septembre 2027"
             ]
           },
           {
-            "t": "Contexte",
+            "t": "Gaza (21 déc.)",
             "f": [
-              "Mars 2026 : huit pays européens acceptent de coopérer à la dissuasion avancée proposée par la France"
+              "Entrée par Kerem Shalom",
+              "Convoi de sept camions de tentes françaises",
+              "Premier ministre des affaires étrangères à y entrer, selon La Libre",
+              "Médecins du monde : aide insuffisante"
             ]
           }
         ]
       },
       "chrono": [
         {
-          "d": "2026-03-03",
-          "t": "La Belgique fait partie des huit pays européens acceptant de coopérer à la dissuasion avancée proposée par la France.",
-          "v": "2026-12-21"
+          "d": "2026-12-20",
+          "t": "Jean-Noël Barrot rencontre Yaïr Lapid à Jérusalem, puis Hussein al-Sheikh à Ramallah.",
+          "v": "2026-12-22"
         },
         {
-          "d": "2026-12-16",
-          "t": "Macron et De Wever adoptent une déclaration conjointe sur la coopération franco-belge en matière de dissuasion avancée.",
-          "v": "2026-12-21"
+          "d": "2026-12-21",
+          "t": "Jean-Noël Barrot entre brièvement à Gaza avec un convoi de sept camions d'aide.",
+          "v": "2026-12-22"
         }
       ]
     },
     {
-      "id": "mer-noire-navires-drones",
-      "rubrique": "Europe et sécurité",
-      "titre": "Mer Noire : navires marchands frappés près des côtes roumaines",
-      "resume": "Le 18 décembre 2026, trois navires marchands sont frappés par des drones en trois vagues près des côtes roumaines ; le capitaine de l'un d'eux est porté disparu et un marin blessé, selon Reuters. Le président roumain, Nicușor Dan, attribue les frappes à des drones russes lancés depuis la Crimée ; Moscou a démenti à plusieurs reprises toute implication. Selon Reuters, dix-huit navires ont été touchés au large de la Roumanie et de la Bulgarie depuis octobre. Ursula von der Leyen condamne « fermement » ces attaques, annonce 70 millions d'euros supplémentaires pour le sauvetage en mer et la mise en place du centre de sécurité maritime de la mer Noire, et demande que la trêve de Noël s'applique aussi à la mer Noire. António Costa et Emmanuel Macron condamnent également ces attaques.",
+      "id": "ebola-rdc-oms",
+      "rubrique": "Organisations internationales",
+      "titre": "Ebola en RDC : appel de l'OMS à des trêves",
+      "resume": "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, conclut une visite dans l'est de la RDC (Bunia, Beni, Mabalako) par un appel à des trêves humanitaires d'au moins six mois. Au 18 décembre 2026, l'épidémie compte 13 566 cas confirmés et 6 800 décès. Depuis mai, 138 attaques contre les services de santé ont fait 7 morts et 42 blessés. Aucun accord de trêve n'est annoncé. Le 18 décembre, l'Union européenne annonce 3,4 millions d'euros supplémentaires pour l'OMS, pour la riposte et la préparation des pays voisins.",
       "statut": "En cours",
-      "maj": "2026-12-21",
-      "enjeu": "Le dossier touche le territoire d'un État membre de l'Union et de l'OTAN : il illustre les menaces hybrides et la difficulté de l'attribution. Savoir distinguer eaux territoriales et haute mer, et situer les réponses possibles : solidarité européenne, présence alliée renforcée, sanctions. Il complète la question de la liberté de navigation déjà posée à Ormuz et Bab el-Mandeb.",
+      "maj": "2026-12-22",
+      "enjeu": "Le dossier lie conflit, accès humanitaire et santé mondiale. Il se prête à un cas pratique associant coopération sanitaire, conseils aux voyageurs et protection de la communauté française.",
       "carte": {
-        "centre": "Mer Noire",
+        "centre": "Ebola en RDC",
         "branches": [
           {
-            "t": "Les faits (18 déc.)",
+            "t": "Bilan (18 déc.)",
             "f": [
-              "Trois navires marchands frappés par des drones",
-              "Trois vagues successives près des côtes roumaines",
-              "Capitaine d'un navire porté disparu, un marin blessé (Reuters)",
-              "18 navires touchés depuis octobre au large de la Roumanie et de la Bulgarie (Reuters)"
+              "13 566 cas confirmés",
+              "6 800 décès"
             ]
           },
           {
-            "t": "Attribution",
+            "t": "Appel de l'OMS",
             "f": [
-              "Nicușor Dan : drones russes lancés depuis la Crimée",
-              "Moscou dément toute implication"
+              "Trêves humanitaires d'au moins six mois",
+              "Visite à Bunia, Beni et Mabalako",
+              "Aucun accord de trêve à ce stade"
             ]
           },
           {
-            "t": "Réactions",
+            "t": "Sécurité sanitaire",
             "f": [
-              "Von der Leyen : condamnation ferme, liberté de navigation menacée",
-              "70 M€ pour le sauvetage en mer et le centre de sécurité maritime",
-              "Demande d'étendre la trêve de Noël à la mer Noire",
-              "Costa et Macron condamnent les attaques"
+              "138 attaques contre les services de santé depuis mai",
+              "7 morts et 42 blessés"
+            ]
+          },
+          {
+            "t": "Soutien de l'UE",
+            "f": [
+              "18 déc. : 3,4 millions d'euros supplémentaires pour l'OMS"
             ]
           }
         ]
@@ -91,13 +96,76 @@
       "chrono": [
         {
           "d": "2026-12-18",
-          "t": "Trois navires marchands sont frappés par des drones près des côtes roumaines ; la Roumanie accuse la Russie, qui dément.",
-          "v": "2026-12-21"
+          "t": "L'Union européenne annonce 3,4 millions d'euros supplémentaires pour l'OMS contre Ebola ; 13 566 cas confirmés recensés.",
+          "v": "2026-12-22"
         },
         {
-          "d": "2026-12-19",
-          "t": "Ursula von der Leyen condamne les attaques et annonce 70 millions d'euros pour la sécurité maritime en mer Noire.",
-          "v": "2026-12-21"
+          "d": "2026-12-22",
+          "t": "L'OMS demande des trêves humanitaires d'au moins six mois dans l'est de la RDC.",
+          "v": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "elargissement-ukraine-moldavie",
+      "rubrique": "Union européenne",
+      "titre": "Élargissement : Ukraine et Moldavie",
+      "resume": "Le 18 décembre 2026, l'Union européenne tient des conférences d'adhésion avec l'Ukraine et la Moldavie et ouvre les deux derniers groupes de chapitres (« clusters ») : le groupe 4 (programme environnemental et connectivité durable) et le groupe 5 (ressources, agriculture et cohésion). Les six groupes, soit 33 chapitres, sont désormais ouverts pour les deux candidats. Les groupes 1 (15 juin), 6 (14 juillet) et 2 et 3 (13 octobre) l'étaient déjà. Les États membres avaient donné leur accord formel le 17 décembre, après la levée des réserves de la Hongrie et de la Slovaquie, dans la ligne du Conseil européen du 16 décembre.",
+      "statut": "En cours",
+      "maj": "2026-12-22",
+      "enjeu": "Distinguer l'ouverture d'un groupe de chapitres, sa clôture provisoire et l'adhésion elle-même ; rappeler le rôle de l'unanimité. L'ouverture de tous les chapitres ne fixe aucune date d'adhésion.",
+      "carte": {
+        "centre": "Adhésion Ukraine et Moldavie",
+        "branches": [
+          {
+            "t": "Conférences du 18 déc.",
+            "f": [
+              "Ouverture des groupes 4 et 5 pour l'Ukraine et la Moldavie",
+              "Groupe 4 : programme environnemental et connectivité durable",
+              "Groupe 5 : ressources, agriculture et cohésion",
+              "Six groupes, soit 33 chapitres, désormais ouverts"
+            ]
+          },
+          {
+            "t": "Étapes antérieures",
+            "f": [
+              "15 juin : groupe 1 (fondamentaux)",
+              "14 juillet : groupe 6",
+              "13 octobre : groupes 2 et 3",
+              "16 déc. : Conseil européen soutient l'ouverture",
+              "17 déc. : accord formel des États membres, réserves hongroises et slovaques levées"
+            ]
+          },
+          {
+            "t": "Procédure",
+            "f": [
+              "Conférence intergouvernementale",
+              "Unanimité des États membres",
+              "Aucune date d'adhésion fixée"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-16",
+          "t": "Le Conseil européen soutient l'ouverture des derniers clusters d'adhésion de l'Ukraine et de la Moldavie.",
+          "v": "2026-12-17"
+        },
+        {
+          "d": "2026-12-17",
+          "t": "Volodymyr Zelensky rencontre Costa et von der Leyen à Bruxelles au lendemain du Conseil européen, qui salue l'ouverture prévue des derniers groupes de chapitres d'ici fin 2026.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-17",
+          "t": "Les États membres donnent leur accord formel à l'ouverture des deux derniers groupes de chapitres, après la levée des réserves de la Hongrie et de la Slovaquie.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Conférences d'adhésion : ouverture des groupes 4 et 5 avec l'Ukraine et la Moldavie ; les six groupes (33 chapitres) sont ouverts.",
+          "v": "2026-12-22"
         }
       ]
     },
@@ -105,22 +173,22 @@
       "id": "onu",
       "rubrique": "Organisations internationales",
       "titre": "ONU et organisations internationales",
-      "resume": "Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+      "resume": "Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
       "statut": "En cours",
-      "maj": "2026-12-21",
-      "enjeu": "L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto.",
+      "maj": "2026-12-22",
+      "enjeu": "Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto.",
       "carte": {
         "centre": "ONU",
         "branches": [
           {
             "t": "Intérim : Catherine Pollard (21 déc.)",
             "f": [
-              "Projet de résolution du Conseil de sécurité",
+              "Résolution 2846 adoptée par acclamation, à huis clos",
               "Recommande Catherine Pollard comme Secrétaire générale par intérim",
               "Du 1er janvier au 28 février 2027 (deux mois)",
-              "Ne pourra pas être candidate au poste de Secrétaire général",
-              "Procédure de silence jusqu'au 21 déc., 10 h (New York)",
-              "Vote possible de l'Assemblée générale l'après-midi",
+              "Originaire du Guyana ; Secrétaire générale adjointe depuis 2019",
+              "Ne pourra pas être retenue comme prochaine Secrétaire générale",
+              "Nomination par l'Assemblée générale (193 États) : vote non confirmé à ce stade",
               "Situation inédite dans l'histoire de l'ONU"
             ]
           },
@@ -293,13 +361,223 @@
         },
         {
           "d": "2026-12-21",
-          "t": "Le Conseil de sécurité doit se prononcer sur un projet de résolution recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
-          "v": "2026-12-21"
+          "t": "Le Conseil de sécurité adopte par acclamation la résolution 2846 recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
+          "v": "2026-12-22"
         },
         {
           "d": "2026-12-31",
           "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
           "v": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "palestine-elections",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "Palestine : élections et réforme de l'Autorité palestinienne",
+      "resume": "Le 28 novembre, la France et sept partenaires appellent l'Autorité palestinienne à tenir des élections législatives et présidentielle au premier trimestre 2027. Mahmoud Abbas les a reportées au 11 septembre 2027. Le 20 décembre, à Ramallah, Jean-Noël Barrot s'est entretenu avec le vice-président palestinien Hussein al-Sheikh, notamment sur la tenue des élections.",
+      "statut": "En cours",
+      "maj": "2026-12-22",
+      "enjeu": "Ligne française sur la solution à deux États : soutien à l'Autorité palestinienne conditionné à sa réforme et à son renouvellement démocratique. Diplomatie de coalition à géométrie variable et rôle de l'observation électorale européenne.",
+      "carte": {
+        "centre": "Élections palestiniennes",
+        "branches": [
+          {
+            "t": "Déclaration du 28 nov.",
+            "f": [
+              "Australie, Belgique, Canada, France, Luxembourg, Norvège, Pologne, Royaume-Uni",
+              "Élections au premier trimestre 2027",
+              "Respect des engagements de la Déclaration de New York",
+              "Vote dans l'ensemble du territoire occupé"
+            ]
+          },
+          {
+            "t": "Report",
+            "f": [
+              "Législatives prévues le 28 nov. 2026, premières depuis 2006",
+              "Oct. 2026 : Mahmoud Abbas les reporte au 11 sept. 2027, avec la présidentielle",
+              "Abbas invoque les « obstacles » liés aux mesures israéliennes",
+              "Israël rejette toute responsabilité"
+            ]
+          },
+          {
+            "t": "Appui proposé",
+            "f": [
+              "Observateurs électoraux de l'Union européenne",
+              "Soutien à la commission électorale indépendante"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-10-10",
+          "t": "Mahmoud Abbas reporte les législatives au 11 septembre 2027 et les couple avec la présidentielle.",
+          "v": "2026-11-29"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Huit pays, dont la France, appellent à des élections palestiniennes au premier trimestre 2027.",
+          "v": "2026-11-29"
+        },
+        {
+          "d": "2026-12-20",
+          "t": "À Ramallah, Jean-Noël Barrot s'entretient avec Hussein al-Sheikh, notamment sur la tenue des élections.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2027-09-11",
+          "t": "Nouvelle date fixée pour les élections législatives et présidentielle palestiniennes.",
+          "v": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "puces-controle-exportations-etats-unis",
+      "rubrique": "Union européenne",
+      "titre": "Puces : contrôle américain des exportations",
+      "resume": "Le Congrès américain adopte des textes renforçant le contrôle des exportations de puces, avec la Chine pour cible principale : le Sénat le 20 décembre 2026, la Chambre des représentants le 21. Le MATCH Act vise à amener les alliés producteurs d'équipements, dont les Pays-Bas et le Japon, à aligner leurs restrictions sur celles des États-Unis ; le néerlandais ASML serait concerné. Pékin annonce des mesures vigoureuses sans les détailler. L'Union européenne regrette ce vote et le gouvernement néerlandais s'y oppose. Le texte attendait encore la signature de Donald Trump.",
+      "statut": "En cours",
+      "maj": "2026-12-22",
+      "enjeu": "Le sujet relie rivalité sino-américaine, sécurité économique et souveraineté technologique européenne. Il illustre la portée extraterritoriale du droit américain et ses effets sur les alliés.",
+      "carte": {
+        "centre": "Contrôle des puces",
+        "branches": [
+          {
+            "t": "Vote du Congrès",
+            "f": [
+              "Sénat : 20 déc.",
+              "Chambre des représentants : 21 déc.",
+              "Signature de Donald Trump attendue"
+            ]
+          },
+          {
+            "t": "MATCH Act",
+            "f": [
+              "Aligner les alliés producteurs d'équipements (Pays-Bas, Japon)",
+              "ASML directement concerné"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Pékin : mesures vigoureuses annoncées, non détaillées",
+              "Union européenne : regrets",
+              "Gouvernement néerlandais : opposition"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-20",
+          "t": "Le Sénat américain adopte des restrictions à l'exportation de puces.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "La Chambre des représentants adopte à son tour le texte ; Pékin et l'Union européenne réagissent.",
+          "v": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "dissuasion-avancee-france-belgique",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Dissuasion avancée : cadre franco-belge",
+      "resume": "Le 16 décembre 2026, Emmanuel Macron et le Premier ministre belge Bart De Wever adoptent une déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée, publiée par l'Élysée. Le texte rappelle que la dissuasion élargie des États-Unis et les forces stratégiques indépendantes de la France et du Royaume-Uni demeurent des piliers de la sécurité européenne, et réaffirme le respect du traité sur la non-prolifération (TNP). Selon plusieurs médias, la décision nucléaire reste du seul ressort du Président de la République et le rôle de la Belgique dans l'OTAN est inchangé. La Belgique fait partie des huit pays européens ayant accepté en mars 2026 de coopérer à la dissuasion avancée proposée par la France.",
+      "statut": "En cours",
+      "maj": "2026-12-21",
+      "enjeu": "Dimension européenne de la dissuasion française et articulation avec l'OTAN. Retenir que la décision d'emploi reste strictement nationale et que la coopération s'inscrit dans le respect du TNP. Utile pour une composition sur l'autonomie stratégique européenne ou à l'oral.",
+      "carte": {
+        "centre": "Dissuasion avancée",
+        "branches": [
+          {
+            "t": "Déclaration du 16 déc.",
+            "f": [
+              "Macron et De Wever",
+              "Publiée par l'Élysée",
+              "Cadre de coopération franco-belge"
+            ]
+          },
+          {
+            "t": "Principes",
+            "f": [
+              "Dissuasion élargie américaine et forces françaises et britanniques : piliers de la sécurité européenne",
+              "Respect du TNP",
+              "Décision nucléaire française : Président de la République seul (selon les médias)",
+              "Rôle de la Belgique dans l'OTAN inchangé"
+            ]
+          },
+          {
+            "t": "Contexte",
+            "f": [
+              "Mars 2026 : huit pays européens acceptent de coopérer à la dissuasion avancée proposée par la France"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-03-03",
+          "t": "La Belgique fait partie des huit pays européens acceptant de coopérer à la dissuasion avancée proposée par la France.",
+          "v": "2026-12-21"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "Macron et De Wever adoptent une déclaration conjointe sur la coopération franco-belge en matière de dissuasion avancée.",
+          "v": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "mer-noire-navires-drones",
+      "rubrique": "Europe et sécurité",
+      "titre": "Mer Noire : navires marchands frappés près des côtes roumaines",
+      "resume": "Le 18 décembre 2026, trois navires marchands sont frappés par des drones en trois vagues près des côtes roumaines ; le capitaine de l'un d'eux est porté disparu et un marin blessé, selon Reuters. Le président roumain, Nicușor Dan, attribue les frappes à des drones russes lancés depuis la Crimée ; Moscou a démenti à plusieurs reprises toute implication. Selon Reuters, dix-huit navires ont été touchés au large de la Roumanie et de la Bulgarie depuis octobre. Ursula von der Leyen condamne « fermement » ces attaques, annonce 70 millions d'euros supplémentaires pour le sauvetage en mer et la mise en place du centre de sécurité maritime de la mer Noire, et demande que la trêve de Noël s'applique aussi à la mer Noire. António Costa et Emmanuel Macron condamnent également ces attaques.",
+      "statut": "En cours",
+      "maj": "2026-12-21",
+      "enjeu": "Le dossier touche le territoire d'un État membre de l'Union et de l'OTAN : il illustre les menaces hybrides et la difficulté de l'attribution. Savoir distinguer eaux territoriales et haute mer, et situer les réponses possibles : solidarité européenne, présence alliée renforcée, sanctions. Il complète la question de la liberté de navigation déjà posée à Ormuz et Bab el-Mandeb.",
+      "carte": {
+        "centre": "Mer Noire",
+        "branches": [
+          {
+            "t": "Les faits (18 déc.)",
+            "f": [
+              "Trois navires marchands frappés par des drones",
+              "Trois vagues successives près des côtes roumaines",
+              "Capitaine d'un navire porté disparu, un marin blessé (Reuters)",
+              "18 navires touchés depuis octobre au large de la Roumanie et de la Bulgarie (Reuters)"
+            ]
+          },
+          {
+            "t": "Attribution",
+            "f": [
+              "Nicușor Dan : drones russes lancés depuis la Crimée",
+              "Moscou dément toute implication"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Von der Leyen : condamnation ferme, liberté de navigation menacée",
+              "70 M€ pour le sauvetage en mer et le centre de sécurité maritime",
+              "Demande d'étendre la trêve de Noël à la mer Noire",
+              "Costa et Macron condamnent les attaques"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-18",
+          "t": "Trois navires marchands sont frappés par des drones près des côtes roumaines ; la Roumanie accuse la Russie, qui dément.",
+          "v": "2026-12-21"
+        },
+        {
+          "d": "2026-12-19",
+          "t": "Ursula von der Leyen condamne les attaques et annonce 70 millions d'euros pour la sécurité maritime en mer Noire.",
+          "v": "2026-12-21"
         }
       ]
     },
@@ -1343,53 +1621,6 @@
         {
           "d": "2026-12-17",
           "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
-          "v": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "elargissement-ukraine-moldavie",
-      "rubrique": "Union européenne",
-      "titre": "Élargissement : Ukraine et Moldavie",
-      "resume": "Le 16 décembre, le Conseil européen soutient l'ouverture, d'ici la fin de l'année, des derniers groupes de chapitres (« clusters ») de négociation d'adhésion avec l'Ukraine et la Moldavie. Selon la presse, les réserves de la Hongrie et de la Slovaquie ont été levées. António Costa juge l'Union « sur la bonne voie » pour que tous les clusters soient ouverts au 31 décembre.",
-      "statut": "En cours",
-      "maj": "2026-12-18",
-      "enjeu": "Distinguer la décision politique du Conseil européen de la décision juridique d'ouverture des clusters, qui relève d'une conférence intergouvernementale à l'unanimité.",
-      "carte": {
-        "centre": "Adhésion Ukraine et Moldavie",
-        "branches": [
-          {
-            "t": "Conseil européen (16 déc.)",
-            "f": [
-              "Soutien à l'ouverture des derniers clusters",
-              "Réserves hongroises et slovaques levées, selon la presse",
-              "Conclusions : ouverture prévue des derniers groupes de chapitres d'ici la fin de l'année"
-            ]
-          },
-          {
-            "t": "Calendrier",
-            "f": [
-              "Objectif : tous les clusters ouverts au 31 décembre"
-            ]
-          },
-          {
-            "t": "Procédure",
-            "f": [
-              "Conférence intergouvernementale",
-              "Unanimité des États membres"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-16",
-          "t": "Le Conseil européen soutient l'ouverture des derniers clusters d'adhésion de l'Ukraine et de la Moldavie.",
-          "v": "2026-12-17"
-        },
-        {
-          "d": "2026-12-17",
-          "t": "Volodymyr Zelensky rencontre Costa et von der Leyen à Bruxelles au lendemain du Conseil européen, qui salue l'ouverture prévue des derniers groupes de chapitres d'ici fin 2026.",
           "v": "2026-12-18"
         }
       ]
@@ -3357,62 +3588,6 @@
         {
           "d": "2027-01-05",
           "t": "Fin de la période de commentaires publics ouverte par l'USTR.",
-          "v": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "id": "palestine-elections",
-      "rubrique": "Moyen-Orient et Asie-Pacifique",
-      "titre": "Palestine : élections et réforme de l'Autorité palestinienne",
-      "resume": "Le 28 novembre, la France et sept partenaires appellent l'Autorité palestinienne à tenir des élections législatives et présidentielle au premier trimestre 2027. Mahmoud Abbas les a reportées au 11 septembre 2027.",
-      "statut": "En cours",
-      "maj": "2026-11-29",
-      "enjeu": "Ligne française sur la solution à deux États : soutien à l'Autorité palestinienne conditionné à sa réforme et à son renouvellement démocratique. Diplomatie de coalition à géométrie variable et rôle de l'observation électorale européenne.",
-      "carte": {
-        "centre": "Élections palestiniennes",
-        "branches": [
-          {
-            "t": "Déclaration du 28 nov.",
-            "f": [
-              "Australie, Belgique, Canada, France, Luxembourg, Norvège, Pologne, Royaume-Uni",
-              "Élections au premier trimestre 2027",
-              "Respect des engagements de la Déclaration de New York",
-              "Vote dans l'ensemble du territoire occupé"
-            ]
-          },
-          {
-            "t": "Report",
-            "f": [
-              "Législatives prévues le 28 nov. 2026, premières depuis 2006",
-              "Oct. 2026 : Mahmoud Abbas les reporte au 11 sept. 2027, avec la présidentielle",
-              "Abbas invoque les « obstacles » liés aux mesures israéliennes",
-              "Israël rejette toute responsabilité"
-            ]
-          },
-          {
-            "t": "Appui proposé",
-            "f": [
-              "Observateurs électoraux de l'Union européenne",
-              "Soutien à la commission électorale indépendante"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-10-10",
-          "t": "Mahmoud Abbas reporte les législatives au 11 septembre 2027 et les couple avec la présidentielle.",
-          "v": "2026-11-29"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Huit pays, dont la France, appellent à des élections palestiniennes au premier trimestre 2027.",
-          "v": "2026-11-29"
-        },
-        {
-          "d": "2027-09-11",
-          "t": "Nouvelle date fixée pour les élections législatives et présidentielle palestiniennes.",
           "v": "2026-11-29"
         }
       ]
