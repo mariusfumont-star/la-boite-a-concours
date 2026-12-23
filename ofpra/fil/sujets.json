@@ -1,6 +1,483 @@
 {
- "derniere_veille": "2026-12-22",
+ "derniere_veille": "2026-12-23",
  "sujets": [
+  {
+   "id": "budget-2027-mission-immigration-asile-integration",
+   "rubrique": "Finances publiques",
+   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
+   "resume": "Le vendredi 18 décembre 2026, l'Assemblée nationale a rejeté les quatre dernières motions de censure de la gauche : le budget de l'État pour 2027 est définitivement adopté, après celui de la Sécurité sociale (Ouest-France). Le Gouvernement a recouru sept fois à l'article 49.3 en moins de deux semaines. Le texte n'est pas encore une loi : le Premier ministre a annoncé saisir lui-même le Conseil constitutionnel, puis viendront la promulgation et la publication au Journal officiel. Les coupes votées par le Sénat (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 15 M€ pour la justice administrative) n'étaient pas définitives ; leur sort final reste à vérifier dans le texte définitif.",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Retenez la différence entre adoption par le Parlement, contrôle éventuel du Conseil constitutionnel (article 61), promulgation et publication : les moyens de l'Office ne s'appliqueront qu'une fois la loi de finances publiée.",
+   "carte": {
+    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
+    "branches": [
+     {
+      "t": "Calendrier et 49.3",
+      "f": [
+       "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
+       "11 et 14 décembre : 49.3 sur les recettes puis sur les dépenses, motions de censure rejetées",
+       "16 décembre : deux derniers 49.3 (État et Sécurité sociale) ; motions de gauche rejetées (134 et 167 voix sur le budget de l'État)",
+       "Au total, sept recours à l'article 49.3 en moins de deux semaines ; quatorze motions de censure rejetées depuis le 11 décembre",
+       "18 décembre : quatre dernières motions de censure rejetées ; budget de l'État 2027 définitivement adopté (Ouest-France)",
+       "Ensuite : saisine du Conseil constitutionnel annoncée par le Premier ministre, promulgation et publication (avant le 31 décembre selon l'AFP)"
+      ]
+     },
+     {
+      "t": "OFPRA au PLF 2027",
+      "f": [
+       "Subvention de 106,2 M€, en baisse de 16,8 M€ (rapport du Sénat)",
+       "Plafond d'emplois stable : 1 113 équivalents temps plein travaillé",
+       "Environ 108 120 demandes d'asile anticipées au guichet unique en 2027 (+3 %)",
+       "Délai moyen d'instruction de 4,1 mois, pour un objectif de 2 mois",
+       "Délai d'instruction stabilisé à 138 jours, contre 260 en 2020, selon le ministre devant le Sénat (autre mesure que le délai moyen de 4,1 mois du rapport)"
+      ]
+     },
+     {
+      "t": "Votes du Sénat",
+      "f": [
+       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
+       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ visant l'OFPRA, 69 M€ pour l'accueil des demandeurs",
+       "Les 79 M€ portent sur l'asile et non sur le seul OFPRA, contrairement à la synthèse du 13 décembre",
+       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
+       "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)"
+      ]
+     },
+     {
+      "t": "Justice administrative et CNDA",
+      "f": [
+       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
+       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
+       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
+      ]
+     },
+     {
+      "t": "Contenu et rapport spécial",
+      "f": [
+       "Programme 303 « Immigration et asile » : subvention de l'OFPRA et allocation pour demandeur d'asile",
+       "Rapport n° 156, tome III, annexe 16, du 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
+       "Crédits de paiement de la mission en baisse de 2 %",
+       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030",
+       "Déficit public 2027 : cible de 5 % du PIB ; 5,4 % prévus par la Banque de France"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
+       "Relier les moyens votés aux délais d'instruction",
+       "Articuler moyens, activité et performance (indicateurs du programme 303)",
+       "Ne pas avancer de chiffre final sans vérifier le texte définitif"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Sénat vote deux réductions de crédits : 79 M€ sur l'asile, dont 10 M€ pour l'OFPRA (192 voix contre 151), et 30 M€ sur l'hébergement des déboutés (201 voix contre 127), soit environ 109 M€.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Sénat adopte le PLF 2027 par 188 voix contre 123 et 32 abstentions ; selon Public Sénat, il réduit de 79 M€ les crédits de l'OFPRA (16,8 M€ proposés par le Gouvernement) et vote 400 M€ d'économie sur l'AME.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le Premier ministre engage la responsabilité du Gouvernement (49.3) sur la partie recettes du PLF ; la gauche radicale annonce une nouvelle motion de censure.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Date visée par le Gouvernement pour l'adoption définitive du budget.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "L'Assemblée nationale rejette deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; le Premier ministre engage la responsabilité du Gouvernement sur la partie recettes du PLF 2027 et de nouvelles motions sont annoncées.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "L'Assemblée rejette deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : les recettes du budget de l'État 2027 sont considérées comme adoptées et le Premier ministre engage le 49.3 sur les dépenses (selon 12actu). Cette veille précise les chiffres du 11 décembre : 172 voix correspondait à une motion contre le budget de la Sécurité sociale.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'Assemblée nationale doit examiner deux motions de censure contre le budget de l'État après le 49.3 ; le résultat n'est pas connu à l'heure de la veille.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Précision : les 79 M€ de coupes votés par le Sénat portaient sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement, et non sur le seul Office comme l'indiquait la synthèse du 13 décembre.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'Assemblée nationale rejette les motions de censure sur le budget de l'État (134 et 167 voix) ; Sébastien Lecornu engage un dernier 49.3, en lecture définitive (LCP).",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Examen annoncé des motions de censure déposées après le dernier 49.3 ; leur échec est attendu selon LCP.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon l'AFP, quatre motions de censure de la gauche sont écartées et deux derniers 49.3 sont engagés (budgets de l'État et de la Sécurité sociale) ; l'adoption définitive est attendue vendredi soir, le RN et l'UDR ayant annoncé qu'ils ne censureraient pas.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "Échéance de promulgation des budgets, après passage devant le Conseil constitutionnel (selon l'AFP).",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "L'Assemblée nationale rejette les quatre dernières motions de censure de la gauche : le budget de l'État 2027 est définitivement adopté (Ouest-France). Le texte n'est pas encore promulgué ; des élus annoncent saisir le Conseil constitutionnel.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Selon Aladom, le PLF et le PLFSS 2027 sont définitivement adoptés après le rejet de quatorze motions de censure depuis le 11 décembre ; le Premier ministre annonce saisir lui-même le Conseil constitutionnel. Cible de déficit public : 5,0 % du PIB en 2027 (5,4 % attendus en 2026).",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "cnda-grande-formation-cisjordanie",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : statut de réfugié accordé à un Palestinien de Cisjordanie (grande formation)",
+   "resume": "Le 10 décembre 2026, la CNDA, en grande formation de neuf juges, a reconnu la qualité de réfugié à un Palestinien originaire de la région de Jénine, non enregistré auprès de l'UNRWA, au titre de la « nationalité » : elle a apprécié les craintes au regard de la Cisjordanie et jugé la protection de l'Autorité palestinienne non effective. Selon les commentaires publiés, ce n'est pas une reconnaissance automatique : chaque demande suppose un examen individuel. Le statut avait été accordé en juillet 2025 à une ressortissante de Gaza. Selon une synthèse de presse juridique (Juriguide), la Cour annule le refus de l'OFPRA de réexaminer la demande et reconnaît directement la qualité de réfugié ; elle juge que le passeport de l'Autorité palestinienne et la reconnaissance de l'État de Palestine par la France ne suffisent pas à établir la nationalité.",
+   "statut": "Terminé",
+   "maj": "2026-12-23",
+   "enjeu": "Une décision de grande formation fixe la jurisprudence que l'OFPRA doit intégrer dans ses lignes directrices, mais elle repose sur des faits personnels documentés et sur le lieu de vie, non sur la seule appartenance à un groupe : chaque dossier reste instruit individuellement. Un pourvoi devant le Conseil d'État reste possible ; rester prudent sur la suite.",
+   "carte": {
+    "centre": "CNDA, décisions de principe",
+    "branches": [
+     {
+      "t": "Office du juge",
+      "f": [
+       "7 octobre : précisions pour les recours formés à la frontière",
+       "Lien avec la procédure à la frontière du Pacte"
+      ]
+     },
+     {
+      "t": "Grande formation",
+      "f": [
+       "Annoncée le 13 novembre ; audience le 19 novembre",
+       "Décision du 10 décembre 2026, après trois semaines de délibéré",
+       "Recours d'un Palestinien de la région de Jénine, non enregistré auprès de l'UNRWA ; formation de neuf juges"
+      ]
+     },
+     {
+      "t": "Solution retenue",
+      "f": [
+       "Qualité de réfugié reconnue : première fois pour un Palestinien de Cisjordanie",
+       "Requérant sans protection de l'UNRWA : accès au statut de droit commun",
+       "Risque de persécutions en raison de la « nationalité »",
+       "Juillet 2025 : statut déjà accordé à une ressortissante de Gaza",
+       "Craintes appréciées au regard de la Cisjordanie, lieu de résidence habituelle ; protection de l'Autorité palestinienne non effective",
+       "Faute de loi palestinienne définissant la nationalité, le passeport de l'Autorité palestinienne et la reconnaissance de la Palestine par la France ne suffisent pas à l'établir (Juriguide)"
+      ]
+     },
+     {
+      "t": "Changement de pratique",
+      "f": [
+       "Auparavant, l'OFPRA et la CNDA refusaient ce statut aux Palestiniens de Cisjordanie",
+       "Source : Le Club des Juristes, 10 décembre 2026"
+      ]
+     },
+     {
+      "t": "Rappel : réexamen et éléments nouveaux",
+      "f": [
+       "Une demande d'asile définitivement rejetée peut être renouvelée (réexamen), mais seulement sur des éléments nouveaux",
+       "Ici : recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie",
+       "Faits antérieurs utiles seulement s'ils ne pouvaient pas être invoqués plus tôt ; faits volontairement dissimulés écartés",
+       "Distinguer recevabilité (élément nouveau) et fond (crainte fondée) ; irrecevabilité possible à l'OFPRA, annulation possible par la CNDA"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Suivre la jurisprudence et adapter l'instruction",
+       "Informer les équipes et ajuster les lignes directrices",
+       "Examen individuel de chaque demande",
+       "Ne pas déduire de la décision un octroi automatique à tous les demandeurs de même origine",
+       "Pourvoi possible devant le Conseil d'État : rester prudent sur la suite"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-07",
+     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "La CNDA siège en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie (trois semaines de délibéré avant la décision).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "La CNDA, en grande formation, reconnaît la qualité de réfugié à un Palestinien de Cisjordanie sans protection de l'UNRWA, pour un risque de persécution en raison de sa « nationalité » ; c'est une première pour la Cisjordanie.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon les commentaires publiés (Kohen Avocats, Club des juristes), la demande de réexamen est jugée recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie ; la Cour apprécie les craintes au regard de la Cisjordanie et écarte l'effectivité de la protection de l'Autorité palestinienne.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Juriguide (synthèse de presse, non le texte de la décision n° 24045276), la Cour annule le refus de l'OFPRA de réexaminer la demande, reconnaît directement la qualité de réfugié et retient la nationalité au sens large de la convention de Genève ; l'appréciation reste individuelle.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "ofpra-activite-2025",
+   "rubrique": "Asile et protection",
+   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
+   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours. Rappel de fond : l'OFPRA instruit en premier et la CNDA juge les recours ; selon une source parlementaire, le ministre cite un délai de 138 jours à l'OFPRA (260 en 2020).",
+   "statut": "Rappels",
+   "maj": "2026-12-23",
+   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
+   "carte": {
+    "centre": "OFPRA, bilan 2025",
+    "branches": [
+     {
+      "t": "Demandes",
+      "f": [
+       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
+       "Premières demandes en recul de 14,4 %",
+       "Demandes ultérieures (réexamens) en hausse de 43 %"
+      ]
+     },
+     {
+      "t": "Origines",
+      "f": [
+       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "156 509 décisions, plus haut niveau de l'Office",
+       "95 200 entretiens, soit +8,2 %"
+      ]
+     },
+     {
+      "t": "Protection et délais",
+      "f": [
+       "Taux de protection de 41 % (39 % en 2024)",
+       "Délai moyen de traitement de 163 jours",
+       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
+      ]
+     },
+     {
+      "t": "Rappel : parcours de la demande (Service-public)",
+      "f": [
+       "Premier accueil, puis guichet unique de la préfecture : enregistrement sous 3 jours ouvrés (10 en cas d'arrivée massive)",
+       "Dossier transmis à l'OFPRA dans les 21 jours suivant l'attestation de demandeur d'asile",
+       "Examen du statut de réfugié puis de la protection subsidiaire, en principe après entretien",
+       "Décision en 6 mois (normale) ou 15 jours (accélérée) ; recours à la CNDA dans le mois",
+       "Fiche « vérifiée le 7 mai 2025 » : délais à confronter aux textes applicables depuis le Pacte (juin 2026)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Citer volume, taux et délai avec leur source",
+       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
+      ]
+     },
+     {
+      "t": "Rappel : chaîne OFPRA puis CNDA",
+      "f": [
+       "L'OFPRA instruit en premier : statut de réfugié, protection subsidiaire ou rejet",
+       "Recours possible devant la CNDA, juridiction administrative spécialisée",
+       "Délai de 138 jours à l'OFPRA, contre 260 en 2020, selon le ministre (source parlementaire)",
+       "Environ six mois à la CNDA, au-delà des délais légaux (même source)",
+       "Loi de 2024 : juge unique en règle à la CNDA, mais 27 % seulement des décisions de 2025"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-27",
+     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-12",
+     "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Rappel : selon une source parlementaire (NosParlementaires, 6 décembre 2026), le ministre indique un délai de 138 jours à l'OFPRA contre 260 en 2020 ; la CNDA statue en environ six mois, et 27 % des décisions de 2025 relevaient du juge unique.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "rdc",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "RDC : violences des ADF et déplacements massifs dans l'est",
+   "resume": "Selon l'OCHA (8 décembre 2026), environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC, où les forces gouvernementales affrontent depuis fin novembre le Front pour la refondation de la nation au Sud-Kivu. Human Rights Watch impute par ailleurs aux ADF des exécutions de civils (rapport du 2 décembre). Le 22 décembre 2026, Radio Okapi (via AllAfrica) fait état de milliers de déplacés après les combats de Sange, au Sud-Kivu, entre l'armée et ce même Front, certains cherchant refuge au Burundi.",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir. La RDC est l'un des principaux pays d'origine des demandeurs en France ; croiser les sources de l'ONU avec l'analyse de la crainte de persécution ou des atteintes graves.",
+   "carte": {
+    "centre": "Est de la RDC",
+    "branches": [
+     {
+      "t": "Acteur et exactions",
+      "f": [
+       "ADF : groupe affilié à l'organisation État islamique",
+       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
+       "HRW qualifie ces actes de crimes de guerre"
+      ]
+     },
+     {
+      "t": "Bilans",
+      "f": [
+       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
+       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
+       "OMS sur Cantine : 66 civils tués, dont trois soignants"
+      ]
+     },
+     {
+      "t": "Déplacements et combats (OCHA)",
+      "f": [
+       "Plus de 260 000 personnes déplacées au Nord-Kivu et en Ituri depuis octobre",
+       "Près de 600 000 personnes touchées au Sud-Kivu par déplacements et retours depuis novembre",
+       "Soit environ 860 000 personnes au total, selon l'ONU",
+       "Affrontements au Sud-Kivu depuis fin novembre avec le Front pour la refondation de la nation (mouvement dirigé par Joseph Kabila, associé au M23)",
+       "Opérations humanitaires suspendues, reportées ou réorientées en Ituri, Nord-Kivu, Sud-Kivu et Haut-Uélé",
+       "9 décembre : le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée de groupes armés vers Uvira",
+       "22 décembre : combats à Sange et alentour (Sud-Kivu) ; milliers de déplacés vers Uvira et le Burundi, sans chiffre précis (Radio Okapi)"
+      ]
+     },
+     {
+      "t": "Contexte sanitaire",
+      "f": [
+       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
+       "Les violences entravent la riposte à l'épidémie",
+       "Crainte d'un nouvel afflux de réfugiés au Burundi"
+      ]
+     },
+     {
+      "t": "Protection",
+      "f": [
+       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
+       "HRW demande une protection renforcée des civils et une enquête impartiale"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Situer précisément les faits : acteurs et zones distincts",
+       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités",
+       "Lien entre violences et protection subsidiaire (violence aveugle) ; rester descriptif sur les acteurs du conflit",
+       "Presse locale (Radio Okapi) à recouper avec les rapports de l'ONU et du HCR avant tout usage"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "L'OCHA indique qu'environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC ; une épidémie d'Ebola est en cours.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée des groupes armés vers Uvira ; plus de 260 000 personnes ont fui depuis octobre dans le Nord-Kivu et l'Ituri.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "Radio Okapi, relayée par AllAfrica, signale des milliers de déplacés après les affrontements entre l'armée et le Front pour la refondation de la nation à Sange (Sud-Kivu) ; besoins en abris, nourriture, eau, soins et protection ; ni chiffre ni bilan précis.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
   {
    "id": "asile-frontiere-roissy",
    "rubrique": "Asile et protection",
@@ -721,195 +1198,6 @@
    ]
   },
   {
-   "id": "budget-2027-mission-immigration-asile-integration",
-   "rubrique": "Finances publiques",
-   "titre": "Budget 2027 : mission « Immigration, asile et intégration »",
-   "resume": "Le vendredi 18 décembre 2026, l'Assemblée nationale a rejeté les quatre dernières motions de censure de la gauche : le budget de l'État pour 2027 est définitivement adopté, après celui de la Sécurité sociale (Ouest-France). Le Gouvernement a recouru sept fois à l'article 49.3 en moins de deux semaines. Le texte n'est pas encore une loi : des élus annoncent saisir le Conseil constitutionnel, puis viendront la promulgation et la publication au Journal officiel. Les coupes votées par le Sénat (79 M€ sur l'asile, dont 10 M€ pour l'OFPRA, et 15 M€ pour la justice administrative) n'étaient pas définitives ; leur sort final reste à vérifier dans le texte définitif.",
-   "statut": "En cours",
-   "maj": "2026-12-19",
-   "enjeu": "La mission porte le programme 303 « Immigration et asile » (subvention de l'OFPRA, allocation pour demandeur d'asile). Retenez la différence entre adoption par le Parlement, contrôle éventuel du Conseil constitutionnel (article 61), promulgation et publication : les moyens de l'Office ne s'appliqueront qu'une fois la loi de finances publiée.",
-   "carte": {
-    "centre": "PLF 2027 – mission « Immigration, asile et intégration »",
-    "branches": [
-     {
-      "t": "Calendrier et 49.3",
-      "f": [
-       "9 décembre : adoption du PLF 2027 par le Sénat (188 voix contre 123, 32 abstentions) ; pas d'accord en CMP le soir du vote",
-       "11 et 14 décembre : 49.3 sur les recettes puis sur les dépenses, motions de censure rejetées",
-       "16 décembre : deux derniers 49.3 (État et Sécurité sociale) ; motions de gauche rejetées (134 et 167 voix sur le budget de l'État)",
-       "Au total, sept recours à l'article 49.3 en moins de deux semaines",
-       "18 décembre : quatre dernières motions de censure rejetées ; budget de l'État 2027 définitivement adopté (Ouest-France)",
-       "Ensuite : saisine annoncée du Conseil constitutionnel, promulgation et publication (avant le 31 décembre selon l'AFP)"
-      ]
-     },
-     {
-      "t": "OFPRA au PLF 2027",
-      "f": [
-       "Subvention de 106,2 M€, en baisse de 16,8 M€ (rapport du Sénat)",
-       "Plafond d'emplois stable : 1 113 équivalents temps plein travaillé",
-       "Environ 108 120 demandes d'asile anticipées au guichet unique en 2027 (+3 %)",
-       "Délai moyen d'instruction de 4,1 mois, pour un objectif de 2 mois",
-       "Délai d'instruction stabilisé à 138 jours, contre 260 en 2020, selon le ministre devant le Sénat (autre mesure que le délai moyen de 4,1 mois du rapport)"
-      ]
-     },
-     {
-      "t": "Votes du Sénat",
-      "f": [
-       "30 M€ d'économies sur l'immigration et l'asile (201 voix contre 127) ; le ministre s'en remet à la sagesse du Sénat",
-       "Amendement de 79 M€ sur l'asile (192 voix contre 151) : 10 M€ visant l'OFPRA, 69 M€ pour l'accueil des demandeurs",
-       "Les 79 M€ portent sur l'asile et non sur le seul OFPRA, contrairement à la synthèse du 13 décembre",
-       "Rejet de la suppression des 13,5 M€ destinés à l'OFPRA pour appliquer le Pacte européen",
-       "Économie de 400 M€ votée sur l'aide médicale de l'État (Public Sénat)"
-      ]
-     },
-     {
-      "t": "Justice administrative et CNDA",
-      "f": [
-       "2 décembre 2026 : le Sénat adopte par 200 voix contre 129 (14 abstentions) de retirer 15 M€ à la justice administrative, dont la CNDA",
-       "Déposé par la rapporteure spéciale Marie-Carole Ciuntu et signé par 72 sénateurs ; le gouvernement y était défavorable",
-       "Objectif affiché : pousser la CNDA à généraliser le juge unique"
-      ]
-     },
-     {
-      "t": "Contenu et rapport spécial",
-      "f": [
-       "Programme 303 « Immigration et asile » : subvention de l'OFPRA et allocation pour demandeur d'asile",
-       "Rapport n° 156, tome III, annexe 16, du 19 novembre 2026 ; rapporteure spéciale : Marie-Carole Ciuntu",
-       "Crédits de paiement de la mission en baisse de 2 %",
-       "Objectif de 3 000 places de rétention en 2029 reporté au moins à 2030",
-       "Déficit public 2027 : cible de 5 % du PIB ; 5,4 % prévus par la Banque de France"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Connaître le circuit budgétaire de la loi organique relative aux lois de finances (LOLF)",
-       "Relier les moyens votés aux délais d'instruction",
-       "Articuler moyens, activité et performance (indicateurs du programme 303)",
-       "Ne pas avancer de chiffre final sans vérifier le texte définitif"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat propose d'adopter sans modification les crédits de la mission : 2,26 Md€ en AE et 2,09 Md€ en CP.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le Sénat publie le calendrier budgétaire du PLF 2027 fixant l'examen de la mission au 5 décembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Dépôt du rapport spécial du Sénat (n° 156, rapporteure Marie-Carole Ciuntu) : crédits de paiement de la mission en baisse de 2 %, dotation de l'OFPRA en recul et effectifs gelés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Date limite de dépôt des amendements sur la mission (11 heures).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Examen prévu en séance publique au Sénat de la mission « Immigration, asile et intégration ».",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Explications de vote et scrutin public prévus sur l'ensemble du PLF 2027 au Sénat (16 h 30).",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Sénat adopte par 200 voix contre 129 un amendement retirant 15 M€ à la justice administrative, dont la CNDA (selon NosParlementaires).",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote d'ensemble du Sénat sur le PLF 2027 annoncé, avant une commission mixte paritaire.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Sénat adopte les crédits de la mission après un amendement de 30 M€ d'économies et un second lié aux délais de l'OFPRA, et maintient 13,5 M€ pour l'application du Pacte.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Sénat vote deux réductions de crédits : 79 M€ sur l'asile, dont 10 M€ pour l'OFPRA (192 voix contre 151), et 30 M€ sur l'hébergement des déboutés (201 voix contre 127), soit environ 109 M€.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Échéance fixée pour la commission mixte paritaire sur le budget, selon NosParlementaires.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Le Sénat adopte le PLF 2027 par 188 voix contre 123 et 32 abstentions ; selon Public Sénat, il réduit de 79 M€ les crédits de l'OFPRA (16,8 M€ proposés par le Gouvernement) et vote 400 M€ d'économie sur l'AME.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Le Premier ministre engage la responsabilité du Gouvernement (49.3) sur la partie recettes du PLF ; la gauche radicale annonce une nouvelle motion de censure.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Date visée par le Gouvernement pour l'adoption définitive du budget.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "L'Assemblée nationale rejette deux motions de censure (125 et 172 voix, sur 288 nécessaires) ; le Premier ministre engage la responsabilité du Gouvernement sur la partie recettes du PLF 2027 et de nouvelles motions sont annoncées.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "L'Assemblée rejette deux motions de censure de la gauche (125 et 166 voix, sur 288 nécessaires) : les recettes du budget de l'État 2027 sont considérées comme adoptées et le Premier ministre engage le 49.3 sur les dépenses (selon 12actu). Cette veille précise les chiffres du 11 décembre : 172 voix correspondait à une motion contre le budget de la Sécurité sociale.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "L'Assemblée nationale doit examiner deux motions de censure contre le budget de l'État après le 49.3 ; le résultat n'est pas connu à l'heure de la veille.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Précision : les 79 M€ de coupes votés par le Sénat portaient sur l'asile, dont 10 M€ visant l'OFPRA selon l'exposé de l'amendement, et non sur le seul Office comme l'indiquait la synthèse du 13 décembre.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "L'Assemblée nationale rejette les motions de censure sur le budget de l'État (134 et 167 voix) ; Sébastien Lecornu engage un dernier 49.3, en lecture définitive (LCP).",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Examen annoncé des motions de censure déposées après le dernier 49.3 ; leur échec est attendu selon LCP.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Selon l'AFP, quatre motions de censure de la gauche sont écartées et deux derniers 49.3 sont engagés (budgets de l'État et de la Sécurité sociale) ; l'adoption définitive est attendue vendredi soir, le RN et l'UDR ayant annoncé qu'ils ne censureraient pas.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-31",
-     "t": "Échéance de promulgation des budgets, après passage devant le Conseil constitutionnel (selon l'AFP).",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "L'Assemblée nationale rejette les quatre dernières motions de censure de la gauche : le budget de l'État 2027 est définitivement adopté (Ouest-France). Le texte n'est pas encore promulgué ; des élus annoncent saisir le Conseil constitutionnel.",
-     "v": "2026-12-19"
-    }
-   ]
-  },
-  {
    "id": "pays-origine-surs-bangladesh",
    "rubrique": "Droit et contentieux",
    "titre": "Pays d'origine sûrs de l'UE : liste européenne, listes nationales et cas du Bangladesh",
@@ -1085,98 +1373,6 @@
      "d": "2026-12-18",
      "t": "Point de presse de l'ONU à Genève : près de 4 millions de retours depuis le 8 décembre 2024 (1,86 million de réfugiés, 2,11 millions de déplacés internes) ; le HCR alerte sur la baisse de ses financements (420 M$ en 2026 contre 789 M$ en 2024).",
      "v": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "id": "cnda-grande-formation-cisjordanie",
-   "rubrique": "Droit et contentieux",
-   "titre": "CNDA : statut de réfugié accordé à un Palestinien de Cisjordanie (grande formation)",
-   "resume": "Le 10 décembre 2026, la CNDA, en grande formation de neuf juges, a reconnu la qualité de réfugié à un Palestinien originaire de la région de Jénine, non enregistré auprès de l'UNRWA, au titre de la « nationalité » : elle a apprécié les craintes au regard de la Cisjordanie et jugé la protection de l'Autorité palestinienne non effective. Selon les commentaires publiés, ce n'est pas une reconnaissance automatique : chaque demande suppose un examen individuel. Le statut avait été accordé en juillet 2025 à une ressortissante de Gaza.",
-   "statut": "Terminé",
-   "maj": "2026-12-18",
-   "enjeu": "Une décision de grande formation fixe la jurisprudence que l'OFPRA doit intégrer dans ses lignes directrices, mais elle repose sur des faits personnels documentés et sur le lieu de vie, non sur la seule appartenance à un groupe : chaque dossier reste instruit individuellement. Un pourvoi devant le Conseil d'État reste possible ; rester prudent sur la suite.",
-   "carte": {
-    "centre": "CNDA, décisions de principe",
-    "branches": [
-     {
-      "t": "Office du juge",
-      "f": [
-       "7 octobre : précisions pour les recours formés à la frontière",
-       "Lien avec la procédure à la frontière du Pacte"
-      ]
-     },
-     {
-      "t": "Grande formation",
-      "f": [
-       "Annoncée le 13 novembre ; audience le 19 novembre",
-       "Décision du 10 décembre 2026, après trois semaines de délibéré",
-       "Recours d'un Palestinien de la région de Jénine, non enregistré auprès de l'UNRWA ; formation de neuf juges"
-      ]
-     },
-     {
-      "t": "Solution retenue",
-      "f": [
-       "Qualité de réfugié reconnue : première fois pour un Palestinien de Cisjordanie",
-       "Requérant sans protection de l'UNRWA : accès au statut de droit commun",
-       "Risque de persécutions en raison de la « nationalité »",
-       "Juillet 2025 : statut déjà accordé à une ressortissante de Gaza",
-       "Craintes appréciées au regard de la Cisjordanie, lieu de résidence habituelle ; protection de l'Autorité palestinienne non effective"
-      ]
-     },
-     {
-      "t": "Changement de pratique",
-      "f": [
-       "Auparavant, l'OFPRA et la CNDA refusaient ce statut aux Palestiniens de Cisjordanie",
-       "Source : Le Club des Juristes, 10 décembre 2026"
-      ]
-     },
-     {
-      "t": "Rappel : réexamen et éléments nouveaux",
-      "f": [
-       "Une demande d'asile définitivement rejetée peut être renouvelée (réexamen), mais seulement sur des éléments nouveaux",
-       "Ici : recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie",
-       "Faits antérieurs utiles seulement s'ils ne pouvaient pas être invoqués plus tôt ; faits volontairement dissimulés écartés",
-       "Distinguer recevabilité (élément nouveau) et fond (crainte fondée) ; irrecevabilité possible à l'OFPRA, annulation possible par la CNDA"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Suivre la jurisprudence et adapter l'instruction",
-       "Informer les équipes et ajuster les lignes directrices",
-       "Examen individuel de chaque demande",
-       "Ne pas déduire de la décision un octroi automatique à tous les demandeurs de même origine",
-       "Pourvoi possible devant le Conseil d'État : rester prudent sur la suite"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-07",
-     "t": "La CNDA précise l'étendue de son office pour les recours formés dans le cadre d'une procédure d'asile à la frontière.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "La CNDA annonce qu'elle siège en grande formation le 19 novembre pour le recours d'un ressortissant palestinien de Cisjordanie.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "La CNDA siège en grande formation sur le recours d'un ressortissant palestinien de Cisjordanie (trois semaines de délibéré avant la décision).",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "La CNDA, en grande formation, reconnaît la qualité de réfugié à un Palestinien de Cisjordanie sans protection de l'UNRWA, pour un risque de persécution en raison de sa « nationalité » ; c'est une première pour la Cisjordanie.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon les commentaires publiés (Kohen Avocats, Club des juristes), la demande de réexamen est jugée recevable au vu de faits personnels postérieurs au rejet de 2011 et de la dégradation du contexte en Cisjordanie ; la Cour apprécie les craintes au regard de la Cisjordanie et écarte l'effectivité de la protection de l'Autorité palestinienne.",
-     "v": "2026-12-18"
     }
    ]
   },
@@ -1869,169 +2065,6 @@
      "d": "2026-12-03",
      "t": "ONU Info rappelle un rapport de février 2026 du HCDH et de la mission des Nations unies en Libye décrivant enlèvements, torture et extorsion contre les migrants, à l'occasion du prix Nansen 2026 décerné à un défenseur libyen.",
      "v": "2026-12-13"
-    }
-   ]
-  },
-  {
-   "id": "ofpra-activite-2025",
-   "rubrique": "Asile et protection",
-   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
-   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours.",
-   "statut": "Rappels",
-   "maj": "2026-12-12",
-   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
-   "carte": {
-    "centre": "OFPRA, bilan 2025",
-    "branches": [
-     {
-      "t": "Demandes",
-      "f": [
-       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
-       "Premières demandes en recul de 14,4 %",
-       "Demandes ultérieures (réexamens) en hausse de 43 %"
-      ]
-     },
-     {
-      "t": "Origines",
-      "f": [
-       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
-      ]
-     },
-     {
-      "t": "Décisions",
-      "f": [
-       "156 509 décisions, plus haut niveau de l'Office",
-       "95 200 entretiens, soit +8,2 %"
-      ]
-     },
-     {
-      "t": "Protection et délais",
-      "f": [
-       "Taux de protection de 41 % (39 % en 2024)",
-       "Délai moyen de traitement de 163 jours",
-       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
-      ]
-     },
-     {
-      "t": "Rappel : parcours de la demande (Service-public)",
-      "f": [
-       "Premier accueil, puis guichet unique de la préfecture : enregistrement sous 3 jours ouvrés (10 en cas d'arrivée massive)",
-       "Dossier transmis à l'OFPRA dans les 21 jours suivant l'attestation de demandeur d'asile",
-       "Examen du statut de réfugié puis de la protection subsidiaire, en principe après entretien",
-       "Décision en 6 mois (normale) ou 15 jours (accélérée) ; recours à la CNDA dans le mois",
-       "Fiche « vérifiée le 7 mai 2025 » : délais à confronter aux textes applicables depuis le Pacte (juin 2026)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Citer volume, taux et délai avec leur source",
-       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-27",
-     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-12",
-     "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
-     "v": "2026-12-12"
-    }
-   ]
-  },
-  {
-   "id": "rdc",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "RDC : violences des ADF et déplacements massifs dans l'est",
-   "resume": "Selon l'OCHA (8 décembre 2026), environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC, où les forces gouvernementales affrontent depuis fin novembre le Front pour la refondation de la nation au Sud-Kivu. Human Rights Watch impute par ailleurs aux ADF des exécutions de civils (rapport du 2 décembre).",
-   "statut": "En cours",
-   "maj": "2026-12-12",
-   "enjeu": "La RDC cumule plusieurs foyers de violence, avec des acteurs et des zones distincts. L'instruction doit situer précisément les faits, identifier l'auteur des menaces et évaluer la protection que les autorités peuvent offrir. La RDC est l'un des principaux pays d'origine des demandeurs en France ; croiser les sources de l'ONU avec l'analyse de la crainte de persécution ou des atteintes graves.",
-   "carte": {
-    "centre": "Est de la RDC",
-    "branches": [
-     {
-      "t": "Acteur et exactions",
-      "f": [
-       "ADF : groupe affilié à l'organisation État islamique",
-       "Exécutions de civils, dont des enfants, et enlèvements au Nord-Kivu et en Ituri (HRW)",
-       "HRW qualifie ces actes de crimes de guerre"
-      ]
-     },
-     {
-      "t": "Bilans",
-      "f": [
-       "Au moins 61 civils tués autour de Beni du 30 mai au 15 juillet 2026 (HRW)",
-       "5 novembre, village de Cantine : plusieurs dizaines de morts, bilan complet non établi",
-       "OMS sur Cantine : 66 civils tués, dont trois soignants"
-      ]
-     },
-     {
-      "t": "Déplacements et combats (OCHA)",
-      "f": [
-       "Plus de 260 000 personnes déplacées au Nord-Kivu et en Ituri depuis octobre",
-       "Près de 600 000 personnes touchées au Sud-Kivu par déplacements et retours depuis novembre",
-       "Soit environ 860 000 personnes au total, selon l'ONU",
-       "Affrontements au Sud-Kivu depuis fin novembre avec le Front pour la refondation de la nation (mouvement dirigé par Joseph Kabila, associé au M23)",
-       "Opérations humanitaires suspendues, reportées ou réorientées en Ituri, Nord-Kivu, Sud-Kivu et Haut-Uélé",
-       "9 décembre : le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée de groupes armés vers Uvira"
-      ]
-     },
-     {
-      "t": "Contexte sanitaire",
-      "f": [
-       "Ebola : plus de 6 000 morts au 30 novembre dans quatre provinces de l'est (selon HRW)",
-       "Les violences entravent la riposte à l'épidémie",
-       "Crainte d'un nouvel afflux de réfugiés au Burundi"
-      ]
-     },
-     {
-      "t": "Protection",
-      "f": [
-       "Des habitants disent avoir alerté les autorités avant les attaques, souvent sans mesure préventive",
-       "HRW demande une protection renforcée des civils et une enquête impartiale"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Situer précisément les faits : acteurs et zones distincts",
-       "Identifier l'auteur des menaces et évaluer la protection offerte par les autorités",
-       "Lien entre violences et protection subsidiaire (violence aveugle) ; rester descriptif sur les acteurs du conflit"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-15",
-     "t": "Fin de la période (depuis le 30 mai) durant laquelle Human Rights Watch recense au moins 61 civils tués autour de Beni.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Une attaque contre le village de Cantine fait plusieurs dizaines de morts ; l'OMS fait état de 66 civils tués, dont trois soignants.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Human Rights Watch publie un rapport imputant aux ADF une vague de tueries et d'enlèvements au Nord-Kivu et en Ituri.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "L'OCHA indique qu'environ 860 000 personnes sont touchées par les combats et déplacements dans l'est de la RDC ; une épidémie d'Ebola est en cours.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "À Genève, le Haut-Commissaire de l'ONU aux droits de l'homme alerte sur l'avancée des groupes armés vers Uvira ; plus de 260 000 personnes ont fui depuis octobre dans le Nord-Kivu et l'Ituri.",
-     "v": "2026-12-12"
     }
    ]
   },
