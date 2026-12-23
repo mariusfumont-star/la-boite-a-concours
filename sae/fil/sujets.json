@@ -1,6 +1,359 @@
 {
-  "derniere_veille": "2026-12-22",
+  "derniere_veille": "2026-12-23",
   "sujets": [
+    {
+      "id": "budget-2027-action-exterieure",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Budget 2027 : crédits de l'action extérieure de l'État",
+      "resume": "Le budget de l'État pour 2027 est définitivement adopté le 18 décembre 2026, après recours à l'article 49, alinéa 3, de la Constitution et rejet des motions de censure. Le Conseil constitutionnel est saisi, notamment par le Premier ministre, Sébastien Lecornu, et par des parlementaires. Selon l'Alliance solidaire des Français de l'étranger (ASFE), les crédits de paiement de la mission « Action extérieure de l'État » s'établissent à 3,409 milliards d'euros, soit 45,56 millions de moins que dans le texte du Sénat. Programme 105 (action diplomatique) : 2 661,01 millions. Programme 185 (diplomatie culturelle et d'influence) : 586,13 millions, soit 20 millions de moins. Programme 151 (Français à l'étranger, affaires consulaires) : 162,24 millions, soit 5 millions de moins.",
+      "statut": "En cours",
+      "maj": "2026-12-23",
+      "enjeu": "Connaître les trois programmes de la mission (105, 151, 185) et ce que chacun finance. Sujet classique d'oral : tenir les priorités du réseau avec des moyens contraints. Le texte reste soumis au Conseil constitutionnel, selon les sources consultées.",
+      "carte": {
+        "centre": "Budget 2027 de l'action extérieure",
+        "branches": [
+          {
+            "t": "Adoption",
+            "f": [
+              "18 déc. : adoption définitive après l'article 49-3",
+              "Motions de censure rejetées",
+              "Conseil constitutionnel saisi"
+            ]
+          },
+          {
+            "t": "Mission « Action extérieure de l'État »",
+            "f": [
+              "3,409 Md€ de crédits de paiement",
+              "45,56 M€ de moins que le texte du Sénat (ASFE)"
+            ]
+          },
+          {
+            "t": "Programmes",
+            "f": [
+              "105 : 2 661,01 M€",
+              "185 : 586,13 M€ (moins 20 M€)",
+              "151 : 162,24 M€ (moins 5 M€)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-18",
+          "t": "Le budget de l'État pour 2027 est définitivement adopté ; le Conseil constitutionnel est saisi.",
+          "v": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "finul-resolution-france",
+      "rubrique": "Organisations internationales",
+      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
+      "resume": "Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien.",
+      "statut": "En cours",
+      "maj": "2026-12-23",
+      "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte.",
+      "carte": {
+        "centre": "FINUL après 2026",
+        "branches": [
+          {
+            "t": "Cadre",
+            "f": [
+              "Résolution 2790 (août 2025)",
+              "Fin du mandat le 31 décembre 2026",
+              "Retrait échelonné en 2027"
+            ]
+          },
+          {
+            "t": "Résolution 2844 (18 déc.)",
+            "f": [
+              "Rédigée par la France",
+              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
+              "Déminage et enlèvement des munitions non explosées pendant le retrait",
+              "Escorte de convois humanitaires",
+              "Pas de force de relève",
+              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
+              "Jean-Noël Barrot : pas de vide sécuritaire",
+              "Joseph Aoun et Nawaf Salam saluent le vote",
+              "Hezbollah : pas d'appel explicite au retrait israélien"
+            ]
+          },
+          {
+            "t": "Négociation",
+            "f": [
+              "Texte remanié après des objections américaines",
+              "Médiation militaire entre les deux armées retirée"
+            ]
+          },
+          {
+            "t": "Visite de Macron (21-22 déc.)",
+            "f": [
+              "21 déc. : rencontre avec les militaires français de la FINUL",
+              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
+              "22 déc. : entretien avec Joseph Aoun à Baabda",
+              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
+              "Hezbollah : refus de désarmer",
+              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
+              "Financement et partenaires à préciser",
+              "Conférence internationale de soutien au Liban : pas de date"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
+          "v": "2026-12-19"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
+          "v": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "israel-gouvernement-eisenkot",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "Israël : gouvernement de Gadi Eisenkot",
+      "resume": "Le 22 décembre 2026, Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago, en Floride : première rencontre depuis l'entrée en fonction du Premier ministre israélien, le 10 décembre. Donald Trump déclare ne pas avoir de « plan immédiat » contre l'Iran, tout en indiquant qu'une décision serait prise si Téhéran ne cédait pas. Les échanges portent aussi sur Gaza, la Syrie et le Liban. Gadi Eisenkot soutient le plan américain en 20 points pour Gaza (désarmement du Hamas, retrait israélien, reconstruction). Donald Trump dit qu'il soutiendrait une action israélienne si le Hamas refusait de désarmer ; peu de détails sont publics. Le 18 décembre 2026, le ministère israélien des affaires étrangères annonce que Yaïr Lapid recevra dimanche à Jérusalem Jean-Noël Barrot. Le cabinet du ministre français n'a pas confirmé le déplacement auprès de l'AFP. Ce serait la première visite d'un ministre français depuis l'investiture du gouvernement de Gadi Eisenkot, qui cherche à apaiser des relations franco-israéliennes très tendues, notamment après la reconnaissance de l'État de Palestine par la France en septembre 2025. La visite prévue le 16 décembre avait été reportée, Kaja Kallas ayant été reçue le 15. Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ». Kaja Kallas est attendue à Jérusalem le 15 décembre ; Jean-Noël Barrot doit y être reçu le 16 décembre par Yaïr Lapid, avec une déclaration conjointe prévue. Kaja Kallas cite l'accès de l'aide humanitaire à Gaza et la lutte contre les violences et la colonisation en Cisjordanie. Le 15 décembre, Kaja Kallas est la première haute responsable étrangère reçue depuis l'investiture. Elle rencontre Yaïr Lapid à Jérusalem, puis les dirigeants de l'Autorité palestinienne à Ramallah. Elle évoque une relation « sur de nouvelles bases », qui dépendra beaucoup des actes. La visite de Jean-Noël Barrot, prévue le 16 décembre, est reportée ; une nouvelle date reste à fixer.",
+      "statut": "En cours",
+      "maj": "2026-12-23",
+      "enjeu": "Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure. Le calendrier et la communication servent d'instruments diplomatiques ; la France rappelle sa position constante en faveur de la solution à deux États (« Appel de Paris », juin 2026). La rencontre Trump-Eisenkot relie nucléaire iranien, Gaza et Liban ; rapporter les déclarations de chacun sans en déduire une décision.",
+      "carte": {
+        "centre": "Israël : Eisenkot",
+        "branches": [
+          {
+            "t": "Investiture",
+            "f": [
+              "10 déc. : confiance de la Knesset, 58 voix contre 50",
+              "Fin du mandat de Netanyahou",
+              "Gouvernement minoritaire (moins de 61 sièges)",
+              "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
+            ]
+          },
+          {
+            "t": "Réactions françaises",
+            "f": [
+              "Macron : félicitations, espoir d'« un nouveau chapitre »",
+              "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
+              "Barrot : souhaite qu'il « change radicalement de cap »"
+            ]
+          },
+          {
+            "t": "Constantes françaises",
+            "f": [
+              "Solution à deux États",
+              "Droit international",
+              "Situation humanitaire à Gaza",
+              "Colonisation en Cisjordanie"
+            ]
+          },
+          {
+            "t": "Visites européennes",
+            "f": [
+              "15 déc. : Kaja Kallas à Jérusalem",
+              "Visite de Jean-Noël Barrot (16 déc.) reportée",
+              "Priorités de Kallas : aide humanitaire à Gaza, violences et colonisation en Cisjordanie",
+              "Source : presse israélienne et européenne du 14 déc."
+            ]
+          },
+          {
+            "t": "Visite de Kallas (15 déc.)",
+            "f": [
+              "Jérusalem : entretien avec Yaïr Lapid",
+              "Ramallah : dirigeants de l'Autorité palestinienne",
+              "Encouragée par les premières mesures sur la violence des colons",
+              "Et par le rétablissement de relations complètes avec l'Espagne et l'Irlande",
+              "Visite de Barrot du 16 déc. reportée"
+            ]
+          },
+          {
+            "t": "Visite de Barrot annoncée (18 déc.)",
+            "f": [
+              "Annonce par le ministère israélien des affaires étrangères",
+              "Rencontre avec Yaïr Lapid à Jérusalem, dimanche",
+              "Paris ne confirme pas (AFP)",
+              "Première visite d'un ministre français sous Eisenkot",
+              "Relations tendues depuis la reconnaissance de la Palestine (sept. 2025)",
+              "Visite du 16 déc. reportée"
+            ]
+          },
+          {
+            "t": "Rencontre Trump-Eisenkot (22 déc.)",
+            "f": [
+              "Mar-a-Lago, Floride",
+              "Première rencontre depuis le 10 déc.",
+              "Trump : pas de « plan immédiat » contre l'Iran, décision si Téhéran ne cède pas",
+              "Sujets : Gaza, Syrie, Liban",
+              "Eisenkot soutient le plan américain en 20 points pour Gaza",
+              "Trump soutiendrait une action israélienne si le Hamas refuse de désarmer"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-08",
+          "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-15",
+          "t": "Kaja Kallas attendue à Jérusalem.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-15",
+          "t": "Kaja Kallas rencontre Yaïr Lapid à Jérusalem, puis l'Autorité palestinienne à Ramallah.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "Jean-Noël Barrot attendu à Jérusalem, reçu par Yaïr Lapid ; déclaration conjointe prévue.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "La visite de Jean-Noël Barrot en Israël est reportée, sans nouvelle date fixée.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Israël annonce une visite de Jean-Noël Barrot à Jérusalem ; le cabinet du ministre ne la confirme pas.",
+          "v": "2026-12-20"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago ; pas de « plan immédiat » contre l'Iran, soutien maintenu au plan pour Gaza.",
+          "v": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "relance-frr-derniers-paiements",
+      "rubrique": "Union européenne",
+      "titre": "NextGenerationEU : derniers paiements de la relance",
+      "resume": "Le 22 décembre 2026, la Commission européenne effectue les derniers paiements de la facilité pour la reprise et la résilience (FRR) à huit États membres : Belgique, Chypre, Irlande, Lituanie, Malte, Portugal, Espagne et Slovénie. Le total dépasse 29 milliards d'euros. L'Espagne reçoit environ 21,3 milliards, le Portugal 4,7 milliards. Le Portugal et la Slovénie ont perçu toute leur dotation. La Commission retient environ 1,55 milliard à l'Espagne, jugeant sept engagements insuffisamment réalisés. La Belgique, Malte et l'Espagne ont deux mois pour présenter leurs observations ; les paiements liés aux engagements remplis doivent s'achever le 31 décembre 2026.",
+      "statut": "En cours",
+      "maj": "2026-12-23",
+      "enjeu": "La fin de la FRR offre un cas complet : emprunt commun, versement fondé sur les résultats, contrôle de la Commission. Elle nourrit la réflexion sur le cadre financier pluriannuel 2028-2034. Savoir expliquer ce qui était nouveau en 2020 et ce qui reste discuté.",
+      "carte": {
+        "centre": "Fin de la FRR",
+        "branches": [
+          {
+            "t": "Paiements du 22 déc.",
+            "f": [
+              "Plus de 29 Md€ à huit États",
+              "Belgique, Chypre, Irlande, Lituanie, Malte, Portugal, Espagne, Slovénie",
+              "Espagne : environ 21,3 Md€ ; Portugal : 4,7 Md€",
+              "Portugal et Slovénie : dotation versée en totalité"
+            ]
+          },
+          {
+            "t": "Contrôle",
+            "f": [
+              "Espagne : environ 1,55 Md€ retenu, sept engagements insuffisants",
+              "Belgique, Malte, Espagne : deux mois pour présenter leurs observations"
+            ]
+          },
+          {
+            "t": "Calendrier",
+            "f": [
+              "Paiements des engagements remplis à finir le 31 déc. 2026"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-22",
+          "t": "La Commission verse plus de 29 milliards d'euros à huit États au titre des derniers paiements de la FRR.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-31",
+          "t": "Date limite d'achèvement des paiements liés aux engagements remplis.",
+          "v": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-pret-soutien",
+      "rubrique": "Union européenne",
+      "titre": "Prêt de soutien à l'Ukraine : versement de 9,82 Md€",
+      "resume": "Le 22 décembre 2026, la Commission européenne verse 9,82 milliards d'euros à l'Ukraine au titre du prêt de soutien : 8,37 milliards pour la dixième et dernière tranche défense, et 1,45 milliard pour la troisième et dernière tranche d'assistance macrofinancière de l'année. Selon la presse ukrainienne, environ 3,3 milliards doivent financer des missiles pour les systèmes antiaériens Patriot. L'Union a versé plus de 44,7 milliards sur les 45 milliards prévus pour 2026 ; selon la presse ukrainienne, l'écart de 256 millions correspond à huit réformes inachevées. Une proposition distincte de prêt supplémentaire de 45 milliards pour 2027, présentée par la Commission le 18 novembre, reste en discussion.",
+      "statut": "En cours",
+      "maj": "2026-12-23",
+      "enjeu": "Distinguer trois éléments : le prêt de 90 milliards d'euros pour 2026 et 2027, déjà adopté ; sa part 2027 de 45 milliards ; le nouveau prêt de 45 milliards, encore une proposition. Le dossier illustre la coopération renforcée, l'emprunt commun et la conditionnalité des versements.",
+      "carte": {
+        "centre": "Prêt de soutien à l'Ukraine",
+        "branches": [
+          {
+            "t": "Versement du 22 déc.",
+            "f": [
+              "9,82 Md€ au total",
+              "8,37 Md€ : dixième et dernière tranche défense",
+              "1,45 Md€ : troisième et dernière tranche d'assistance macrofinancière",
+              "Presse ukrainienne : environ 3,3 Md€ pour des missiles Patriot"
+            ]
+          },
+          {
+            "t": "Bilan 2026",
+            "f": [
+              "Plus de 44,7 Md€ versés sur 45 Md€ prévus",
+              "Écart de 256 M€ : huit réformes inachevées (presse ukrainienne)"
+            ]
+          },
+          {
+            "t": "2027",
+            "f": [
+              "Prêt de 90 Md€ pour 2026 et 2027 déjà adopté",
+              "Proposition de 45 Md€ supplémentaires (18 nov.) en discussion"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-18",
+          "t": "La Commission présente une proposition de prêt supplémentaire de 45 milliards d'euros pour 2027.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "La Commission verse 9,82 milliards d'euros à l'Ukraine, dernière tranche de 2026.",
+          "v": "2026-12-23"
+        }
+      ]
+    },
     {
       "id": "barrot-israel-palestine-gaza",
       "rubrique": "Action extérieure de la France",
@@ -1087,118 +1440,6 @@
       ]
     },
     {
-      "id": "israel-gouvernement-eisenkot",
-      "rubrique": "Moyen-Orient et Asie-Pacifique",
-      "titre": "Israël : gouvernement de Gadi Eisenkot",
-      "resume": "Le 18 décembre 2026, le ministère israélien des affaires étrangères annonce que Yaïr Lapid recevra dimanche à Jérusalem Jean-Noël Barrot. Le cabinet du ministre français n'a pas confirmé le déplacement auprès de l'AFP. Ce serait la première visite d'un ministre français depuis l'investiture du gouvernement de Gadi Eisenkot, qui cherche à apaiser des relations franco-israéliennes très tendues, notamment après la reconnaissance de l'État de Palestine par la France en septembre 2025. La visite prévue le 16 décembre avait été reportée, Kaja Kallas ayant été reçue le 15. Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ». Kaja Kallas est attendue à Jérusalem le 15 décembre ; Jean-Noël Barrot doit y être reçu le 16 décembre par Yaïr Lapid, avec une déclaration conjointe prévue. Kaja Kallas cite l'accès de l'aide humanitaire à Gaza et la lutte contre les violences et la colonisation en Cisjordanie. Le 15 décembre, Kaja Kallas est la première haute responsable étrangère reçue depuis l'investiture. Elle rencontre Yaïr Lapid à Jérusalem, puis les dirigeants de l'Autorité palestinienne à Ramallah. Elle évoque une relation « sur de nouvelles bases », qui dépendra beaucoup des actes. La visite de Jean-Noël Barrot, prévue le 16 décembre, est reportée ; une nouvelle date reste à fixer.",
-      "statut": "En cours",
-      "maj": "2026-12-20",
-      "enjeu": "Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure. Le calendrier et la communication servent d'instruments diplomatiques ; la France rappelle sa position constante en faveur de la solution à deux États (« Appel de Paris », juin 2026).",
-      "carte": {
-        "centre": "Israël : Eisenkot",
-        "branches": [
-          {
-            "t": "Investiture",
-            "f": [
-              "10 déc. : confiance de la Knesset, 58 voix contre 50",
-              "Fin du mandat de Netanyahou",
-              "Gouvernement minoritaire (moins de 61 sièges)",
-              "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
-            ]
-          },
-          {
-            "t": "Réactions françaises",
-            "f": [
-              "Macron : félicitations, espoir d'« un nouveau chapitre »",
-              "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
-              "Barrot : souhaite qu'il « change radicalement de cap »"
-            ]
-          },
-          {
-            "t": "Constantes françaises",
-            "f": [
-              "Solution à deux États",
-              "Droit international",
-              "Situation humanitaire à Gaza",
-              "Colonisation en Cisjordanie"
-            ]
-          },
-          {
-            "t": "Visites européennes",
-            "f": [
-              "15 déc. : Kaja Kallas à Jérusalem",
-              "Visite de Jean-Noël Barrot (16 déc.) reportée",
-              "Priorités de Kallas : aide humanitaire à Gaza, violences et colonisation en Cisjordanie",
-              "Source : presse israélienne et européenne du 14 déc."
-            ]
-          },
-          {
-            "t": "Visite de Kallas (15 déc.)",
-            "f": [
-              "Jérusalem : entretien avec Yaïr Lapid",
-              "Ramallah : dirigeants de l'Autorité palestinienne",
-              "Encouragée par les premières mesures sur la violence des colons",
-              "Et par le rétablissement de relations complètes avec l'Espagne et l'Irlande",
-              "Visite de Barrot du 16 déc. reportée"
-            ]
-          },
-          {
-            "t": "Visite de Barrot annoncée (18 déc.)",
-            "f": [
-              "Annonce par le ministère israélien des affaires étrangères",
-              "Rencontre avec Yaïr Lapid à Jérusalem, dimanche",
-              "Paris ne confirme pas (AFP)",
-              "Première visite d'un ministre français sous Eisenkot",
-              "Relations tendues depuis la reconnaissance de la Palestine (sept. 2025)",
-              "Visite du 16 déc. reportée"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-08",
-          "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-15",
-          "t": "Kaja Kallas attendue à Jérusalem.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-15",
-          "t": "Kaja Kallas rencontre Yaïr Lapid à Jérusalem, puis l'Autorité palestinienne à Ramallah.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "Jean-Noël Barrot attendu à Jérusalem, reçu par Yaïr Lapid ; déclaration conjointe prévue.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "La visite de Jean-Noël Barrot en Israël est reportée, sans nouvelle date fixée.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Israël annonce une visite de Jean-Noël Barrot à Jérusalem ; le cabinet du ministre ne la confirme pas.",
-          "v": "2026-12-20"
-        }
-      ]
-    },
-    {
       "id": "espagne-legislatives",
       "rubrique": "Union européenne",
       "titre": "Espagne : législatives anticipées et alternance",
@@ -1285,67 +1526,6 @@
         {
           "d": "2026-12-17",
           "t": "Le Parquet européen fait perquisitionner le siège de Vox à Madrid.",
-          "v": "2026-12-19"
-        }
-      ]
-    },
-    {
-      "id": "finul-resolution-france",
-      "rubrique": "Organisations internationales",
-      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
-      "resume": "Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien.",
-      "statut": "En cours",
-      "maj": "2026-12-19",
-      "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place.",
-      "carte": {
-        "centre": "FINUL après 2026",
-        "branches": [
-          {
-            "t": "Cadre",
-            "f": [
-              "Résolution 2790 (août 2025)",
-              "Fin du mandat le 31 décembre 2026",
-              "Retrait échelonné en 2027"
-            ]
-          },
-          {
-            "t": "Résolution 2844 (18 déc.)",
-            "f": [
-              "Rédigée par la France",
-              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
-              "Déminage et enlèvement des munitions non explosées pendant le retrait",
-              "Escorte de convois humanitaires",
-              "Pas de force de relève",
-              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
-              "Jean-Noël Barrot : pas de vide sécuritaire",
-              "Joseph Aoun et Nawaf Salam saluent le vote",
-              "Hezbollah : pas d'appel explicite au retrait israélien"
-            ]
-          },
-          {
-            "t": "Négociation",
-            "f": [
-              "Texte remanié après des objections américaines",
-              "Médiation militaire entre les deux armées retirée"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-17",
-          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
-          "v": "2026-12-18"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
           "v": "2026-12-19"
         }
       ]
