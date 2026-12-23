@@ -1,13 +1,13 @@
 {
- "derniere_veille": "2026-12-21",
+ "derniere_veille": "2026-12-23",
  "sujets": [
   {
    "id": "bac-controle-continu",
    "rubrique": "Éducation et jeunesse",
    "titre": "Lycées et bac : mesures annoncées le 7 décembre",
-   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère.",
+   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère. Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats restent partagés et le calendrier d'application est présenté de façon variable selon les articles.",
    "statut": "À venir",
-   "maj": "2026-12-21",
+   "maj": "2026-12-23",
    "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
    "carte": {
     "centre": "Bac et accès au supérieur",
@@ -27,7 +27,7 @@
        "Combinaisons de spécialités limitées à 20 par lycée à la rentrée 2027, contre 420 l'an dernier",
        "Exceptions pour les spécialités rares (arts, langues régionales, langues anciennes)",
        "Création d'un observatoire du bâti scolaire",
-       "Pause déjeuner d'au moins une heure garantie"
+       "Pause déjeuner d'au moins une heure ; selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons"
       ]
      },
      {
@@ -36,7 +36,7 @@
        "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
        "« Droit à l'erreur » promis aux élèves",
        "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
-       "Source secondaire : à confirmer par les textes officiels",
+       "Coefficient de l'épreuve anticipée de mathématiques doublé (annonce du 7 déc., selon L'Étudiant)",
        "Selon L'Étudiant (15 déc.), le poids du contrôle continu baisserait ; détails réglementaires non vérifiés"
       ]
      },
@@ -54,8 +54,8 @@
        "Distinguer annonce, texte réglementaire et moyens budgétaires",
        "Postes et dotations horaires à traduire localement",
        "Impact territorial pour les académies et établissements",
-       "Concertation à conclure en janvier ; mobilisation possiblement poursuivie par les organisations lycéennes et étudiantes (selon la presse)",
-       "Débat avec les organisations syndicales en janvier, avant tout texte réglementaire (L'Étudiant)"
+       "Concertation à conclure en janvier ; syndicats partagés ; mobilisation lycéenne et étudiante possiblement poursuivie (presse)",
+       "Liste nationale de combinaisons de référence probablement en janvier, après débat avec les syndicats (L'Étudiant)"
       ]
      }
     ]
@@ -80,6 +80,416 @@
      "d": "2026-12-15",
      "t": "Dans un entretien à L'Étudiant, le ministre précise ses annonces : 20 combinaisons de spécialités et contrôle continu allégé, à débattre en janvier avec les organisations syndicales (détails réglementaires non vérifiés).",
      "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le ministre annonce 20 combinaisons de spécialités au lycée général, un coefficient doublé pour l'épreuve anticipée de mathématiques et une pause déjeuner garantie ; une liste nationale de référence serait publiée probablement en janvier (L'Étudiant).",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats sont partagés ; calendrier d'application (seconde actuelle, rentrée 2027) présenté de façon variable selon les articles.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "cour-des-comptes-baisse-demographique",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Cour des comptes : l'école face à la baisse démographique",
+   "resume": "Début décembre 2026, la Cour des comptes a publié une note thématique sur l'enseignement scolaire face à la baisse du nombre d'élèves. Selon la presse, elle ne tranche pas mais propose quatre pistes pour un système plus efficient (encadrement, rémunération des enseignants, autonomie des établissements). Selon Acteurs publics, elle recommande de réorienter les marges budgétaires vers l'attractivité des métiers enseignants. Une autre note, datée du 2 décembre selon Pass-Éducation, porte sur la recherche et l'innovation et relève des signes de décrochage ; le détail chiffré n'a pas été vérifié.",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "enjeu": "La baisse démographique alimente les débats sur la carte scolaire, les moyens et les finances publiques. Un attaché doit savoir qu'un rapport de la Cour des comptes éclaire le débat sans s'imposer au Gouvernement.",
+   "carte": {
+    "centre": "Baisse démographique et école",
+    "branches": [
+     {
+      "t": "Le document",
+      "f": [
+       "Note thématique de la Cour des comptes sur l'enseignement scolaire, début décembre 2026",
+       "Texte officiel non consulté directement : éléments issus de la presse",
+       "Autre note, datée du 2 déc. selon Pass-Éducation : recherche et innovation, signes de décrochage (Vie publique)"
+      ]
+     },
+     {
+      "t": "La question posée",
+      "f": [
+       "La baisse du nombre d'élèves permet-elle de réduire la dépense ?",
+       "Ou d'améliorer la qualité à budget constant ?"
+      ]
+     },
+     {
+      "t": "Les pistes",
+      "f": [
+       "Selon la presse, la Cour ne tranche pas mais propose quatre pistes d'efficience",
+       "Sujets évoqués : taux d'encadrement, rémunération des enseignants, autonomie des établissements",
+       "Selon Acteurs publics : réorienter les marges budgétaires vers l'attractivité des métiers enseignants"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Un rapport de la Cour des comptes éclaire le débat sans s'imposer au Gouvernement",
+       "Sources : Banque des Territoires, L'Étudiant EducPros"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-19",
+     "t": "Début décembre 2026, la Cour des comptes publie une note sur l'enseignement scolaire face à la baisse du nombre d'élèves ; quatre pistes d'efficience selon la presse.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Selon Pass-Éducation, la Cour des comptes publie une note sur la politique de recherche et d'innovation, relevant des signes de décrochage (Vie publique) ; détail chiffré non vérifié.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon Acteurs publics, la Cour recommande de réorienter les marges budgétaires liées à la baisse des effectifs vers l'attractivité des métiers enseignants.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "golfe-iran",
+   "rubrique": "Europe et monde",
+   "titre": "Golfe, Iran et détroit d'Ormuz",
+   "resume": "Frappes des Houthis, détroit d'Ormuz fermé et miné selon Téhéran, et incertitude sur une reprise de la guerre entre les États-Unis et l'Iran. Selon les Gardiens de la révolution, trois pétroliers ont heurté des mines le 4 décembre, cinq navires ont été touchés le 13 et quatre ont pris feu selon Al Jazeera le 17 ; ces informations ne sont pas toutes vérifiées indépendamment.",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "enjeu": "Comprendre les conséquences économiques (énergie, transport maritime, prix) et les formats de médiation, sans prendre parti dans le conflit.",
+   "carte": {
+    "centre": "Golfe et Ormuz",
+    "branches": [
+     {
+      "t": "Les incidents",
+      "f": [
+       "8 oct. : les Houthis frappent l'aéroport de Riyad (trois morts)",
+       "9 oct. : pétrolier MV Sun Shine frappé ; 13 oct. : frappe revendiquée par les Houthis contre Aramco à Dhahran",
+       "10 nov. : deux navires en feu selon les Gardiens ; 25 nov. : deux pétroliers touchés par des mines (non confirmé)",
+       "4 déc. : trois pétroliers sur des mines ; 13 déc. : cinq navires touchés, selon les Gardiens (Reuters, gCaptain)",
+       "17 déc. : « nouvelle phase » annoncée par la marine des Gardiens ; quatre navires en feu (Al Jazeera)"
+      ]
+     },
+     {
+      "t": "Conséquences",
+      "f": [
+       "Trafic maritime dans le détroit d'Ormuz en baisse d'environ 90 % depuis le début de la guerre",
+       "Le FMI met en garde contre les effets sur l'économie mondiale",
+       "19 nov. : l'AIE juge essentielle la réouverture complète du détroit d'Ormuz",
+       "Cyberattaque des 11-12 oct. sur environ 700 sites de la grande distribution, attribuée par la France aux Gardiens de la révolution",
+       "Mines : 23 incidents du 27 oct. au 21 nov. selon Téhéran ; 30 à 40 navires touchés selon Option Finance"
+      ]
+     },
+     {
+      "t": "Diplomatie",
+      "f": [
+       "Un accord provisoire conclu en juin sous l'égide du Pakistan",
+       "L'Iran se dit prêt à rouvrir Ormuz si les États-Unis lèvent leur blocus naval",
+       "19 oct. : Sergueï Lavrov affiche à Téhéran le soutien de la Russie",
+       "Washington veut inclure le nucléaire dans toute négociation initiale (guerre en cours depuis huit mois)",
+       "Les États-Unis et le Qatar réaffirment leur attachement à la liberté de navigation"
+      ]
+     },
+     {
+      "t": "Perspectives",
+      "f": [
+       "Les États du Golfe se préparent à une possible reprise de la guerre",
+       "Selon la presse, des plans de frappes américano-israéliens après les élections américaines",
+       "24 nov. : l'armée iranienne renforce la fermeture d'Ormuz jusqu'à satisfaction de sept conditions",
+       "Informations surtout issues de sources militaires iraniennes ; des experts s'interrogent sur la cause de certaines explosions"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-08",
+     "t": "Les Houthis frappent l'aéroport de Riyad.",
+     "v": "2026-10-10"
+    },
+    {
+     "d": "2026-10-09",
+     "t": "Un pétrolier frappé dans le détroit d'Ormuz.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Frappe contre le siège d'Aramco ; mise en garde du FMI.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Lavrov à Téhéran.",
+     "v": "2026-10-19"
+    },
+    {
+     "d": "2026-10-24",
+     "t": "Téhéran propose de rouvrir Ormuz contre la levée du blocus américain.",
+     "v": "2026-10-28"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Deux navires en feu dans le détroit d'Ormuz selon les Gardiens de la révolution ; Washington maintient son blocus.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "L'AIE alerte sur la menace pour la sécurité énergétique mondiale.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le chef de l'armée iranienne ordonne de renforcer la fermeture du détroit d'Ormuz jusqu'à satisfaction de sept conditions.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Les Gardiens de la révolution affirment que deux pétroliers ont heurté des mines ; information non confirmée de manière indépendante.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Reuters repris par gCaptain, les Gardiens de la révolution indiquent que trois pétroliers ont heurté des mines dans le détroit d'Ormuz.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-13",
+     "t": "Les Gardiens de la révolution annoncent cinq navires touchés dans le détroit d'Ormuz (information non vérifiée de façon indépendante).",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Selon Al Jazeera, la marine des Gardiens annonce une « nouvelle phase » et quatre navires ayant pris feu.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "remuneration-fonction-publique",
+   "rubrique": "Fonction publique",
+   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
+   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice et l'abrogation du jour de carence ; le rendez-vous prévu le 11 décembre à Matignon sur les rémunérations a été annulé, repoussant la discussion de fond. Selon la presse, un dégel de 0,4 à 0,6 % en 2027 serait évoqué, sans confirmation de Matignon. Selon la veille du 18 décembre, de nouvelles discussions avec les syndicats sont prévues après les élections professionnelles (3-10 décembre). Selon la presse spécialisée, huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les agents les moins rémunérés, mais les décrets n'étaient pas publiés au Journal officiel au 15 décembre ; la CGT Fonction publique a protesté par courrier le 8 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
+   "carte": {
+    "centre": "Rémunérations publiques",
+    "branches": [
+     {
+      "t": "Les décisions",
+      "f": [
+       "Gel du point d'indice en 2027 prévu au PLF (1er oct.) ; un dégel de 0,4 à 0,6 % évoqué par la presse le 7 déc., non confirmé",
+       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
+       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
+       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
+       "PLF 2027 : 8 025 créations nettes d'ETP dans l'État (Acteurs publics) ; mesures ciblées, pas de hausse générale"
+      ]
+     },
+     {
+      "t": "Matignon, le 13 novembre",
+      "f": [
+       "Pas de hausse générale du point d'indice",
+       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
+       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
+       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
+       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
+      ]
+     },
+     {
+      "t": "Les mobilisations",
+      "f": [
+       "Journée de grève et de manifestations le 5 novembre",
+       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
+       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
+       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
+       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "David Amiel, ministre chargé de la fonction publique",
+       "Sébastien Lecornu, Premier ministre",
+       "Intersyndicale de la fonction publique",
+       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
+      ]
+     },
+     {
+      "t": "Les notions",
+      "f": [
+       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
+       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
+       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
+       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
+       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
+      ]
+     },
+     {
+      "t": "Propositions du Sénat",
+      "f": [
+       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
+       "Forfaitisation du supplément familial de traitement",
+       "Temps partiel thérapeutique rémunéré à 90 %",
+       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon la Banque des Territoires, le gouvernement refuse une augmentation générale et défend des mesures ciblées ; environ 650 000 agents resteraient à l'indemnité différentielle malgré les mesures.",
+     "v": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-fmi-tranche",
+   "rubrique": "Europe et monde",
+   "titre": "Ukraine : tranche de 1,6 milliard de dollars du FMI",
+   "statut": "En cours",
+   "maj": "2026-12-23",
+   "resume": "Selon le Kyiv Independent, qui cite le Financial Times, le conseil d'administration du FMI devait examiner le 22 décembre une tranche d'environ 1,6 milliard de dollars pour l'Ukraine, après un accord au niveau des services conclu le 6 décembre. Le résultat du vote n'a pas pu être confirmé dans les sources consultées.",
+   "enjeu": "Le FMI conditionne ses prêts à des réformes et son aval rassure d'autres bailleurs. Le sujet relève de la culture générale sur les institutions financières internationales et le financement de l'Ukraine, avec des effets sur la position de la France et de l'UE.",
+   "carte": {
+    "centre": "FMI et financement de l'Ukraine",
+    "branches": [
+     {
+      "t": "Le programme",
+      "f": [
+       "Programme de 8,1 Md$ approuvé en février 2026 (FMI)",
+       "Programme de quatre ans",
+       "Si la tranche est approuvée, versements portés à 3,9 Md$ (Kyiv Independent)"
+      ]
+     },
+     {
+      "t": "La tranche en cours",
+      "f": [
+       "Environ 1,6 Md$ à l'examen du conseil d'administration",
+       "Accord au niveau des services conclu le 6 décembre",
+       "Examen prévu le 22 décembre ; résultat du vote non confirmé"
+      ]
+     },
+     {
+      "t": "Pourquoi c'est important",
+      "f": [
+       "Prêts conditionnés à des réformes",
+       "L'aval du FMI rassure d'autres bailleurs",
+       "Lien avec le financement européen de l'Ukraine pour 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-02-26",
+     "t": "Le FMI approuve un programme de 8,1 milliards de dollars pour l'Ukraine (communiqué du FMI).",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Accord au niveau des services du FMI sur une nouvelle tranche (Kyiv Independent).",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "Le conseil d'administration du FMI devait examiner une tranche d'environ 1,6 milliard de dollars ; résultat non confirmé dans les sources consultées.",
+     "v": "2026-12-23"
     }
    ]
   },
@@ -1128,55 +1538,6 @@
    ]
   },
   {
-   "id": "cour-des-comptes-baisse-demographique",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Cour des comptes : l'école face à la baisse démographique",
-   "resume": "Début décembre 2026, la Cour des comptes a publié une note thématique sur l'enseignement scolaire face à la baisse du nombre d'élèves. Selon la presse, elle ne tranche pas mais propose quatre pistes pour un système plus efficient (encadrement, rémunération des enseignants, autonomie des établissements).",
-   "statut": "En cours",
-   "maj": "2026-12-19",
-   "enjeu": "La baisse démographique alimente les débats sur la carte scolaire, les moyens et les finances publiques. Un attaché doit savoir qu'un rapport de la Cour des comptes éclaire le débat sans s'imposer au Gouvernement.",
-   "carte": {
-    "centre": "Baisse démographique et école",
-    "branches": [
-     {
-      "t": "Le document",
-      "f": [
-       "Note thématique de la Cour des comptes sur l'enseignement scolaire, début décembre 2026",
-       "Texte officiel non consulté directement : éléments issus de la presse"
-      ]
-     },
-     {
-      "t": "La question posée",
-      "f": [
-       "La baisse du nombre d'élèves permet-elle de réduire la dépense ?",
-       "Ou d'améliorer la qualité à budget constant ?"
-      ]
-     },
-     {
-      "t": "Les pistes",
-      "f": [
-       "Selon la presse, la Cour ne tranche pas mais propose quatre pistes d'efficience",
-       "Sujets évoqués : taux d'encadrement, rémunération des enseignants, autonomie des établissements"
-      ]
-     },
-     {
-      "t": "À savoir",
-      "f": [
-       "Un rapport de la Cour des comptes éclaire le débat sans s'imposer au Gouvernement",
-       "Sources : Banque des Territoires, L'Étudiant EducPros"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-19",
-     "t": "Début décembre 2026, la Cour des comptes publie une note sur l'enseignement scolaire face à la baisse du nombre d'élèves ; quatre pistes d'efficience selon la presse.",
-     "v": "2026-12-19"
-    }
-   ]
-  },
-  {
    "id": "parcoursup",
    "rubrique": "Éducation et jeunesse",
    "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
@@ -1331,170 +1692,6 @@
     {
      "d": "2026-12-17",
      "t": "Selon L'Étudiant, les nouveautés de la session 2027 sont limitées et de nombreux détails restent flous pour les universités.",
-     "v": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "id": "remuneration-fonction-publique",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice et l'abrogation du jour de carence ; le rendez-vous prévu le 11 décembre à Matignon sur les rémunérations a été annulé, repoussant la discussion de fond. Selon la presse, un dégel de 0,4 à 0,6 % en 2027 serait évoqué, sans confirmation de Matignon. Selon la veille du 18 décembre, de nouvelles discussions avec les syndicats sont prévues après les élections professionnelles (3-10 décembre). Selon la presse spécialisée, huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les agents les moins rémunérés, mais les décrets n'étaient pas publiés au Journal officiel au 15 décembre ; la CGT Fonction publique a protesté par courrier le 8 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-19",
-   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
-   "carte": {
-    "centre": "Rémunérations publiques",
-    "branches": [
-     {
-      "t": "Les décisions",
-      "f": [
-       "Gel du point d'indice en 2027 prévu au PLF (1er oct.) ; un dégel de 0,4 à 0,6 % évoqué par la presse le 7 déc., non confirmé",
-       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
-       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
-       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
-       "PLF 2027 : création nette de 8 025 ETP dans la fonction publique d'État (selon Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Matignon, le 13 novembre",
-      "f": [
-       "Pas de hausse générale du point d'indice",
-       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
-       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
-       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
-       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
-      ]
-     },
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "Journée de grève et de manifestations le 5 novembre",
-       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
-       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
-       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "David Amiel, ministre chargé de la fonction publique",
-       "Sébastien Lecornu, Premier ministre",
-       "Intersyndicale de la fonction publique",
-       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
-      ]
-     },
-     {
-      "t": "Les notions",
-      "f": [
-       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
-       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
-       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
-       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
-       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
-      ]
-     },
-     {
-      "t": "Propositions du Sénat",
-      "f": [
-       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
-       "Forfaitisation du supplément familial de traitement",
-       "Temps partiel thérapeutique rémunéré à 90 %",
-       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
      "v": "2026-12-19"
     }
    ]
@@ -2256,105 +2453,6 @@
      "d": "2026-11-19",
      "t": "La CIJ juge, par neuf voix contre six selon la presse, que la Birmanie a commis un génocide contre les Rohingyas.",
      "v": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "golfe-iran",
-   "rubrique": "Europe et monde",
-   "titre": "Golfe, Iran et détroit d'Ormuz",
-   "resume": "Frappes des Houthis, détroit d'Ormuz fermé et miné selon Téhéran, et incertitude sur une reprise de la guerre entre les États-Unis et l'Iran.",
-   "statut": "En cours",
-   "maj": "2026-11-26",
-   "enjeu": "Comprendre les conséquences économiques (énergie, transport maritime, prix) et les formats de médiation, sans prendre parti dans le conflit.",
-   "carte": {
-    "centre": "Golfe et Ormuz",
-    "branches": [
-     {
-      "t": "Les incidents",
-      "f": [
-       "8 oct. : les Houthis frappent l'aéroport de Riyad (trois morts)",
-       "9 oct. : les Gardiens de la révolution frappent le pétrolier MV Sun Shine",
-       "13 oct. : frappe revendiquée par les Houthis contre le siège d'Aramco à Dhahran",
-       "10 nov. : les Gardiens de la révolution signalent deux navires en feu après une route « non autorisée »",
-       "25 nov. : deux pétroliers touchés par des mines selon les Gardiens de la révolution (non confirmé)"
-      ]
-     },
-     {
-      "t": "Conséquences",
-      "f": [
-       "Trafic maritime dans le détroit d'Ormuz en baisse d'environ 90 % depuis le début de la guerre",
-       "Le FMI met en garde contre les effets sur l'économie mondiale",
-       "19 nov. : l'AIE juge essentielle la réouverture complète du détroit d'Ormuz",
-       "Cyberattaque des 11-12 oct. sur environ 700 sites de la grande distribution, attribuée par la France aux Gardiens de la révolution",
-       "Mines : 23 incidents du 27 oct. au 21 nov. selon Téhéran ; 30 à 40 navires touchés selon Option Finance"
-      ]
-     },
-     {
-      "t": "Diplomatie",
-      "f": [
-       "Un accord provisoire conclu en juin sous l'égide du Pakistan",
-       "L'Iran se dit prêt à rouvrir Ormuz si les États-Unis lèvent leur blocus naval",
-       "19 oct. : Sergueï Lavrov affiche à Téhéran le soutien de la Russie",
-       "Washington veut inclure le nucléaire dans toute négociation initiale (guerre en cours depuis huit mois)",
-       "Les États-Unis et le Qatar réaffirment leur attachement à la liberté de navigation"
-      ]
-     },
-     {
-      "t": "Perspectives",
-      "f": [
-       "Les États du Golfe se préparent à une possible reprise de la guerre",
-       "Selon la presse, des plans de frappes américano-israéliens après les élections américaines",
-       "24 nov. : l'armée iranienne renforce la fermeture d'Ormuz jusqu'à satisfaction de sept conditions"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-08",
-     "t": "Les Houthis frappent l'aéroport de Riyad.",
-     "v": "2026-10-10"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "Un pétrolier frappé dans le détroit d'Ormuz.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Frappe contre le siège d'Aramco ; mise en garde du FMI.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Lavrov à Téhéran.",
-     "v": "2026-10-19"
-    },
-    {
-     "d": "2026-10-24",
-     "t": "Téhéran propose de rouvrir Ormuz contre la levée du blocus américain.",
-     "v": "2026-10-28"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Deux navires en feu dans le détroit d'Ormuz selon les Gardiens de la révolution ; Washington maintient son blocus.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "L'AIE alerte sur la menace pour la sécurité énergétique mondiale.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le chef de l'armée iranienne ordonne de renforcer la fermeture du détroit d'Ormuz jusqu'à satisfaction de sept conditions.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Les Gardiens de la révolution affirment que deux pétroliers ont heurté des mines ; information non confirmée de manière indépendante.",
-     "v": "2026-11-26"
     }
    ]
   },
