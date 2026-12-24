@@ -1,6 +1,632 @@
 {
- "derniere_veille": "2026-12-23",
+ "derniere_veille": "2026-12-24",
  "sujets": [
+  {
+   "id": "israel-etats-unis-syrie",
+   "rubrique": "Europe et monde",
+   "titre": "Proche-Orient : rencontre Trump–Eisenkot et casques bleus tués en Syrie",
+   "resume": "Le 22 décembre 2026, Donald Trump a reçu à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens (Iran, Gaza, Syrie, Liban) ; aucun compte rendu final des résultats n'a été trouvé. Le 16 décembre, quatre casques bleus népalais de la FNUOD ont été tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay (circonstances non vérifiées dans une seconde source).",
+   "statut": "En cours",
+   "maj": "2026-12-24",
+   "enjeu": "Connaître les grandes lignes du dossier proche-oriental et la position française, qui privilégie la négociation avec l'Iran, ainsi que le rôle des opérations de maintien de la paix de l'ONU. Cet épisode rappelle la fragilité des missions d'interposition.",
+   "carte": {
+    "centre": "Proche-Orient",
+    "branches": [
+     {
+      "t": "La rencontre du 22 décembre",
+      "f": [
+       "Trump reçoit Gadi Eisenkot, nouveau Premier ministre israélien, à Mar-a-Lago (Floride)",
+       "Premiers entretiens en face à face ; sujets : Iran, Gaza, Syrie, Liban (dépêches d'agence)",
+       "Aucun compte rendu final des résultats concrets trouvé"
+      ]
+     },
+     {
+      "t": "Les positions",
+      "f": [
+       "Eisenkot : Israël fera « tout ce qui est en son pouvoir » pour empêcher l'Iran d'obtenir l'arme nucléaire",
+       "Selon le Conseil de la paix soutenu par les États-Unis : engagement envers le plan américain pour Gaza, désarmement complet du Hamas demandé",
+       "Emmanuel Macron plaide pour la négociation avec l'Iran plutôt que pour une reprise des frappes"
+      ]
+     },
+     {
+      "t": "Les casques bleus en Syrie",
+      "f": [
+       "16 déc. : quatre casques bleus népalais de la FNUOD tués par un tir accidentel de l'armée israélienne, sud de la Syrie",
+       "La FNUOD observe le dégagement dans le Golan",
+       "Information issue du point de presse du Quai d'Orsay du 17 déc. ; circonstances non vérifiées dans une seconde source"
+      ]
+     },
+     {
+      "t": "La diplomatie française",
+      "f": [
+       "Le Quai d'Orsay condamne le siège de Taïz (Yémen) par les Houthis",
+       "Fin de l'année : fin de la présidence française du G7",
+       "Voir aussi le sujet Golfe, Iran et détroit d'Ormuz"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-16",
+     "t": "Quatre casques bleus népalais de la FNUOD sont tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Le porte-parole du Quai d'Orsay évoque la mort des casques bleus, condamne le siège de Taïz par les Houthis et note la fin de la présidence française du G7 à la fin de l'année.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "Donald Trump reçoit à Mar-a-Lago le Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens en face à face (Iran, Gaza, Syrie, Liban).",
+     "v": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "mouvement-lyceen",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Le mouvement lycéen et étudiant",
+   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources). Le 15 décembre, le ministre a évoqué environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures, selon Le JDD.",
+   "statut": "En cours",
+   "maj": "2026-12-24",
+   "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
+   "carte": {
+    "centre": "Mouvement lycéen",
+    "branches": [
+     {
+      "t": "Ampleur",
+      "f": [
+       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
+       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
+       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
+       "Plus de 50 campus universitaires bloqués le 10 nov.",
+       "Blessés : 609 (Public Sénat) ; 190 élèves (ministre), dont 98 en une semaine ; 280 personnels depuis le début (23 nov.)"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Manque de personnels et remplacements non assurés",
+       "Classes chargées et bâti dégradé",
+       "Parcoursup",
+       "Contre les 1 588 suppressions de postes du PLF 2027",
+       "Portées notamment par l'USL, le Renouveau lycéen et Les Lycéens !"
+      ]
+     },
+     {
+      "t": "Réponses du gouvernement",
+      "f": [
+       "Consultation du 5 au 23 oct. : plus de 90 000 contributions (≈ 100 000 selon DH)",
+       "3 000 remplaçants déployés dans les lycées en tension",
+       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
+       "Rattrapage possible en février ou à Pâques (9 nov.) ; fermeté : poursuites systématiques (13 nov.)",
+       "7 déc. : 28 élèves max en seconde, 20 combinaisons de spécialités, contrôle continu de 1re allégé, observatoire du bâti ; 60 000 places dans le supérieur"
+      ]
+     },
+     {
+      "t": "Règles à connaître",
+      "f": [
+       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
+       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
+       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
+       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)",
+       "Droit d'expression protégé ; le blocage entrave le service public (chaîne : chef d'établissement, rectorat, police)"
+      ]
+     },
+     {
+      "t": "Projet de décret sur les exclusions",
+      "f": [
+       "Une partie du pouvoir de sanction passerait des chefs d'établissement aux directeurs académiques (DASEN)",
+       "Projet porté par le ministre Édouard Geffray, non en vigueur d'après les sources consultées",
+       "Les syndicats s'y opposent et craignent une reprise en main des procédures disciplinaires",
+       "Réexamen prévu le 2 déc. en CSE exceptionnel selon la presse ; résultat non confirmé"
+      ]
+     },
+     {
+      "t": "Où en est-on ?",
+      "f": [
+       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
+       "15 déc. : environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures (ministre, selon Le JDD)",
+       "Mouvement « résiduel » selon le ministre ; 24 lycées bloqués sur ≈ 3 700 selon lui (veille du 7 déc.), chiffre discuté",
+       "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres ; ministre : blocages « illégaux », dates du bac maintenues ; concertation en janvier",
+       "14 déc. : lycées et universités encore bloqués à Paris, Rennes et Toulouse (Sud Radio) ; la Fage appelle à y mettre fin, l'Unef à une journée d'action le 17 déc., retour dans la rue le 19 déc. selon Politis (bilan non trouvé)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-06",
+     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
+     "v": "2026-10-10"
+    },
+    {
+     "d": "2026-10-07",
+     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-08",
+     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-17",
+     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-23",
+     "t": "Fin de la consultation Agora.",
+     "v": "2026-10-23"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Le ministre de l'Éducation nationale juge les blocages de lycées « résiduels ».",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Selon le ministre, une trentaine de personnels ont aussi été blessés en une semaine, et 280 depuis le début du mouvement.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon Mediapart, repris par plusieurs médias, le ministre Édouard Geffray prépare un décret confiant une partie du pouvoir d'exclusion des lycéens aux services départementaux de l'Éducation nationale ; les syndicats s'y opposent et son contenu final n'est pas confirmé.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Entendu par la commission des affaires culturelles de l'Assemblée nationale, le ministre avance le chiffre de 24 lycées bloqués (0,65 % des quelque 3 700), chiffre discuté ; le projet de décret transférant une partie des exclusions aux DASEN reste contesté par les syndicats.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le gouvernement détaille de nouvelles mesures : selon L'Étudiant, le poids du contrôle continu de première dans le bac serait allégé (baisse reportée sur le contrôle continu de terminale et l'épreuve anticipée de mathématiques) et 60 000 places supplémentaires sont annoncées dans le supérieur, en plus des 15 000 du 28 octobre ; horizon 2028 selon L'Étudiant, 2029 selon Public Sénat.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon Café pédagogique et franceinfo, les mesures présentées comprennent 28 élèves maximum en seconde, 20 combinaisons de spécialités en première et un observatoire du bâti scolaire.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Interrogé sur France Inter, le ministre Édouard Geffray indique qu'environ 1 000 élèves ont été exclus après les blocages et qu'une trentaine de personnels font l'objet de procédures liées à des violences ; selon Le JDD, la mobilisation dure depuis trois mois, avec de nombreuses interpellations et des blessés, et seule une poignée d'établissements restait bloquée la semaine précédente. Des heures de rattrapage seront organisées en semaine, le samedi matin ou pendant les vacances (date exacte de l'entretien non précisée).",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Selon la presse, les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation ; la concertation sur les mesures du 7 décembre doit conclure en janvier.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Selon Sud Radio, des lycées et des universités restent bloqués, notamment à Paris, Rennes et Toulouse, malgré les annonces gouvernementales du 7 décembre.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "L'Unef appelle à une journée d'action, tandis que la Fage appelle à mettre fin à la mobilisation ; à Paris, les rassemblements non déclarés sont interdits devant seize lycées jusqu'au 18 décembre.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Selon Politis, retour dans la rue aux côtés de syndicats comme la CGT ; aucun bilan fiable de cette journée n'a été trouvé.",
+     "v": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "parcoursup",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
+   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027. La session 2027 s'est ouverte le 17 décembre (découverte des formations), les inscriptions ouvrant le 18 janvier 2027 ; selon L'Étudiant, les nouveautés sont limitées et beaucoup de détails restent flous pour les universités. Les tutorats santé des universités sont désormais accessibles sur la plateforme ; le déréférencement de 33 établissements fragiles en 2026 pose la question du contrôle de la qualité des formations.",
+   "statut": "En cours",
+   "maj": "2026-12-24",
+   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
+   "carte": {
+    "centre": "Parcoursup",
+    "branches": [
+     {
+      "t": "Le bilan 2026",
+      "f": [
+       "1 046 000 candidats pour environ 25 000 formations",
+       "+ 66 000 candidats par rapport à 2025",
+       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
+       "Taux d'acceptation des lycéens stable à 84 % ; 603 910 lycéens avec au moins une proposition ; procédure close le 10 sept.",
+       "33 établissements déréférencés pour difficultés économiques"
+      ]
+     },
+     {
+      "t": "Les critiques",
+      "f": [
+       "Manque de transparence des critères et des algorithmes",
+       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
+       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
+      ]
+     },
+     {
+      "t": "Les annonces du 26 octobre",
+      "f": [
+       "« Évolution forte » dès la session 2027",
+       "Remplacement de la plateforme en 2028",
+       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
+       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
+       "60 000 places annoncées, dont 30 000 dès 2027 selon le ministère (chiffres variables selon les annonces)"
+      ]
+     },
+     {
+      "t": "Le comité de réforme",
+      "f": [
+       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
+       "Première réunion le 9 nov., quittée par une partie des organisations",
+       "Premières recommandations attendues courant novembre",
+       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (ministère de l'Enseignement supérieur)",
+       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
+      ]
+     },
+     {
+      "t": "Les trois volets (ministre)",
+      "f": [
+       "L'avant : orientation et choix des spécialités",
+       "L'outil : amélioration de la plateforme",
+       "L'après : réponses données aux candidats",
+       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur lancée à l'automne, présidée par Gilles Roussel",
+       "Projet de loi attendu d'ici la mi-janvier 2027, puis consultation en vue de la campagne 2028"
+      ]
+     },
+     {
+      "t": "À savoir",
+      "f": [
+       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
+       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur",
+       "17 déc. 2026 : ouverture de la session 2027 (consultation de l'offre) ; inscriptions à partir du 18 janv. 2027",
+       "Fiches de formation : profil des candidats admis les années précédentes ; tutorats santé des universités accessibles sur la plateforme",
+       "Selon L'Étudiant, peu de nouveautés et beaucoup de flou pour les universités"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-14",
+     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
+     "v": "2026-10-15"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
+     "v": "2026-10-16"
+    },
+    {
+     "d": "2026-10-19",
+     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
+     "v": "2026-10-24"
+    },
+    {
+     "d": "2026-10-26",
+     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
+     "v": "2026-10-27"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Premier comité de réforme, dans un climat tendu.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Publication de la carte des formations pour la session 2027.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon le ministère de l'Enseignement supérieur, 60 000 places supplémentaires seront créées (dont 30 000 dès 2027) et un projet de loi remplaçant Parcoursup serait prêt d'ici la première quinzaine de janvier 2027 ; aides des Crous renforcées et 1 Md€ pour l'immobilier universitaire sont aussi annoncés.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Le ministère de l'Enseignement supérieur annonce l'ouverture de la session Parcoursup 2027, présentée comme « plus transparente et plus lisible » ; inscriptions à partir du 18 janvier 2027.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Selon L'Étudiant, les nouveautés de la session 2027 sont limitées et de nombreux détails restent flous pour les universités.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Parmi les nouveautés de la session 2027, les tutorats santé proposés par les universités deviennent accessibles sur Parcoursup, selon le ministère ; le bilan 2026 fait état de 603 910 lycéens ayant reçu au moins une proposition et de 33 établissements déréférencés pour difficultés économiques.",
+     "v": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "remuneration-fonction-publique",
+   "rubrique": "Fonction publique",
+   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
+   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice et l'abrogation du jour de carence ; le rendez-vous prévu le 11 décembre à Matignon sur les rémunérations a été annulé, repoussant la discussion de fond. Selon la presse, un dégel de 0,4 à 0,6 % en 2027 serait évoqué, sans confirmation de Matignon. Selon la veille du 18 décembre, de nouvelles discussions avec les syndicats sont prévues après les élections professionnelles (3-10 décembre). Selon la presse spécialisée, huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les agents les moins rémunérés, mais les décrets n'étaient pas publiés au Journal officiel au 15 décembre ; la CGT Fonction publique a protesté par courrier le 8 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-24",
+   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
+   "carte": {
+    "centre": "Rémunérations publiques",
+    "branches": [
+     {
+      "t": "Les décisions",
+      "f": [
+       "Gel du point d'indice en 2027 prévu au PLF (1er oct.) ; un dégel de 0,4 à 0,6 % évoqué par la presse le 7 déc., non confirmé",
+       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
+       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
+       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
+       "PLF 2027 : 8 025 créations nettes d'ETP dans l'État (Acteurs publics) ; mesures ciblées, pas de hausse générale"
+      ]
+     },
+     {
+      "t": "Matignon, le 13 novembre",
+      "f": [
+       "Pas de hausse générale du point d'indice",
+       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
+       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
+       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
+       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
+      ]
+     },
+     {
+      "t": "Les mobilisations",
+      "f": [
+       "Journée de grève et de manifestations le 5 novembre",
+       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
+       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
+       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
+       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "David Amiel, ministre chargé de la fonction publique",
+       "Sébastien Lecornu, Premier ministre",
+       "Intersyndicale de la fonction publique",
+       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
+      ]
+     },
+     {
+      "t": "Les notions",
+      "f": [
+       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
+       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
+       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
+       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
+       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
+      ]
+     },
+     {
+      "t": "Propositions du Sénat",
+      "f": [
+       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
+       "Forfaitisation du supplément familial de traitement",
+       "Temps partiel thérapeutique rémunéré à 90 %",
+       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon la Banque des Territoires, le gouvernement refuse une augmentation générale et défend des mesures ciblées ; environ 650 000 agents resteraient à l'indemnité différentielle malgré les mesures.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Rappel de fond : les huit points d'indice pour les moins rémunérés sont prévus au 1er janvier 2027, mais les décrets nécessaires n'étaient pas identifiés au Journal officiel au 15 décembre (WEKA, Maire-info, Acteurs publics) ; le rendez-vous salarial du 11 décembre a été reporté.",
+     "v": "2026-12-24"
+    }
+   ]
+  },
   {
    "id": "bac-controle-continu",
    "rubrique": "Éducation et jeunesse",
@@ -265,175 +891,6 @@
     {
      "d": "2026-12-17",
      "t": "Selon Al Jazeera, la marine des Gardiens annonce une « nouvelle phase » et quatre navires ayant pris feu.",
-     "v": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "id": "remuneration-fonction-publique",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice et l'abrogation du jour de carence ; le rendez-vous prévu le 11 décembre à Matignon sur les rémunérations a été annulé, repoussant la discussion de fond. Selon la presse, un dégel de 0,4 à 0,6 % en 2027 serait évoqué, sans confirmation de Matignon. Selon la veille du 18 décembre, de nouvelles discussions avec les syndicats sont prévues après les élections professionnelles (3-10 décembre). Selon la presse spécialisée, huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les agents les moins rémunérés, mais les décrets n'étaient pas publiés au Journal officiel au 15 décembre ; la CGT Fonction publique a protesté par courrier le 8 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-23",
-   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
-   "carte": {
-    "centre": "Rémunérations publiques",
-    "branches": [
-     {
-      "t": "Les décisions",
-      "f": [
-       "Gel du point d'indice en 2027 prévu au PLF (1er oct.) ; un dégel de 0,4 à 0,6 % évoqué par la presse le 7 déc., non confirmé",
-       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
-       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
-       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
-       "PLF 2027 : 8 025 créations nettes d'ETP dans l'État (Acteurs publics) ; mesures ciblées, pas de hausse générale"
-      ]
-     },
-     {
-      "t": "Matignon, le 13 novembre",
-      "f": [
-       "Pas de hausse générale du point d'indice",
-       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
-       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
-       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
-       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
-      ]
-     },
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "Journée de grève et de manifestations le 5 novembre",
-       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
-       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
-       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "David Amiel, ministre chargé de la fonction publique",
-       "Sébastien Lecornu, Premier ministre",
-       "Intersyndicale de la fonction publique",
-       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
-      ]
-     },
-     {
-      "t": "Les notions",
-      "f": [
-       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
-       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
-       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
-       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
-       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
-      ]
-     },
-     {
-      "t": "Propositions du Sénat",
-      "f": [
-       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
-       "Forfaitisation du supplément familial de traitement",
-       "Temps partiel thérapeutique rémunéré à 90 %",
-       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Selon la Banque des Territoires, le gouvernement refuse une augmentation générale et défend des mesures ciblées ; environ 650 000 agents resteraient à l'indemnité différentielle malgré les mesures.",
      "v": "2026-12-23"
     }
    ]
@@ -1534,375 +1991,6 @@
      "d": "2026-12-17",
      "t": "Selon Euronews, des frappes russes touchent Zaporijjia.",
      "v": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "parcoursup",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027. La session 2027 s'est ouverte le 17 décembre (découverte des formations), les inscriptions ouvrant le 18 janvier 2027 ; selon L'Étudiant, les nouveautés sont limitées et beaucoup de détails restent flous pour les universités.",
-   "statut": "En cours",
-   "maj": "2026-12-19",
-   "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
-   "carte": {
-    "centre": "Parcoursup",
-    "branches": [
-     {
-      "t": "Le bilan 2026",
-      "f": [
-       "1 046 000 candidats pour environ 25 000 formations",
-       "+ 66 000 candidats par rapport à 2025",
-       "Hausse tirée surtout par les étudiants en réorientation (+ 23 000)",
-       "Taux d'acceptation des lycéens stable à 84 % ; procédure close le 10 septembre",
-       "33 établissements déréférencés pour difficultés économiques"
-      ]
-     },
-     {
-      "t": "Les critiques",
-      "f": [
-       "Manque de transparence des critères et des algorithmes",
-       "Quotas de boursiers (loi ORE de 2018) mal appliqués selon deux chercheurs",
-       "Une proposition de loi pour le supprimer (député Hendrik Davi, 10 nov.)"
-      ]
-     },
-     {
-      "t": "Les annonces du 26 octobre",
-      "f": [
-       "« Évolution forte » dès la session 2027",
-       "Remplacement de la plateforme en 2028",
-       "Jusqu'à 15 000 places supplémentaires pour la rentrée 2027",
-       "Réponses expliquées aux candidats sans qu'ils aient à les demander",
-       "60 000 places annoncées, dont 30 000 dès 2027 selon le ministère (chiffres variables selon les annonces)"
-      ]
-     },
-     {
-      "t": "Le comité de réforme",
-      "f": [
-       "Réunit lycéens, enseignants, syndicats, parents, parlementaires, établissements",
-       "Première réunion le 9 nov., quittée par une partie des organisations",
-       "Premières recommandations attendues courant novembre",
-       "Paramétrage 2027 du 12 nov. au 10 déc. ; ouverture de la plateforme le 17 déc. (ministère de l'Enseignement supérieur)",
-       "Selon L'Étudiant, les formations n'ont reçu aucune consigne sur les nouveautés"
-      ]
-     },
-     {
-      "t": "Les trois volets (ministre)",
-      "f": [
-       "L'avant : orientation et choix des spécialités",
-       "L'outil : amélioration de la plateforme",
-       "L'après : réponses données aux candidats",
-       "Concertation sur Parcoursup, l'orientation et l'accès au supérieur lancée à l'automne, présidée par Gilles Roussel",
-       "Projet de loi attendu d'ici la mi-janvier 2027, puis consultation en vue de la campagne 2028"
-      ]
-     },
-     {
-      "t": "À savoir",
-      "f": [
-       "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
-       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur",
-       "17 déc. 2026 : ouverture de la session 2027 (consultation de l'offre) ; inscriptions à partir du 18 janv. 2027",
-       "Fiches de formation : profil des candidats admis les années précédentes ; numéro vert disponible",
-       "Selon L'Étudiant, peu de nouveautés et beaucoup de flou pour les universités"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-14",
-     "t": "Note de chercheurs sur l'application des quotas de boursiers.",
-     "v": "2026-10-15"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Le ministre annonce des mesures « d'ici fin octobre » sur l'avant, l'outil et l'après.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-19",
-     "t": "Bilan Parcoursup 2026 : 1 046 000 candidats.",
-     "v": "2026-10-24"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Annonce d'une évolution forte en 2027 et d'un remplacement en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Premier comité de réforme, dans un climat tendu.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Dépôt d'une proposition de loi pour supprimer Parcoursup.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Début du paramétrage de Parcoursup 2027, jusqu'au 10 décembre ; selon L'Étudiant, les universités ne savent pas encore précisément quelles évolutions seront mises en œuvre.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Une concertation sur Parcoursup, l'orientation et l'accès à l'enseignement supérieur, présidée par Gilles Roussel, est engagée.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Publication de la carte des formations pour la session 2027.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027, selon le calendrier publié par Service-public.fr ; les universités attendent encore des précisions sur les nouveautés.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant et Public Sénat, 60 000 places supplémentaires dans le supérieur sont annoncées, en plus des 15 000 du 28 octobre (horizon 2028 ou 2029 selon les sources) ; le remplacement de Parcoursup est prévu pour la campagne 2028 et le ministre Édouard Geffray indique que des travaux se concluront en janvier pour des mesures dès la rentrée suivante.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon L'Étudiant, le gouvernement annonce aussi 60 000 places dans le supérieur d'ici 2028 et rappelle une réforme de Parcoursup pour 2028 ; éléments à confirmer par les textes officiels.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Dans les mesures présentées, un « droit à l'erreur » et un allègement du contrôle continu de première sont promis pour réduire le stress lié à Parcoursup.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Ouverture de la plateforme Parcoursup pour la session 2027 annoncée par Service-Public.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Selon le ministère de l'Enseignement supérieur, 60 000 places supplémentaires seront créées (dont 30 000 dès 2027) et un projet de loi remplaçant Parcoursup serait prêt d'ici la première quinzaine de janvier 2027 ; aides des Crous renforcées et 1 Md€ pour l'immobilier universitaire sont aussi annoncés.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Le ministère de l'Enseignement supérieur annonce l'ouverture de la session Parcoursup 2027, présentée comme « plus transparente et plus lisible » ; inscriptions à partir du 18 janvier 2027.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Selon L'Étudiant, les nouveautés de la session 2027 sont limitées et de nombreux détails restent flous pour les universités.",
-     "v": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "id": "mouvement-lyceen",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Le mouvement lycéen et étudiant",
-   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources). Le 15 décembre, le ministre a évoqué environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures, selon Le JDD.",
-   "statut": "En cours",
-   "maj": "2026-12-18",
-   "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
-   "carte": {
-    "centre": "Mouvement lycéen",
-    "branches": [
-     {
-      "t": "Ampleur",
-      "f": [
-       "6 oct. : de 256 000 à 450 000 manifestants selon les estimations",
-       "13 oct. : 161 000 selon l'Intérieur, 480 000 selon les organisateurs",
-       "Lycées fermés : environ 800 le 6 oct., 214 le 13 oct., 49 le 10 nov. (1,3 %)",
-       "Plus de 50 campus universitaires bloqués le 10 nov.",
-       "Blessés : 609 (Public Sénat) ; 190 élèves (ministre), dont 98 en une semaine ; 280 personnels depuis le début (23 nov.)"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Manque de personnels et remplacements non assurés",
-       "Classes chargées et bâti dégradé",
-       "Parcoursup",
-       "Contre les 1 588 suppressions de postes du PLF 2027",
-       "Portées notamment par l'USL, le Renouveau lycéen et Les Lycéens !"
-      ]
-     },
-     {
-      "t": "Réponses du gouvernement",
-      "f": [
-       "Consultation du 5 au 23 oct. : plus de 90 000 contributions (≈ 100 000 selon DH)",
-       "3 000 remplaçants déployés dans les lycées en tension",
-       "26 oct. : 28 élèves maximum en seconde d'ici 2028, 500 postes dans les lycées, Parcoursup transformé puis remplacé",
-       "Rattrapage possible en février ou à Pâques (9 nov.) ; fermeté : poursuites systématiques (13 nov.)",
-       "7 déc. : 28 élèves max en seconde, 20 combinaisons de spécialités, contrôle continu de 1re allégé, observatoire du bâti ; 60 000 places dans le supérieur"
-      ]
-     },
-     {
-      "t": "Règles à connaître",
-      "f": [
-       "CVL : 10 lycéens élus pour deux ans, consulté sur la vie du lycée",
-       "Grève au 1er degré : déclaration 48 h avant, service d'accueil (loi de 2008)",
-       "Report possible des élections au CA, au CVC et au CVL (circulaire du 6 oct.)",
-       "Exclusion définitive par le conseil de discipline, avec rescolarisation : plus de 400 sur ≈ 3 000 procédures (25 nov.)",
-       "Droit d'expression protégé ; le blocage entrave le service public (chaîne : chef d'établissement, rectorat, police)"
-      ]
-     },
-     {
-      "t": "Projet de décret sur les exclusions",
-      "f": [
-       "Une partie du pouvoir de sanction passerait des chefs d'établissement aux directeurs académiques (DASEN)",
-       "Projet porté par le ministre Édouard Geffray, non en vigueur d'après les sources consultées",
-       "Les syndicats s'y opposent et craignent une reprise en main des procédures disciplinaires",
-       "Réexamen prévu le 2 déc. en CSE exceptionnel selon la presse ; résultat non confirmé"
-      ]
-     },
-     {
-      "t": "Où en est-on ?",
-      "f": [
-       "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
-       "15 déc. : environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures (ministre, selon Le JDD)",
-       "Mouvement « résiduel » selon le ministre ; 24 lycées bloqués sur ≈ 3 700 selon lui (veille du 7 déc.), chiffre discuté",
-       "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres",
-       "Le ministre juge les blocages « illégaux » et maintient les dates du bac ; selon la presse, la mobilisation pourrait se poursuivre, concertation en janvier"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le mouvement part d'un lycée de banlieue parisienne.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-06",
-     "t": "Manifestation nationale ; le Premier ministre annonce un temps de débat dans chaque lycée.",
-     "v": "2026-10-10"
-    },
-    {
-     "d": "2026-10-07",
-     "t": "Les ministres de l'Éducation nationale et de l'Intérieur sont auditionnés à l'Assemblée.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-08",
-     "t": "Première rencontre des ministres avec les trois organisations lycéennes.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Grève et manifestations ; six syndicats de l'éducation rejoignent les jeunes.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-15",
-     "t": "Troisième rencontre avec le ministre, sans avancée ; l'USL se tourne vers Matignon.",
-     "v": "2026-10-16"
-    },
-    {
-     "d": "2026-10-17",
-     "t": "Début des vacances de la Toussaint, qui coupent le mouvement pendant deux semaines.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-23",
-     "t": "Fin de la consultation Agora.",
-     "v": "2026-10-23"
-    },
-    {
-     "d": "2026-10-26",
-     "t": "Matignon : classes de seconde à 28 élèves, 500 postes dans les lycées, Parcoursup remplacé en 2028.",
-     "v": "2026-10-27"
-    },
-    {
-     "d": "2026-11-02",
-     "t": "Le ministre de l'Éducation nationale juge les blocages de lycées « résiduels ».",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de grève de l'intersyndicale ; le ministre parle d'un mouvement « résiduel ».",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Matignon reçoit les organisations, puis réunion du comité de réforme de Parcoursup.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Le ministre indique que des cours de rattrapage pourraient être organisés en février ou à Pâques.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Nouvelle grève : 1,60 % des enseignants grévistes selon le ministère.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le gouvernement annonce des poursuites systématiques ; des personnels de direction se rassemblent devant leurs lycées.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Le lycée Nelson-Mandela de Nantes rouvre partiellement après l'incendie du 1er octobre.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Sur LCI, le ministre fait état de 98 élèves blessés la semaine précédente et d'un nombre de lycées bloqués au plus bas depuis le début du mouvement.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "Selon le ministre, une trentaine de personnels ont aussi été blessés en une semaine, et 280 depuis le début du mouvement.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Selon le ministre Édouard Geffray, 190 élèves ont été blessés depuis le début du mouvement ; d'autres sources avancent des chiffres différents.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Devant le Sénat, le ministre indique qu'environ 3 000 procédures disciplinaires ont abouti à un peu plus de 400 exclusions définitives, avec rescolarisation.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Rappel de fond : le ministre juge les blocages « illégaux » ; ≈ 2,2 % des établissements touchés début novembre selon le ministère, chiffre contesté par des syndicats.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon Mediapart, repris par plusieurs médias, le ministre Édouard Geffray prépare un décret confiant une partie du pouvoir d'exclusion des lycéens aux services départementaux de l'Éducation nationale ; les syndicats s'y opposent et son contenu final n'est pas confirmé.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Entendu par la commission des affaires culturelles de l'Assemblée nationale, le ministre avance le chiffre de 24 lycées bloqués (0,65 % des quelque 3 700), chiffre discuté ; le projet de décret transférant une partie des exclusions aux DASEN reste contesté par les syndicats.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le gouvernement détaille de nouvelles mesures : selon L'Étudiant, le poids du contrôle continu de première dans le bac serait allégé (baisse reportée sur le contrôle continu de terminale et l'épreuve anticipée de mathématiques) et 60 000 places supplémentaires sont annoncées dans le supérieur, en plus des 15 000 du 28 octobre ; horizon 2028 selon L'Étudiant, 2029 selon Public Sénat.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon Café pédagogique et franceinfo, les mesures présentées comprennent 28 élèves maximum en seconde, 20 combinaisons de spécialités en première et un observatoire du bâti scolaire.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Interrogé sur France Inter, le ministre Édouard Geffray indique qu'environ 1 000 élèves ont été exclus après les blocages et qu'une trentaine de personnels font l'objet de procédures liées à des violences ; selon Le JDD, la mobilisation dure depuis trois mois, avec de nombreuses interpellations et des blessés, et seule une poignée d'établissements restait bloquée la semaine précédente. Des heures de rattrapage seront organisées en semaine, le samedi matin ou pendant les vacances (date exacte de l'entretien non précisée).",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Selon la presse, les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation ; la concertation sur les mesures du 7 décembre doit conclure en janvier.",
-     "v": "2026-12-18"
     }
    ]
   },
