@@ -1,6 +1,786 @@
 {
-  "derniere_veille": "2026-12-24",
+  "derniere_veille": "2026-12-25",
   "sujets": [
+    {
+      "id": "etats-unis-chine-treve-commerciale",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "États-Unis - Chine : prolongation de la trêve commerciale",
+      "resume": "Le 23 décembre 2026, Scott Bessent (Trésor) et Jamieson Greer (commerce) annoncent la prolongation de six mois de la trêve commerciale avec la Chine. Elle devait expirer le 10 janvier 2027 et court désormais jusqu'au 10 juillet. Le ministère chinois du commerce le confirme le 24 décembre. Il s'agit des arrangements issus des consultations de Kuala Lumpur, validés par les deux chefs d'État à Busan en octobre 2025. Selon la presse, la trêve doit préserver l'accès américain aux terres rares chinoises. Les mesures d'application restent à publier. Pékin a averti qu'il riposterait si Washington donnait suite au texte du Congrès sur les puces.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "Rivalité gérée par des arrangements temporaires, sans règlement des différends de fond. Utile pour définir l'interdépendance économique et les minerais critiques. Reliez-le à la politique de réduction des dépendances de l'Union européenne.",
+      "carte": {
+        "centre": "Trêve États-Unis - Chine",
+        "branches": [
+          {
+            "t": "Annonce (23 déc.)",
+            "f": [
+              "Bessent et Greer annoncent six mois de prolongation",
+              "Échéance : du 10 janv. au 10 juil. 2027",
+              "Confirmation du ministère chinois le 24 déc."
+            ]
+          },
+          {
+            "t": "Origine",
+            "f": [
+              "Consultations de Kuala Lumpur",
+              "Validation par les deux chefs d'État à Busan, octobre 2025"
+            ]
+          },
+          {
+            "t": "Enjeux",
+            "f": [
+              "Accès américain aux terres rares chinoises",
+              "Mesures d'application à publier",
+              "Pékin menace de riposter sur le contrôle des exportations de puces"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-23",
+          "t": "Washington annonce la prolongation de six mois de la trêve commerciale avec la Chine.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Pékin confirme la prolongation de la trêve jusqu'au 10 juillet 2027.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-01-10",
+          "t": "Ancienne échéance de la trêve, désormais repoussée.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-07-10",
+          "t": "Nouvelle échéance de la trêve commerciale.",
+          "v": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "golfe-ormuz",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "Golfe, Ormuz et Asie-Pacifique",
+      "resume": "Le 24 décembre 2026, Emmanuel Macron s'entretient par téléphone avec le président iranien Massoud Pezeshkian. Il dit avoir condamné les « actions hostiles » de l'Iran contre la France et demandé qu'elles cessent, sans préciser lesquelles. Le 9 novembre, le ministère avait attribué à l'Iran la cyberattaque du 11 au 12 octobre contre les systèmes de réfrigération d'environ 700 supermarchés, via l'unité Shahid Kaveh, liée aux Gardiens de la révolution. Téhéran nie toute implication. Les deux présidents évoquent aussi le détroit d'Ormuz ; Emmanuel Macron affirme son attachement à la poursuite des négociations. Le 18 décembre 2026, à Berlin, les ministres des affaires étrangères de la France, de l'Allemagne, de l'Italie et du Royaume-Uni (format « E4 ») et ceux de l'Égypte, du Pakistan, de l'Arabie saoudite et de la Turquie (format « R4 ») appellent à une navigation libre, sûre et sans entrave dans le détroit d'Ormuz et à Bab el-Mandeb. Ils demandent la fin des attaques contre les navires marchands et les infrastructures civiles, se disent préoccupés par le conflit entre les États-Unis, Israël et l'Iran et saluent l'opération européenne EUNAVFOR Aspides. Il s'agit de la deuxième réunion de ce format après Istanbul (23 octobre) ; la prochaine est prévue en Égypte début 2027. Les incidents se multiplient dans le détroit d'Ormuz et le golfe d'Oman. Début décembre, plusieurs pétroliers sont attaqués près de Fujaïrah. Le 12 décembre, un navire-citerne est touché par un projectile inconnu près de Khasab, sans victime, selon l'agence britannique UKMTO. Le 13, les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; le commandement américain dément et le centre maritime conjoint (JMIC) ne peut corroborer. Avant la guerre déclenchée le 28 février, environ un cinquième du pétrole et du gaz naturel liquéfié mondial transitait par Ormuz.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "L'attribution publique d'une cyberattaque est un acte politique autant que technique. Un État peut condamner un comportement tout en gardant le dialogue au plus haut niveau. Distinguez ce que la France affirme, ce que l'Iran répond et ce qui est établi publiquement. Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien. La crise mobilise aussi les outils de gestion de crise : conseils aux voyageurs, suivi des communautés françaises dans le Golfe, coordination avec les armateurs. Le format E4-R4 (Berlin, 18 décembre) illustre la diplomatie de coalitions ad hoc, hors cadres institutionnels, et l'articulation entre opérations de l'Union (Aspides) et initiatives nationales ou régionales.",
+      "carte": {
+        "centre": "Golfe et Asie-Pacifique",
+        "branches": [
+          {
+            "t": "Entretien Macron-Pezeshkian (24 déc.)",
+            "f": [
+              "Appel téléphonique entre les deux présidents",
+              "Macron condamne les « actions hostiles » contre la France, sans les préciser",
+              "Il demande qu'elles cessent impérativement",
+              "Cyberattaque d'octobre : environ 700 supermarchés touchés, attribuée à l'Iran le 9 nov.",
+              "Unité mise en cause : Shahid Kaveh, liée aux Gardiens de la révolution",
+              "Pezeshkian nie ; Téhéran juge les accusations infondées",
+              "Ormuz évoqué ; attachement français à la poursuite des négociations"
+            ]
+          },
+          {
+            "t": "Golfe et Ormuz",
+            "f": [
+              "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
+              "Attaques contre les navires à un niveau record",
+              "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
+              "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
+              "Reuters n'a pas pu vérifier ces affirmations",
+              "JMIC : sept pétroliers touchés depuis le 16 nov.",
+              "Téhéran exige la levée du blocus naval américain des ports iraniens"
+            ]
+          },
+          {
+            "t": "Asie-Pacifique",
+            "f": [
+              "APEC à Shenzhen",
+              "ASEAN à Manille, 15-17 novembre"
+            ]
+          },
+          {
+            "t": "Koweït",
+            "f": [
+              "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
+              "Cible : station de surveillance de la défense aérienne ; deux blessés",
+              "Koweït dénonce une « agression iranienne »",
+              "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
+              "Abbas Araghchi dément toute implication"
+            ]
+          },
+          {
+            "t": "Yémen et Houthis",
+            "f": [
+              "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
+              "Cibles : notamment des infrastructures civiles à Riyad",
+              "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
+              "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
+            ]
+          },
+          {
+            "t": "Incidents de décembre",
+            "f": [
+              "6 déc. : deux navires touchés selon l'AFP ; les Gardiens évoquent ensuite quatre navires en feu",
+              "Gardiens : localisation coupée et route non autorisée",
+              "Affirmations non vérifiées de source indépendante",
+              "Forces américaines : principales routes déminées",
+              "Enjeux : liberté de navigation, approvisionnements, protection des marins et ressortissants"
+            ]
+          },
+          {
+            "t": "Point du 13 décembre",
+            "f": [
+              "Début déc. : pétroliers attaqués près de Fujaïrah",
+              "12 déc. : navire-citerne touché près de Khasab, sans victime (UKMTO)",
+              "13 déc. : les Gardiens annoncent cinq pétroliers sur des mines",
+              "Démenti américain ; JMIC : pas de corroboration"
+            ]
+          },
+          {
+            "t": "Berlin, format E4-R4 (18 déc.)",
+            "f": [
+              "Réunion à l'invitation de Johann Wadephul",
+              "E4 : France, Allemagne, Italie, Royaume-Uni",
+              "R4 : Égypte, Pakistan, Arabie saoudite, Turquie",
+              "Deuxième réunion, après Istanbul le 23 octobre",
+              "Appel à la liberté de navigation à Ormuz et à Bab el-Mandeb",
+              "Fin des attaques contre navires marchands et infrastructures civiles",
+              "Soutien à la diplomatie et à EUNAVFOR Aspides",
+              "Prochaine rencontre en Égypte début 2027"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-15",
+          "t": "Sommet de l'ASEAN à Manille.",
+          "v": "2026-11-16"
+        },
+        {
+          "d": "2026-11-17",
+          "t": "Frappe américaine sur l'île de Qeshm.",
+          "v": "2026-11-18"
+        },
+        {
+          "d": "2026-11-25",
+          "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
+          "v": "2026-11-26"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
+          "v": "2026-11-27"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
+          "v": "2026-11-29"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "L'Iran affirme que des pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz.",
+          "v": "2026-12-08"
+        },
+        {
+          "d": "2026-12-12",
+          "t": "Un navire-citerne est touché par un projectile inconnu près de Khasab, à l'entrée du détroit d'Ormuz.",
+          "v": "2026-12-17"
+        },
+        {
+          "d": "2026-12-13",
+          "t": "Les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; les États-Unis démentent.",
+          "v": "2026-12-17"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Réunion E4-R4 à Berlin : huit ministres appellent à la liberté de navigation à Ormuz et à Bab el-Mandeb.",
+          "v": "2026-12-20"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Emmanuel Macron demande au président iranien de faire cesser les « actions hostiles » contre la France ; Téhéran conteste.",
+          "v": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "israel-gouvernement-eisenkot",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "Israël : gouvernement de Gadi Eisenkot",
+      "resume": "Le 23 décembre 2026, la Commission européenne annonce une feuille de route commune avec le gouvernement d'Israël. Elle salue des « mesures concrètes et positives », dont la mise en œuvre du plan en 20 points pour Gaza et un accès durable des personnels européens d'aide au territoire palestinien. Le texte prévoit la reprise du dialogue politique, la réactivation des sous-comités de l'accord d'association et de nouvelles priorités de partenariat. La commissaire Ekaterina Zaharieva doit se rendre en Israël ; l'invitation de Yaïr Lapid au Conseil des affaires étrangères doit être renouvelée. L'annonce ne débloque pas de fonds et ne lève pas les restrictions existantes ; le commerce avec les colonies n'y est pas abordé selon des observateurs. Le 22 décembre 2026, Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago, en Floride : première rencontre depuis l'entrée en fonction du Premier ministre israélien, le 10 décembre. Donald Trump déclare ne pas avoir de « plan immédiat » contre l'Iran, tout en indiquant qu'une décision serait prise si Téhéran ne cédait pas. Les échanges portent aussi sur Gaza, la Syrie et le Liban. Gadi Eisenkot soutient le plan américain en 20 points pour Gaza (désarmement du Hamas, retrait israélien, reconstruction). Donald Trump dit qu'il soutiendrait une action israélienne si le Hamas refusait de désarmer ; peu de détails sont publics. Le 18 décembre 2026, le ministère israélien des affaires étrangères annonce que Yaïr Lapid recevra dimanche à Jérusalem Jean-Noël Barrot. Le cabinet du ministre français n'a pas confirmé le déplacement auprès de l'AFP. Ce serait la première visite d'un ministre français depuis l'investiture du gouvernement de Gadi Eisenkot, qui cherche à apaiser des relations franco-israéliennes très tendues, notamment après la reconnaissance de l'État de Palestine par la France en septembre 2025. La visite prévue le 16 décembre avait été reportée, Kaja Kallas ayant été reçue le 15. Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ». Kaja Kallas est attendue à Jérusalem le 15 décembre ; Jean-Noël Barrot doit y être reçu le 16 décembre par Yaïr Lapid, avec une déclaration conjointe prévue. Kaja Kallas cite l'accès de l'aide humanitaire à Gaza et la lutte contre les violences et la colonisation en Cisjordanie. Le 15 décembre, Kaja Kallas est la première haute responsable étrangère reçue depuis l'investiture. Elle rencontre Yaïr Lapid à Jérusalem, puis les dirigeants de l'Autorité palestinienne à Ramallah. Elle évoque une relation « sur de nouvelles bases », qui dépendra beaucoup des actes. La visite de Jean-Noël Barrot, prévue le 16 décembre, est reportée ; une nouvelle date reste à fixer.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "Le dossier montre l'accord d'association comme levier (dialogue, coopération, clause droits de l'homme) et le partage des rôles entre Commission, haute représentante et Conseil. Présentez les lectures de cette relance sans en privilégier une. Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure. Le calendrier et la communication servent d'instruments diplomatiques ; la France rappelle sa position constante en faveur de la solution à deux États (« Appel de Paris », juin 2026). La rencontre Trump-Eisenkot relie nucléaire iranien, Gaza et Liban ; rapporter les déclarations de chacun sans en déduire une décision.",
+      "carte": {
+        "centre": "Israël : Eisenkot",
+        "branches": [
+          {
+            "t": "Feuille de route UE-Israël (23 déc.)",
+            "f": [
+              "Annoncée par la Commission européenne",
+              "Mesures israéliennes : plan en 20 points pour Gaza, accès durable pour l'aide européenne",
+              "Reprise du dialogue politique ; sous-comités de l'accord d'association réactivés",
+              "Visite prévue de la commissaire Zaharieva ; Lapid réinvité au CAE",
+              "Pas de déblocage de fonds ni de levée des restrictions",
+              "Colonies : point non abordé selon des observateurs"
+            ]
+          },
+          {
+            "t": "Investiture",
+            "f": [
+              "10 déc. : confiance de la Knesset, 58 voix contre 50",
+              "Fin du mandat de Netanyahou",
+              "Gouvernement minoritaire (moins de 61 sièges)",
+              "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
+            ]
+          },
+          {
+            "t": "Réactions françaises",
+            "f": [
+              "Macron : félicitations, espoir d'« un nouveau chapitre »",
+              "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
+              "Barrot : souhaite qu'il « change radicalement de cap »"
+            ]
+          },
+          {
+            "t": "Constantes françaises",
+            "f": [
+              "Solution à deux États",
+              "Droit international",
+              "Situation humanitaire à Gaza",
+              "Colonisation en Cisjordanie"
+            ]
+          },
+          {
+            "t": "Visites européennes",
+            "f": [
+              "15 déc. : Kaja Kallas à Jérusalem",
+              "Visite de Jean-Noël Barrot (16 déc.) reportée",
+              "Priorités de Kallas : aide humanitaire à Gaza, violences et colonisation en Cisjordanie",
+              "Source : presse israélienne et européenne du 14 déc."
+            ]
+          },
+          {
+            "t": "Visite de Kallas (15 déc.)",
+            "f": [
+              "Jérusalem : entretien avec Yaïr Lapid",
+              "Ramallah : dirigeants de l'Autorité palestinienne",
+              "Encouragée par les premières mesures sur la violence des colons",
+              "Et par le rétablissement de relations complètes avec l'Espagne et l'Irlande",
+              "Visite de Barrot du 16 déc. reportée"
+            ]
+          },
+          {
+            "t": "Visite de Barrot annoncée (18 déc.)",
+            "f": [
+              "Annonce par le ministère israélien des affaires étrangères",
+              "Rencontre avec Yaïr Lapid à Jérusalem, dimanche",
+              "Paris ne confirme pas (AFP)",
+              "Première visite d'un ministre français sous Eisenkot",
+              "Relations tendues depuis la reconnaissance de la Palestine (sept. 2025)",
+              "Visite du 16 déc. reportée"
+            ]
+          },
+          {
+            "t": "Rencontre Trump-Eisenkot (22 déc.)",
+            "f": [
+              "Mar-a-Lago, Floride",
+              "Première rencontre depuis le 10 déc.",
+              "Trump : pas de « plan immédiat » contre l'Iran, décision si Téhéran ne cède pas",
+              "Sujets : Gaza, Syrie, Liban",
+              "Eisenkot soutient le plan américain en 20 points pour Gaza",
+              "Trump soutiendrait une action israélienne si le Hamas refuse de désarmer"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-08",
+          "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-15",
+          "t": "Kaja Kallas attendue à Jérusalem.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-15",
+          "t": "Kaja Kallas rencontre Yaïr Lapid à Jérusalem, puis l'Autorité palestinienne à Ramallah.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "Jean-Noël Barrot attendu à Jérusalem, reçu par Yaïr Lapid ; déclaration conjointe prévue.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "La visite de Jean-Noël Barrot en Israël est reportée, sans nouvelle date fixée.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Israël annonce une visite de Jean-Noël Barrot à Jérusalem ; le cabinet du ministre ne la confirme pas.",
+          "v": "2026-12-20"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago ; pas de « plan immédiat » contre l'Iran, soutien maintenu au plan pour Gaza.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "La Commission européenne annonce une feuille de route commune avec Israël pour relancer le dialogue politique et l'accord d'association.",
+          "v": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "onu",
+      "rubrique": "Organisations internationales",
+      "titre": "ONU et organisations internationales",
+      "resume": "Le 23 décembre 2026, l'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027, suivant la recommandation du Conseil de sécurité (résolution 2846, 21 décembre). Son président, Khalilur Rahman, lui fait prêter serment et parle d'une mesure unique, « exceptionnelle », sans précédent. Il rappelle l'article 97 de la Charte : le Conseil recommande, l'Assemblée nomme. L'Inde juge urgente la réforme du Conseil après son échec à s'accorder sur un successeur à António Guterres. Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "Nouvelle étape : la nomination par l'Assemblée. Retenez l'enchaînement recommandation puis nomination, et le poids du veto des membres permanents. Exemple actuel pour une composition sur la capacité d'adaptation du multilatéralisme. Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto.",
+      "carte": {
+        "centre": "ONU",
+        "branches": [
+          {
+            "t": "Nomination par l'Assemblée (23 déc.)",
+            "f": [
+              "Nomination par acclamation de Catherine Pollard",
+              "Mandat d'intérim : 1er janv. - 28 févr. 2027",
+              "Serment devant le président de l'Assemblée, Khalilur Rahman",
+              "Mesure « exceptionnelle », sans précédent",
+              "Article 97 : le Conseil recommande, l'Assemblée nomme",
+              "Inde : l'échec du Conseil rend sa réforme urgente"
+            ]
+          },
+          {
+            "t": "Intérim : Catherine Pollard (21 déc.)",
+            "f": [
+              "Résolution 2846 adoptée par acclamation, à huis clos",
+              "Recommande Catherine Pollard comme Secrétaire générale par intérim",
+              "Du 1er janvier au 28 février 2027 (deux mois)",
+              "Originaire du Guyana ; Secrétaire générale adjointe depuis 2019",
+              "Ne pourra pas être retenue comme prochaine Secrétaire générale",
+              "Nomination par l'Assemblée générale (193 États) : vote non confirmé à ce stade",
+              "Situation inédite dans l'histoire de l'ONU"
+            ]
+          },
+          {
+            "t": "Succession de Guterres",
+            "f": [
+              "Mandat achevé le 31 décembre 2026",
+              "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+              "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+              "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+              "Décomptes différents selon les sources",
+              "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+              "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+            ]
+          },
+          {
+            "t": "Autres",
+            "f": [
+              "Houngbo réélu à la tête de l'OIT",
+              "Conseil de la paix pour Gaza",
+              "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+            ]
+          },
+          {
+            "t": "Sécurité alimentaire",
+            "f": [
+              "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+              "16 foyers de faim aiguë, contre 13 en juin",
+              "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+              "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+              "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+              "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+            ]
+          },
+          {
+            "t": "Droit de la mer",
+            "f": [
+              "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+              "Cible : projet pétrolier Sea Lion, au large des Malouines",
+              "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+              "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+              "Pablo Quirno juge « biaisée » la lecture britannique"
+            ]
+          },
+          {
+            "t": "Droits de l'homme (10 déc.)",
+            "f": [
+              "Journée internationale des droits de l'homme",
+              "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
+              "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
+              "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
+              "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
+            ]
+          },
+          {
+            "t": "Résolution 2840 (7 déc.)",
+            "f": [
+              "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
+              "13 voix pour ; abstentions des États-Unis et de la Russie",
+              "Prolonge la résolution 2286 de 2016",
+              "Aborde cyberattaques, drones et armes dotées d'IA",
+              "Le Conseil pourra envisager des mesures, y compris des sanctions",
+              "États-Unis : ne sont pas parties à un traité sous-jacent",
+              "Russie : appliquer les règles existantes plutôt que les réécrire"
+            ]
+          },
+          {
+            "t": "UNESCO : Biou d'Arbois",
+            "f": [
+              "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
+              "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
+              "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
+              "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
+              "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
+            ]
+          },
+          {
+            "t": "Conseil de sécurité (14 déc.)",
+            "f": [
+              "10295e séance : Ukraine, hausse des attaques contre les civils",
+              "10296e séance : examen trimestriel des armes chimiques en Syrie",
+              "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
+              "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
+            ]
+          },
+          {
+            "t": "11e tour (16 déc.)",
+            "f": [
+              "Pas d'accord au Conseil de sécurité",
+              "Selon la presse : Grynspan 10 encouragements, deux oppositions de membres permanents",
+              "Nusseibeh : une seule opposition de membre permanent",
+              "Grossi : 8 votes favorables",
+              "Intérim envisagé à partir du 1er janvier",
+              "Barrot au Sénat : rotation en faveur de l'Amérique latine ; solidarité avec le peuple soudanais"
+            ]
+          },
+          {
+            "t": "Vers un intérim (20 déc.)",
+            "f": [
+              "Mandat de Guterres jusqu'au 31 décembre",
+              "11e scrutin indicatif sans succès (16 déc.)",
+              "Guterres : intérim « très probable » dès le 1er janvier",
+              "Désignation par le Conseil de sécurité et l'Assemblée générale",
+              "Résolution d'hommage adoptée par acclamation",
+              "Réunion du Conseil évoquée par la presse, non confirmée"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "1948-12-10",
+          "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
+          "v": "2026-12-10"
+        },
+        {
+          "d": "2026-09-28",
+          "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-05",
+          "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Arrêt de la CIJ sur les Rohingyas.",
+          "v": "2026-11-22"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+          "v": "2026-12-02"
+        },
+        {
+          "d": "2026-12-07",
+          "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
+          "v": "2026-12-11"
+        },
+        {
+          "d": "2026-12-14",
+          "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "11e scrutin indicatif sans accord sur le successeur de Guterres ; Jean-Noël Barrot défend au Sénat la rotation en faveur de l'Amérique latine.",
+          "v": "2026-12-17"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Le Conseil de sécurité adopte par acclamation la résolution 2846 recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "L'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2026-12-31",
+          "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
+          "v": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-2027-procurations",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Présidentielle 2027 : procurations et Français de l'étranger",
+      "resume": "Le décret n° 2026-1137 du 9 décembre 2026, publié au Journal officiel du 10 décembre, fixe pour la première fois une date limite aux demandes de procuration : au plus tard le vendredi précédant chaque tour, à minuit. Selon le calendrier annoncé, ce serait le 16 avril 2027 pour le premier tour et le 30 avril pour le second ; le décret de convocation des électeurs n'était pas encore publié dans les sources consultées. Les Français de l'étranger votent à l'urne ou par procuration, pas par internet pour la présidentielle, et doivent être inscrits sur une liste électorale consulaire. Les dates limites d'inscription diffèrent selon les postes : 5 mars 2027 au Royaume-Uni, 12 mars au Koweït.",
+      "statut": "À venir",
+      "maj": "2026-12-25",
+      "enjeu": "L'organisation des élections est une mission consulaire majeure, visible et juridiquement sensible. Ne confondez pas inscription au registre des Français établis hors de France et inscription sur la liste électorale consulaire. Une information fiable et uniforme donnée aux électeurs est essentielle.",
+      "carte": {
+        "centre": "Présidentielle 2027",
+        "branches": [
+          {
+            "t": "Procurations",
+            "f": [
+              "Décret n° 2026-1137 du 9 déc. 2026, JO du 10 déc.",
+              "Première date limite : le vendredi précédant le tour, à minuit",
+              "16 avril 2027 (1er tour) ; 30 avril (2nd tour)"
+            ]
+          },
+          {
+            "t": "Français de l'étranger",
+            "f": [
+              "Vote à l'urne ou par procuration",
+              "Pas de vote par internet pour la présidentielle",
+              "Inscription sur la liste électorale consulaire"
+            ]
+          },
+          {
+            "t": "Points de vigilance",
+            "f": [
+              "Dates d'inscription différentes selon les postes (5 mars Royaume-Uni, 12 mars Koweït)",
+              "Décret de convocation des électeurs pas encore publié",
+              "Ne pas confondre registre et liste électorale consulaire"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-09",
+          "t": "Décret n° 2026-1137 fixant une date limite aux demandes de procuration.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-03-05",
+          "t": "Date limite d'inscription indiquée par le poste au Royaume-Uni ; elle varie selon les postes.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-04-16",
+          "t": "Date limite annoncée des procurations pour le premier tour.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-04-30",
+          "t": "Date limite annoncée des procurations pour le second tour.",
+          "v": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "puces-controle-exportations-etats-unis",
+      "rubrique": "Union européenne",
+      "titre": "Puces : contrôle américain des exportations",
+      "resume": "Le 24 décembre 2026, Pékin avertit qu'il riposterait si Washington donnait suite au texte. Le Congrès américain adopte des textes renforçant le contrôle des exportations de puces, avec la Chine pour cible principale : le Sénat le 20 décembre 2026, la Chambre des représentants le 21. Le MATCH Act vise à amener les alliés producteurs d'équipements, dont les Pays-Bas et le Japon, à aligner leurs restrictions sur celles des États-Unis ; le néerlandais ASML serait concerné. Pékin annonce des mesures vigoureuses sans les détailler. L'Union européenne regrette ce vote et le gouvernement néerlandais s'y oppose. Le texte attendait encore la signature de Donald Trump.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "Le sujet relie rivalité sino-américaine, sécurité économique et souveraineté technologique européenne. Il illustre la portée extraterritoriale du droit américain et ses effets sur les alliés.",
+      "carte": {
+        "centre": "Contrôle des puces",
+        "branches": [
+          {
+            "t": "Vote du Congrès",
+            "f": [
+              "Sénat : 20 déc.",
+              "Chambre des représentants : 21 déc.",
+              "Signature de Donald Trump attendue"
+            ]
+          },
+          {
+            "t": "MATCH Act",
+            "f": [
+              "Aligner les alliés producteurs d'équipements (Pays-Bas, Japon)",
+              "ASML directement concerné"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Pékin : mesures vigoureuses annoncées, non détaillées",
+              "Union européenne : regrets",
+              "Gouvernement néerlandais : opposition"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-20",
+          "t": "Le Sénat américain adopte des restrictions à l'exportation de puces.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "La Chambre des représentants adopte à son tour le texte ; Pékin et l'Union européenne réagissent.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Pékin avertit qu'il riposterait si Washington donnait suite au texte du Congrès sur le contrôle des exportations de puces.",
+          "v": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "reseau-consulaire",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Réseau diplomatique et action consulaire",
+      "resume": "Présidentielle 2027 : le décret n° 2026-1137 du 9 décembre fixe une date limite pour les procurations, au plus tard le vendredi précédant chaque tour, à minuit. Crédits du programme 151, élections consulaires, vote par internet, alertes sanitaires, sécurité des missions et rôle des « Conseils aux voyageurs ». Le 8 décembre, annonce de la réouverture du consulat général de France à Benghazi (Libye), fermé depuis 1984 ; elle est effective depuis le 20 décembre, sans visas ni prestations consulaires à ce stade.",
+      "statut": "En cours",
+      "maj": "2026-12-25",
+      "enjeu": "Le programme 151 finance l'action consulaire : un thème budgétaire et administratif directement lié au métier. Les « Conseils aux voyageurs » sont au cœur de la gestion de crise et de la protection consulaire : savoir qui les rédige, comment ils sont mis à jour et quelle est leur portée.",
+      "carte": {
+        "centre": "Réseau et consulats",
+        "branches": [
+          {
+            "t": "Présidentielle 2027 (décret du 9 déc.)",
+            "f": [
+              "Procurations : date limite le vendredi précédant le scrutin",
+              "Vote à l'urne ou par procuration pour les Français de l'étranger, pas par internet",
+              "Inscription sur la liste électorale consulaire requise",
+              "Dates limites d'inscription variables selon les postes"
+            ]
+          },
+          {
+            "t": "Budget",
+            "f": [
+              "Programme 151 : 166,7 M€, en hausse de 13,75 M€"
+            ]
+          },
+          {
+            "t": "Élections consulaires 2026",
+            "f": [
+              "30-31 mai : 433 conseillers, 77 délégués",
+              "Participation de 13,98 %",
+              "Conseil d'État, 4 nov. : un recours contre un scrutin (Émirats) rejeté",
+              "Test du vote par internet du 20 au 27 nov."
+            ]
+          },
+          {
+            "t": "Sécurité",
+            "f": [
+              "Alerte Ebola à Madagascar",
+              "Vigilance El Niño",
+              "Protection des missions diplomatiques"
+            ]
+          },
+          {
+            "t": "Conseils aux voyageurs",
+            "f": [
+              "Fiches pays sur diplomatie.gouv.fr, mises à jour par des alertes datées",
+              "Carte de vigilance en couleurs ; sécurité, entrée, santé, transports",
+              "Rédigées avec les ambassades et le Centre de crise et de soutien",
+              "27 nov. : alerte relative à une pénurie de carburant",
+              "Service Ariane : signalement des voyageurs, alertes en cas de crise"
+            ]
+          },
+          {
+            "t": "Ouverture de postes",
+            "f": [
+              "8 déc. : réouverture annoncée du consulat général de Benghazi (fermé le 31 oct. 1984)",
+              "20 déc. : réouverture effective ; visas et prestations consulaires toujours assurés par Tunis",
+              "Consul général : Henri d'Aragon, sous l'autorité de l'ambassadeur de France en Libye",
+              "Voir « Libye : attaque de Benghazi et sécurité en Méditerranée »"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-04",
+          "t": "Le Conseil d'État rejette un recours sur une élection consulaire.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-20",
+          "t": "Début du test de vote par internet.",
+          "v": "2026-11-21"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "Une alerte sur une pénurie de carburant est publiée dans les « Conseils aux voyageurs ».",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "Annonce de la réouverture du consulat général de France à Benghazi.",
+          "v": "2026-12-09"
+        },
+        {
+          "d": "2026-12-10",
+          "t": "Publication au Journal officiel du décret n° 2026-1137 fixant une date limite aux procurations.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2026-12-20",
+          "t": "Le consulat général de France à Benghazi est effectivement rouvert, sans visas à ce stade.",
+          "v": "2026-12-24"
+        }
+      ]
+    },
     {
       "id": "libye-mediterranee",
       "rubrique": "Action extérieure de la France",
@@ -131,89 +911,6 @@
         {
           "d": "2026-12-24",
           "t": "La Lituanie présente son programme de présidence et prend ses fonctions le 1er janvier 2027.",
-          "v": "2026-12-24"
-        }
-      ]
-    },
-    {
-      "id": "reseau-consulaire",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Réseau diplomatique et action consulaire",
-      "resume": "Crédits du programme 151, élections consulaires, vote par internet, alertes sanitaires, sécurité des missions et rôle des « Conseils aux voyageurs ». Le 8 décembre, annonce de la réouverture du consulat général de France à Benghazi (Libye), fermé depuis 1984 ; elle est effective depuis le 20 décembre, sans visas ni prestations consulaires à ce stade.",
-      "statut": "En cours",
-      "maj": "2026-12-24",
-      "enjeu": "Le programme 151 finance l'action consulaire : un thème budgétaire et administratif directement lié au métier. Les « Conseils aux voyageurs » sont au cœur de la gestion de crise et de la protection consulaire : savoir qui les rédige, comment ils sont mis à jour et quelle est leur portée.",
-      "carte": {
-        "centre": "Réseau et consulats",
-        "branches": [
-          {
-            "t": "Budget",
-            "f": [
-              "Programme 151 : 166,7 M€, en hausse de 13,75 M€"
-            ]
-          },
-          {
-            "t": "Élections consulaires 2026",
-            "f": [
-              "30-31 mai : 433 conseillers, 77 délégués",
-              "Participation de 13,98 %",
-              "Conseil d'État, 4 nov. : un recours contre un scrutin (Émirats) rejeté",
-              "Test du vote par internet du 20 au 27 nov."
-            ]
-          },
-          {
-            "t": "Sécurité",
-            "f": [
-              "Alerte Ebola à Madagascar",
-              "Vigilance El Niño",
-              "Protection des missions diplomatiques"
-            ]
-          },
-          {
-            "t": "Conseils aux voyageurs",
-            "f": [
-              "Fiches pays sur diplomatie.gouv.fr, mises à jour par des alertes datées",
-              "Carte de vigilance en couleurs ; sécurité, entrée, santé, transports",
-              "Rédigées avec les ambassades et le Centre de crise et de soutien",
-              "27 nov. : alerte relative à une pénurie de carburant",
-              "Service Ariane : signalement des voyageurs, alertes en cas de crise"
-            ]
-          },
-          {
-            "t": "Ouverture de postes",
-            "f": [
-              "8 déc. : réouverture annoncée du consulat général de Benghazi (fermé le 31 oct. 1984)",
-              "20 déc. : réouverture effective ; visas et prestations consulaires toujours assurés par Tunis",
-              "Consul général : Henri d'Aragon, sous l'autorité de l'ambassadeur de France en Libye",
-              "Voir « Libye : attaque de Benghazi et sécurité en Méditerranée »"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-04",
-          "t": "Le Conseil d'État rejette un recours sur une élection consulaire.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-11-20",
-          "t": "Début du test de vote par internet.",
-          "v": "2026-11-21"
-        },
-        {
-          "d": "2026-11-27",
-          "t": "Une alerte sur une pénurie de carburant est publiée dans les « Conseils aux voyageurs ».",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-12-08",
-          "t": "Annonce de la réouverture du consulat général de France à Benghazi.",
-          "v": "2026-12-09"
-        },
-        {
-          "d": "2026-12-20",
-          "t": "Le consulat général de France à Benghazi est effectivement rouvert, sans visas à ce stade.",
           "v": "2026-12-24"
         }
       ]
@@ -718,134 +1415,6 @@
       ]
     },
     {
-      "id": "israel-gouvernement-eisenkot",
-      "rubrique": "Moyen-Orient et Asie-Pacifique",
-      "titre": "Israël : gouvernement de Gadi Eisenkot",
-      "resume": "Le 22 décembre 2026, Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago, en Floride : première rencontre depuis l'entrée en fonction du Premier ministre israélien, le 10 décembre. Donald Trump déclare ne pas avoir de « plan immédiat » contre l'Iran, tout en indiquant qu'une décision serait prise si Téhéran ne cédait pas. Les échanges portent aussi sur Gaza, la Syrie et le Liban. Gadi Eisenkot soutient le plan américain en 20 points pour Gaza (désarmement du Hamas, retrait israélien, reconstruction). Donald Trump dit qu'il soutiendrait une action israélienne si le Hamas refusait de désarmer ; peu de détails sont publics. Le 18 décembre 2026, le ministère israélien des affaires étrangères annonce que Yaïr Lapid recevra dimanche à Jérusalem Jean-Noël Barrot. Le cabinet du ministre français n'a pas confirmé le déplacement auprès de l'AFP. Ce serait la première visite d'un ministre français depuis l'investiture du gouvernement de Gadi Eisenkot, qui cherche à apaiser des relations franco-israéliennes très tendues, notamment après la reconnaissance de l'État de Palestine par la France en septembre 2025. La visite prévue le 16 décembre avait été reportée, Kaja Kallas ayant été reçue le 15. Le 10 décembre 2026, la Knesset accorde sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50, mettant fin au mandat de Benyamin Netanyahou. Il s'agit d'un gouvernement minoritaire, en deçà des 61 sièges de la majorité absolue. Selon la presse israélienne, Yair Lapid prend les affaires étrangères et Avigdor Liberman la défense. Emmanuel Macron félicite le nouveau Premier ministre et espère ouvrir « un nouveau chapitre ». Le 8 décembre, devant l'Assemblée nationale, Jean-Noël Barrot s'était dit prêt à travailler avec le futur gouvernement, tout en souhaitant qu'il « change radicalement de cap ». Kaja Kallas est attendue à Jérusalem le 15 décembre ; Jean-Noël Barrot doit y être reçu le 16 décembre par Yaïr Lapid, avec une déclaration conjointe prévue. Kaja Kallas cite l'accès de l'aide humanitaire à Gaza et la lutte contre les violences et la colonisation en Cisjordanie. Le 15 décembre, Kaja Kallas est la première haute responsable étrangère reçue depuis l'investiture. Elle rencontre Yaïr Lapid à Jérusalem, puis les dirigeants de l'Autorité palestinienne à Ramallah. Elle évoque une relation « sur de nouvelles bases », qui dépendra beaucoup des actes. La visite de Jean-Noël Barrot, prévue le 16 décembre, est reportée ; une nouvelle date reste à fixer.",
-      "statut": "En cours",
-      "maj": "2026-12-23",
-      "enjeu": "Un changement de gouvernement chez un partenaire offre une fenêtre de relance bilatérale, sans modifier les positions de principe de la France (solution à deux États, droit international, situation humanitaire à Gaza, colonisation en Cisjordanie). Distinguer reconnaissance d'un État et relations avec un gouvernement ; formuler la position française avec mesure. Le calendrier et la communication servent d'instruments diplomatiques ; la France rappelle sa position constante en faveur de la solution à deux États (« Appel de Paris », juin 2026). La rencontre Trump-Eisenkot relie nucléaire iranien, Gaza et Liban ; rapporter les déclarations de chacun sans en déduire une décision.",
-      "carte": {
-        "centre": "Israël : Eisenkot",
-        "branches": [
-          {
-            "t": "Investiture",
-            "f": [
-              "10 déc. : confiance de la Knesset, 58 voix contre 50",
-              "Fin du mandat de Netanyahou",
-              "Gouvernement minoritaire (moins de 61 sièges)",
-              "Presse israélienne : Lapid aux affaires étrangères, Liberman à la défense"
-            ]
-          },
-          {
-            "t": "Réactions françaises",
-            "f": [
-              "Macron : félicitations, espoir d'« un nouveau chapitre »",
-              "8 déc., Barrot à l'Assemblée : prêt à travailler avec le futur gouvernement",
-              "Barrot : souhaite qu'il « change radicalement de cap »"
-            ]
-          },
-          {
-            "t": "Constantes françaises",
-            "f": [
-              "Solution à deux États",
-              "Droit international",
-              "Situation humanitaire à Gaza",
-              "Colonisation en Cisjordanie"
-            ]
-          },
-          {
-            "t": "Visites européennes",
-            "f": [
-              "15 déc. : Kaja Kallas à Jérusalem",
-              "Visite de Jean-Noël Barrot (16 déc.) reportée",
-              "Priorités de Kallas : aide humanitaire à Gaza, violences et colonisation en Cisjordanie",
-              "Source : presse israélienne et européenne du 14 déc."
-            ]
-          },
-          {
-            "t": "Visite de Kallas (15 déc.)",
-            "f": [
-              "Jérusalem : entretien avec Yaïr Lapid",
-              "Ramallah : dirigeants de l'Autorité palestinienne",
-              "Encouragée par les premières mesures sur la violence des colons",
-              "Et par le rétablissement de relations complètes avec l'Espagne et l'Irlande",
-              "Visite de Barrot du 16 déc. reportée"
-            ]
-          },
-          {
-            "t": "Visite de Barrot annoncée (18 déc.)",
-            "f": [
-              "Annonce par le ministère israélien des affaires étrangères",
-              "Rencontre avec Yaïr Lapid à Jérusalem, dimanche",
-              "Paris ne confirme pas (AFP)",
-              "Première visite d'un ministre français sous Eisenkot",
-              "Relations tendues depuis la reconnaissance de la Palestine (sept. 2025)",
-              "Visite du 16 déc. reportée"
-            ]
-          },
-          {
-            "t": "Rencontre Trump-Eisenkot (22 déc.)",
-            "f": [
-              "Mar-a-Lago, Floride",
-              "Première rencontre depuis le 10 déc.",
-              "Trump : pas de « plan immédiat » contre l'Iran, décision si Téhéran ne cède pas",
-              "Sujets : Gaza, Syrie, Liban",
-              "Eisenkot soutient le plan américain en 20 points pour Gaza",
-              "Trump soutiendrait une action israélienne si le Hamas refuse de désarmer"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-08",
-          "t": "Jean-Noël Barrot se dit prêt à travailler avec le futur gouvernement israélien, qu'il souhaite voir « changer radicalement de cap ».",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "La Knesset accorde sa confiance au gouvernement de Gadi Eisenkot, par 58 voix contre 50.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-10",
-          "t": "Emmanuel Macron félicite Gadi Eisenkot et espère ouvrir « un nouveau chapitre » entre les deux pays.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-15",
-          "t": "Kaja Kallas attendue à Jérusalem.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-15",
-          "t": "Kaja Kallas rencontre Yaïr Lapid à Jérusalem, puis l'Autorité palestinienne à Ramallah.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "Jean-Noël Barrot attendu à Jérusalem, reçu par Yaïr Lapid ; déclaration conjointe prévue.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "La visite de Jean-Noël Barrot en Israël est reportée, sans nouvelle date fixée.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Israël annonce une visite de Jean-Noël Barrot à Jérusalem ; le cabinet du ministre ne la confirme pas.",
-          "v": "2026-12-20"
-        },
-        {
-          "d": "2026-12-22",
-          "t": "Donald Trump reçoit Gadi Eisenkot à Mar-a-Lago ; pas de « plan immédiat » contre l'Iran, soutien maintenu au plan pour Gaza.",
-          "v": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "relance-frr-derniers-paiements",
       "rubrique": "Union européenne",
       "titre": "NextGenerationEU : derniers paiements de la relance",
@@ -1111,208 +1680,6 @@
       ]
     },
     {
-      "id": "onu",
-      "rubrique": "Organisations internationales",
-      "titre": "ONU et organisations internationales",
-      "resume": "Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
-      "statut": "En cours",
-      "maj": "2026-12-22",
-      "enjeu": "Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto.",
-      "carte": {
-        "centre": "ONU",
-        "branches": [
-          {
-            "t": "Intérim : Catherine Pollard (21 déc.)",
-            "f": [
-              "Résolution 2846 adoptée par acclamation, à huis clos",
-              "Recommande Catherine Pollard comme Secrétaire générale par intérim",
-              "Du 1er janvier au 28 février 2027 (deux mois)",
-              "Originaire du Guyana ; Secrétaire générale adjointe depuis 2019",
-              "Ne pourra pas être retenue comme prochaine Secrétaire générale",
-              "Nomination par l'Assemblée générale (193 États) : vote non confirmé à ce stade",
-              "Situation inédite dans l'histoire de l'ONU"
-            ]
-          },
-          {
-            "t": "Succession de Guterres",
-            "f": [
-              "Mandat achevé le 31 décembre 2026",
-              "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
-              "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
-              "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
-              "Décomptes différents selon les sources",
-              "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
-              "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
-            ]
-          },
-          {
-            "t": "Autres",
-            "f": [
-              "Houngbo réélu à la tête de l'OIT",
-              "Conseil de la paix pour Gaza",
-              "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-            ]
-          },
-          {
-            "t": "Sécurité alimentaire",
-            "f": [
-              "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-              "16 foyers de faim aiguë, contre 13 en juin",
-              "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-              "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-              "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-              "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-            ]
-          },
-          {
-            "t": "Droit de la mer",
-            "f": [
-              "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-              "Cible : projet pétrolier Sea Lion, au large des Malouines",
-              "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-              "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-              "Pablo Quirno juge « biaisée » la lecture britannique"
-            ]
-          },
-          {
-            "t": "Droits de l'homme (10 déc.)",
-            "f": [
-              "Journée internationale des droits de l'homme",
-              "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
-              "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
-              "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
-              "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
-            ]
-          },
-          {
-            "t": "Résolution 2840 (7 déc.)",
-            "f": [
-              "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
-              "13 voix pour ; abstentions des États-Unis et de la Russie",
-              "Prolonge la résolution 2286 de 2016",
-              "Aborde cyberattaques, drones et armes dotées d'IA",
-              "Le Conseil pourra envisager des mesures, y compris des sanctions",
-              "États-Unis : ne sont pas parties à un traité sous-jacent",
-              "Russie : appliquer les règles existantes plutôt que les réécrire"
-            ]
-          },
-          {
-            "t": "UNESCO : Biou d'Arbois",
-            "f": [
-              "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
-              "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
-              "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
-              "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
-              "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
-            ]
-          },
-          {
-            "t": "Conseil de sécurité (14 déc.)",
-            "f": [
-              "10295e séance : Ukraine, hausse des attaques contre les civils",
-              "10296e séance : examen trimestriel des armes chimiques en Syrie",
-              "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
-              "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
-            ]
-          },
-          {
-            "t": "11e tour (16 déc.)",
-            "f": [
-              "Pas d'accord au Conseil de sécurité",
-              "Selon la presse : Grynspan 10 encouragements, deux oppositions de membres permanents",
-              "Nusseibeh : une seule opposition de membre permanent",
-              "Grossi : 8 votes favorables",
-              "Intérim envisagé à partir du 1er janvier",
-              "Barrot au Sénat : rotation en faveur de l'Amérique latine ; solidarité avec le peuple soudanais"
-            ]
-          },
-          {
-            "t": "Vers un intérim (20 déc.)",
-            "f": [
-              "Mandat de Guterres jusqu'au 31 décembre",
-              "11e scrutin indicatif sans succès (16 déc.)",
-              "Guterres : intérim « très probable » dès le 1er janvier",
-              "Désignation par le Conseil de sécurité et l'Assemblée générale",
-              "Résolution d'hommage adoptée par acclamation",
-              "Réunion du Conseil évoquée par la presse, non confirmée"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "1948-12-10",
-          "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
-          "v": "2026-12-10"
-        },
-        {
-          "d": "2026-09-28",
-          "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-11-05",
-          "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Arrêt de la CIJ sur les Rohingyas.",
-          "v": "2026-11-22"
-        },
-        {
-          "d": "2026-11-27",
-          "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
-          "v": "2026-12-02"
-        },
-        {
-          "d": "2026-12-07",
-          "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
-          "v": "2026-12-11"
-        },
-        {
-          "d": "2026-12-14",
-          "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "11e scrutin indicatif sans accord sur le successeur de Guterres ; Jean-Noël Barrot défend au Sénat la rotation en faveur de l'Amérique latine.",
-          "v": "2026-12-17"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "Le Conseil de sécurité adopte par acclamation la résolution 2846 recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
-          "v": "2026-12-22"
-        },
-        {
-          "d": "2026-12-31",
-          "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
-          "v": "2026-12-20"
-        }
-      ]
-    },
-    {
       "id": "palestine-elections",
       "rubrique": "Moyen-Orient et Asie-Pacifique",
       "titre": "Palestine : élections et réforme de l'Autorité palestinienne",
@@ -1370,55 +1737,6 @@
           "d": "2027-09-11",
           "t": "Nouvelle date fixée pour les élections législatives et présidentielle palestiniennes.",
           "v": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "id": "puces-controle-exportations-etats-unis",
-      "rubrique": "Union européenne",
-      "titre": "Puces : contrôle américain des exportations",
-      "resume": "Le Congrès américain adopte des textes renforçant le contrôle des exportations de puces, avec la Chine pour cible principale : le Sénat le 20 décembre 2026, la Chambre des représentants le 21. Le MATCH Act vise à amener les alliés producteurs d'équipements, dont les Pays-Bas et le Japon, à aligner leurs restrictions sur celles des États-Unis ; le néerlandais ASML serait concerné. Pékin annonce des mesures vigoureuses sans les détailler. L'Union européenne regrette ce vote et le gouvernement néerlandais s'y oppose. Le texte attendait encore la signature de Donald Trump.",
-      "statut": "En cours",
-      "maj": "2026-12-22",
-      "enjeu": "Le sujet relie rivalité sino-américaine, sécurité économique et souveraineté technologique européenne. Il illustre la portée extraterritoriale du droit américain et ses effets sur les alliés.",
-      "carte": {
-        "centre": "Contrôle des puces",
-        "branches": [
-          {
-            "t": "Vote du Congrès",
-            "f": [
-              "Sénat : 20 déc.",
-              "Chambre des représentants : 21 déc.",
-              "Signature de Donald Trump attendue"
-            ]
-          },
-          {
-            "t": "MATCH Act",
-            "f": [
-              "Aligner les alliés producteurs d'équipements (Pays-Bas, Japon)",
-              "ASML directement concerné"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "Pékin : mesures vigoureuses annoncées, non détaillées",
-              "Union européenne : regrets",
-              "Gouvernement néerlandais : opposition"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-20",
-          "t": "Le Sénat américain adopte des restrictions à l'exportation de puces.",
-          "v": "2026-12-22"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "La Chambre des représentants adopte à son tour le texte ; Pékin et l'Union européenne réagissent.",
-          "v": "2026-12-22"
         }
       ]
     },
@@ -1586,137 +1904,6 @@
         {
           "d": "2026-12-16",
           "t": "L'Union et l'Inde signent l'accord de libre-échange à Bruxelles ; l'approbation du Parlement européen reste nécessaire.",
-          "v": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "id": "golfe-ormuz",
-      "rubrique": "Moyen-Orient et Asie-Pacifique",
-      "titre": "Golfe, Ormuz et Asie-Pacifique",
-      "resume": "Le 18 décembre 2026, à Berlin, les ministres des affaires étrangères de la France, de l'Allemagne, de l'Italie et du Royaume-Uni (format « E4 ») et ceux de l'Égypte, du Pakistan, de l'Arabie saoudite et de la Turquie (format « R4 ») appellent à une navigation libre, sûre et sans entrave dans le détroit d'Ormuz et à Bab el-Mandeb. Ils demandent la fin des attaques contre les navires marchands et les infrastructures civiles, se disent préoccupés par le conflit entre les États-Unis, Israël et l'Iran et saluent l'opération européenne EUNAVFOR Aspides. Il s'agit de la deuxième réunion de ce format après Istanbul (23 octobre) ; la prochaine est prévue en Égypte début 2027. Les incidents se multiplient dans le détroit d'Ormuz et le golfe d'Oman. Début décembre, plusieurs pétroliers sont attaqués près de Fujaïrah. Le 12 décembre, un navire-citerne est touché par un projectile inconnu près de Khasab, sans victime, selon l'agence britannique UKMTO. Le 13, les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; le commandement américain dément et le centre maritime conjoint (JMIC) ne peut corroborer. Avant la guerre déclenchée le 28 février, environ un cinquième du pétrole et du gaz naturel liquéfié mondial transitait par Ormuz.",
-      "statut": "En cours",
-      "maj": "2026-12-20",
-      "enjeu": "Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien. La crise mobilise aussi les outils de gestion de crise : conseils aux voyageurs, suivi des communautés françaises dans le Golfe, coordination avec les armateurs. Le format E4-R4 (Berlin, 18 décembre) illustre la diplomatie de coalitions ad hoc, hors cadres institutionnels, et l'articulation entre opérations de l'Union (Aspides) et initiatives nationales ou régionales.",
-      "carte": {
-        "centre": "Golfe et Asie-Pacifique",
-        "branches": [
-          {
-            "t": "Golfe et Ormuz",
-            "f": [
-              "17 nov. : frappe américaine sur l'île de Qeshm (Iran)",
-              "Attaques contre les navires à un niveau record",
-              "25 nov. : selon les Gardiens de la révolution, deux pétroliers heurtent des mines",
-              "Fars évoque un troisième pétrolier ; un méthanier touché le soir",
-              "Reuters n'a pas pu vérifier ces affirmations",
-              "JMIC : sept pétroliers touchés depuis le 16 nov.",
-              "Téhéran exige la levée du blocus naval américain des ports iraniens"
-            ]
-          },
-          {
-            "t": "Asie-Pacifique",
-            "f": [
-              "APEC à Shenzhen",
-              "ASEAN à Manille, 15-17 novembre"
-            ]
-          },
-          {
-            "t": "Koweït",
-            "f": [
-              "26 nov. : deux techniciens italiens (Rheinmetall Italia) tués par des drones",
-              "Cible : station de surveillance de la défense aérienne ; deux blessés",
-              "Koweït dénonce une « agression iranienne »",
-              "Antonio Tajani : drone de fabrication iranienne, protestation auprès de l'ambassade d'Iran",
-              "Abbas Araghchi dément toute implication"
-            ]
-          },
-          {
-            "t": "Yémen et Houthis",
-            "f": [
-              "26 nov. : la France condamne fermement les attaques houthies contre l'Arabie saoudite",
-              "Cibles : notamment des infrastructures civiles à Riyad",
-              "Paris exprime sa pleine solidarité avec Riyad et appelle à la retenue",
-              "Oct. 2026 : attaque contre l'aéroport de Riyad, douze morts selon la presse"
-            ]
-          },
-          {
-            "t": "Incidents de décembre",
-            "f": [
-              "6 déc. : deux navires touchés selon l'AFP ; les Gardiens évoquent ensuite quatre navires en feu",
-              "Gardiens : localisation coupée et route non autorisée",
-              "Affirmations non vérifiées de source indépendante",
-              "Forces américaines : principales routes déminées",
-              "Enjeux : liberté de navigation, approvisionnements, protection des marins et ressortissants"
-            ]
-          },
-          {
-            "t": "Point du 13 décembre",
-            "f": [
-              "Début déc. : pétroliers attaqués près de Fujaïrah",
-              "12 déc. : navire-citerne touché près de Khasab, sans victime (UKMTO)",
-              "13 déc. : les Gardiens annoncent cinq pétroliers sur des mines",
-              "Démenti américain ; JMIC : pas de corroboration"
-            ]
-          },
-          {
-            "t": "Berlin, format E4-R4 (18 déc.)",
-            "f": [
-              "Réunion à l'invitation de Johann Wadephul",
-              "E4 : France, Allemagne, Italie, Royaume-Uni",
-              "R4 : Égypte, Pakistan, Arabie saoudite, Turquie",
-              "Deuxième réunion, après Istanbul le 23 octobre",
-              "Appel à la liberté de navigation à Ormuz et à Bab el-Mandeb",
-              "Fin des attaques contre navires marchands et infrastructures civiles",
-              "Soutien à la diplomatie et à EUNAVFOR Aspides",
-              "Prochaine rencontre en Égypte début 2027"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-15",
-          "t": "Sommet de l'ASEAN à Manille.",
-          "v": "2026-11-16"
-        },
-        {
-          "d": "2026-11-17",
-          "t": "Frappe américaine sur l'île de Qeshm.",
-          "v": "2026-11-18"
-        },
-        {
-          "d": "2026-11-25",
-          "t": "L'Iran affirme que des pétroliers et un méthanier ont heurté des mines dans le détroit d'Ormuz.",
-          "v": "2026-11-26"
-        },
-        {
-          "d": "2026-11-26",
-          "t": "Deux techniciens italiens tués au Koweït par une attaque de drones attribuée à l'Iran par Rome et Koweït ; Téhéran dément.",
-          "v": "2026-11-27"
-        },
-        {
-          "d": "2026-11-26",
-          "t": "La France condamne fermement les attaques répétées des Houthis contre l'Arabie saoudite.",
-          "v": "2026-11-29"
-        },
-        {
-          "d": "2026-12-06",
-          "t": "L'Iran affirme que des pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz.",
-          "v": "2026-12-08"
-        },
-        {
-          "d": "2026-12-12",
-          "t": "Un navire-citerne est touché par un projectile inconnu près de Khasab, à l'entrée du détroit d'Ormuz.",
-          "v": "2026-12-17"
-        },
-        {
-          "d": "2026-12-13",
-          "t": "Les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; les États-Unis démentent.",
-          "v": "2026-12-17"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Réunion E4-R4 à Berlin : huit ministres appellent à la liberté de navigation à Ormuz et à Bab el-Mandeb.",
           "v": "2026-12-20"
         }
       ]
