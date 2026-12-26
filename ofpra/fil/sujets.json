@@ -1,6 +1,296 @@
 {
- "derniere_veille": "2026-12-25",
+ "derniere_veille": "2026-12-26",
  "sujets": [
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %).",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Bilan 2025 (Eurostat)",
+      "f": [
+       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
+       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
+       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
+       "Retours vers un pays hors UE : 139 000, soit +22 %"
+      ]
+     },
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
+      ]
+     },
+     {
+      "t": "Pays et nationalités (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
+      ]
+     },
+     {
+      "t": "Décisions du 3e trimestre 2026",
+      "f": [
+       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
+       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
+       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
+       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "haiti",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Haïti : violences des gangs, déplacements massifs et retours forcés",
+   "resume": "Selon l'ONU (AFP, 24 décembre 2026), environ 340 000 personnes ont besoin d'une aide urgente en Haïti, dont plus de 39 000 ont fui les combats à Carrefour ; l'OCHA annonce un plan d'urgence de 60 millions de dollars ciblant 184 000 personnes. Début décembre, l'OIM annonçait un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
+   "carte": {
+    "centre": "Haïti",
+    "branches": [
+     {
+      "t": "Déplacements",
+      "f": [
+       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
+       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
+       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
+      ]
+     },
+     {
+      "t": "Violences de décembre 2026",
+      "f": [
+       "Plus de 30 000 déplacés depuis le 30 novembre, surtout de Carrefour, contrôlée par des groupes armés depuis plus de deux ans",
+       "2-10 décembre : opération anti-gangs (police haïtienne, soldats salvadoriens), 297 morts et 150 blessés selon le BINUH",
+       "Volker Türk, Haut-Commissaire aux droits de l'homme, demande une enquête indépendante",
+       "14 décembre : environ 90 % des écoles de Carrefour fermées"
+      ]
+     },
+     {
+      "t": "Besoins humanitaires",
+      "f": [
+       "24 décembre : environ 340 000 personnes ont besoin d'une aide urgente (ONU)",
+       "Plus de 39 000 déplacés de Carrefour ; accès difficile à l'eau, à la nourriture et aux soins",
+       "Plan d'urgence de 60 millions de dollars (OCHA) pour 184 000 personnes",
+       "Environ 6,4 millions de personnes, plus de la moitié de la population, ont besoin d'aide humanitaire"
+      ]
+     },
+     {
+      "t": "Facteurs de crise",
+      "f": [
+       "Violence des gangs",
+       "Déclin économique et instabilité politique",
+       "Catastrophes naturelles répétées"
+      ]
+     },
+     {
+      "t": "Retours forcés",
+      "f": [
+       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
+       "Presque tous depuis la République dominicaine",
+       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "31 juillet 2026 (n° 25020168) : rejet du recours d'un Haïtien originaire de Saint-Louis-du-Sud",
+       "Zone de retour fixée selon le centre des intérêts, malgré un séjour à Port-au-Prince",
+       "Violence dans cette région jugée sans intensité exceptionnelle ; pas d'exposition particulière établie",
+       "Trajet examiné (CE, Stanikzai, 16 octobre 2017) : liaison aérienne Cap-Haïtien – Les Cayes"
+      ]
+     },
+     {
+      "t": "Pour l'instruction",
+      "f": [
+       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
+       "Dater et localiser l'information sur le pays d'origine",
+       "Ordre : zone de retour, niveau de violence, éléments personnels, sécurité du trajet",
+       "Ne pas confondre examen du trajet de retour et alternative de protection interne"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-31",
+     "t": "La CNDA rejette le recours d'un ressortissant haïtien originaire de Saint-Louis-du-Sud, après avoir déterminé la zone de retour, évalué la violence puis examiné le trajet pour la rejoindre (n° 25020168).",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Fin d'une opération anti-gangs menée depuis le 2 décembre par la police haïtienne et des soldats salvadoriens : 297 morts et 150 blessés selon le BINUH.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "L'ONU fait état, sur un décompte partiel, de plus de 30 000 personnes déplacées dans la région de Port-au-Prince depuis le 30 novembre.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "L'ONU (OCHA) annonce un plan d'urgence de 60 millions de dollars : environ 340 000 personnes ont besoin d'une aide urgente, dont plus de 39 000 ont fui les combats à Carrefour ; le plan cible 184 000 personnes.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Ukraine : bilan civil et protection temporaire",
+   "resume": "Selon l'ONU, 2 087 civils ont été tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre 2026, soit 76 % de plus qu'un an plus tôt. La protection temporaire dans l'UE est prolongée jusqu'au 4 mars 2028, avec une condition nouvelle pour les demandeurs soumis à des obligations militaires.",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Ne confondez pas protection temporaire, accordée collectivement, et protection internationale, examinée individuellement. Pour l'instruction, l'intensité de la violence varie selon les zones et le temps : l'information doit être récente et localisée.",
+   "carte": {
+    "centre": "Ukraine",
+    "branches": [
+     {
+      "t": "Bilan civil",
+      "f": [
+       "Du 1er juin au 30 novembre 2026 : 2 087 civils tués et environ 12 400 blessés vérifiés par l'ONU, soit 76 % de plus sur un an",
+       "Octobre 2026 : 372 civils tués et 1 981 blessés, soit 95 % de plus qu'en octobre 2025",
+       "Drones à longue portée, bombes planantes et frappes contre l'énergie, l'eau et les transports",
+       "Victimes civiles signalées par la Russie dans les territoires occupés et en Russie, non vérifiées par l'ONU faute d'accès",
+       "Alerte de Volker Türk sur les détentions de civils par la Russie et des menaces de confiscation de biens en territoire occupé"
+      ]
+     },
+     {
+      "t": "Enfants",
+      "f": [
+       "Au moins 1 144 enfants tués ou blessés de janvier à octobre 2026 (UNICEF, 20 novembre)",
+       "Données de l'UNICEF distinctes du bilan semestriel du Haut-Commissariat aux droits de l'homme"
+      ]
+     },
+     {
+      "t": "Énergie et hiver",
+      "f": [
+       "Attaques vérifiées contre l'énergie au plus haut depuis l'invasion à grande échelle",
+       "Coupures de 4 à 18 heures dans la plupart des régions",
+       "Plan hivernal de l'ONU : plus de deux millions de personnes vulnérables à aider"
+      ]
+     },
+     {
+      "t": "Protection temporaire",
+      "f": [
+       "Activée en 2022 ; accord des États membres le 17 juillet 2026, prolongation jusqu'au 4 mars 2028 (4 mars 2027 auparavant)",
+       "Nouveaux demandeurs soumis à des obligations militaires : preuve d'être en règle ; plus de 4 millions de bénéficiaires depuis 2022 (4,38 millions au 31 mai 2026)",
+       "Personnes déjà protégées de façon continue non concernées, selon les sources consultées",
+       "Impossible de la détenir dans deux États membres à la fois",
+       "Distincte du statut de réfugié et de la protection subsidiaire ; une demande d'asile reste en principe possible"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Situer la violence dans le temps et l'espace avec une information récente",
+       "La violence aveugle compte pour apprécier une atteinte grave, en plus de la situation individuelle",
+       "Données utiles pour l'information sur les pays d'origine et l'oral"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-15",
+     "t": "Les États membres de l'UE conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-10-24",
+     "t": "Kiev et Moscou se disent prêts à reprendre les pourparlers soutenus par les États-Unis ; un cycle est évoqué vers la mi-novembre à Abou Dhabi, sans rapprochement de fond.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "L'UNICEF indique qu'au moins 1 144 enfants ont été tués ou blessés en Ukraine de janvier à octobre 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "L'ONU recense 372 civils tués et 1 981 blessés en octobre 2026 et des attaques record contre les infrastructures énergétiques.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-07-30",
+     "t": "Rappel : le Conseil de l'UE prolonge la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Volker Türk présente le bilan de l'ONU : 2 087 civils tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre, soit 76 % de plus qu'un an plus tôt.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-07-17",
+     "t": "Rappel : selon le Service européen pour l'action extérieure, les États membres conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028 (contre le 4 mars 2027), la décision restant à adopter formellement ; plus de 4 millions de bénéficiaires, 4,38 millions au 31 mai 2026.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
   {
    "id": "convention-geneve-1951",
    "rubrique": "Asile et protection",
@@ -1416,87 +1706,6 @@
    ]
   },
   {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
-   "resume": "Selon Eurostat (16 décembre), l'UE a enregistré 37 035 premières demandes d'asile en septembre 2026 (-37 % sur un an), dont 10 255 en France, et rendu 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; la France accorde le plus de protections (16 075). Au premier semestre, l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ (-17 %), dont 69 000 en France.",
-   "statut": "En cours",
-   "maj": "2026-12-21",
-   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions.",
-   "carte": {
-    "centre": "Demande d'asile dans l'UE en 2026",
-    "branches": [
-     {
-      "t": "Premier semestre (UE+)",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
-      ]
-     },
-     {
-      "t": "Pays et nationalités (1er semestre)",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Septembre 2026 (Eurostat)",
-      "f": [
-       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
-       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
-       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
-      ]
-     },
-     {
-      "t": "Décisions du 3e trimestre 2026",
-      "f": [
-       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
-       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
-       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
-       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
-       "UE+ : 27 États membres, Norvège et Suisse",
-       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
-     "v": "2026-12-21"
-    }
-   ]
-  },
-  {
    "id": "afghanistan",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Afghanistan : retours massifs et recul de l'aide internationale",
@@ -1836,183 +2045,6 @@
      "d": "2026-11-30",
      "t": "L'OFPRA publie le contenu de la charte : évaluation sous 72 heures après signalement et 400 places dédiées aux femmes victimes début 2027.",
      "v": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "haiti",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Haïti : violences des gangs, déplacements massifs et retours forcés",
-   "resume": "Selon un décompte partiel de l'ONU publié le 16 décembre 2026, plus de 30 000 personnes ont fui les violences dans la région de Port-au-Prince depuis le 30 novembre. Début décembre, l'OIM annonçait un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
-   "statut": "En cours",
-   "maj": "2026-12-17",
-   "enjeu": "Distinguer les persécutions pour un motif de la Convention de Genève, les risques individuels relevant de la protection subsidiaire et la violence aveugle liée à un conflit armé. La situation variant selon les zones, l'information sur le pays d'origine doit être datée et localisée.",
-   "carte": {
-    "centre": "Haïti",
-    "branches": [
-     {
-      "t": "Déplacements",
-      "f": [
-       "Près de 1,5 million de déplacés internes, un record selon l'OIM",
-       "Septembre : plus de 171 000 personnes revenues dans leur quartier ou localité",
-       "Retours surtout dans la capitale et le département du Centre, jugés fragiles par l'OIM"
-      ]
-     },
-     {
-      "t": "Violences de décembre 2026",
-      "f": [
-       "Plus de 30 000 déplacés depuis le 30 novembre, surtout de Carrefour, contrôlée par des groupes armés depuis plus de deux ans",
-       "2-10 décembre : opération anti-gangs (police haïtienne, soldats salvadoriens), 297 morts et 150 blessés selon le BINUH",
-       "Volker Türk, Haut-Commissaire aux droits de l'homme, demande une enquête indépendante",
-       "14 décembre : environ 90 % des écoles de Carrefour fermées",
-       "Environ 6,4 millions de personnes, plus de la moitié de la population, ont besoin d'aide humanitaire"
-      ]
-     },
-     {
-      "t": "Facteurs de crise",
-      "f": [
-       "Violence des gangs",
-       "Déclin économique et instabilité politique",
-       "Catastrophes naturelles répétées"
-      ]
-     },
-     {
-      "t": "Retours forcés",
-      "f": [
-       "Plus de 283 000 Haïtiens renvoyés de force depuis le début de 2026",
-       "Presque tous depuis la République dominicaine",
-       "L'OIM demande des expulsions humaines, dignes et conformes au droit international"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "31 juillet 2026 (n° 25020168) : rejet du recours d'un Haïtien originaire de Saint-Louis-du-Sud",
-       "Zone de retour fixée selon le centre des intérêts, malgré un séjour à Port-au-Prince",
-       "Violence dans cette région jugée sans intensité exceptionnelle ; pas d'exposition particulière établie",
-       "Trajet examiné (CE, Stanikzai, 16 octobre 2017) : liaison aérienne Cap-Haïtien – Les Cayes"
-      ]
-     },
-     {
-      "t": "Pour l'instruction",
-      "f": [
-       "Examiner motifs conventionnels, protection subsidiaire et violence aveugle",
-       "Dater et localiser l'information sur le pays d'origine",
-       "Ordre : zone de retour, niveau de violence, éléments personnels, sécurité du trajet",
-       "Ne pas confondre examen du trajet de retour et alternative de protection interne"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-31",
-     "t": "La CNDA rejette le recours d'un ressortissant haïtien originaire de Saint-Louis-du-Sud, après avoir déterminé la zone de retour, évalué la violence puis examiné le trajet pour la rejoindre (n° 25020168).",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, le chef de mission de l'OIM en Haïti, Grégoire Goodstein, annonce un record de près de 1,5 million de déplacés internes et plus de 283 000 retours forcés depuis janvier.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Fin d'une opération anti-gangs menée depuis le 2 décembre par la police haïtienne et des soldats salvadoriens : 297 morts et 150 blessés selon le BINUH.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "L'ONU fait état, sur un décompte partiel, de plus de 30 000 personnes déplacées dans la région de Port-au-Prince depuis le 30 novembre.",
-     "v": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "id": "ukraine",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Ukraine : bilan civil et protection temporaire",
-   "resume": "Selon l'ONU, 2 087 civils ont été tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre 2026, soit 76 % de plus qu'un an plus tôt. La protection temporaire dans l'UE est prolongée jusqu'au 4 mars 2028, avec une condition nouvelle pour les demandeurs soumis à des obligations militaires.",
-   "statut": "En cours",
-   "maj": "2026-12-16",
-   "enjeu": "Ne confondez pas protection temporaire, accordée collectivement, et protection internationale, examinée individuellement. Pour l'instruction, l'intensité de la violence varie selon les zones et le temps : l'information doit être récente et localisée.",
-   "carte": {
-    "centre": "Ukraine",
-    "branches": [
-     {
-      "t": "Bilan civil",
-      "f": [
-       "Du 1er juin au 30 novembre 2026 : 2 087 civils tués et environ 12 400 blessés vérifiés par l'ONU, soit 76 % de plus sur un an",
-       "Octobre 2026 : 372 civils tués et 1 981 blessés, soit 95 % de plus qu'en octobre 2025",
-       "Drones à longue portée, bombes planantes et frappes contre l'énergie, l'eau et les transports",
-       "Victimes civiles signalées par la Russie dans les territoires occupés et en Russie, non vérifiées par l'ONU faute d'accès",
-       "Alerte de Volker Türk sur les détentions de civils par la Russie et des menaces de confiscation de biens en territoire occupé"
-      ]
-     },
-     {
-      "t": "Enfants",
-      "f": [
-       "Au moins 1 144 enfants tués ou blessés de janvier à octobre 2026 (UNICEF, 20 novembre)",
-       "Données de l'UNICEF distinctes du bilan semestriel du Haut-Commissariat aux droits de l'homme"
-      ]
-     },
-     {
-      "t": "Énergie et hiver",
-      "f": [
-       "Attaques vérifiées contre l'énergie au plus haut depuis l'invasion à grande échelle",
-       "Coupures de 4 à 18 heures dans la plupart des régions",
-       "Plan hivernal de l'ONU : plus de deux millions de personnes vulnérables à aider"
-      ]
-     },
-     {
-      "t": "Protection temporaire",
-      "f": [
-       "Activée en 2022, prolongée le 30 juillet 2026 par le Conseil de l'UE jusqu'au 4 mars 2028",
-       "Nouveaux demandeurs soumis à des obligations militaires : preuve d'être en règle (autorisation de sortie, exemption)",
-       "Personnes déjà protégées de façon continue non concernées, selon les sources consultées",
-       "Impossible de la détenir dans deux États membres à la fois",
-       "Distincte du statut de réfugié et de la protection subsidiaire ; une demande d'asile reste en principe possible"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Situer la violence dans le temps et l'espace avec une information récente",
-       "La violence aveugle compte pour apprécier une atteinte grave, en plus de la situation individuelle",
-       "Données utiles pour l'information sur les pays d'origine et l'oral"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-15",
-     "t": "Les États membres de l'UE conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-10-24",
-     "t": "Kiev et Moscou se disent prêts à reprendre les pourparlers soutenus par les États-Unis ; un cycle est évoqué vers la mi-novembre à Abou Dhabi, sans rapprochement de fond.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "L'UNICEF indique qu'au moins 1 144 enfants ont été tués ou blessés en Ukraine de janvier à octobre 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "L'ONU recense 372 civils tués et 1 981 blessés en octobre 2026 et des attaques record contre les infrastructures énergétiques.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-07-30",
-     "t": "Rappel : le Conseil de l'UE prolonge la protection temporaire jusqu'au 4 mars 2028, avec une condition liée aux obligations militaires pour les nouveaux demandeurs.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Volker Türk présente le bilan de l'ONU : 2 087 civils tués et environ 12 400 blessés dans les territoires contrôlés par l'Ukraine du 1er juin au 30 novembre, soit 76 % de plus qu'un an plus tôt.",
-     "v": "2026-12-16"
     }
    ]
   },
