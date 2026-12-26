@@ -1,76 +1,13 @@
 {
- "derniere_veille": "2026-12-24",
+ "derniere_veille": "2026-12-26",
  "sujets": [
-  {
-   "id": "israel-etats-unis-syrie",
-   "rubrique": "Europe et monde",
-   "titre": "Proche-Orient : rencontre Trump–Eisenkot et casques bleus tués en Syrie",
-   "resume": "Le 22 décembre 2026, Donald Trump a reçu à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens (Iran, Gaza, Syrie, Liban) ; aucun compte rendu final des résultats n'a été trouvé. Le 16 décembre, quatre casques bleus népalais de la FNUOD ont été tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay (circonstances non vérifiées dans une seconde source).",
-   "statut": "En cours",
-   "maj": "2026-12-24",
-   "enjeu": "Connaître les grandes lignes du dossier proche-oriental et la position française, qui privilégie la négociation avec l'Iran, ainsi que le rôle des opérations de maintien de la paix de l'ONU. Cet épisode rappelle la fragilité des missions d'interposition.",
-   "carte": {
-    "centre": "Proche-Orient",
-    "branches": [
-     {
-      "t": "La rencontre du 22 décembre",
-      "f": [
-       "Trump reçoit Gadi Eisenkot, nouveau Premier ministre israélien, à Mar-a-Lago (Floride)",
-       "Premiers entretiens en face à face ; sujets : Iran, Gaza, Syrie, Liban (dépêches d'agence)",
-       "Aucun compte rendu final des résultats concrets trouvé"
-      ]
-     },
-     {
-      "t": "Les positions",
-      "f": [
-       "Eisenkot : Israël fera « tout ce qui est en son pouvoir » pour empêcher l'Iran d'obtenir l'arme nucléaire",
-       "Selon le Conseil de la paix soutenu par les États-Unis : engagement envers le plan américain pour Gaza, désarmement complet du Hamas demandé",
-       "Emmanuel Macron plaide pour la négociation avec l'Iran plutôt que pour une reprise des frappes"
-      ]
-     },
-     {
-      "t": "Les casques bleus en Syrie",
-      "f": [
-       "16 déc. : quatre casques bleus népalais de la FNUOD tués par un tir accidentel de l'armée israélienne, sud de la Syrie",
-       "La FNUOD observe le dégagement dans le Golan",
-       "Information issue du point de presse du Quai d'Orsay du 17 déc. ; circonstances non vérifiées dans une seconde source"
-      ]
-     },
-     {
-      "t": "La diplomatie française",
-      "f": [
-       "Le Quai d'Orsay condamne le siège de Taïz (Yémen) par les Houthis",
-       "Fin de l'année : fin de la présidence française du G7",
-       "Voir aussi le sujet Golfe, Iran et détroit d'Ormuz"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-16",
-     "t": "Quatre casques bleus népalais de la FNUOD sont tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Le porte-parole du Quai d'Orsay évoque la mort des casques bleus, condamne le siège de Taïz par les Houthis et note la fin de la présidence française du G7 à la fin de l'année.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "Donald Trump reçoit à Mar-a-Lago le Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens en face à face (Iran, Gaza, Syrie, Liban).",
-     "v": "2026-12-24"
-    }
-   ]
-  },
   {
    "id": "mouvement-lyceen",
    "rubrique": "Éducation et jeunesse",
    "titre": "Le mouvement lycéen et étudiant",
-   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources). Le 15 décembre, le ministre a évoqué environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures, selon Le JDD.",
+   "resume": "Parti de lycées de la région parisienne à la mi-septembre, il réclame des enseignants, des classes moins chargées, des locaux dignes et une autre orientation post-bac. Environ 3 000 procédures disciplinaires ont été engagées ; un projet de décret confiant une partie des exclusions aux DASEN reste contesté par les syndicats. Le 7 décembre, le gouvernement a détaillé un allègement du contrôle continu de première au bac et 60 000 places supplémentaires dans le supérieur (horizon 2028 ou 2029 selon les sources). Le 9 décembre, devant le Sénat, le ministre Édouard Geffray a annoncé plus de 1 000 exclusions définitives liées à des violences, sur environ 3 000 procédures disciplinaires (France 24) ; le 15 décembre, il a évoqué une trentaine de personnels visés par des procédures, selon Le JDD. Le 18 décembre sur franceinfo, il a estimé que les revendications lycéennes avaient été entendues. Selon Wikipédia, 119 élèves et personnels ont été blessés depuis le début du mouvement ; ces chiffres sont rapportés par le ministre.",
    "statut": "En cours",
-   "maj": "2026-12-24",
+   "maj": "2026-12-26",
    "enjeu": "Distinguer le droit d'expression des lycéens du blocage qui entrave le service public, et articuler dialogue, sécurité des élèves et continuité pédagogique sous l'autorité du chef d'établissement et du recteur. Savoir aussi ce qui relève de l'État (postes, remplacements) ou des collectivités (bâtiments).",
    "carte": {
     "centre": "Mouvement lycéen",
@@ -128,7 +65,7 @@
       "t": "Où en est-on ?",
       "f": [
        "Grèves des 5 et 10 nov. : 1,60 % d'enseignants grévistes le 10 nov. selon le ministère",
-       "15 déc. : environ 1 000 élèves exclus et une trentaine de personnels visés par des procédures (ministre, selon Le JDD)",
+       "9 déc. : plus de 1 000 exclusions définitives sur ~3 000 procédures (ministre, Sénat) ; 15 déc. : une trentaine de personnels visés (JDD)",
        "Mouvement « résiduel » selon le ministre ; 24 lycées bloqués sur ≈ 3 700 selon lui (veille du 7 déc.), chiffre discuté",
        "Syndicats partagés : première réponse pour le SE-Unsa, mesures insuffisantes pour d'autres ; ministre : blocages « illégaux », dates du bac maintenues ; concertation en janvier",
        "14 déc. : lycées et universités encore bloqués à Paris, Rennes et Toulouse (Sud Radio) ; la Fage appelle à y mettre fin, l'Unef à une journée d'action le 17 déc., retour dans la rue le 19 déc. selon Politis (bilan non trouvé)"
@@ -285,6 +222,720 @@
     {
      "d": "2026-12-19",
      "t": "Selon Politis, retour dans la rue aux côtés de syndicats comme la CGT ; aucun bilan fiable de cette journée n'a été trouvé.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Devant le Sénat, le ministre Édouard Geffray annonce plus de 1 000 exclusions définitives d'élèves liées à des violences, sur environ 3 000 procédures disciplinaires engagées depuis septembre (France 24).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Sur franceinfo, le ministre estime que les revendications lycéennes ont été entendues et que la journée de mobilisation du lendemain y a peu de lien.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "Selon Wikipédia, 119 élèves et personnels ont été blessés depuis le début du mouvement ; chiffre rapporté par le ministre.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "plf-2027",
+   "rubrique": "Finances publiques",
+   "titre": "Le projet de loi de finances 2027",
+   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre, puis examiné par le Sénat. Il a été définitivement adopté par l'Assemblée nationale le 18 décembre 2026, sans vote, après le recours du gouvernement de Sébastien Lecornu à l'article 49.3 ; les budgets de l'État et de la Sécurité sociale sont concernés (Toute l'Europe). Le Conseil constitutionnel est saisi ; pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre (Legifiscal). Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées. Les sources divergent sur le nombre de recours au 49.3 : ce détail n'est pas retenu.",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
+   "carte": {
+    "centre": "PLF 2027",
+    "branches": [
+     {
+      "t": "Le texte",
+      "f": [
+       "Déposé le 1er octobre 2026 (projet n° 3210)",
+       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026",
+       "Selon Acteurs publics : création nette de 8 025 ETP dans la fonction publique d'État, avec des efforts sur la masse salariale"
+      ]
+     },
+     {
+      "t": "Le parcours à l'Assemblée",
+      "f": [
+       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
+       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
+       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
+       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
+      ]
+     },
+     {
+      "t": "Conséquence",
+      "f": [
+       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
+       "Il part au Sénat dans la version initiale du Gouvernement",
+       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
+      ]
+     },
+     {
+      "t": "Les règles du jeu",
+      "f": [
+       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
+       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
+       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
+       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
+       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
+       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
+       "Recettes examinées du 20 au 29 nov. ; dépenses du 30 nov. au 9 déc. ; CMP réunie le 9 déc. à la demande du Premier ministre",
+       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
+       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
+      ]
+     },
+     {
+      "t": "Autour du budget",
+      "f": [
+       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
+       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
+       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
+       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
+       "18 déc. : adoption définitive sans vote (49.3) ; Conseil constitutionnel saisi ; promulgation attendue avant le 31 déc."
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-09",
+     "t": "La commission des finances rejette la partie recettes.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
+     "v": "2026-10-28"
+    },
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le vote solennel prévu n'a pas lieu.",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
+     "v": "2026-11-09"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Le Sénat commence l'examen du PLF 2027.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique ; issue non vérifiée.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Le PLF 2027 est définitivement adopté par l'Assemblée nationale, sans vote, après recours à l'article 49.3 ; le Conseil constitutionnel est saisi (Toute l'Europe).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "Échéance : pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre, selon Legifiscal.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées dans le budget adopté.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "remuneration-fonction-publique",
+   "rubrique": "Fonction publique",
+   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
+   "resume": "Le point d'indice reste gelé en 2027, confirmé par le budget adopté le 18 décembre : le PLF déposé le 1er octobre prévoyait déjà un quatrième gel consécutif. Le gouvernement privilégie des mesures ciblées plutôt qu'une hausse générale et propose un indice minimum à 372 au 1er janvier 2027, jugé insuffisant par les syndicats. Le PLF prévoit environ 8 000 créations nettes de postes de fonctionnaires de l'État (8 025 ETP selon Acteurs publics). L'intersyndicale a revendiqué quelque 200 000 manifestants lors d'une journée de mobilisation. Selon la presse, un dégel de 0,4 à 0,6 % avait été évoqué, sans confirmation de Matignon ; le rendez-vous du 11 décembre à Matignon a été annulé et de nouvelles discussions sont prévues après les élections professionnelles. Huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les moins rémunérés, mais les décrets n'étaient pas publiés au 15 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
+   "carte": {
+    "centre": "Rémunérations publiques",
+    "branches": [
+     {
+      "t": "Les décisions",
+      "f": [
+       "Gel du point d'indice en 2027 confirmé par le budget adopté le 18 déc. (4e gel consécutif prévu au PLF du 1er oct.)",
+       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
+       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
+       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
+       "PLF 2027 : 8 025 créations nettes d'ETP dans l'État (Acteurs publics) ; mesures ciblées, pas de hausse générale"
+      ]
+     },
+     {
+      "t": "Matignon, le 13 novembre",
+      "f": [
+       "Pas de hausse générale du point d'indice",
+       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
+       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
+       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
+       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
+      ]
+     },
+     {
+      "t": "Les mobilisations",
+      "f": [
+       "Journée de grève et de manifestations le 5 novembre",
+       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
+       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
+       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
+       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
+      ]
+     },
+     {
+      "t": "Les acteurs",
+      "f": [
+       "David Amiel, ministre chargé de la fonction publique",
+       "Sébastien Lecornu, Premier ministre",
+       "Intersyndicale de la fonction publique",
+       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
+      ]
+     },
+     {
+      "t": "Les notions",
+      "f": [
+       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
+       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
+       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
+       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
+       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
+      ]
+     },
+     {
+      "t": "Propositions du Sénat",
+      "f": [
+       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
+       "Forfaitisation du supplément familial de traitement",
+       "Temps partiel thérapeutique rémunéré à 90 %",
+       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-17",
+     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
+     "v": "2026-10-11"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
+     "v": "2026-11-14"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
+     "v": "2026-11-17"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon la Banque des Territoires, le gouvernement refuse une augmentation générale et défend des mesures ciblées ; environ 650 000 agents resteraient à l'indemnité différentielle malgré les mesures.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Rappel de fond : les huit points d'indice pour les moins rémunérés sont prévus au 1er janvier 2027, mais les décrets nécessaires n'étaient pas identifiés au Journal officiel au 15 décembre (WEKA, Maire-info, Acteurs publics) ; le rendez-vous salarial du 11 décembre a été reporté.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Le budget 2027 est définitivement adopté ; il confirme le gel du point d'indice des fonctionnaires.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "L'intersyndicale revendique quelque 200 000 manifestants lors d'une journée de mobilisation ; les syndicats jugent insuffisant l'indice minimum à 372 proposé au 1er janvier 2027.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-negociations",
+   "rubrique": "Europe et monde",
+   "titre": "Guerre en Ukraine : vers des négociations ?",
+   "resume": "Une trêve de Noël de 48 heures est entrée en vigueur entre la Russie et l'Ukraine les 23-24 décembre, après une journée de frappes russes massives ayant fait au moins douze morts ; trois pauses de 48 heures auraient été convenues (Noël, 30 décembre-1er janvier, 5-7 janvier), mais aucune avancée vers une paix durable n'est constatée et chaque camp dénonce des violations. Le 8 décembre, le Kremlin a indiqué qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'était prévue d'ici la fin de 2026. Le 4 décembre, Européens, OTAN et Ukraine avaient appelé Moscou à négocier sans délai. La décision sur le financement 2027 de l'Ukraine, pour lequel la Commission propose un prêt supplémentaire de 45 Md€, est reportée au sommet européen de janvier (Eurointegration). Le 16 décembre, Zelensky a été reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après un G20 de Floride dont il était écarté.",
+   "statut": "En cours",
+   "maj": "2026-12-26",
+   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
+   "carte": {
+    "centre": "Ukraine : négociations",
+    "branches": [
+     {
+      "t": "Le processus",
+      "f": [
+       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
+       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
+       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
+       "8 déc. : selon Peskov, pas de nouvelle session trilatérale d'ici la fin de l'année (il l'attendait encore le 30 nov.)",
+       "Trêves de Nouvel An et de Noël orthodoxe évoquées : sources divergentes sur leur contenu et leur acceptation par Kyiv"
+      ]
+     },
+     {
+      "t": "Résultats et désaccords",
+      "f": [
+       "Accord de principe sur un échange de prisonniers",
+       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
+       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
+       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
+       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
+      ]
+     },
+     {
+      "t": "La place de l'Europe",
+      "f": [
+       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
+       "18 nov. : la Commission propose un prêt de 45 Md€ pour 2027, en plus des 90 Md€ convenus en décembre 2025",
+       "19 nov. : Coalition des volontaires réunie à Berlin ; 16 nov., Européens divisés à Bruxelles",
+       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
+       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
+      ]
+     },
+     {
+      "t": "Conseil européen de décembre",
+      "f": [
+       "Date du sommet variable selon les sources : 16 ou 17-18 déc.",
+       "Projet de conclusions : cessez-le-feu sur les infrastructures énergétiques ukrainiennes et navigation civile sûre en mer Noire",
+       "8 déc. : cessez-le-feu énergétique que des dirigeants de l'UE comptaient proposer comme première étape (Eurointegration)",
+       "10 déc. : décision sur le financement 2027 de l'Ukraine reportée au sommet de janvier (Eurointegration)",
+       "4 déc. : les États-Unis ont participé aux consultations sans signer la déclaration (Conseil de l'UE)"
+      ]
+     },
+     {
+      "t": "Sur le terrain",
+      "f": [
+       "23-24 déc. : trêve de Noël de 48 h après des frappes massives (au moins 12 morts) ; violations dénoncées de part et d'autre",
+       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
+       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
+       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias ; 17 déc. : Zaporijjia (Euronews)",
+       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
+      ]
+     },
+     {
+      "t": "Sanctions et coalition antibalistique",
+      "f": [
+       "4 déc. : 40 pays, surtout européens, réunis à Paris contre la flotte fantôme russe",
+       "Extension envisagée des sanctions aux services maritimes et aux capitaines (J.-N. Barrot)",
+       "677 navires sanctionnés par l'UE, 655 par le Royaume-Uni",
+       "Marco Rubio : la Russie ne prend pas les négociations au sérieux (selon le Wall Street Journal)",
+       "16 déc. : Zelensky reçu à Paris par Macron à une réunion de la coalition antibalistique, fondée le 13 juillet par dix pays européens"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-16",
+     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
+     "v": "2026-10-18"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
+     "v": "2026-10-21"
+    },
+    {
+     "d": "2026-10-22",
+     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
+     "v": "2026-10-22"
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
+     "v": "2026-11-01"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
+     "v": "2026-11-06"
+    },
+    {
+     "d": "2026-11-10",
+     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
+     "v": "2026-11-11"
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
+     "v": "2026-11-12"
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
+     "v": "2026-11-18"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
+     "v": "2026-11-15"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
+     "v": "2026-11-25"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-06",
+     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Quarante pays réunis à Paris affichent leur détermination à durcir la lutte contre la « flotte fantôme » russe ; Jean-Noël Barrot veut étendre les sanctions aux services maritimes et aux capitaines. L'UE a sanctionné 677 navires, le Royaume-Uni 655 ; Marco Rubio juge, selon le Wall Street Journal, que la Russie ne prend pas les négociations au sérieux.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "L'UE, l'OTAN, l'Ukraine et les E5 (France, Allemagne, Italie, Pologne, Royaume-Uni) demandent à Moscou de fixer une date de pourparlers entre envoyés ukrainien, russe, américain et européens ; selon le Conseil de l'UE, les États-Unis ont participé aux consultations sans signer la déclaration.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Avant le Conseil européen de décembre (16 ou 17-18 déc. selon les sources), un projet de conclusions prévoit de demander un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire ; la presse économique note que Moscou ne montre pas de volonté nette de négocier.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Selon Eurointegration, des dirigeants de l'UE comptent proposer un cessez-le-feu énergétique comme première étape vers la fin de la guerre.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le porte-parole du Kremlin, Dmitri Peskov, indique qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'est prévue d'ici la fin de l'année.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La Commission européenne propose pour 2027 un prêt supplémentaire de 45 Md€ à l'Ukraine, en plus du prêt de 90 Md€ convenu en décembre 2025.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Volodymyr Zelensky est reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après le G20 de Floride dont il était écarté ; Macron : « S'il y a un pays qui veut la paix, c'est l'Ukraine ».",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Selon Euronews, des frappes russes touchent Zaporijjia.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Une trêve de Noël de 48 heures entre en vigueur entre la Russie et l'Ukraine, peu après une journée de frappes russes massives ayant fait au moins douze morts ; les horaires exacts diffèrent selon les sources.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "Donald Trump salue la trêve comme une « étape importante vers la paix » ; trois pauses de 48 heures auraient été convenues (Noël, 30 déc.-1er janv., 5-7 janv.) ; Moscou accuse Kiev de violations, Kiev signale des drones russes près de Zaporijjia.",
+     "v": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "israel-etats-unis-syrie",
+   "rubrique": "Europe et monde",
+   "titre": "Proche-Orient : rencontre Trump–Eisenkot et casques bleus tués en Syrie",
+   "resume": "Le 22 décembre 2026, Donald Trump a reçu à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens (Iran, Gaza, Syrie, Liban) ; aucun compte rendu final des résultats n'a été trouvé. Le 16 décembre, quatre casques bleus népalais de la FNUOD ont été tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay (circonstances non vérifiées dans une seconde source).",
+   "statut": "En cours",
+   "maj": "2026-12-24",
+   "enjeu": "Connaître les grandes lignes du dossier proche-oriental et la position française, qui privilégie la négociation avec l'Iran, ainsi que le rôle des opérations de maintien de la paix de l'ONU. Cet épisode rappelle la fragilité des missions d'interposition.",
+   "carte": {
+    "centre": "Proche-Orient",
+    "branches": [
+     {
+      "t": "La rencontre du 22 décembre",
+      "f": [
+       "Trump reçoit Gadi Eisenkot, nouveau Premier ministre israélien, à Mar-a-Lago (Floride)",
+       "Premiers entretiens en face à face ; sujets : Iran, Gaza, Syrie, Liban (dépêches d'agence)",
+       "Aucun compte rendu final des résultats concrets trouvé"
+      ]
+     },
+     {
+      "t": "Les positions",
+      "f": [
+       "Eisenkot : Israël fera « tout ce qui est en son pouvoir » pour empêcher l'Iran d'obtenir l'arme nucléaire",
+       "Selon le Conseil de la paix soutenu par les États-Unis : engagement envers le plan américain pour Gaza, désarmement complet du Hamas demandé",
+       "Emmanuel Macron plaide pour la négociation avec l'Iran plutôt que pour une reprise des frappes"
+      ]
+     },
+     {
+      "t": "Les casques bleus en Syrie",
+      "f": [
+       "16 déc. : quatre casques bleus népalais de la FNUOD tués par un tir accidentel de l'armée israélienne, sud de la Syrie",
+       "La FNUOD observe le dégagement dans le Golan",
+       "Information issue du point de presse du Quai d'Orsay du 17 déc. ; circonstances non vérifiées dans une seconde source"
+      ]
+     },
+     {
+      "t": "La diplomatie française",
+      "f": [
+       "Le Quai d'Orsay condamne le siège de Taïz (Yémen) par les Houthis",
+       "Fin de l'année : fin de la présidence française du G7",
+       "Voir aussi le sujet Golfe, Iran et détroit d'Ormuz"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-16",
+     "t": "Quatre casques bleus népalais de la FNUOD sont tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "Le porte-parole du Quai d'Orsay évoque la mort des casques bleus, condamne le siège de Taïz par les Houthis et note la fin de la présidence française du G7 à la fin de l'année.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "Donald Trump reçoit à Mar-a-Lago le Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens en face à face (Iran, Gaza, Syrie, Liban).",
      "v": "2026-12-24"
     }
    ]
@@ -449,180 +1100,6 @@
     {
      "d": "2026-12-17",
      "t": "Parmi les nouveautés de la session 2027, les tutorats santé proposés par les universités deviennent accessibles sur Parcoursup, selon le ministère ; le bilan 2026 fait état de 603 910 lycéens ayant reçu au moins une proposition et de 33 établissements déréférencés pour difficultés économiques.",
-     "v": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "id": "remuneration-fonction-publique",
-   "rubrique": "Fonction publique",
-   "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027 : le ministre David Amiel privilégie des mesures ciblées, contestées par les syndicats, qui ne s'appliqueront que si le PLF 2027 est adopté. Le PLF prévoit 8 025 créations nettes d'ETP dans l'État, tandis que le Sénat rogne le supplément familial de traitement et le temps partiel thérapeutique. Selon la presse spécialisée, l'intersyndicale réclame le dégel du point d'indice et l'abrogation du jour de carence ; le rendez-vous prévu le 11 décembre à Matignon sur les rémunérations a été annulé, repoussant la discussion de fond. Selon la presse, un dégel de 0,4 à 0,6 % en 2027 serait évoqué, sans confirmation de Matignon. Selon la veille du 18 décembre, de nouvelles discussions avec les syndicats sont prévues après les élections professionnelles (3-10 décembre). Selon la presse spécialisée, huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les agents les moins rémunérés, mais les décrets n'étaient pas publiés au Journal officiel au 15 décembre ; la CGT Fonction publique a protesté par courrier le 8 décembre.",
-   "statut": "En cours",
-   "maj": "2026-12-24",
-   "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
-   "carte": {
-    "centre": "Rémunérations publiques",
-    "branches": [
-     {
-      "t": "Les décisions",
-      "f": [
-       "Gel du point d'indice en 2027 prévu au PLF (1er oct.) ; un dégel de 0,4 à 0,6 % évoqué par la presse le 7 déc., non confirmé",
-       "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
-       "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
-       "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
-       "PLF 2027 : 8 025 créations nettes d'ETP dans l'État (Acteurs publics) ; mesures ciblées, pas de hausse générale"
-      ]
-     },
-     {
-      "t": "Matignon, le 13 novembre",
-      "f": [
-       "Pas de hausse générale du point d'indice",
-       "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
-       "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
-       "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
-       "Indemnité différentielle : 650 000 agents contre 872 000 selon Acteurs publics (862 000 depuis le 1er juin selon un autre média)"
-      ]
-     },
-     {
-      "t": "Les mobilisations",
-      "f": [
-       "Journée de grève et de manifestations le 5 novembre",
-       "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
-       "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
-       "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
-      ]
-     },
-     {
-      "t": "Les acteurs",
-      "f": [
-       "David Amiel, ministre chargé de la fonction publique",
-       "Sébastien Lecornu, Premier ministre",
-       "Intersyndicale de la fonction publique",
-       "Christine Lavarde, rapporteure de la commission des finances du Sénat"
-      ]
-     },
-     {
-      "t": "Les notions",
-      "f": [
-       "Rémunération = traitement indiciaire (indice × point d'indice) + primes",
-       "Indemnité différentielle : elle compense un traitement inférieur au Smic",
-       "Un chantier sur la structure de la rémunération (indice, indemnités, grilles) est ouvert depuis janvier",
-       "Rendez-vous salarial : 3 mesures (expérience pro, promotions…) et un chantier, effectifs seulement si le PLF est adopté",
-       "Mesure générale (valeur du point d'indice, pour tous) ≠ mesure ciblée (points d'indice pour les bas salaires)"
-      ]
-     },
-     {
-      "t": "Propositions du Sénat",
-      "f": [
-       "Rapporteure Christine Lavarde : baisse d'environ 900 M€ des dépenses de fonction publique (selon Acteurs publics)",
-       "Forfaitisation du supplément familial de traitement",
-       "Temps partiel thérapeutique rémunéré à 90 %",
-       "Selon Acteurs publics, le Sénat a rogné le SFT et le temps partiel thérapeutique lors de son examen"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-17",
-     "t": "Le Premier ministre annonce un gel du point d'indice pour 2027.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Rendez-vous salarial : minimum de traitement relevé, point d'indice toujours gelé.",
-     "v": "2026-10-09"
-    },
-    {
-     "d": "2026-10-05",
-     "t": "L'intersyndicale appelle à la grève le 5 novembre.",
-     "v": "2026-10-11"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "Conférence sociale : Smic revalorisé de 1,6 % au 1er décembre, gel du point confirmé.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Réunions bilatérales avec les syndicats ; six organisations appellent à la grève le 17 novembre.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Réunion de Matignon : hausse du Smic répercutée, points d'indice pour les bas salaires, concertation d'un mois.",
-     "v": "2026-11-14"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le ministre David Amiel présente huit points d'indice pour les agents du bas de grille ; selon la presse spécialisée, 650 000 agents resteraient à l'indemnité différentielle contre 872 000.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Rappel : le gouvernement refuse une hausse générale de la valeur du point d'indice et ouvre une discussion d'un mois sur cinq chantiers, à commencer par une réforme structurelle des rémunérations et des carrières.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Grève dans la fonction publique ; l'intersyndicale avait maintenu son appel après Matignon.",
-     "v": "2026-11-17"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Selon Acteurs publics, la commission des finances du Sénat adopte une baisse d'environ 900 M€ des dépenses de fonction publique (supplément familial de traitement forfaitisé, temps partiel thérapeutique à 90 %), à voter en séance.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Selon Acteurs publics, environ 650 000 agents resteraient sous le Smic indiciaire contre 872 000 ; un autre média cite 862 000 agents depuis le 1er juin 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans l'État ; les mesures du rendez-vous salarial n'entreront en vigueur que si le budget est adopté.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Selon Acteurs publics, l'intersyndicale juge que le dialogue promis sur le pouvoir d'achat tourne à vide ; le cabinet du ministre David Amiel distingue la rémunération indiciaire de la rémunération totale.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon Acteurs publics, qui s'appuie sur Les Échos, le gouvernement pourrait dégeler le point d'indice en 2027 (hausse évoquée de 0,4 à 0,6 %, environ 1 Md€), lié au vote du budget ; Matignon ne confirme ni n'infirme.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Rappel du rendez-vous salarial du 13 novembre : environ 650 000 agents resteraient sous le Smic (contre 872 000) selon la presse ; nouvelles discussions avec les syndicats prévues après les élections professionnelles, à confirmer sur fonction-publique.gouv.fr.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "La CGT Fonction publique proteste par courrier sur les rémunérations.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Le rendez-vous prévu à Matignon sur les rémunérations est annulé, repoussant la discussion de fond.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Les décrets prévoyant huit points d'indice supplémentaires au 1er janvier 2027 pour les moins rémunérés ne sont pas encore publiés au Journal officiel, selon la presse spécialisée.",
-     "v": "2026-12-19"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Selon la Banque des Territoires, le gouvernement refuse une augmentation générale et défend des mesures ciblées ; environ 650 000 agents resteraient à l'indemnité différentielle malgré les mesures.",
-     "v": "2026-12-23"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Rappel de fond : les huit points d'indice pour les moins rémunérés sont prévus au 1er janvier 2027, mais les décrets nécessaires n'étaient pas identifiés au Journal officiel au 15 décembre (WEKA, Maire-info, Acteurs publics) ; le rendez-vous salarial du 11 décembre a été reporté.",
      "v": "2026-12-24"
     }
    ]
@@ -1038,172 +1515,6 @@
     {
      "d": "2026-12-17",
      "t": "Dean Lewis, président de l'université de Bordeaux, est élu président de France Universités (L'Étudiant EducPros).",
-     "v": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "plf-2027",
-   "rubrique": "Finances publiques",
-   "titre": "Le projet de loi de finances 2027",
-   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre. Le Sénat l'examine à son tour : recettes du 20 au 29 novembre, puis dépenses du 30 novembre au 9 décembre, date du vote solennel prévu. Le PLFSS, distinct, est passé en CMP le 26 novembre. Le 9 décembre, le Premier ministre a demandé une commission mixte paritaire, réunie le jour même ; son issue n'est pas confirmée. Selon Acteurs publics, le texte prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique, et les syndicats dénoncent un « appauvrissement » des agents (issue non vérifiée).",
-   "statut": "En cours",
-   "maj": "2026-12-21",
-   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
-   "carte": {
-    "centre": "PLF 2027",
-    "branches": [
-     {
-      "t": "Le texte",
-      "f": [
-       "Déposé le 1er octobre 2026 (projet n° 3210)",
-       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026",
-       "Selon Acteurs publics : création nette de 8 025 ETP dans la fonction publique d'État, avec des efforts sur la masse salariale"
-      ]
-     },
-     {
-      "t": "Le parcours à l'Assemblée",
-      "f": [
-       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
-       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
-       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
-       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
-      ]
-     },
-     {
-      "t": "Conséquence",
-      "f": [
-       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
-       "Il part au Sénat dans la version initiale du Gouvernement",
-       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
-      ]
-     },
-     {
-      "t": "Les règles du jeu",
-      "f": [
-       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
-       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
-       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
-       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
-       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
-       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
-       "Recettes examinées du 20 au 29 nov. ; dépenses (2de partie) du 30 nov. au 9 déc., vote solennel prévu le 9 déc.",
-       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
-       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
-      ]
-     },
-     {
-      "t": "Autour du budget",
-      "f": [
-       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
-       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
-       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
-       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
-       "9 déc. : commission mixte paritaire demandée par le Premier ministre et réunie le jour même ; issue non confirmée"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "La commission des finances rejette la partie recettes.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-10-27",
-     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
-     "v": "2026-10-28"
-    },
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le vote solennel prévu n'a pas lieu.",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
-     "v": "2026-11-09"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Le Sénat commence l'examen du PLF 2027.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique ; issue non vérifiée.",
      "v": "2026-12-21"
     }
    ]
@@ -1729,267 +2040,6 @@
     {
      "d": "2026-12-20",
      "t": "Le ministère publie le relevé de conclusions de la négociation préalable au préavis de grève de la CGT Éduc'action (28 août - 19 décembre 2026).",
-     "v": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "ukraine-negociations",
-   "rubrique": "Europe et monde",
-   "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Le 8 décembre, le Kremlin a indiqué qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'était prévue d'ici la fin de 2026. Le 4 décembre, Européens, OTAN et Ukraine avaient appelé Moscou à négocier sans délai. La décision sur le financement 2027 de l'Ukraine, pour lequel la Commission propose un prêt supplémentaire de 45 Md€, est reportée au sommet européen de janvier (Eurointegration). Le 16 décembre, Zelensky a été reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après un G20 de Floride dont il était écarté.",
-   "statut": "En cours",
-   "maj": "2026-12-20",
-   "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
-   "carte": {
-    "centre": "Ukraine : négociations",
-    "branches": [
-     {
-      "t": "Le processus",
-      "f": [
-       "21-22 oct. : Steve Witkoff à Saint-Pétersbourg avec un plan actualisé ; Vladimir Poutine se dit prêt à des pourparlers",
-       "10-11 nov. : pourparlers Russie-Ukraine-États-Unis à Abou Dhabi, premiers trilatéraux directs depuis février",
-       "12 nov. : Witkoff et Jared Kushner reçus par Poutine, puis rencontre avec Volodymyr Zelensky en Irlande",
-       "8 déc. : selon Peskov, pas de nouvelle session trilatérale d'ici la fin de l'année (il l'attendait encore le 30 nov.)",
-       "Trêves de Nouvel An et de Noël orthodoxe évoquées : sources divergentes sur leur contenu et leur acceptation par Kyiv"
-      ]
-     },
-     {
-      "t": "Résultats et désaccords",
-      "f": [
-       "Accord de principe sur un échange de prisonniers",
-       "Désaccords persistants, notamment sur le Donbass ; Kyiv souhaite un format à quatre avec les Européens",
-       "14 nov. : selon Zelensky, un retrait du Donbass aurait été évoqué contre une adhésion à l'OTAN",
-       "19 nov. à Shenzhen : Xi, Trump et Poutine adoptent une « déclaration de paix » en moins de deux heures, sans avancée sur l'Ukraine",
-       "Sergueï Lavrov : la Russie n'acceptera pas l'adhésion de l'Ukraine à l'OTAN"
-      ]
-     },
-     {
-      "t": "La place de l'Europe",
-      "f": [
-       "13 nov. : à Dublin, équipe européenne de sept membres prévue (autres sources : cinq pays)",
-       "18 nov. : la Commission propose un prêt de 45 Md€ pour 2027, en plus des 90 Md€ convenus en décembre 2025",
-       "19 nov. : Coalition des volontaires réunie à Berlin ; 16 nov., Européens divisés à Bruxelles",
-       "4 déc. : l'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine pressent Moscou de négocier",
-       "6 déc. : le Kremlin demande aux Européens de clarifier leur position ; la décision reviendrait à Poutine"
-      ]
-     },
-     {
-      "t": "Conseil européen de décembre",
-      "f": [
-       "Date du sommet variable selon les sources : 16 ou 17-18 déc.",
-       "Projet de conclusions : cessez-le-feu sur les infrastructures énergétiques ukrainiennes et navigation civile sûre en mer Noire",
-       "8 déc. : cessez-le-feu énergétique que des dirigeants de l'UE comptaient proposer comme première étape (Eurointegration)",
-       "10 déc. : décision sur le financement 2027 de l'Ukraine reportée au sommet de janvier (Eurointegration)",
-       "4 déc. : les États-Unis ont participé aux consultations sans signer la déclaration (Conseil de l'UE)"
-      ]
-     },
-     {
-      "t": "Sur le terrain",
-      "f": [
-       "22 oct. : frappe sur Kiev avec des missiles à sous-munitions (au moins neuf morts)",
-       "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
-       "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
-       "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias ; 17 déc. : Zaporijjia (Euronews)",
-       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
-      ]
-     },
-     {
-      "t": "Sanctions et coalition antibalistique",
-      "f": [
-       "4 déc. : 40 pays, surtout européens, réunis à Paris contre la flotte fantôme russe",
-       "Extension envisagée des sanctions aux services maritimes et aux capitaines (J.-N. Barrot)",
-       "677 navires sanctionnés par l'UE, 655 par le Royaume-Uni",
-       "Marco Rubio : la Russie ne prend pas les négociations au sérieux (selon le Wall Street Journal)",
-       "16 déc. : Zelensky reçu à Paris par Macron à une réunion de la coalition antibalistique, fondée le 13 juillet par dix pays européens"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-16",
-     "t": "Rencontre Magyar - Zelensky à Bruxelles : un rapprochement diplomatique.",
-     "v": "2026-10-18"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Steve Witkoff à Saint-Pétersbourg avec un plan de paix actualisé.",
-     "v": "2026-10-21"
-    },
-    {
-     "d": "2026-10-22",
-     "t": "Poutine se dit prêt à des pourparlers ; frappe sur le centre de Kiev.",
-     "v": "2026-10-22"
-    },
-    {
-     "d": "2026-10-30",
-     "t": "Attaque massive de drones russes sur Kiev et sept régions.",
-     "v": "2026-11-01"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Frappe meurtrière à Zaporijjia, fin de la trêve locale.",
-     "v": "2026-11-06"
-    },
-    {
-     "d": "2026-11-10",
-     "t": "Ouverture des pourparlers trilatéraux à Abou Dhabi.",
-     "v": "2026-11-11"
-    },
-    {
-     "d": "2026-11-11",
-     "t": "Fin des pourparlers : échange de prisonniers, sans percée.",
-     "v": "2026-11-12"
-    },
-    {
-     "d": "2026-11-12",
-     "t": "Witkoff et Kushner reçus par Poutine au Kremlin, puis rencontre avec Zelensky.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Conseil européen informel à Dublin : cinq pays européens invités aux négociations.",
-     "v": "2026-11-18"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Dublin : les dirigeants conviennent que l'Europe serait représentée par une équipe de sept membres dans les pourparlers.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-14",
-     "t": "Zelensky affirme que le Donbass a été évoqué contre une adhésion à l'OTAN.",
-     "v": "2026-11-15"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "À Bruxelles, les Européens se divisent sur leur rôle dans les pourparlers de paix ; la Commission propose un nouveau prêt de 45 Md€ à l'Ukraine.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "Selon Euronews, la cheffe de la diplomatie européenne Kaja Kallas aurait dit ne pas avoir de grandes attentes des pourparlers.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Sommet de Shenzhen et Coalition des volontaires à Berlin.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Après la Coalition des volontaires à Berlin, le chancelier allemand annonce une participation prochaine de l'Europe ; le Kremlin ne l'a pas encore acceptée.",
-     "v": "2026-11-25"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "À Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine adoptent en moins de deux heures une « déclaration de paix », sans avancée sur l'Ukraine selon Euronews.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le porte-parole du Kremlin Dmitri Peskov dit attendre un nouveau cycle de pourparlers trilatéraux Ukraine, États-Unis, Russie avant la fin de 2026, sans date fixée.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Les positions de Moscou, de Kiev et des Européens restent divergentes, notamment sur le Donbass ; l'UE évoque un nouveau prêt de 45 Md€ à Kiev, selon Le Temps.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Euronews, le Kremlin salue l'ouverture de l'Italie à des négociations ; Le Grand Continent publie une analyse sur les positions de Sergueï Lavrov à l'égard de l'Europe.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe russe sur Kharkiv fait au moins six morts, selon les sources citées.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Dans la nuit du 1er décembre, une frappe russe massive vise Kyiv et d'autres villes (au moins six morts selon Euronews) et endommage logements et infrastructures d'énergie et de transport.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Paris, Berlin, Rome, Varsovie, Londres, Kiev, l'UE et l'OTAN appellent Moscou à négocier « sans plus tarder » ; selon Dmitri Peskov, Vladimir Poutine décidera de la participation des Européens ; Sergueï Lavrov exclut l'adhésion de l'Ukraine à l'OTAN. Paris et Londres dénoncent une « manœuvre » après la convocation de leurs ambassadeurs à Moscou.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Frappes russes dans la nuit du 4 au 5 décembre : au moins huit à douze morts selon les médias, le bilan varie.",
-     "v": "2026-12-06"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'UE, la France, l'Allemagne, l'Italie, la Pologne, le Royaume-Uni, l'OTAN et l'Ukraine demandent à Moscou de fixer une date et de négocier sans délai.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-06",
-     "t": "Le Kremlin, qui juge « problématique » une participation européenne après la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique (un faux selon Paris et Londres, authenticité non vérifiée), demande aux Européens de clarifier leur position.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Un sommet Trump–Xi–Poutine à Shenzhen débouche sur une « déclaration de paix » ; le même jour, la Coalition des volontaires se réunit à Berlin avec Volodymyr Zelensky, plus de 25 dirigeants et les chefs de l'UE et de l'OTAN, selon le gouvernement allemand.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "La Commission européenne propose 45 Md€ d'aide supplémentaire à l'Ukraine pour 2027.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon le ministère français des Affaires étrangères, Jean-Noël Barrot salue l'action de Kaja Kallas et des opérations PSDC contre la flotte fantôme ; déclaration conjointe franco-britannique et déclaration d'intention franco-balte.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Quarante pays réunis à Paris affichent leur détermination à durcir la lutte contre la « flotte fantôme » russe ; Jean-Noël Barrot veut étendre les sanctions aux services maritimes et aux capitaines. L'UE a sanctionné 677 navires, le Royaume-Uni 655 ; Marco Rubio juge, selon le Wall Street Journal, que la Russie ne prend pas les négociations au sérieux.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "L'UE, l'OTAN, l'Ukraine et les E5 (France, Allemagne, Italie, Pologne, Royaume-Uni) demandent à Moscou de fixer une date de pourparlers entre envoyés ukrainien, russe, américain et européens ; selon le Conseil de l'UE, les États-Unis ont participé aux consultations sans signer la déclaration.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Avant le Conseil européen de décembre (16 ou 17-18 déc. selon les sources), un projet de conclusions prévoit de demander un cessez-le-feu sur les infrastructures énergétiques ukrainiennes et une navigation civile sûre en mer Noire ; la presse économique note que Moscou ne montre pas de volonté nette de négocier.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Selon Eurointegration, des dirigeants de l'UE comptent proposer un cessez-le-feu énergétique comme première étape vers la fin de la guerre.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Selon Eurointegration, la décision sur le financement de l'Ukraine pour 2027 est reportée au sommet européen de janvier.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le porte-parole du Kremlin, Dmitri Peskov, indique qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'est prévue d'ici la fin de l'année.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La Commission européenne propose pour 2027 un prêt supplémentaire de 45 Md€ à l'Ukraine, en plus du prêt de 90 Md€ convenu en décembre 2025.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Volodymyr Zelensky est reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après le G20 de Floride dont il était écarté ; Macron : « S'il y a un pays qui veut la paix, c'est l'Ukraine ».",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Selon Euronews, des frappes russes touchent Zaporijjia.",
      "v": "2026-12-20"
     }
    ]
