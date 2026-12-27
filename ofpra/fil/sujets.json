@@ -1,6 +1,540 @@
 {
- "derniere_veille": "2026-12-26",
+ "derniere_veille": "2026-12-27",
  "sujets": [
+  {
+   "id": "fonction-publique-remunerations",
+   "rubrique": "Fonction publique et État",
+   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
+   "resume": "Le scrutin des élections professionnelles s'est clos le 10 décembre 2026 : selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique d'État (44,9 % en 2022). Au Conseil supérieur de la fonction publique de l'État, FO reste en tête (17,2 %) devant l'Unsa (17,1 %) et la FSU (16,7 %). Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence. Le budget 2027, définitivement adopté le 18 décembre, gèle à nouveau le point d'indice (Toute l'Europe). Selon Weka, l'indice minimum de traitement passerait de 366 à 374 au 1er janvier 2027, les décrets n'étant pas publiés au 15 décembre.",
+   "statut": "En cours",
+   "maj": "2026-12-27",
+   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
+   "carte": {
+    "centre": "Salaires des agents publics",
+    "branches": [
+     {
+      "t": "Annonces et calendrier salarial",
+      "f": [
+       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
+       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
+       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
+       "Selon Weka : indice minimum de 366 à 374 au 1er janvier 2027 (1 801,74 € à 1 841,12 € bruts) ; Smic brut 1 897,35 € ; décrets non publiés au 15/12",
+       "11 décembre : rencontre Gouvernement-syndicats ; après les élections, discussion de cinq réformes des grilles"
+      ]
+     },
+     {
+      "t": "Revendications",
+      "f": [
+       "Dégel du point d'indice : le budget 2027, adopté le 18 décembre, le gèle à nouveau (gel depuis 2024, selon Toute l'Europe)",
+       "Refonte des grilles et fin de leur tassement face au Smic",
+       "Égalité salariale entre femmes et hommes",
+       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
+      ]
+     },
+     {
+      "t": "Mobilisation",
+      "f": [
+       "29 septembre : 200 000 manifestants selon LCP",
+       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
+       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
+       "1er décembre : la CGT revendique plus de 100 000 manifestants"
+      ]
+     },
+     {
+      "t": "Budget 2027 : votes du Sénat",
+      "f": [
+       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
+       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes, jusqu'à 700 M€ par an",
+       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
+       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
+       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
+      ]
+     },
+     {
+      "t": "Élections professionnelles",
+      "f": [
+       "Vote du 3 au 10 décembre 2026 ; instances renouvelées pour quatre ans (comités sociaux, CAP, CCP)",
+       "Environ 5,8 millions d'agents des trois versants appelés à voter",
+       "Participation provisoire dans l'État : 47,8 % (+2,9 points sur 2022 : 44,9 %), fin du recul depuis 2012",
+       "CSFPE (provisoire) : FO 17,2 %, Unsa 17,1 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %",
+       "Trois versants : la CGT conserverait la 1re place (non consolidé) ; territoriale et hospitalière attendues le 23 décembre"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir distinguer traitement et indemnité",
+       "Assurer la continuité du service les jours de grève",
+       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
+       "Connaître les règles du droit de grève dans la fonction publique",
+       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-29",
+     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-10-02",
+     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
+     "v": "2026-11-22"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Clôture du scrutin des élections professionnelles : participation provisoire de 47,8 % dans la fonction publique d'État, contre 44,9 % en 2022 ; FO (17,2 %), Unsa (17,1 %) et FSU (16,7 %) en tête au CSFPE.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le vote électronique connaît des difficultés d'accès le premier jour dans six ministères.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Résultats consolidés des élections professionnelles attendus pour les versants territorial et hospitalier.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Selon Toute l'Europe, le budget 2027 définitivement adopté gèle à nouveau le point d'indice des fonctionnaires, gelé depuis 2024.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Selon Weka, une note de la DGAFP du 27 novembre prévoit de relever l'indice minimum de traitement de 366 à 374 au 1er janvier 2027 (de 1 801,74 € à 1 841,12 € bruts mensuels) ; les décrets n'étaient pas publiés au 15 décembre.",
+     "v": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "hcr-financement",
+   "rubrique": "Asile et protection",
+   "titre": "Aide humanitaire et HCR : appels 2027 et écarts de financement",
+   "resume": "Le 7 décembre 2026, l'ONU a lancé un appel humanitaire de 37 milliards de dollars pour 2027, destiné à 148 millions de personnes. Le HCR a de son côté lancé un appel de 7,1 milliards et réuni 1,587 milliard de promesses le 1er décembre. Le 11 décembre, le HCR a alerté sur le manque de fonds pour l'hiver : 50 millions de dollars recherchés pour protéger 9 millions de personnes du froid, en Ukraine, en Syrie, en Afghanistan et au Liban. Selon Le National (12 juin 2026), le HCR dénombrait 41,6 millions de réfugiés ou personnes en protection internationale fin 2025, en baisse de 3 %.",
+   "statut": "En cours",
+   "maj": "2026-12-27",
+   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
+   "carte": {
+    "centre": "Financement humanitaire et HCR",
+    "branches": [
+     {
+      "t": "Appel global de l'ONU 2027",
+      "f": [
+       "37 milliards de dollars pour 148 millions de personnes, soit 13 millions de plus qu'en 2026",
+       "234 millions de personnes ont besoin d'une aide d'urgence ; appel 2026 financé à 45 % seulement",
+       "Territoires palestiniens occupés : 4,6 Md$ ; Soudan : 3,3 Md$ ; Ukraine : 2,7 Md$",
+       "Syrie : 2,9 Md$, plus 2,7 Md$ pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Appels du HCR",
+      "f": [
+       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
+       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
+      ]
+     },
+     {
+      "t": "Promesses pour 2027",
+      "f": [
+       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
+       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
+       "Gouvernements contributeurs : 31, contre 22 auparavant",
+       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
+       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
+      ]
+     },
+     {
+      "t": "Déplacements forcés",
+      "f": [
+       "117,8 millions de personnes déplacées de force fin 2025",
+       "Record de 123,2 millions fin 2024",
+       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela",
+       "Selon Le National (12 juin 2026) : 41,6 millions de réfugiés ou en protection internationale fin 2025, soit -1,2 million",
+       "Déplacement forcé en recul pour la première fois en dix ans, mais « inacceptable » selon le HCR ; 7 réfugiés sur 10 en déplacement prolongé"
+      ]
+     },
+     {
+      "t": "Effets de la baisse et hiver 2026-2027",
+      "f": [
+       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
+       "Forte baisse de l'aide des États-Unis et d'autres donateurs",
+       "11 décembre : le HCR cherche 50 M$ pour protéger 9 millions de personnes du froid",
+       "Syrie : 2,4 millions de personnes ont besoin d'abris ; réponse hivernale du HCR réduite de 60 %",
+       "Afghanistan : 3,8 millions de personnes auront besoin d'abris d'urgence en 2027 ; programme hivernal arrêté faute de moyens"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
+       "Risque de départs accrus depuis les pays de premier asile",
+       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
+       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'ONU lance un appel humanitaire de 37 milliards de dollars pour 2027, pour 148 millions de personnes.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Selon Le National, le HCR annonce 41,6 millions de réfugiés ou personnes en protection internationale fin 2025 (-1,2 million, soit 3 %, après reclassifications) ; près de 46 000 apatrides ont acquis une nationalité dans 24 pays.",
+     "v": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "hubs-de-retour-rwanda",
+   "rubrique": "Union européenne",
+   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
+   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union, avec des renvois prévus en 2027 ; Chypre se dit prête à les rejoindre. Aucun accord n'était signé lors de la présentation.",
+   "statut": "À venir",
+   "maj": "2026-12-27",
+   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
+   "carte": {
+    "centre": "Hub de retour au Rwanda",
+    "branches": [
+     {
+      "t": "Le projet",
+      "f": [
+       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
+       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
+       "La France ne participe pas au projet",
+       "Renvois prévus en 2027 par les cinq États ; Chypre se dit prête à les rejoindre"
+      ]
+     },
+     {
+      "t": "Public visé",
+      "f": [
+       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
+       "Non renvoyables dans leur pays d'origine",
+       "Mineurs exclus",
+       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
+      ]
+     },
+     {
+      "t": "Cadre juridique",
+      "f": [
+       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
+       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
+       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)",
+       "Règlement (UE) 2026/2280 publié le 15 octobre 2026 ; application de l'essentiel à partir du 17 octobre 2027"
+      ]
+     },
+     {
+      "t": "Critiques",
+      "f": [
+       "Une coalition de 47 ONG demande l'abandon du projet",
+       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
+      ]
+     },
+     {
+      "t": "Notions à ne pas confondre",
+      "f": [
+       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
+       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
+       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
+       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
+       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
+       "Rappeler le principe de non-refoulement"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-16",
+     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Le Danemark, l'Autriche, l'Allemagne, les Pays-Bas et la Grèce prévoient des renvois vers un centre de retour au Rwanda en 2027 ; Chypre se dit prête à les rejoindre.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "La proposition de réforme de Frontex prévoit que l'agence puisse participer à des « hubs de retour » dans des pays tiers, comme celui envisagé au Rwanda.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-10-15",
+     "t": "Rappel : le règlement (UE) 2026/2280 sur le retour est publié au Journal officiel de l'Union ; la plupart de ses dispositions s'appliquent à partir du 17 octobre 2027.",
+     "v": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "ofpra-activite-2025",
+   "rubrique": "Asile et protection",
+   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
+   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours. Rappel de fond : l'OFPRA instruit en premier et la CNDA juge les recours ; selon une source parlementaire, le ministre cite un délai de 138 jours à l'OFPRA (260 en 2020). Selon Vie publique, la CNDA a reçu 60 065 recours en 2025 (+6 %) pour un taux de protection de 23,3 %.",
+   "statut": "Rappels",
+   "maj": "2026-12-27",
+   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
+   "carte": {
+    "centre": "OFPRA, bilan 2025",
+    "branches": [
+     {
+      "t": "Demandes",
+      "f": [
+       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
+       "Premières demandes en recul de 14,4 %",
+       "Demandes ultérieures (réexamens) en hausse de 43 %"
+      ]
+     },
+     {
+      "t": "Origines",
+      "f": [
+       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
+      ]
+     },
+     {
+      "t": "Décisions",
+      "f": [
+       "156 509 décisions, plus haut niveau de l'Office",
+       "95 200 entretiens, soit +8,2 %",
+       "Taux de protection de la CNDA : 23,3 % en 2025, contre 41 % à l'OFPRA"
+      ]
+     },
+     {
+      "t": "Protection et délais",
+      "f": [
+       "Taux de protection de 41 % (39 % en 2024)",
+       "Délai moyen de traitement de 163 jours",
+       "Délai en légère hausse, expliqué par le traitement de dossiers anciens",
+       "CNDA 2025 : 60 065 recours reçus (+6 %), 53 086 décisions (-14 %), taux de protection de 23,3 % (Vie publique)"
+      ]
+     },
+     {
+      "t": "Rappel : parcours de la demande (Service-public)",
+      "f": [
+       "Premier accueil, puis guichet unique de la préfecture : enregistrement sous 3 jours ouvrés (10 en cas d'arrivée massive)",
+       "Dossier transmis à l'OFPRA dans les 21 jours suivant l'attestation de demandeur d'asile",
+       "Examen du statut de réfugié puis de la protection subsidiaire, en principe après entretien",
+       "Décision en 6 mois (normale) ou 15 jours (accélérée) ; recours à la CNDA dans le mois",
+       "Fiche « vérifiée le 7 mai 2025 » : délais à confronter aux textes applicables depuis le Pacte (juin 2026)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Citer volume, taux et délai avec leur source",
+       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
+      ]
+     },
+     {
+      "t": "Rappel : chaîne OFPRA puis CNDA",
+      "f": [
+       "L'OFPRA instruit en premier : statut de réfugié, protection subsidiaire ou rejet",
+       "Recours possible devant la CNDA, juridiction administrative spécialisée",
+       "Délai de 138 jours à l'OFPRA, contre 260 en 2020, selon le ministre (source parlementaire)",
+       "Environ six mois à la CNDA, au-delà des délais légaux (même source)",
+       "Loi de 2024 : juge unique en règle à la CNDA, mais 27 % seulement des décisions de 2025"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-27",
+     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
+     "v": "2026-12-09"
+    },
+    {
+     "d": "2026-12-12",
+     "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Rappel : selon une source parlementaire (NosParlementaires, 6 décembre 2026), le ministre indique un délai de 138 jours à l'OFPRA contre 260 en 2020 ; la CNDA statue en environ six mois, et 27 % des décisions de 2025 relevaient du juge unique.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-03-26",
+     "t": "Rappel : selon Vie publique, la CNDA a reçu 60 065 recours en 2025 (+6 %) et rendu 53 086 décisions (-14 %), avec un taux de protection de 23,3 %.",
+     "v": "2026-12-27"
+    },
+    {
+     "d": "2026-07-27",
+     "t": "Rappel : le rapport d'activité de l'OFPRA, relayé par l'EUAA, indique 145 270 demandes en 2025 (-5,5 %), dont des premières demandes en recul de 14,4 % et des demandes ultérieures en hausse de 43 %, et 156 509 décisions.",
+     "v": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "reglement-retour-ue-2026-2280",
+   "rubrique": "Union européenne",
+   "titre": "Règlement (UE) 2026/2280 : un système commun de retour",
+   "resume": "Le règlement (UE) 2026/2280 du 7 octobre 2026, publié au Journal officiel de l'Union le 15 octobre, établit un système commun de retour des ressortissants de pays tiers en séjour irrégulier et abroge la directive « retour » 2008/115/CE. La plupart de ses dispositions s'appliquent à partir du 17 octobre 2027.",
+   "statut": "À venir",
+   "maj": "2026-12-27",
+   "enjeu": "Le retour est le pendant de la politique d'asile : un rejet par l'OFPRA puis la CNDA ouvre la voie à une décision de retour. Retenez l'articulation avec le non-refoulement, plafond absolu, et distinguez ce qui relève de l'asile (OFPRA) de ce qui relève du séjour et du retour (préfecture, ministère de l'Intérieur).",
+   "carte": {
+    "centre": "Règlement (UE) 2026/2280 sur le retour",
+    "branches": [
+     {
+      "t": "Texte et calendrier",
+      "f": [
+       "Règlement du Parlement européen et du Conseil daté du 7 octobre 2026",
+       "Publié au Journal officiel de l'Union le 15 octobre 2026",
+       "Abroge la directive « retour » 2008/115/CE",
+       "Application de la plupart des dispositions à partir du 17 octobre 2027"
+      ]
+     },
+     {
+      "t": "Décision de retour",
+      "f": [
+       "Délai de départ de 30 jours au plus, ou départ immédiat",
+       "Reconnaissance mutuelle : un État membre peut exécuter la décision d'un autre État"
+      ]
+     },
+     {
+      "t": "Interdiction d'entrée",
+      "f": [
+       "Jusqu'à 10 ans",
+       "Jusqu'à 20 ans dans certains cas motivés"
+      ]
+     },
+     {
+      "t": "Garde-fou",
+      "f": [
+       "Report de l'éloignement obligatoire en cas de violation du principe de non-refoulement"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Articuler rejet de la demande (OFPRA, CNDA) et décision de retour",
+       "Rappeler que le non-refoulement reste un plafond absolu",
+       "Distinguer asile (protection) et séjour ou retour (préfecture, Intérieur)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-15",
+     "t": "Publication au Journal officiel de l'Union du règlement (UE) 2026/2280, daté du 7 octobre 2026, qui établit un système commun de retour et abroge la directive 2008/115/CE.",
+     "v": "2026-12-27"
+    },
+    {
+     "d": "2027-10-17",
+     "t": "Date à partir de laquelle la plupart des dispositions du règlement s'appliquent.",
+     "v": "2026-12-27"
+    }
+   ]
+  },
   {
    "id": "demande-asile-ue-bilan-2026",
    "rubrique": "Union européenne",
@@ -1006,185 +1540,6 @@
    ]
   },
   {
-   "id": "fonction-publique-remunerations",
-   "rubrique": "Fonction publique et État",
-   "titre": "Fonction publique : rémunérations, budget 2027 et élections professionnelles",
-   "resume": "Le scrutin des élections professionnelles s'est clos le 10 décembre 2026 : selon les résultats provisoires, la participation atteint 47,8 % dans la fonction publique d'État (44,9 % en 2022). Au Conseil supérieur de la fonction publique de l'État, FO reste en tête (17,2 %) devant l'Unsa (17,1 %) et la FSU (16,7 %). Le 1er décembre, le Sénat avait voté, contre l'avis du Gouvernement, le non-remplacement d'un fonctionnaire de l'État sur deux partant à la retraite (avec des exceptions) et trois jours de carence. Le budget 2027, définitivement adopté le 18 décembre, gèle à nouveau le point d'indice (Toute l'Europe).",
-   "statut": "En cours",
-   "maj": "2026-12-24",
-   "enjeu": "Un attaché doit distinguer point d'indice, indice minimum et indemnité différentielle, et connaître les instances de dialogue social (comités sociaux, CAP, CCP) dont les élections professionnelles fixent la représentativité pour quatre ans.",
-   "carte": {
-    "centre": "Salaires des agents publics",
-    "branches": [
-     {
-      "t": "Annonces et calendrier salarial",
-      "f": [
-       "2 octobre : le ministre Amiel propose de relever l'indice minimum au 1er janvier",
-       "Environ 400 000 agents sortiraient de l'indemnité différentielle",
-       "13 novembre : « coup de pouce » au niveau du Smic et 8 points d'indice pour les moins bien payés, sans hausse générale",
-       "11 décembre : nouvelle rencontre entre le Gouvernement et les syndicats",
-       "Après les élections : discussion de cinq réformes des grilles"
-      ]
-     },
-     {
-      "t": "Revendications",
-      "f": [
-       "Dégel du point d'indice : le budget 2027, adopté le 18 décembre, le gèle à nouveau (gel depuis 2024, selon Toute l'Europe)",
-       "Refonte des grilles et fin de leur tassement face au Smic",
-       "Égalité salariale entre femmes et hommes",
-       "CFDT : plus de 16 % de pouvoir d'achat perdu depuis 2017"
-      ]
-     },
-     {
-      "t": "Mobilisation",
-      "f": [
-       "29 septembre : 200 000 manifestants selon LCP",
-       "17 novembre : 146 000 manifestants selon le ministère de l'Intérieur",
-       "1er décembre : 48 000 manifestants selon le ministère de l'Intérieur, dont 6 000 à Paris",
-       "1er décembre : la CGT revendique plus de 100 000 manifestants"
-      ]
-     },
-     {
-      "t": "Budget 2027 : votes du Sénat",
-      "f": [
-       "1er décembre : non-remplacement d'un départ à la retraite sur deux dans l'État, avec des exceptions",
-       "Hors notamment Éducation nationale, Armées, Intérieur, Justice ; près de 23 000 postes, jusqu'à 700 M€ par an",
-       "Carence portée d'un à trois jours dans l'État (112 M€) ; temps partiel thérapeutique moins rémunéré (environ 100 M€)",
-       "Mesures combattues par le Gouvernement (David Amiel) ; maintien dans le texte final non acquis",
-       "L'administration attend 51 800 départs à la retraite en 2027 dans l'État et ses opérateurs (Acteurs publics)"
-      ]
-     },
-     {
-      "t": "Élections professionnelles",
-      "f": [
-       "Vote du 3 au 10 décembre 2026 ; instances renouvelées pour quatre ans (comités sociaux, CAP, CCP)",
-       "Environ 5,8 millions d'agents des trois versants appelés à voter",
-       "Participation provisoire dans l'État : 47,8 % (+2,9 points sur 2022 : 44,9 %), fin du recul depuis 2012",
-       "CSFPE (provisoire) : FO 17,2 %, Unsa 17,1 %, FSU 16,7 %, CGT 12,2 %, CFDT 11,8 %",
-       "Trois versants : la CGT conserverait la 1re place (non consolidé) ; territoriale et hospitalière attendues le 23 décembre"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir distinguer traitement et indemnité",
-       "Assurer la continuité du service les jours de grève",
-       "Connaître les instances de dialogue social et la neutralité de l'encadrement pendant le scrutin",
-       "Connaître les règles du droit de grève dans la fonction publique",
-       "Situer un vote du Sénat en première lecture dans la procédure budgétaire : ce n'est pas le droit applicable"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-29",
-     "t": "Mobilisation des agents publics : 200 000 manifestants selon LCP.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-10-02",
-     "t": "Le ministre David Amiel propose de relever l'indice minimum au 1er janvier 2027, malgré le gel du point d'indice prévu au projet de loi de finances.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "Journée de mobilisation dans la fonction publique pour le point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Les syndicats sont reçus à Matignon par le Premier ministre et ne sont pas satisfaits.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-13",
-     "t": "Le Gouvernement annonce un « coup de pouce » pour les agents au niveau du Smic et huit points d'indice supplémentaires pour les moins bien payés, sans hausse générale.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Journée de grève et de manifestations dans la fonction publique : 220 000 à 300 000 manifestants en France selon des sources policières citées par l'AFP.",
-     "v": "2026-11-22"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Communiqué intersyndical des huit organisations représentatives appelant à la grève le 1er décembre pour le dégel du point d'indice.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Journée de grève et de rassemblements prévue dans la fonction publique.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Grève et manifestations à l'appel des huit organisations syndicales pour la revalorisation du point d'indice.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "La mobilisation des agents publics recule nettement : 48 000 manifestants selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Examinant le budget 2027, le Sénat vote le non-remplacement d'un fonctionnaire de l'État sur deux (hors notamment certains ministères), trois jours de carence et une moindre rémunération du temps partiel thérapeutique, contre l'avis du Gouvernement.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Ouverture du vote électronique aux élections professionnelles dans la fonction publique de l'État (jusqu'au 10 décembre).",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote étant ouvert, la participation reste incertaine : elle avait reculé à 43,7 % en 2022 selon Acteurs publics.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Au premier jour du vote, la participation interministérielle atteint 9,6 % à 17 heures, contre 7,1 % en 2022, selon le portail de la fonction publique.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Élections professionnelles : 5,8 millions d'agents publics appelés à élire leurs représentants.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Rendez-vous annoncé entre le Premier ministre et les organisations syndicales.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Précisions sur les mesures votées par le Sénat : 23 000 postes en moins en 2027, carence à trois jours (112 M€) et temps partiel thérapeutique réduit (environ 100 M€) ; leur maintien dans le texte final reste incertain.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-10",
-     "t": "Clôture du scrutin des élections professionnelles : participation provisoire de 47,8 % dans la fonction publique d'État, contre 44,9 % en 2022 ; FO (17,2 %), Unsa (17,1 %) et FSU (16,7 %) en tête au CSFPE.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le vote électronique connaît des difficultés d'accès le premier jour dans six ministères.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Résultats consolidés des élections professionnelles attendus pour les versants territorial et hospitalier.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Selon Toute l'Europe, le budget 2027 définitivement adopté gèle à nouveau le point d'indice des fonctionnaires, gelé depuis 2024.",
-     "v": "2026-12-24"
-    }
-   ]
-  },
-  {
    "id": "soudan",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
@@ -1451,93 +1806,6 @@
     {
      "d": "2026-12-10",
      "t": "Selon Juriguide (synthèse de presse, non le texte de la décision n° 24045276), la Cour annule le refus de l'OFPRA de réexaminer la demande, reconnaît directement la qualité de réfugié et retient la nationalité au sens large de la convention de Genève ; l'appréciation reste individuelle.",
-     "v": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "id": "ofpra-activite-2025",
-   "rubrique": "Asile et protection",
-   "titre": "Rapport d'activité 2025 de l'OFPRA : demandes, protection et délais",
-   "resume": "Selon le rapport d'activité 2025 résumé par l'EUAA, l'OFPRA a enregistré 145 270 demandes (-5,5 %), rendu 156 509 décisions et atteint un taux de protection de 41 % pour un délai moyen de 163 jours. Rappel de fond : l'OFPRA instruit en premier et la CNDA juge les recours ; selon une source parlementaire, le ministre cite un délai de 138 jours à l'OFPRA (260 en 2020).",
-   "statut": "Rappels",
-   "maj": "2026-12-23",
-   "enjeu": "Chiffres de référence à citer avec précision : volume, taux de protection, délai. Retenir le paradoxe d'une activité décisionnelle record avec un délai moyen en légère hausse, expliqué par le traitement de dossiers anciens, et les relier au pilotage (stock, délais, qualité).",
-   "carte": {
-    "centre": "OFPRA, bilan 2025",
-    "branches": [
-     {
-      "t": "Demandes",
-      "f": [
-       "145 270 demandes de protection internationale, soit -5,5 % (EUAA)",
-       "Premières demandes en recul de 14,4 %",
-       "Demandes ultérieures (réexamens) en hausse de 43 %"
-      ]
-     },
-     {
-      "t": "Origines",
-      "f": [
-       "Principaux pays d'origine : Ukraine, RDC, Afghanistan"
-      ]
-     },
-     {
-      "t": "Décisions",
-      "f": [
-       "156 509 décisions, plus haut niveau de l'Office",
-       "95 200 entretiens, soit +8,2 %"
-      ]
-     },
-     {
-      "t": "Protection et délais",
-      "f": [
-       "Taux de protection de 41 % (39 % en 2024)",
-       "Délai moyen de traitement de 163 jours",
-       "Délai en légère hausse, expliqué par le traitement de dossiers anciens"
-      ]
-     },
-     {
-      "t": "Rappel : parcours de la demande (Service-public)",
-      "f": [
-       "Premier accueil, puis guichet unique de la préfecture : enregistrement sous 3 jours ouvrés (10 en cas d'arrivée massive)",
-       "Dossier transmis à l'OFPRA dans les 21 jours suivant l'attestation de demandeur d'asile",
-       "Examen du statut de réfugié puis de la protection subsidiaire, en principe après entretien",
-       "Décision en 6 mois (normale) ou 15 jours (accélérée) ; recours à la CNDA dans le mois",
-       "Fiche « vérifiée le 7 mai 2025 » : délais à confronter aux textes applicables depuis le Pacte (juin 2026)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Citer volume, taux et délai avec leur source",
-       "Relier ces données aux enjeux de pilotage : stock, délais, qualité"
-      ]
-     },
-     {
-      "t": "Rappel : chaîne OFPRA puis CNDA",
-      "f": [
-       "L'OFPRA instruit en premier : statut de réfugié, protection subsidiaire ou rejet",
-       "Recours possible devant la CNDA, juridiction administrative spécialisée",
-       "Délai de 138 jours à l'OFPRA, contre 260 en 2020, selon le ministre (source parlementaire)",
-       "Environ six mois à la CNDA, au-delà des délais légaux (même source)",
-       "Loi de 2024 : juge unique en règle à la CNDA, mais 27 % seulement des décisions de 2025"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-07-27",
-     "t": "L'EUAA résume le rapport d'activité 2025 de l'OFPRA : 145 270 demandes, 41 % de protection, 163 jours de délai moyen.",
-     "v": "2026-12-09"
-    },
-    {
-     "d": "2026-12-12",
-     "t": "Rappel : la fiche Service-public décrit le parcours de la demande d'asile (délais de 3 jours, 21 jours, 6 mois ou 15 jours, recours d'un mois), mais porte la mention « vérifié le 7 mai 2025 », antérieure à l'application du Pacte.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Rappel : selon une source parlementaire (NosParlementaires, 6 décembre 2026), le ministre indique un délai de 138 jours à l'OFPRA contre 260 en 2020 ; la CNDA statue en environ six mois, et 27 % des décisions de 2025 relevaient du juge unique.",
      "v": "2026-12-23"
     }
    ]
@@ -2049,95 +2317,6 @@
    ]
   },
   {
-   "id": "hcr-financement",
-   "rubrique": "Asile et protection",
-   "titre": "Aide humanitaire et HCR : appels 2027 et écarts de financement",
-   "resume": "Le 7 décembre 2026, l'ONU a lancé un appel humanitaire de 37 milliards de dollars pour 2027, destiné à 148 millions de personnes. Le HCR a de son côté lancé un appel de 7,1 milliards et réuni 1,587 milliard de promesses le 1er décembre. Le 11 décembre, le HCR a alerté sur le manque de fonds pour l'hiver : 50 millions de dollars recherchés pour protéger 9 millions de personnes du froid, en Ukraine, en Syrie, en Afghanistan et au Liban.",
-   "statut": "En cours",
-   "maj": "2026-12-15",
-   "enjeu": "La baisse des financements fragilise l'accueil dans les pays de premier asile et peut accroître les départs vers l'Europe ; le HCR est un partenaire de l'OFPRA, notamment pour la réinstallation.",
-   "carte": {
-    "centre": "Financement humanitaire et HCR",
-    "branches": [
-     {
-      "t": "Appel global de l'ONU 2027",
-      "f": [
-       "37 milliards de dollars pour 148 millions de personnes, soit 13 millions de plus qu'en 2026",
-       "234 millions de personnes ont besoin d'une aide d'urgence ; appel 2026 financé à 45 % seulement",
-       "Territoires palestiniens occupés : 4,6 Md$ ; Soudan : 3,3 Md$ ; Ukraine : 2,7 Md$",
-       "Syrie : 2,9 Md$, plus 2,7 Md$ pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Appels du HCR",
-      "f": [
-       "2027 : appel global de 7,1 milliards de dollars, lancé à Genève le 27 novembre 2026",
-       "2026 : 8,5 milliards demandés, 2,9 milliards obtenus"
-      ]
-     },
-     {
-      "t": "Promesses pour 2027",
-      "f": [
-       "1er décembre 2026, Genève : 1,587 milliard de dollars promis, un record",
-       "1,227 milliard des gouvernements et 360 millions des partenaires privés nationaux",
-       "Gouvernements contributeurs : 31, contre 22 auparavant",
-       "Environ 559 millions de dollars concernent 2028 et les années suivantes",
-       "Environ 22 % des quelque 7,1 milliards recherchés (selon Urgent News) ; Haut-Commissaire : Barham Salih"
-      ]
-     },
-     {
-      "t": "Déplacements forcés",
-      "f": [
-       "117,8 millions de personnes déplacées de force fin 2025",
-       "Record de 123,2 millions fin 2024",
-       "Deux tiers viennent d'Afghanistan, du Soudan, de Syrie, d'Ukraine et du Venezuela"
-      ]
-     },
-     {
-      "t": "Effets de la baisse et hiver 2026-2027",
-      "f": [
-       "Près de 8 000 employés ont quitté le HCR depuis 2024 (AFP)",
-       "Forte baisse de l'aide des États-Unis et d'autres donateurs",
-       "11 décembre : le HCR cherche 50 M$ pour protéger 9 millions de personnes du froid",
-       "Syrie : 2,4 millions de personnes ont besoin d'abris ; réponse hivernale du HCR réduite de 60 %",
-       "Afghanistan : 3,8 millions de personnes auront besoin d'abris d'urgence en 2027 ; programme hivernal arrêté faute de moyens"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Replacer la demande d'asile en France dans le contexte mondial du déplacement",
-       "Risque de départs accrus depuis les pays de premier asile",
-       "Le HCR, partenaire de l'OFPRA pour la réinstallation",
-       "Distinguer le mandat international du HCR et la compétence nationale de l'OFPRA"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Le HCR lance à Genève son appel global de 7,1 milliards de dollars pour 2027, contre 8,5 milliards demandés en 2026.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "À Genève, la conférence annuelle d'annonce de contributions au HCR réunit 1,587 milliard de dollars de promesses pour 2027, un montant record qui reste loin des besoins.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'ONU lance un appel humanitaire de 37 milliards de dollars pour 2027, pour 148 millions de personnes.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Lors d'un point de presse à Genève, le HCR alerte sur le manque de fonds pour l'hiver : 50 M$ recherchés pour 9 millions de personnes ; 2,4 millions de personnes ont besoin d'abris en Syrie, plus de 3 millions de logements sont endommagés ou détruits en Ukraine, et près de la moitié des réfugiés syriens au Liban vivent dans des bâtiments précaires.",
-     "v": "2026-12-15"
-    }
-   ]
-  },
-  {
    "id": "route-atlantique-canaries",
    "rubrique": "Union européenne",
    "titre": "Route atlantique : arrivées record et naufrages aux Canaries",
@@ -2474,92 +2653,6 @@
     {
      "d": "2026-12-18",
      "t": "Mobilisations d'ONG annoncées contre la réforme.",
-     "v": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "hubs-de-retour-rwanda",
-   "rubrique": "Union européenne",
-   "titre": "« Hubs de retour » : le projet de centre au Rwanda pour des déboutés du droit d'asile",
-   "resume": "Cinq États membres (Allemagne, Autriche, Danemark, Grèce, Pays-Bas) ont présenté avec le Rwanda, le 16 novembre 2026, un projet de centre de retour hors de l'Union, avec des renvois prévus en 2027 ; Chypre se dit prête à les rejoindre. Aucun accord n'était signé lors de la présentation.",
-   "statut": "À venir",
-   "maj": "2026-12-10",
-   "enjeu": "Le dispositif concerne l'éloignement après un rejet définitif, non l'examen de la demande, qui reste de la compétence de l'État membre et, en France, de l'OFPRA. Il faut savoir le distinguer de l'ancien projet britannique, rappeler le principe de non-refoulement et ne pas confondre pays d'origine sûr, pays tiers sûr et premier pays d'asile.",
-   "carte": {
-    "centre": "Hub de retour au Rwanda",
-    "branches": [
-     {
-      "t": "Le projet",
-      "f": [
-       "Présenté à Vienne le 16 novembre 2026 avec le Rwanda",
-       "Porté par l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas",
-       "La France ne participe pas au projet",
-       "Renvois prévus en 2027 par les cinq États ; Chypre se dit prête à les rejoindre"
-      ]
-     },
-     {
-      "t": "Public visé",
-      "f": [
-       "Personnes ayant épuisé la procédure d'asile sans droit au séjour",
-       "Non renvoyables dans leur pays d'origine",
-       "Mineurs exclus",
-       "Effectif non précisé (Al Jazeera) ; pilote d'une centaine de personnes (Brussels Signal)"
-      ]
-     },
-     {
-      "t": "Cadre juridique",
-      "f": [
-       "Nouveau règlement européen sur le retour, approuvé par le Parlement en juin 2026 puis par les États en octobre",
-       "Aucun accord signé à ce stade ; ouverture envisagée en 2027",
-       "Rwanda : environ 140 000 réfugiés accueillis, surtout de RDC et du Burundi (HCR)"
-      ]
-     },
-     {
-      "t": "Critiques",
-      "f": [
-       "Une coalition de 47 ONG demande l'abandon du projet",
-       "Human Rights Watch et Amnesty International rappellent les risques pour les droits humains"
-      ]
-     },
-     {
-      "t": "Notions à ne pas confondre",
-      "f": [
-       "Pays d'origine sûr : nationalité du demandeur ; liste fixée en France par le CA de l'OFPRA, procédure accélérée",
-       "Pays tiers sûr : pays de transit ou de lien où une protection pourrait être obtenue",
-       "Premier pays d'asile : pays où une protection effective a déjà été obtenue",
-       "Concepts harmonisés par le Pacte (applicable depuis juin 2026) ; aucun ne dispense d'un examen individuel"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer examen de la demande (OFPRA) et éloignement après rejet définitif",
-       "Différence avec l'ancien projet britannique, qui visait les demandeurs avant toute décision",
-       "Rappeler le principe de non-refoulement"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-16",
-     "t": "À Vienne, l'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas présentent avec le Rwanda un projet de « hub de retour » hors de l'Union.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-29",
-     "t": "Rappel : le nouveau règlement européen sur le retour, sur lequel s'appuie le projet, a été approuvé par le Parlement européen en juin puis par les États membres en octobre 2026.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Le Danemark, l'Autriche, l'Allemagne, les Pays-Bas et la Grèce prévoient des renvois vers un centre de retour au Rwanda en 2027 ; Chypre se dit prête à les rejoindre.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-10-27",
-     "t": "La proposition de réforme de Frontex prévoit que l'agence puisse participer à des « hubs de retour » dans des pays tiers, comme celui envisagé au Rwanda.",
      "v": "2026-12-10"
     }
    ]
