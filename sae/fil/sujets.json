@@ -1,6 +1,301 @@
 {
-  "derniere_veille": "2026-12-26",
+  "derniere_veille": "2026-12-27",
   "sujets": [
+    {
+      "id": "cuba-pression-americaine",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Cuba : pression américaine et conseils aux voyageurs",
+      "resume": "Au moins 22 avions ravitailleurs américains (KC-135 et KC-46A) ont été envoyés vers des bases de Floride, à MacDill (Tampa) et à Cecil (Jacksonville), selon une analyse de données de vol par l'AFP publiée vers le 26 décembre 2026. Le commandement américain pour l'Amérique latine et les Caraïbes n'en donne pas les raisons. Le 24 décembre, Donald Trump a dit à NBC qu'il déciderait « au cours des prochaines semaines » s'il fallait une opération militaire. Miguel Díaz-Canel assure que Cuba ne se rendra pas et se dit disposé à un dialogue sérieux ; il dénonçait déjà des menaces d'« agression » le 17 décembre. Aucune opération n'est signalée. Le ministère de l'Europe et des affaires étrangères déconseille les voyages non essentiels à Cuba, en raison de la crise énergétique.",
+      "statut": "En cours",
+      "maj": "2026-12-27",
+      "enjeu": "Distinguer un signal militaire, une menace verbale et une décision d'emploi de la force ; ne pas présenter une intervention comme acquise. Le dossier mobilise la Charte des Nations unies et les outils d'anticipation de crise du réseau : conseils aux voyageurs, plan de sécurité du poste, Centre de crise et de soutien.",
+      "carte": {
+        "centre": "Cuba",
+        "branches": [
+          {
+            "t": "Signaux militaires",
+            "f": [
+              "Au moins 22 avions ravitailleurs envoyés en Floride (analyse AFP)",
+              "KC-135 et KC-46A, bases de MacDill (Tampa) et de Cecil (Jacksonville)",
+              "Commandement américain : pas d'explication donnée"
+            ]
+          },
+          {
+            "t": "Washington",
+            "f": [
+              "24 déc. : Trump dit à NBC qu'il décidera « au cours des prochaines semaines »",
+              "17 déc. : un responsable américain évoque des demandes d'aide de membres du gouvernement cubain (AFP)",
+              "Aucune opération signalée"
+            ]
+          },
+          {
+            "t": "La Havane",
+            "f": [
+              "Díaz-Canel : Cuba ne se rendra pas",
+              "Disposé à un dialogue sérieux",
+              "Dénonce des menaces d'« agression »"
+            ]
+          },
+          {
+            "t": "Position française",
+            "f": [
+              "Voyages non essentiels déconseillés",
+              "Motif : crise énergétique et conséquences, y compris aériennes"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Donald Trump déclare à NBC qu'il décidera « au cours des prochaines semaines » s'il faut une opération militaire contre Cuba.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "Selon l'AFP, au moins 22 avions ravitailleurs américains ont été envoyés vers des bases de Floride, près de Cuba (publication vers le 26 décembre ; date exacte inconnue).",
+          "v": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "espace-aerien-finlande-pologne",
+      "rubrique": "Europe et sécurité",
+      "titre": "Finlande, Pologne : violations de l'espace aérien de l'OTAN",
+      "resume": "Le 26 décembre 2026 à 19 h 24, un drone est entré dans l'espace aérien polonais et s'est écrasé près de Hrubieszów, non loin de la frontière ukrainienne, sans faire de blessé. Donald Tusk le dit « probablement russe » : environ deux minutes et demie de vol sur une vingtaine de kilomètres. Il aurait pu être dévié par le brouillage électronique ukrainien. Le 23 décembre, l'armée finlandaise avait abattu dans le centre du pays un engin que le président Alexander Stubb dit « très probablement » être un missile de croisière russe Kh-101 contenant des explosifs ; rien n'indique que la Finlande ait été visée délibérément. Helsinki a convoqué l'ambassadeur de Russie et enquête sur une seconde violation présumée, par un avion militaire, le 25 décembre. Le ministère français a condamné la violation et exprimé sa « pleine solidarité » ; le Kremlin attendait les résultats d'une enquête.",
+      "statut": "En cours",
+      "maj": "2026-12-27",
+      "enjeu": "Distinguer les faits établis, l'attribution probable et l'intention, qui n'est pas démontrée. Différencier l'article 4 du traité de l'Atlantique Nord (consultations) et l'article 5 (agression armée). Aucun recours à l'article 4 n'est signalé pour ces incidents dans les sources consultées.",
+      "carte": {
+        "centre": "Espace aérien de l'OTAN",
+        "branches": [
+          {
+            "t": "Pologne (26 déc.)",
+            "f": [
+              "Drone écrasé près de Hrubieszów, sans blessé",
+              "Tusk : « probablement russe »",
+              "Environ 20 km en 2 min 30",
+              "Possible déviation par le brouillage ukrainien"
+            ]
+          },
+          {
+            "t": "Finlande",
+            "f": [
+              "23 déc. : engin abattu dans le centre du pays",
+              "Stubb : « très probablement » un missile Kh-101 avec explosifs",
+              "Pas d'indice de ciblage délibéré",
+              "Ambassadeur de Russie convoqué",
+              "25 déc. : seconde violation présumée par un avion militaire, sous enquête"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "France : condamnation et « pleine solidarité » avec Helsinki",
+              "Kremlin : attend les résultats d'une enquête"
+            ]
+          },
+          {
+            "t": "Cadre juridique",
+            "f": [
+              "Article 4 : consultations",
+              "Article 5 : agression armée",
+              "Aucun recours à l'article 4 signalé"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-23",
+          "t": "L'armée finlandaise abat dans le centre du pays un engin décrit comme probablement un missile de croisière russe Kh-101.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-25",
+          "t": "La Finlande enquête sur une seconde violation présumée de son espace aérien, par un avion militaire.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-26",
+          "t": "Un drone que Varsovie juge probablement russe s'écrase près de Hrubieszów, en Pologne.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "La France condamne la violation de l'espace aérien finlandais et exprime sa « pleine solidarité » (date exacte inconnue).",
+          "v": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "gnl-russe-interdiction",
+      "rubrique": "Union européenne",
+      "titre": "Gaz russe : interdiction du GNL sous contrat de long terme",
+      "resume": "À partir du 1er janvier 2027, les importations de gaz naturel liquéfié (GNL) russe sont interdites dans l'Union, y compris au titre des contrats de long terme conclus avant le 17 juin 2025. L'étape découle du règlement (UE) 2026/261, adopté le 26 janvier 2026 ; les contrats de court terme sont visés depuis le 25 avril. Le gaz par gazoduc sous contrat de long terme suivra le 30 septembre 2027, ou au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints. Les stockages de l'Union étaient remplis à 54,79 % le 25 décembre, environ 18 points sous la moyenne des cinq dernières années. De janvier à septembre 2026, les ports de l'Union ont reçu 12,18 millions de tonnes de GNL de Yamal (+9,5 % sur un an) ; la France était le premier acheteur européen au premier semestre (3,6 millions de tonnes, selon Kpler). La Commission maintient l'interdiction et dit l'Union prête pour l'hiver.",
+      "statut": "À venir",
+      "maj": "2026-12-27",
+      "enjeu": "Relie marché intérieur, énergie, commerce et politique étrangère. L'Union a choisi un règlement de politique énergétique et commerciale, et non une mesure restrictive de la PESC : cela change la règle de vote, et le choix est contesté devant la Cour de justice (affaire C-46/26).",
+      "carte": {
+        "centre": "GNL russe",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "25 avril 2026 : contrats de court terme visés",
+              "1er janv. 2027 : GNL sous contrat de long terme",
+              "30 sept. 2027 : gazoduc sous contrat de long terme (au plus tard 1er nov. si stockage insuffisant)"
+            ]
+          },
+          {
+            "t": "Base juridique",
+            "f": [
+              "Règlement (UE) 2026/261 du 26 janv. 2026",
+              "Mesure énergétique et commerciale, pas PESC",
+              "Recours devant la Cour de justice (C-46/26)"
+            ]
+          },
+          {
+            "t": "Chiffres",
+            "f": [
+              "Stockages à 54,79 % le 25 déc. (environ 18 points sous la moyenne sur cinq ans)",
+              "12,18 Mt de GNL de Yamal, janv.-sept. 2026 (+9,5 %)",
+              "France : 3,6 Mt au premier semestre (Kpler)"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Novak (oct.) : mesure « très surprenante »",
+              "Commission : interdiction maintenue, Union prête pour l'hiver"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-01-26",
+          "t": "Adoption du règlement (UE) 2026/261 sur l'abandon du gaz russe.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-04-25",
+          "t": "Interdiction des importations de GNL russe sous contrat de court terme.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-25",
+          "t": "Les stockages de gaz de l'Union sont remplis à 54,79 %.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Interdiction du GNL russe sous contrat de long terme dans l'Union.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-09-30",
+          "t": "Échéance prévue pour le gaz russe par gazoduc sous contrat de long terme (au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints).",
+          "v": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-2027-procurations",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Présidentielle 2027 : scrutin avancé, procurations et Français de l'étranger",
+      "resume": "Le 23 décembre 2026, l'Élysée a avancé l'élection présidentielle aux dimanches 11 et 25 avril 2027 en métropole, au lieu des 18 avril et 2 mai. Dans plusieurs territoires d'outre-mer (Guadeloupe, Martinique, Guyane, Polynésie française), le vote a lieu la veille, les samedis 10 et 24 avril. Le décret de convocation doit paraître fin janvier 2027. La date limite d'inscription sur les listes pour le premier tour passe au vendredi 5 mars 2027, selon l'ambassade au Royaume-Uni ; d'autres pages officielles affichaient encore le 12 mars. Le décret n° 2026-1137 du 9 décembre 2026 fixe la date limite des procurations au vendredi précédant chaque tour, à minuit : cela donne désormais les 9 et 23 avril, sous réserve du décret de convocation. Les Français de l'étranger votent à l'urne ou par procuration, pas par internet, et doivent être inscrits sur une liste électorale consulaire.",
+      "statut": "À venir",
+      "maj": "2026-12-27",
+      "enjeu": "Exigence consulaire majeure : donner aux électeurs une information exacte, à jour et identique d'un poste à l'autre. Distinguer l'annonce politique du calendrier et le décret de convocation, qui lui donne sa force juridique. Ne pas confondre inscription au registre des Français établis hors de France et inscription sur la liste électorale consulaire.",
+      "carte": {
+        "centre": "Présidentielle 2027",
+        "branches": [
+          {
+            "t": "Nouveau calendrier",
+            "f": [
+              "Annonce de l'Élysée le 23 déc. 2026",
+              "1er tour le 11 avril, 2nd tour le 25 avril 2027 (métropole)",
+              "Outre-mer concernés : vote la veille, les 10 et 24 avril",
+              "Anciennes dates : 18 avril et 2 mai",
+              "Décret de convocation attendu fin janvier 2027"
+            ]
+          },
+          {
+            "t": "Procurations",
+            "f": [
+              "Décret n° 2026-1137 du 9 déc. 2026, JO du 10 déc.",
+              "Date limite : le vendredi précédant le tour, à minuit",
+              "Désormais 9 et 23 avril, sous réserve du décret de convocation"
+            ]
+          },
+          {
+            "t": "Français de l'étranger",
+            "f": [
+              "Vote à l'urne ou par procuration",
+              "Pas de vote par internet pour la présidentielle",
+              "Inscription sur la liste électorale consulaire"
+            ]
+          },
+          {
+            "t": "Points de vigilance",
+            "f": [
+              "Inscription : 5 mars 2027 selon l'ambassade au Royaume-Uni",
+              "D'autres pages officielles affichaient encore le 12 mars",
+              "Harmoniser l'information entre les postes",
+              "Ne pas confondre registre et liste électorale consulaire"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-09",
+          "t": "Décret n° 2026-1137 fixant une date limite aux demandes de procuration.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "L'Élysée annonce l'avancement de la présidentielle aux 11 et 25 avril 2027.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-01-31",
+          "t": "Publication attendue, fin janvier 2027, du décret de convocation des électeurs.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-03-05",
+          "t": "Date limite d'inscription sur les listes pour le premier tour selon l'ambassade au Royaume-Uni (12 mars encore affiché ailleurs) ; elle peut varier selon les postes.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2027-04-09",
+          "t": "Nouvelle date limite des procurations pour le premier tour, sous réserve du décret de convocation.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-04-11",
+          "t": "Premier tour de l'élection présidentielle en métropole (10 avril dans plusieurs territoires d'outre-mer).",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-04-23",
+          "t": "Nouvelle date limite des procurations pour le second tour, sous réserve du décret de convocation.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-04-25",
+          "t": "Second tour de l'élection présidentielle en métropole (24 avril dans plusieurs territoires d'outre-mer).",
+          "v": "2026-12-27"
+        }
+      ]
+    },
     {
       "id": "japon-budget-defense",
       "rubrique": "Moyen-Orient et Asie-Pacifique",
@@ -1179,66 +1474,6 @@
       ]
     },
     {
-      "id": "presidentielle-2027-procurations",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Présidentielle 2027 : procurations et Français de l'étranger",
-      "resume": "Le décret n° 2026-1137 du 9 décembre 2026, publié au Journal officiel du 10 décembre, fixe pour la première fois une date limite aux demandes de procuration : au plus tard le vendredi précédant chaque tour, à minuit. Selon le calendrier annoncé, ce serait le 16 avril 2027 pour le premier tour et le 30 avril pour le second ; le décret de convocation des électeurs n'était pas encore publié dans les sources consultées. Les Français de l'étranger votent à l'urne ou par procuration, pas par internet pour la présidentielle, et doivent être inscrits sur une liste électorale consulaire. Les dates limites d'inscription diffèrent selon les postes : 5 mars 2027 au Royaume-Uni, 12 mars au Koweït.",
-      "statut": "À venir",
-      "maj": "2026-12-25",
-      "enjeu": "L'organisation des élections est une mission consulaire majeure, visible et juridiquement sensible. Ne confondez pas inscription au registre des Français établis hors de France et inscription sur la liste électorale consulaire. Une information fiable et uniforme donnée aux électeurs est essentielle.",
-      "carte": {
-        "centre": "Présidentielle 2027",
-        "branches": [
-          {
-            "t": "Procurations",
-            "f": [
-              "Décret n° 2026-1137 du 9 déc. 2026, JO du 10 déc.",
-              "Première date limite : le vendredi précédant le tour, à minuit",
-              "16 avril 2027 (1er tour) ; 30 avril (2nd tour)"
-            ]
-          },
-          {
-            "t": "Français de l'étranger",
-            "f": [
-              "Vote à l'urne ou par procuration",
-              "Pas de vote par internet pour la présidentielle",
-              "Inscription sur la liste électorale consulaire"
-            ]
-          },
-          {
-            "t": "Points de vigilance",
-            "f": [
-              "Dates d'inscription différentes selon les postes (5 mars Royaume-Uni, 12 mars Koweït)",
-              "Décret de convocation des électeurs pas encore publié",
-              "Ne pas confondre registre et liste électorale consulaire"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-09",
-          "t": "Décret n° 2026-1137 fixant une date limite aux demandes de procuration.",
-          "v": "2026-12-25"
-        },
-        {
-          "d": "2027-03-05",
-          "t": "Date limite d'inscription indiquée par le poste au Royaume-Uni ; elle varie selon les postes.",
-          "v": "2026-12-25"
-        },
-        {
-          "d": "2027-04-16",
-          "t": "Date limite annoncée des procurations pour le premier tour.",
-          "v": "2026-12-25"
-        },
-        {
-          "d": "2027-04-30",
-          "t": "Date limite annoncée des procurations pour le second tour.",
-          "v": "2026-12-25"
-        }
-      ]
-    },
-    {
       "id": "puces-controle-exportations-etats-unis",
       "rubrique": "Union européenne",
       "titre": "Puces : contrôle américain des exportations",
@@ -2413,49 +2648,6 @@
           "d": "2026-12-17",
           "t": "La Commission inflige à TikTok une amende de 1,91 milliard d'euros au titre du DSA.",
           "v": "2026-12-19"
-        }
-      ]
-    },
-    {
-      "id": "cuba-pression-americaine",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Cuba : pression américaine et conseils aux voyageurs",
-      "resume": "Le 17 décembre 2026, un responsable américain affirme à l'AFP que des membres du gouvernement cubain ont demandé l'aide de Washington pour quitter l'île. Miguel Díaz-Canel dénonce des menaces d'« agression » qu'il juge réelles et croissantes, et qualifie de « mensonger » un article du New York Times. Selon la presse, Donald Trump a déclaré au G20 de Miami qu'il se passerait quelque chose à Cuba dans les deux ans. La Maison-Blanche n'annonce aucune intervention militaire. Le ministère de l'Europe et des affaires étrangères déconseille les voyages non essentiels vers Cuba, en raison de la crise énergétique et de ses conséquences, y compris sur les liaisons aériennes.",
-      "statut": "En cours",
-      "maj": "2026-12-18",
-      "enjeu": "Veille et anticipation de crise : un poste suit l'évolution politique, tient à jour les conseils aux voyageurs et son plan de sécurité. Connaître les outils du Centre de crise et de soutien et les principes du droit international sur le recours à la force.",
-      "carte": {
-        "centre": "Cuba",
-        "branches": [
-          {
-            "t": "Washington",
-            "f": [
-              "Un responsable américain : des membres du gouvernement cubain auraient demandé de l'aide pour partir (AFP)",
-              "Trump au G20 de Miami : il se passera quelque chose à Cuba dans les deux ans (presse)",
-              "Aucune intervention militaire annoncée"
-            ]
-          },
-          {
-            "t": "La Havane",
-            "f": [
-              "Díaz-Canel dénonce des menaces d'« agression »",
-              "Article du New York Times jugé « mensonger »"
-            ]
-          },
-          {
-            "t": "Position française",
-            "f": [
-              "Voyages non essentiels déconseillés",
-              "Motif : crise énergétique et conséquences, y compris aériennes"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-17",
-          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
-          "v": "2026-12-18"
         }
       ]
     },
