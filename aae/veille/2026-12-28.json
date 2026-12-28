@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-28",
+ "titre": "Gel du point d'indice, budget 2027, Parcoursup, trêves en Ukraine",
+ "chapo": "Le gel du point d'indice des fonctionnaires pour 2027 est confirmé, alors que le budget 2027 prévoit des emplois supplémentaires pour l'État. Parcoursup 2027 prépare l'ouverture des vœux le 18 janvier. À l'international, les trêves en Ukraine et l'incident de la FNUOD en Syrie marquent l'actualité.",
+ "chiffres": [
+  {
+   "valeur": "≈ 2 Md€",
+   "libelle": "économie attendue du gel du point d'indice 2027"
+  },
+  {
+   "valeur": "+8 025 ETP",
+   "libelle": "schéma d'emplois de l'État dans le PLF 2027 (IFRAP)"
+  },
+  {
+   "valeur": "603 910",
+   "libelle": "lycéens avec au moins une proposition Parcoursup 2026"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Point d'indice : le gel est confirmé pour 2027",
+   "resume": "Le Premier ministre Sébastien Lecornu a confirmé le gel du point d'indice des fonctionnaires pour 2027. La mesure est présentée comme une économie d'environ 2 milliards d'euros, dans un effort global d'économies sur le budget. Selon franceinfo, 2027 serait le quatrième gel consécutif. Les organisations syndicales dénoncent une perte de pouvoir d'achat ; la CGT avance une baisse de plus de 16 % depuis 2017. Le ministre de la Fonction publique, David Amiel, a écarté une hausse générale au profit de mesures ciblées (carrières, taux de promotion en catégories B et C).",
+   "enjeu": "Le point d'indice est le levier central de la rémunération des fonctionnaires : le geler pèse sur l'attractivité des corps, dont celui des attachés. À l'oral, il faut savoir distinguer mesures générales (point d'indice) et mesures ciblées (promotions, régime indemnitaire, protection sociale complémentaire).",
+   "sources": [
+    {
+     "nom": "Tout sur mes finances",
+     "url": "https://www.toutsurmesfinances.com/actualites/a/point-d-indice-des-fonctionnaires-sebastien-lecornu-confirme-le-gel-en-2027"
+    },
+    {
+     "nom": "Weka (AFP)",
+     "url": "https://www.weka.fr/actualite/?p=218940"
+    },
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/rendez-vous-salarial-dans-la-fonction-publique-le-ministre-david-amiel-ecarte-la-hausse-du-point-dindice-et-mise-sur-des-mesures-ciblees/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "La rémunération des fonctionnaires comprend le traitement indiciaire (indice majoré × valeur du point), des primes et indemnités, et des éléments familiaux. La valeur du point est fixée par décret après un « rendez-vous salarial » annuel avec les organisations syndicales. Le projet de loi de finances pour 2027 s'inscrit dans un effort d'économies ; le gel est confirmé par le gouvernement, le texte budgétaire restant soumis au vote du Parlement.",
+    "acteurs": [
+     "Premier ministre : arbitre la trajectoire budgétaire et salariale",
+     "Ministre de la Fonction publique : conduit le rendez-vous salarial et la négociation",
+     "Organisations syndicales : négocient et contestent dans le cadre du dialogue social",
+     "Parlement : vote la loi de finances",
+     "Direction générale de l'administration et de la fonction publique (DGAFP) : met en œuvre les mesures statutaires"
+    ],
+    "notions": [
+     {
+      "terme": "Point d'indice",
+      "def": "Valeur monétaire multipliée par l'indice majoré pour obtenir le traitement brut."
+     },
+     {
+      "terme": "Rendez-vous salarial",
+      "def": "Rencontre périodique entre le gouvernement et les syndicats sur les rémunérations."
+     },
+     {
+      "terme": "GIPA",
+      "def": "Garantie individuelle du pouvoir d'achat, indemnité compensant une évolution du traitement inférieure à l'inflation sur quatre ans."
+     }
+    ],
+    "analyse": "Le gel illustre l'arbitrage entre soutenabilité budgétaire et attractivité de l'emploi public. Pour un cadre, il implique de gérer des tensions de recrutement et de fidélisation, et de mobiliser les leviers locaux (perspectives de carrière, conditions de travail, action sociale) sans en promettre plus que le cadre réglementaire ne permet.",
+    "situation": {
+     "cas": "Attaché, vous dirigez un bureau des ressources humaines. Des agents vous font part de leur mécontentement après l'annonce du gel du point d'indice.",
+     "demarche": [
+      "Écouter et reconnaître l'inquiétude sans commenter la décision politique",
+      "Expliquer les mesures ciblées effectivement applicables (promotions, régime indemnitaire, PSC)",
+      "Informer sur la GIPA et l'action sociale existante",
+      "Remonter les difficultés au supérieur et aux représentants du personnel",
+      "Organiser un temps d'échange en dialogue social de proximité"
+     ]
+    },
+    "questions": [
+     "Qu'est-ce que le point d'indice et qui le fixe ?",
+     "Quels leviers un employeur public a-t-il hors point d'indice ?"
+    ],
+    "themes": [
+     "T05",
+     "T07",
+     "T08"
+    ]
+   }
+  },
+  {
+   "theme": "Finances publiques",
+   "titre": "PLF 2027 : +8 000 emplois d'État, dont une hausse à l'Éducation nationale",
+   "resume": "Le projet de loi de finances pour 2027 prévoit un schéma d'emplois d'environ +8 025 équivalents temps plein (ETP) pour l'État, selon l'IFRAP. Acteurs publics indique que les effectifs de l'Éducation nationale augmentent, avec des créations liées notamment à 900 enseignants remplaçants et à des psychologues. Les chiffres varient selon les versions du texte : 3 257 ETP dans une version, un plafond d'emplois relevé de 1 875 ETP dans une version plus récente. Dans le même temps, des suppressions sont prévues en administration centrale. Ces chiffres dépendent de l'évolution du texte au Parlement.",
+   "enjeu": "Il faut distinguer schéma d'emplois (créations nettes de postes) et plafond d'emplois (limite d'ETP rémunérés), notions LOLF courantes à l'écrit. Vérifier la date et la version d'un chiffre budgétaire est un réflexe de cadre.",
+   "sources": [
+    {
+     "nom": "Acteurs publics",
+     "url": "https://acteurspublics.fr/articles/budget-2027-le-gouvernement-projette-la-creation-nette-de-8-000-postes-de-fonctionnaires-de-letat/"
+    },
+    {
+     "nom": "IFRAP",
+     "url": "https://www.ifrap.org/etat-et-collectivites/encore-8-000-agents-en-plus-pour-letat-en-2027"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Calendrier",
+   "titre": "Parcoursup 2027 : les vœux ouvrent le 18 janvier",
+   "resume": "La session Parcoursup 2027 a ouvert le 17 décembre 2026 avec la présentation de l'offre de formation. Les candidats peuvent consulter le catalogue et sélectionner des favoris jusqu'au 18 janvier 2027. Les inscriptions et la formulation des vœux débutent à cette date. Un arrêté du 10 décembre 2026 fixe les délais de la procédure. Le bilan de la session 2026 indique que 603 910 lycéens ont reçu au moins une proposition d'admission.",
+   "enjeu": "Parcoursup est le principal outil d'affectation dans le supérieur. Le calendrier et les évolutions de transparence relèvent de l'orientation et de l'accès aux études, thèmes classiques de l'oral.",
+   "sources": [
+    {
+     "nom": "Ministère de l'Éducation nationale",
+     "url": "https://www.education.gouv.fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-507411"
+    },
+    {
+     "nom": "Ministère de l'Enseignement supérieur et de la Recherche",
+     "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : une série de trêves entre fin décembre et début janvier",
+   "resume": "Une trêve de 48 heures a commencé le soir du 23 décembre, suivie de deux autres prévues du 31 décembre au 2 janvier et du 6 au 8 janvier (Noël orthodoxe), sous médiation américaine. Volodymyr Zelensky a proposé de prolonger la trêve sans interruption jusqu'au 7 janvier et y voit une chance pour un cessez-le-feu permanent. Vladimir Poutine estime que la trêve tient malgré des violations mineures ; Moscou n'envisage pas de l'étendre. Chaque camp accuse l'autre de violations. Le secrétaire général de l'OTAN, Mark Rutte, rappelle que l'Ukraine a besoin d'une paix durable.",
+   "enjeu": "Un futur attaché doit savoir distinguer trêve (suspension temporaire), cessez-le-feu et paix. Le conflit a des effets sur l'accueil d'élèves et d'étudiants ukrainiens en France et sur la coopération scientifique.",
+   "sources": [
+    {
+     "nom": "La Libre Belgique",
+     "url": "https://www.lalibre.be/debats/international/europe/guerre-ukraine-russie/2026/12/24/zelensky-propose-de-prolonger-la-treve-de-noel-sans-interruption-jusqua-janvier-GOPE5JTM6BGGDC6ZI2OUOLUQZM/"
+    },
+    {
+     "nom": "La Libre Belgique (dépêches)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/dernieres-heures-de-treve-pour-noel-entre-la-russie-et-lukraine-RS7KXQARGJCODPGQCOMMHYJJPY/"
+    }
+   ],
+   "fiche_enc": "WjTCLdGqk9LNljfBxiG7FQrIEDYh1mPDYBwYzo9CJveIwAV4JBZ8vNTzNvHmhQy8OEuoLIqyWH48K58QdGK3sUKuWZUNMSUEtcIF3ULhUMZFai45wPbSaHI4F+cAojbcC+yBiMQPhqz1u0xjZPfU6ymoQR9XxgVAdGHEsyqlJfpg1zjZYYAmMTCaeN9+TuHT3+sAQMig/zspIA+G6RBR2YrptMEKVfaLTTL+eNiz+2woLCxxONHQOFoecfAHmksLHvBp0Fei8LGD0yoz76sRnpJhIY1KjSz69Jz74z29PTpOuuLsSuYYa902BzBeiVevimBxVlAhdFzhC41xuLS5jkvAX0SmsSOvWWdGiVePG1YltmCWDRZBCU4+D0uo07WrjeO7anFpuZgSjKobDrLNsGIgnMWIFNQFJoGF9PrWNw9HdVv0cfG49yXJEyVDEj9EFiYE25mWV34UkZnF4R6q5lB0E4WwcEPXEBz8DJm3Z69D6UkvoclP5u8Lf+Q2c5MkLNwKoNa4ACyh8CDF6GTAbzjZ5231FuLpQL+NicysiBGGjaDt/AVQtVb2P6qmxBp25w/KJnJ98aT+T7cjJN8t6tkgKarbeiu8JVnNPGwn/yWOpmPoJzTernzb4gW2FLiIWgJJN+AWry3tnz41Qn94LeVHnH7Y0eSGchC7MkFdxDpoEkv9DQsfC5v90AsGXjqyCp/cfJZ7NLUEI17U0rQG8PnB0voOGq4OKO3cBHpiQMW3UAh5FvSoQRtDZUo9SE48he9Xx29PKIzAIXp+627N0MY4WuUgehYcCU1lq8RUvdclpLu8jyBGaIkEhdJbkzP2xaVi+nfH/bdbg/hVbponBrJmkZ24j6IcqeGF0kdaVZzxLC407RuwN/Byy61ZVL662VPoiYWy3+gG/le9SV2PxjnT493/zqG8XKFC4utCEWLNs1YpKVHTDC+e7SAbmvK0alGoafdwO7tTM2vTTuAdX9/AOtmaz6ge1+4BJSuco5FDHM4Mgjsl+QtC+8QMVMHmTC/wwHlZ3Mn6d27xBoaRiYPjsjUe1Z8qMj8ndaW2CUDksAwzxHlnUTE3gycVA8ruJemIMrlhAOQN02b7i5Ma9QzH6ivC27aSCW2ualemlBkXCcSrWU6Acs5rVqHeFsK909g7QR/75MKw2diWmUzw6+GgedqprI3EgwCJ8cWPSyvoxfjUyDI473RH9t0FVc8rSTWmgf4IS/ISECE/ycB3nbLD7Nu5iaLquYs26dHI2FrD1CZHrsn5nX0Bs3gNytFy+7raKQV8O+gGsWn51qux9dTPz43LNsJZslRalGF9xsej+5q1Kk+3d5DHf0EhP4x6BLw0Om8qNH8QAzWrmZxwA7AEl5Vuf7+LSii1QysjMUHTCIqGBCNUMAkRh5/0/9ZIqVFGPT6qpvMMeG9LsYG3SiYm2zQw/kwvY2f+JLua1PboywJhxMAWjo82aEuq70K5JQIRmLDO7IdVMGH+AGy6EmquPJxzEYOEosNcflyYKtgW42pRlTy2XHI/trpvsriWv6lcWD7z+3KetUtpz8rfdzeDtuAbnfKV88Jz3t/82tfTXVR9fJOqCUYws/O/ISK9tgB8s2xXuE22zDledPbJ5au1IdgyskbGJyE+h0QXI6EXAl0ZNBZ0tHCZcFLZlGWKW7NPBwcMqcZcDdgb3wKy/ZdgTNcpqirXgT51HPdtMsYR1R6e5zByEAvMh30BtKnHdjZhZ1sSeQ8B80jvhcSR5K/mnrHr1VAtqskz1JCr6PAeZUtNkwrOXBp19VQsZLoYT4SOfGjcog+mch4q2RA6BjoGbg6Af9gne0uctNehIoW1Vqt6hMqax3iJmQBPN8ZXzamEg8NPUO9tkN/iN2xfv6/clMmotwLTpAcLVaF0+xcql2v37PBuLGCjSK/hB2VdgNDmlLzks5RgteoOTBaJgsFf5TyL9cVuGb28cNNEQqcW0pJp+bNRBeFpsUV0Dgo4ly4omrlHyfAfXvAHwV/vttbf3qYCOU1B5iSbkQRdWCD+yWZX7gjwHoJcyzKD4hWikFQO2cs3qJFQ780CXaTUwm9Z5DmOqsClP7H3uGociJ2q2w9KhY6u7/khJKeMoyiAIUyLGzRhK3hPxPNmVO5bFob0Wz4ysj40oqnhlgjhVMORjLjVswpMTmeTQhiHFyKypWl9hHbiZquqBJ+8Ned8bEGbfl983BWth8HEeA8jIQN8uclezgYkSpPohSwa4xBqTT32M6AaBRmK0GICitguNKTeBeIPoxjtbRCsoFxMQtgt4PbVUepT+h4IlyM8Jd8hqH1/e8RTiSqDwiBixRnDifzoh8KSkgKx1FRabjsW0Ak708SsOxPWP6wpxlOK+tVocO/6nPIpiWJwDnEUL1vfQ3Z1sY6131Seivjy+/NsEROzfOLwgVeeGW3cbcpXObuyt0uGM/wWk0Ya0otqeNmqCsovflxfrxtl75w8eQCRhRKerw1FvVLXpzUqgqKGwCz1qCuA"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Moyen-Orient : quatre casques bleus tués en Syrie, visite de Jean-Noël Barrot à Jérusalem",
+   "resume": "Le porte-parole du Quai d'Orsay a déploré le 17 décembre la mort de quatre casques bleus népalais de la FNUOD, tués le 16 décembre dans le sud de la Syrie par un tir accidentel de l'armée israélienne. Il a aussi condamné le siège de la ville de Taïz, au Yémen, par les Houthis. Le ministre Jean-Noël Barrot a rencontré son homologue israélien à Jérusalem le 20 décembre et a condamné l'expansion des colonies en Cisjordanie occupée. Les positions israéliennes ne sont pas détaillées dans les sources consultées.",
+   "enjeu": "Il faut connaître le rôle des opérations de maintien de la paix de l'ONU et les grandes lignes de la diplomatie française au Proche-Orient. Ces crises alimentent aussi des débats sur la laïcité et la sécurité en milieu scolaire.",
+   "sources": [
+    {
+     "nom": "Ministère de l'Europe et des Affaires étrangères",
+     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-de-presse-du-porte-parole-du-17-decembre-2026"
+    },
+    {
+     "nom": "Le Temps",
+     "url": "https://www.letemps.ch/en/world/live-middle-east-at-a-meeting-in-jerusalem-european-and-israeli-diplomats-voice-their-rapprochement"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Le point d'indice est gelé pour 2027 : quels autres leviers un employeur public peut-il utiliser pour maintenir l'attractivité de ses emplois ?",
+ "genere": "2026-12-28T08:30:00+01:00"
+}
