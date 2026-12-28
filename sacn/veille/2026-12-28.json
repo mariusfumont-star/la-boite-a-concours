@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-28",
+ "titre": "Budget 2027 devant le Conseil constitutionnel, ASA et ISP au 1er janvier, frappes sur Kiev",
+ "chapo": "La loi de finances pour 2027, adoptée le 18 décembre, attend la décision du Conseil constitutionnel, saisi le 21 décembre. Deux réformes RH et de formation entrent en vigueur au 1er janvier 2027 : le cadre commun des autorisations spéciales d'absence et les instituts de service public. À l'international, les frappes russes sur Kiev ont repris après la trêve de Noël.",
+ "chiffres": [
+  {
+   "valeur": "21/01/2027",
+   "libelle": "échéance maximale de décision du Conseil constitutionnel sur la loi de finances (selon les sources)"
+  },
+  {
+   "valeur": "2026-604",
+   "libelle": "numéro du décret sur les autorisations spéciales d'absence"
+  },
+  {
+   "valeur": "10 morts",
+   "libelle": "bilan d'attaques russes en Ukraine rapporté par les autorités ukrainiennes"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances publiques",
+   "titre": "Loi de finances 2027 : le Conseil constitutionnel saisi (décision 2026-919 DC)",
+   "resume": "La loi de finances pour 2027 a été définitivement adoptée le 18 décembre 2026, après le rejet des dernières motions de censure. Le Conseil constitutionnel a enregistré le 21 décembre 2026 les saisines du Premier ministre, de députés et de sénateurs, sous le numéro 2026-919 DC. Les recours visent notamment l'article 2, qui concerne l'imposition des indemnités de rupture du contrat de travail versées en 2026. La loi ne peut pas être promulguée avant la décision du Conseil. Selon l'article 61 de la Constitution, il dispose d'un mois (huit jours en cas d'urgence), soit au plus tard le 21 janvier 2027 d'après les sources consultées.",
+   "enjeu": "Un SA doit savoir que le contrôle de constitutionnalité a priori précède la promulgation, et que le calendrier budgétaire conditionne la gestion des crédits en début d'année. Pour un cas pratique, pensez à la continuité de l'exécution budgétaire du service dans l'attente de la loi.",
+   "sources": [
+    {
+     "nom": "Toute l'Europe, décembre 2026",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/"
+    },
+    {
+     "nom": "NosParlementaires, décembre 2026",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+    },
+    {
+     "nom": "Conseil constitutionnel, saisine du Premier ministre, 21 décembre 2026",
+     "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026_919_dc_saisine-pm.pdf"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le projet de loi de finances (PLF) pour 2027 a été examiné à l'automne 2026, avec plusieurs engagements de responsabilité du Gouvernement (article 49, alinéa 3) en décembre. Il a été définitivement adopté le 18 décembre 2026. Le Conseil constitutionnel est saisi depuis le 21 décembre (affaire 2026-919 DC). La promulgation interviendra après sa décision. Les textes de référence sont la Constitution (art. 47 et 61) et la LOLF.",
+    "acteurs": [
+     "Conseil constitutionnel : contrôle la conformité de la loi à la Constitution avant promulgation",
+     "Premier ministre : auteur d'une saisine et responsable de l'exécution du budget",
+     "Parlementaires (députés, sénateurs) : auteurs de saisines",
+     "Ministre chargé des comptes publics : prépare et exécute le budget",
+     "Directions financières des ministères : préparent la gestion des crédits"
+    ],
+    "notions": [
+     {
+      "terme": "Contrôle a priori",
+      "def": "Examen de la constitutionnalité d'une loi avant sa promulgation, sur saisine."
+     },
+     {
+      "terme": "LOLF",
+      "def": "Loi organique relative aux lois de finances : cadre du budget de l'État."
+     },
+     {
+      "terme": "Promulgation",
+      "def": "Acte du Président de la République qui rend la loi exécutoire avant publication au Journal officiel."
+     }
+    ],
+    "analyse": "Pour un cadre intermédiaire, le décalage entre adoption et promulgation crée une incertitude sur les crédits ouverts en début d'année. Le service doit planifier prudemment les engagements, suivre les consignes de la direction financière et informer les équipes sur le calendrier. Le risque est celui d'une gestion à l'aveugle ou de dépenses engagées sans base juridique claire.",
+    "situation": {
+     "cas": "Secrétaire administratif en préfecture, vous êtes chargé du suivi budgétaire du bureau. Au 2 janvier, la loi de finances n'est pas promulguée et un chef de service veut engager une dépense nouvelle.",
+     "demarche": [
+      "Vérifier le statut juridique du budget (promulgation, éventuelle loi spéciale)",
+      "Consulter la note de la direction financière sur les engagements autorisés",
+      "Distinguer dépenses obligatoires et dépenses nouvelles",
+      "Rendre compte au chef de service avec une proposition de calendrier",
+      "Tracer la décision dans le suivi budgétaire"
+     ]
+    },
+    "questions": [
+     "Que se passe-t-il quand une loi de finances n'est pas promulguée au 1er janvier ?",
+     "Quel est le rôle du Conseil constitutionnel dans la procédure budgétaire ?"
+    ],
+    "themes": [
+     "T10",
+     "T01",
+     "T04"
+    ]
+   }
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Autorisations spéciales d'absence : un cadre commun dans les trois versants au 1er janvier 2027",
+   "resume": "Le décret n° 2026-604 du 6 juillet 2026 fixe un cadre commun pour les autorisations spéciales d'absence (ASA) liées à la parentalité et aux événements familiaux. Il concerne les fonctionnaires et les agents contractuels de l'État, des collectivités territoriales et des hôpitaux. Il s'applique à partir du 1er janvier 2027. La DGAFP (direction générale de l'administration et de la fonction publique) a publié un guide d'accompagnement, dont une fiche recense les principales autorisations en vigueur.",
+   "enjeu": "Un SA en gestion RH doit connaître les ASA et savoir les appliquer de façon uniforme et équitable. À l'oral, savoir distinguer ASA de droit et ASA accordées sous réserve des nécessités de service est utile.",
+   "sources": [
+    {
+     "nom": "CDG 13 (centre de gestion), guide DGAFP sur la réforme des ASA",
+     "url": "https://www.cdg13.com/le-cdg13/les-actualites/detail/reforme-des-asa-au-1er-janvier-2027-publication-du-guide-de-la-dgafp"
+    },
+    {
+     "nom": "Naudrh, juillet 2026",
+     "url": "https://www.naudrh.com/2026/07/autorisations-speciales-d-absence-le-nouveau-cadre-applicable-a-la-fonction-publique-des-2027.html"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Administration de l'État",
+   "titre": "Des instituts de service public à la place des IRA au 1er janvier 2027",
+   "resume": "Un arrêté publié au Journal officiel le 9 décembre 2026 encadre la transformation des instituts régionaux d'administration (IRA) en instituts de service public (ISP) à partir du 1er janvier 2027. Il vise à protéger et accompagner les personnels concernés. Ces établissements forment des cadres de l'État, notamment des attachés. La réforme s'inscrit dans l'évolution de la formation initiale des agents publics.",
+   "enjeu": "Le SA doit repérer les évolutions de l'organisation de l'État et de la formation des agents, car elles touchent leur carrière (promotion interne vers le corps des attachés). À l'oral, montrez que vous suivez l'actualité de votre ministère.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, décembre 2026",
+     "url": "https://acteurspublics.fr/articles/fonction-publique-instituts-de-service-public-transformation-publique/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Ukraine : frappe russe sur Kiev le 27 décembre après la fin de la trêve de Noël",
+   "resume": "Une frappe russe en plein jour a tué au moins une personne à Kiev le 27 décembre 2026, selon France 24. Après un cessez-le-feu de 48 heures, des frappes massives avaient visé des immeubles résidentiels à Zaporijia et Kiev le 26 décembre. Moscou accuse Kiev d'avoir violé la trêve, sans preuve fournie selon les sources. Selon des autorités ukrainiennes, des attaques sur le pays ont fait 10 morts. Kiev dit avoir frappé une usine de composants de missiles dans la région de Briansk.",
+   "enjeu": "Un SA doit retenir l'impact durable du conflit en Europe : énergie, accueil de déplacés, sécurité des approvisionnements, sanctions. À l'oral, restez factuel et neutre, et situez l'action de l'État dans ce cadre.",
+   "sources": [
+    {
+     "nom": "France 24, 27 décembre 2026",
+     "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+    },
+    {
+     "nom": "La Presse, 27 décembre 2026",
+     "url": "https://www.lapresse.ca/international/europe/2026-12-27/guerre-en-ukraine/des-attaques-russes-font-10-morts.php"
+    },
+    {
+     "nom": "franceinfo, décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif, votre chef de bureau vous demande de présenter à l'équipe, en cinq minutes, ce qui change au 1er janvier pour les agents. Comment procédez-vous ?",
+ "genere": "2026-12-28T07:00:00+01:00"
+}
