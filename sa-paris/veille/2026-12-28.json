@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-28",
+ "titre": "Concours de secrétaire administratif : la Ville affiche ses dates pour 2027, nouveau calcul du DPE et réforme du cumul emploi-retraite au 1er janvier, la Serbie élit le candidat des étudiants et l'ONU prépare son intérim",
+ "chapo": "À quelques jours de 2027, le calendrier des recrutements de la Ville de Paris annonce des inscriptions au concours de secrétaire administratif du 10 mai au 4 juin 2027. Deux règles nationales changent le 1er janvier : le calcul du diagnostic de performance énergétique des logements et le cumul d'un emploi et d'une retraite, y compris pour les agents publics. À l'international, Radomir Saičić, candidat de la Liste étudiante, a remporté la présidentielle serbe et Catherine Pollard assurera l'intérim à la tête de l'ONU à partir du 1er janvier.",
+ "chiffres": [
+  {
+   "valeur": "10 mai - 4 juin",
+   "libelle": "période d'inscription 2027 au concours de secrétaire administratif affichée par la Ville de Paris"
+  },
+  {
+   "valeur": "1,7",
+   "libelle": "nouveau coefficient de conversion de l'électricité dans le DPE au 1er janvier 2027, contre 1,9 en 2026"
+  },
+  {
+   "valeur": "300 000",
+   "libelle": "logements qui pourraient quitter les classes F et G en France par le seul effet du nouveau calcul, selon le ministère"
+  },
+  {
+   "valeur": "7 000 €",
+   "libelle": "revenus annuels au-delà desquels la pension est réduite en 2027, entre l'âge légal et 67 ans, pour les nouveaux retraités"
+  },
+  {
+   "valeur": "2 mois",
+   "libelle": "durée de l'intérim de Catherine Pollard à la tête de l'ONU"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Fonction publique",
+   "titre": "Concours de secrétaire administratif de la Ville de Paris : inscriptions annoncées du 10 mai au 4 juin 2027",
+   "resume": "Le calendrier des recrutements de la Ville de Paris, publié à l'automne 2026, prévoit une session 2027 du concours de cadre administratif intermédiaire, c'est-à-dire de secrétaire administratif. Les inscriptions sont annoncées du 10 mai au 4 juin 2027. Le document situe les épreuves la semaine du 13 septembre 2027. Pour la session 2026, les inscriptions s'étaient déroulées du 1er au 26 juin et les épreuves étaient prévues la semaine du 5 octobre. Les informations détaillées sur la session 2027 sont encore indiquées « à venir ». Ces dates restent donc à confirmer par les documents officiels d'ouverture du concours.",
+   "enjeu": "Un candidat doit suivre la page officielle des concours et ne pas attendre octobre pour être prêt : les dates affichées sont plus précoces qu'en 2026. À l'oral, savoir expliquer les principes du concours, notamment l'égal accès aux emplois publics, est un attendu de base.",
+   "sources": [
+    {
+     "nom": "Ville de Paris, calendrier des recrutements et inscriptions",
+     "url": "https://www.paris.fr/pages/les-concours-de-la-ville-25"
+    },
+    {
+     "nom": "Ville de Paris, calendrier des recrutements (PDF), septembre 2026, version mise en ligne en octobre 2026",
+     "url": "https://cdn.paris.fr/paris/2026/10/05/calendrier-des-recrutements-ville-de-paris-septembre-2026-v2-2gJv.pdf"
+    },
+    {
+     "nom": "Ville de Paris, page du recrutement des secrétaires administratifs, session 2026",
+     "url": "https://www.paris.fr/pages/la-ville-de-paris-recrute-des-secretaires-administratif-ves-19505"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le concours est la voie de droit commun pour entrer dans la fonction publique ou y changer de corps. Il met en œuvre l'égal accès aux emplois publics, affirmé par l'article 6 de la Déclaration des droits de l'homme et du citoyen de 1789. Le concours externe s'adresse aux titulaires d'un diplôme ; le concours interne est ouvert aux agents publics qui justifient d'une ancienneté. À Paris, les agents relèvent d'un statut particulier, celui des administrations parisiennes, qui adapte les règles de la fonction publique territoriale. Le corps des secrétaires administratifs appartient à la catégorie B.",
+    "acteurs": [
+     "Direction des ressources humaines de la Ville : organise les recrutements et publie le calendrier",
+     "Maire de Paris : autorité de recrutement et de nomination des agents de la Ville",
+     "Jury : apprécie souverainement les mérites des candidats, dans le respect de l'égalité",
+     "Encadrant de proximité : informe les agents et facilite leur préparation selon les nécessités de service"
+    ],
+    "notions": [
+     {
+      "terme": "Concours interne",
+      "def": "Voie d'accès réservée aux agents publics qui remplissent des conditions d'ancienneté de services. Elle favorise la promotion et la mobilité."
+     },
+     {
+      "terme": "Égal accès aux emplois publics",
+      "def": "Principe selon lequel les candidats ne peuvent être distingués que par leurs capacités, leurs vertus et leurs talents."
+     },
+     {
+      "terme": "Liste d'aptitude et liste de classement",
+      "def": "Dans la territoriale de droit commun, le lauréat est inscrit sur une liste d'aptitude et doit trouver un poste. Une liste de classement par ordre de mérite ordonne, elle, les nominations sur les postes offerts."
+     }
+    ],
+    "analyse": "Un cadre intermédiaire doit concilier le droit à la formation des agents et la continuité du service. Plusieurs agents d'une même équipe peuvent préparer un concours à la même période, ce qui suppose d'anticiper les plannings. L'information doit être donnée à tous de la même façon pour éviter tout sentiment de favoritisme. L'encadrant renvoie aux documents officiels et ne garantit jamais une date ou une condition non confirmée.",
+    "situation": {
+     "cas": "Secrétaire administratif, vous encadrez huit agents en mairie d'arrondissement. Trois d'entre eux souhaitent préparer un concours et demandent des absences pour formation à la même période. Que faites-vous ?",
+     "demarche": [
+      "Recevoir chaque agent pour connaître son projet, le concours visé et les dates souhaitées",
+      "Vérifier auprès du service des ressources humaines les droits à formation et les dates officielles",
+      "Établir un planning qui garantit l'accueil du public et répartit équitablement les absences",
+      "Soumettre l'organisation au chef de service, puis motiver toute demande reportée",
+      "Suivre la charge de travail de l'équipe et ajuster le planning si nécessaire"
+     ]
+    },
+    "questions": [
+     "Pourquoi recrute-t-on par concours dans la fonction publique ?",
+     "Comment un encadrant peut-il soutenir la promotion de ses agents sans désorganiser le service ?",
+     "Quelles sont les missions d'un secrétaire administratif à la Ville de Paris ?"
+    ],
+    "themes": [
+     "T05",
+     "T13",
+     "T15"
+    ]
+   }
+  },
+  {
+   "theme": "Logement et urbanisme",
+   "titre": "Diagnostic de performance énergétique : le mode de calcul change le 1er janvier 2027",
+   "resume": "Un arrêté du 19 août 2026 modifie le calcul du diagnostic de performance énergétique (DPE) à partir du 1er janvier 2027. Le coefficient de conversion de l'électricité passe de 1,9 à 1,7, ce qui améliore le résultat de certains logements chauffés à l'électricité. Selon le ministère, environ 300 000 logements pourraient ainsi quitter les classes F et G en France, sans travaux. Aucun logement ne verra son étiquette se dégrader du fait de ce changement. Les diagnostics réalisés jusqu'au 31 décembre 2026 restent valables ; une attestation mise à jour peut être obtenue gratuitement sur le site de l'Agence de la transition écologique (ADEME). Les sources consultées ne donnent pas d'estimation officielle propre à Paris.",
+   "enjeu": "Le DPE détermine le droit de louer un logement : les biens les moins performants sont progressivement exclus de la location. Il faut savoir distinguer un changement d'étiquette dû au calcul d'une vraie rénovation, qui seule réduit la consommation et améliore le confort.",
+   "sources": [
+    {
+     "nom": "Ministère de la Transition écologique, communiqué, août 2026",
+     "url": "https://www.ecologie.gouv.fr/presse/dpe-audits-energetiques-publication-larrete-abaissant-facteur-conversion-lelectricite-17-1er"
+    },
+    {
+     "nom": "Légifrance, arrêté du 19 août 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054747079"
+    },
+    {
+     "nom": "Service-public.gouv.fr, nouveau calcul du DPE",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446?lang=en"
+    },
+    {
+     "nom": "MoneyVox, 2026",
+     "url": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-pourquoi-300-000-logements-vont-sortir-du-statut-de-passoire-energetique-en-2027"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Fonction publique",
+   "titre": "Cumul emploi-retraite : de nouvelles règles pour les agents qui partent à compter du 1er janvier 2027",
+   "resume": "Deux décrets du 2 novembre 2026, n° 2026-1016 et n° 2026-1017, appliquent la réforme du cumul emploi-retraite issue de la loi de financement de la sécurité sociale pour 2026. Les nouvelles règles visent les personnes dont la première pension prend effet à partir du 1er janvier 2027. Avant l'âge légal, les revenus d'activité sont déduits de la pension, dans la limite d'un tiers de celle-ci selon l'UNSA. Entre l'âge légal et 67 ans, la pension est réduite de la moitié des revenus qui dépassent 7 000 euros par an en 2027. À partir de 67 ans, le cumul est intégral. Les personnes déjà retraitées avant cette date restent soumises aux anciennes règles, et les fonctionnaires territoriaux sont concernés par la réforme.",
+   "enjeu": "Les services qui font appel à des retraités pour des renforts ou des remplacements doivent anticiper l'effet de cette réforme. L'encadrant ne calcule pas les droits de l'agent : il signale le changement et l'oriente vers les ressources humaines et la caisse de retraite.",
+   "sources": [
+    {
+     "nom": "Légifrance, décret n° 2026-1016 du 2 novembre 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055047286"
+    },
+    {
+     "nom": "Légifrance, décret n° 2026-1017 du 2 novembre 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055047344"
+    },
+    {
+     "nom": "UNSA Retraités, novembre 2026",
+     "url": "https://retraites.unsa.org/cumul-emploi-retraite-a-partir-du-1er-janvier-2027-les-decrets-d-application"
+    },
+    {
+     "nom": "Centre de gestion de la Charente-Maritime, novembre 2026",
+     "url": "https://www.cdg17.fr/actualites/cumul-emploi-retraite-deux-decrets-precisent-les-nouvelles-regles-applicables-a-compter-du-1er-janvier-2027/"
+    }
+   ],
+   "fiche_enc": "ztM52spcScuYFdOaV0WqHmvGWXhDWS8Ds1ldqPkFS66JHByJE0NY9GRwMx+j7nAeqDqOInvH8LF5lJrmeX1aVgSX+KrmwZm17iCYkOwB2qwwNltJz8XOsFeP1OS7HftXI6NLD3Zes5k9F8HM8AquiTtGNyDYPb/+RS0RGd91igLcTxEK0MszPOFBESX1ymMjh1YMgf0tK6ijqXZNDZgOJ4tZ8/ec2NCfxQpprm72L4H9c7Z/mlYmqtNVgIkoaCFpdT6SEzHSPGzKShvFqJ8O+B0GHKvHTdhW9yEGLz4HvBkZ7O6m8oWVvSPob5eNzQRm9rauYoWY2Xd5QLRj+jCotL6wMVz4OWp94eKwUHuyQuUb2Q1jFN6lLN2by5azpovdenF/OPf/EjUFZMu3lQ8ov2bdrp796i5ZztUo/EB/o+0RjZ4db6bbwKXNBL+uvgt5OsXpkyEPwLWgZlOX8/XHZqbasG+nPSWy9cbiYT6Ds1bOgESI6SsxX0P5O3hJTCojfAEpOwuawFC6BfbpkmsFszqJkCN+BofLVvmujW52aJ4nxRdVC1hllqSwh2cyj9A1RLEMOTzzNzQWjdHOxJE6t2PHHMITz/uBepH+5Z5ess92Yad5V+gHkzZXohOaLdc9IAUjIEJeF5ybCUBjq+YDgGKk2BBLIsHTCTAYSv36dsrF7Xp25/E6ypgB9OQen88HV36e4L2SZp75mGZbw9TGAr+r4WaWRtG+Clt3ifCqYRxpQ63H/DDIZLoCUoL2LPUZjuqq5eHiWpACLZ8/0xq6zZ9YxQKLH10JQjSyaK7vHmNiIb+trwnU+bH3XKyJ+h8RDMpZibMXiXcaG0pmDpj3RoESkFRUedV4IuQA3OauVl/8H7rj2Miw8mkHx0zuRCYZJhiJdlIAIvvOXZTetd+hFtgZnsVFDDyMYjd2+Ud9GV6b4X1u2p7nGQPPV3wozaLMAa0o5ftnr27JmFBMiNMN+jRh1j5BOsWpHemMIazpSDaLblOCA+0OBVNK4384LhvrBs050r3ZfmVrW0I97wAGkXWsl72sl7o+hVonm+IPNsyA3e6f9Y91YL7ZYYrxjKeddebAZk+PSD322JA6yQoNpEuoHjdNKXVvflFYovIswM+QzTn0IgGyhwpdkhp/+SrN1fUr9CerdnIuBnVH4KDcLB2Wpbcwpam3GsK+UMlXVZ5ItdHYFinzgAMKM1RBo1MN93oGcKa5ECExjIHiwWeK3oReNx/Xz7g9p3+KkeUGTgE3akt/knwZm7uT5eBQr12N9YDsjjdxXH7609OgOP5VA+x8YXwatgFoqyD6CUeXroyVmMtZ7kwChOQYOiR30/hP2iSl+cGvR+IMqueDxG8xBvgooMTekVnxcGcZQa8Qyjas+lJfYbUB3TzdeqDMF7AsFw2Rramm5OGXcIZCv+2AL5UWQZBI4bub2pminHsIbc3YfQIo5YtW/7MyhwN0g7jYdHOvyTG9BIpQyLKWyZkJ/RLLhmjvkRj//NJGiEIt193XryJ5cbFOW53EhsezNLN0I/ZxQ8sjZrE59gJGHFtXereWY1KF+lzIJ3C6vHY+bUkWAVmDj7Q8+lhIQo766qsInxHjOpoPXmYQkdD9GScEVBFWHy8JEZy7hAjOKXOizdm7nl8ILxad7uYHDZUd+IcjmN8+n0/pBAsU1V2rEImAEFgzFqDjuOQfF5oX8vW/opkqsc8U7yuWfq33qYiujizuDaNBEBQ8SNDyf65P1T/VeRsTWMvD7noM3TUx2wewiF/uIApP0CmrZLMfh4MyQgC58qJTdVD1MAj3T2FR+CONwnK/5jEFiXEvccz30jMOpXLIn3etfzDl5ugUmgoZCDeap91xsQFBTw/ViWVpV4RZH5i6osnSPHJ+uOY+c0P0wT33WMJt5zH1iH1HSUBV52QkWFuskQuh0fDD4WSGNB3Rsu1ZQ0u4rf6dZI539Z+03sAWgETcMpXjtm2hqG7gTYSf6LoQVVGRb3nl1wWHedQh2wWnBTJGNU1FW1D/OhNH9KBpnoqTKmYEZqK6ci+CEHYKPLOCpUIJ+ZDAnPU0pIrJfxogAsftbm3QWcAQCge8Vqxw4RojARVKXGRc+XbKdntDDYyQrkNfFmtawEdFjiPC56ABGh3CAI+2k4CsbC0RoK/zMWVvQTj8pZiPS6ncLMmEDzUYuG5nuLI4QDUiHlknUpkf6YrarSg61sQnVI8Png1pytWxkzyvnKKcKbVfuykFQQRN6W8t5BY20q/O5WzfofOcIDt8GJd3gHxmdo3m3WL1BeSrOSCOV1g2nmwnE1UQmtZzZ6MEC6a53EG4xzHAuvcZDc5Wm7a+U/0jyboJS8MMX+58tz++MxegqlCg+KxUdUrwaX+ldlB+Arw31/VaZyt6Hz/lyF5hYeSch/UZa24WYDrNPyJRBw5T4kdE/9KPujpStVbyXx6UNT4CIZM55RmG4p3BF8EW7vze2TbNozc3KWwQyA8iN/ZKaEU+zWG7OWaiyal0hw/2wOXRrkrlnGy1d1mJ/TiuHby5e+dTfkW2zdSfMnz/LJWD2tZG6c6AdDQAbV+8FXCEcYaD2rP1pKR/LJwOhOvTaY0xZu1iggdttQM7/iAsMabw3VgpTu84a1Xt2no+TCY1JB8dQ3igt6Mu2xx8x1C9/Q0oGoGgq7rGC7n5p3nRMHMotmTPQeLAMWKfnamX+KbVQNVwvYXlR/dPtUIMTcr/Y6t/HCE8GrQWHkwiZDhVUJmr3gGRTjdvB3a252ehRTnKi19tw6PI3KXKx5/Hxfq/XQ5es6tv6OvzA7exx0Mehu/5hlfs7T0anl+CUcqVwXuvnqaujGUxijZFDqyOEV8eShUg9KqbfHs9VfcFRtA7IlhW9zV3jSJH9l4V7Q/be9g+04PGxsBL7XPz2KNHPQfREAlzrprkZhsvIKf9il0ATrOaRB8QJq+YWYojuWwTHVByj4X8mtEKVKfEevUefHXplMvUNa2XAk7uUbh9BdKc/FO1A2Tgksc+/44hsnNPMGTceDy5ViEvhcU1RXiheWDhn21RQNL8n0RT/2IRcgtU9zK0tB5Nqhz4d0mgeaawlajvP5YKiLCGpBR0w1+2wP2/ErLsDxBoM+W5jokYAgb+s0t5nZ+OYHj+ac6WFwlkNtOinvFYw70XoDrOC2fSzlEgLt7R5sB5LsOl5CSn5UB2HGtEGmFEhmHSv5Wkd8XFIpYVZXVLqMnsYCWFZyF4aWqHYrGk9N9ahbz9uZtbmxS8MWlyuod1xZR21AyCDKR5u4ictrlIOSYY8qDpcLcZPOi/SnH4HU2vl6enTkE6vbjAZGUdO6evykmGbaBHz5WP7MXpr4frB66gw4/mhxpGbwhDLCDoLx7itnJ+FJQHU2YVhD8r2eQ699D4mbGsNy42AqQxm4nkAILZEha5QGFAcSgfxgCLvDU2qVc7ZyQTDcVYd0mo+rPumOzD3kRfg6lsGFaSg/WNGcfYsBGvqvK1ZKdVHIEEu0eNxo7BJWXwTdaBOpkg0m2yAr0Fo25SodNe97ruNfF5yZXCUxsSWHxxd8WO/OnRRj/CuWu4ITSscEwlFtLBuG6AerjQjnGfH129e6YMzlAFCOUt6LXYY7oC6adiKg03otyG6bO7R8vYSTafXsJqykBAvX/v8q813GYuuAn8ZbAI7h9L6Lrj4aq+Pcpi7YaSujX3VTsk0poH0c4mFHGZs2TaHbN+hokPXcP7SjuSgLjlVX0="
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Serbie : Radomir Saičić, candidat de la Liste étudiante, remporte la présidentielle dès le premier tour",
+   "resume": "Radomir Saičić, candidat de la Liste étudiante, a remporté l'élection présidentielle anticipée du dimanche 27 décembre 2026 en Serbie. Des résultats préliminaires lui attribuent environ 84 % à 87 % des voix, selon l'état du dépouillement. La participation a été faible : elle est estimée à environ un tiers des électeurs. Le scrutin fait suite à la démission d'Aleksandar Vučić, annoncée le 27 septembre pour briguer le poste de Premier ministre. Son camp avait perdu les législatives anticipées du 25 octobre face à la Liste étudiante. Le vote s'est tenu après une série d'explosions encore inexpliquées dans une usine d'armement, qui a fait 20 morts.",
+   "enjeu": "La Serbie est candidate à l'Union européenne et occupe une place centrale dans les Balkans. Pour l'oral, il faut retenir l'alternance politique issue d'un mouvement étudiant, tout en mentionnant la faible participation et le caractère provisoire des résultats.",
+   "sources": [
+    {
+     "nom": "France 24, 27 décembre 2026",
+     "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+    },
+    {
+     "nom": "Ouest-France, 27 décembre 2026",
+     "url": "https://www.ouest-france.fr/europe/serbie/en-serbie-radomir-saicic-le-candidat-des-etudiants-remporte-lelection-presidentielle-anticipee-marquee-par-une-participation-tres-faible-0485f6d2-0239-11f2-a58a-82dd8596aa49"
+    },
+    {
+     "nom": "L'essentiel, décembre 2026",
+     "url": "https://lessentiel.lu/fr/story/serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-103692415"
+    },
+    {
+     "nom": "France 24, 25 octobre 2026",
+     "url": "https://www.france24.com/fr/europe/20261025-serbie-aleksandar-vucic-conc%C3%A8de-sa-d%C3%A9faite-aux-l%C3%A9gislatives-anticip%C3%A9es"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "ONU : Catherine Pollard nommée secrétaire générale par intérim à partir du 1er janvier 2027",
+   "resume": "L'Assemblée générale des Nations unies a nommé par acclamation, le 23 décembre 2026, Catherine Pollard secrétaire générale par intérim. Elle suit la recommandation adoptée le 21 décembre par le Conseil de sécurité dans sa résolution 2846. L'intérim durera deux mois, du 1er janvier au 28 février 2027. Le mandat d'António Guterres s'achève le 31 décembre, sans que les membres du Conseil se soient accordés sur son successeur. Catherine Pollard, originaire du Guyana, travaille aux Nations unies depuis 1989 et sera la première femme à diriger l'Organisation. Le Conseil a précisé qu'elle ne pourrait pas être retenue pour le mandat suivant.",
+   "enjeu": "Ce dossier illustre le fonctionnement de l'ONU : le Conseil de sécurité recommande, l'Assemblée générale nomme. Il montre aussi le poids des cinq membres permanents, dont la France, et l'utilité d'un intérim pour assurer la continuité d'une institution.",
+   "sources": [
+    {
+     "nom": "ONU Info, 23 décembre 2026",
+     "url": "https://news.un.org/fr/story/2026/12/1160062"
+    },
+    {
+     "nom": "Nations unies, communiqué de l'Assemblée générale, décembre 2026",
+     "url": "https://press.un.org/fr/2026/ag12821.doc.htm"
+    },
+    {
+     "nom": "Vie-publique.fr, décembre 2026",
+     "url": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim"
+    },
+    {
+     "nom": "RTS, décembre 2026",
+     "url": "https://www.rts.ch/info/monde/2026/article/onu-catherine-pollard-nommee-secretaire-generale-par-interim-29458252.html"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif en mairie d'arrondissement, vous devez informer votre équipe de plusieurs changements de réglementation qui s'appliquent le 1er janvier, alors que la moitié des agents est en congé. Comment vous assurez-vous que les usagers recevront une information exacte dès la réouverture ?",
+ "genere": "2026-12-28T06:57:36+01:00"
+}
