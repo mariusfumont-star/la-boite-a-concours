@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-28",
+ "titre": "Contribution CPEB hors outre-mer, certificats de décès dématérialisés, méga-décret de simplification et RSA indexé",
+ "chapo": "La loi de finances 2027 crée pour un an une contribution des collectivités au redressement des comptes publics, qui épargne l'outre-mer et les régions. Au 1er janvier 2027, toutes les communes doivent s'abonner au téléservice des certificats de décès. Deux rappels de fond complètent la journée : la simplification des normes locales et l'indexation du RSA, que les départements financent.",
+ "chiffres": [
+  {
+   "valeur": "2,4 Md€",
+   "libelle": "prélèvement attendu en 2027 au titre de la CPEB, selon Maire-info"
+  },
+  {
+   "valeur": "11,404 %",
+   "libelle": "nouveau taux de remboursement du FCTVA, au lieu de 16,404 %, pour les dépenses concernées"
+  },
+  {
+   "valeur": "5 700",
+   "libelle": "communes déjà abonnées au téléservice CertDC avant l'obligation du 1er janvier 2027"
+  },
+  {
+   "valeur": "30",
+   "libelle": "mesures du deuxième méga-décret de simplification pour les collectivités (28 juillet 2026)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Finances locales",
+   "titre": "CPEB : un prélèvement d'un an sur les collectivités, avec l'outre-mer et les régions épargnés",
+   "resume": "La loi de finances pour 2027, adoptée définitivement après le recours à l'article 49.3, crée la contribution CPEB à la charge des collectivités. Elle remplace le Dilico, le dispositif de lissage des recettes des collectivités. Maire-info l'évalue à environ 2,4 milliards d'euros en 2027 et indique qu'elle concerne 26 % des communes, 60 % des départements et la quasi-totalité des intercommunalités, hors outre-mer. Selon l'analyse de Landot avocats, les taux vont de 0,5 % à 2 % pour le bloc communal et de 0 % à 2 % pour les départements, et les régions en sont exonérées. Environ 90 % du produit doit être restitué en 2028, le reste alimentant la péréquation, c'est-à-dire la solidarité financière entre collectivités. Le texte n'était pas encore promulgué à la date de ces analyses et les numéros d'articles peuvent changer.",
+   "enjeu": "Pour la note ou les questions de finances locales, retenez qu'une contribution des collectivités à l'effort national est un mécanisme distinct d'une baisse de dotation. Elle est temporaire, plafonnée par un seuil et en partie restituée. Pour l'oral, sachez dire pourquoi une commune de Guadeloupe n'est pas concernée et ce que cela signifie pour la préparation de son budget 2027.",
+   "sources": [
+    {
+     "nom": "Maire-info, 18 décembre 2026",
+     "url": "https://www.maire-info.com/article.php?id=31411"
+    },
+    {
+     "nom": "Landot avocats, 22 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/22/projet-de-loi-de-finances-definitivement-adopte-pour-2027-survol-des-principales-dispositions-pour-les-collectivitesarticle-et-video/"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Chaque année, la loi de finances fixe les relations financières entre l'État et les collectivités : dotations, fiscalité transférée et prélèvements. Le Dilico, dispositif de lissage des recettes mis en place pour 2025-2026, est remplacé en 2027 par la CPEB. Cette contribution est limitée à 2027, avec restitution prévue en 2028 pour l'essentiel. Le texte de la loi de finances 2027 était encore en cours de promulgation et soumis à des saisines au Conseil constitutionnel selon les synthèses précédentes.",
+    "acteurs": [
+     "Parlement : vote la loi de finances, ici après recours à l'article 49.3",
+     "Gouvernement : fixe l'effort demandé aux collectivités",
+     "Comité des finances locales : instance qui évalue l'effort demandé aux collectivités",
+     "Communes, intercommunalités et départements : redevables de la contribution selon des seuils",
+     "Régions : exonérées de la CPEB selon Landot avocats"
+    ],
+    "notions": [
+     {
+      "terme": "Péréquation",
+      "def": "Mécanisme de redistribution qui réduit les écarts de ressources entre collectivités, par exemple via des fonds alimentés par un prélèvement."
+     },
+     {
+      "terme": "Loi de finances",
+      "def": "Loi qui prévoit et autorise chaque année les recettes et les dépenses de l'État, et qui fixe aussi les règles financières applicables aux collectivités."
+     },
+     {
+      "terme": "Dotation globale de fonctionnement (DGF)",
+      "def": "Principal concours financier de l'État aux collectivités, versé chaque année selon des critères de population et de ressources."
+     }
+    ],
+    "analyse": "La CPEB réduit les marges de manœuvre des collectivités concernées, car le prélèvement s'impute sur leurs recettes avant la restitution annoncée pour 2028. Les services financiers doivent donc intégrer une recette incertaine dans les prévisions pluriannuelles. Pour les collectivités d'outre-mer, l'absence de prélèvement ne dispense pas de prudence, car d'autres mesures de la loi de finances, comme la baisse du taux du FCTVA, les concernent. Les usagers peuvent en ressentir les effets si les investissements sont reportés.",
+    "situation": {
+     "cas": "Rédacteur au service des finances d'une commune de Guadeloupe, le directeur général des services vous demande une note sur l'incidence de la CPEB pour le budget 2027.",
+     "demarche": [
+      "Relire la loi de finances publiée et les analyses de l'association des maires pour confirmer si la commune est concernée",
+      "Vérifier l'impact de la baisse du taux du FCTVA sur le plan d'investissement 2027",
+      "Simuler deux scénarios de recettes, avec et sans mesure nouvelle",
+      "Rédiger une note de deux pages avec une recommandation chiffrée pour le débat d'orientation budgétaire"
+     ]
+    },
+    "questions": [
+     "Quelle différence faites-vous entre une baisse de dotation et une contribution restituée l'année suivante ?",
+     "Pourquoi les collectivités d'outre-mer peuvent-elles être traitées différemment dans une loi de finances ?",
+     "Comment une commune prépare-t-elle son budget quand une recette est incertaine ?"
+    ],
+    "themes": [
+     "T05",
+     "T06"
+    ]
+   }
+  },
+  {
+   "theme": "Droit civil",
+   "titre": "Certificats de décès : toutes les communes doivent s'abonner au téléservice CertDC au 1er janvier 2027",
+   "resume": "À compter du 1er janvier 2027, toutes les communes doivent s'abonner au téléservice CertDC, mis en place par l'État, pour recevoir le volet administratif du certificat de décès par voie dématérialisée. Selon Maire-info, environ 5 700 communes y étaient déjà abonnées, le service étant gratuit depuis mai 2021. L'obligation découle du décret n° 2026-697 du 28 juillet 2026. Deux nouveaux modèles de certificat s'appliquent aussi dès le 1er janvier 2027, dont un pour les décès infantiles. L'agence régionale de santé des Hauts-de-France précise que la commune ne conserve que la fiche administrative détachable et que les agents ont besoin d'un compte ProConnect avec double authentification.",
+   "enjeu": "L'état civil et les opérations funéraires relèvent du maire, qui agit alors comme officier d'état civil sous l'autorité de l'État. Retenez que la dématérialisation est une obligation de service et qu'elle repose sur la protection des données de santé. Pour l'oral, soyez capable d'expliquer l'organisation d'un service d'état civil.",
+   "sources": [
+    {
+     "nom": "Maire-info, 24 septembre 2026",
+     "url": "https://www.maire-info.com/droit-funeraire/toutes-les-communes-doivent-sabonner-au-teleservice-transmission-certificats-deces-avant-1er-janvier-2027-article-31108"
+    },
+    {
+     "nom": "ARS Hauts-de-France, consulté le 28 décembre 2026",
+     "url": "https://www.hauts-de-france.ars.sante.fr/certificats-de-deces-de-nouvelles-obligations-pour-les-communes-compter-du-1er-janvier-2027"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Collectivités territoriales",
+   "titre": "Rappel : les méga-décrets de simplification des normes applicables aux collectivités",
+   "resume": "Le deuxième méga-décret de simplification pour les collectivités territoriales a été publié le 28 juillet 2026 et contient 30 nouvelles mesures, selon le site info.gouv.fr. Il touche l'urbanisme, l'environnement, la sécurité et le fonctionnement des collectivités. Parmi les exemples cités figurent les convocations électroniques, la gestion des EHPAD facilitée et la sécurisation juridique de certaines aides économiques et garanties d'emprunt accordées par les collectivités. Le texte s'inscrit dans une série de décrets de simplification commencée en 2026.",
+   "enjeu": "Pour la note sur les missions, compétences et moyens d'action des collectivités, retenez que le pouvoir réglementaire peut alléger les normes sans changer la loi. Les questions d'organisation, comme la convocation électronique des élus, relèvent du fonctionnement des assemblées locales.",
+   "sources": [
+    {
+     "nom": "info.gouv.fr, article du 29 juillet 2026",
+     "url": "https://www.info.gouv.fr/actualite/un-nouveau-mega-decret-pour-simplifier-l-action-des-collectivites-locales"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Action sanitaire et sociale",
+   "titre": "RSA : l'indexation sur l'inflation maintenue pour 2027, sous réserve du vote du Parlement",
+   "resume": "Le site Tout sur mes finances indique, dans un article du 28 août 2026, que le RSA et l'Aspa ne seront pas gelés en 2027 et seront indexés sur l'inflation hors tabac, d'après l'indice des prix de fin février. Le montant actuel du RSA pour une personne seule est de 651,69 euros par mois et celui de l'Aspa de 1 043,59 euros. L'article précise que la ministre a annoncé le maintien de l'indexation dans le projet de loi de financement de la Sécurité sociale pour 2027, sous réserve de l'adoption par le Parlement. Aucun taux de revalorisation n'est donné. Maire-info rappelle par ailleurs que le point d'indice de la fonction publique reste gelé.",
+   "enjeu": "Pour une note sur l'action sociale du département, retenez que le RSA est une prestation de solidarité dont le versement relève des départements, tandis que son barème est fixé au niveau national. L'indexation joue donc sur les dépenses sociales des collectivités.",
+   "sources": [
+    {
+     "nom": "Tout sur mes finances, 28 août 2026",
+     "url": "https://www.toutsurmesfinances.com/actualites/a/rsa-aspa-pas-de-gel-en-2027-les-montants-seront-revalorises"
+    },
+    {
+     "nom": "Maire-info, 18 décembre 2026",
+     "url": "https://www.maire-info.com/article.php?id=31411"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Rédacteur au service des finances d'une commune de Guadeloupe, votre directeur général des services vous demande une courte note sur les effets de la loi de finances 2027 pour le budget communal : que lui répondez-vous et comment en tenez-vous compte dans le débat d'orientation budgétaire ?",
+ "genere": "2026-12-28T07:21:11+01:00"
+}
