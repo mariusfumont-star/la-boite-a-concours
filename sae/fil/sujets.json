@@ -1,6 +1,534 @@
 {
-  "derniere_veille": "2026-12-27",
+  "derniere_veille": "2026-12-28",
   "sujets": [
+    {
+      "id": "barrot-israel-palestine-gaza",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Jean-Noël Barrot à Jérusalem, Ramallah et Gaza",
+      "resume": "Le 20 décembre 2026, Jean-Noël Barrot rencontre à Jérusalem son homologue israélien Yaïr Lapid. Il demande le retrait des forces israéliennes du sud du Liban et condamne la « progression effrénée de la colonisation » en Cisjordanie ainsi que les actes de colons extrémistes. Yaïr Lapid qualifie d'erreur la reconnaissance de l'État de Palestine par la France. Le ministre voit ensuite à Ramallah Hussein al-Sheikh, vice-président palestinien, notamment sur les élections, reportées à septembre 2027. Le 21 décembre, il entre brièvement à Gaza par Kerem Shalom avec un convoi de sept camions de tentes fournies par la France. Selon La Libre, il est le premier ministre des affaires étrangères à y entrer depuis le début de la guerre ; Médecins du monde juge l'aide insuffisante. Le 23 décembre, sur France Inter, il annonce avoir facilité la sortie de Gaza de 43 Palestiniens ayant des liens avec la France, dont 16 mineurs et un journaliste de Radio France. Des responsables israéliens affirment qu'il est resté à l'intérieur du point de passage ; un responsable de Médecins sans frontières critique un « effet d'annonce ». Il demande que journalistes et diplomates puissent accéder au territoire.",
+      "statut": "En cours",
+      "maj": "2026-12-28",
+      "enjeu": "Une visite ministérielle combine dialogue bilatéral, rappel de positions de principe et action humanitaire. À l'oral, savoir exposer les positions de chaque partie et celle de la France sans les confondre. Les 43 personnes sont décrites comme des Palestiniens liés à la France, non comme des ressortissants français ; les critères de sélection ne sont pas précisés. Attribuer chaque version à son auteur.",
+      "carte": {
+        "centre": "Visite de Barrot",
+        "branches": [
+          {
+            "t": "Jérusalem (20 déc.)",
+            "f": [
+              "Entretien avec Yaïr Lapid",
+              "Demande de retrait israélien du sud du Liban",
+              "Condamnation de la colonisation et des violences de colons",
+              "Lapid : la reconnaissance de la Palestine par la France est une erreur"
+            ]
+          },
+          {
+            "t": "Ramallah (20 déc.)",
+            "f": [
+              "Entretien avec Hussein al-Sheikh",
+              "Élections : législatives du 28 nov. reportées à septembre 2027"
+            ]
+          },
+          {
+            "t": "Gaza (21 déc.)",
+            "f": [
+              "Entrée par Kerem Shalom",
+              "Convoi de sept camions de tentes françaises",
+              "Premier ministre des affaires étrangères à y entrer, selon La Libre",
+              "Médecins du monde : aide insuffisante"
+            ]
+          },
+          {
+            "t": "Sorties de Gaza (23 déc.)",
+            "f": [
+              "France Inter : 43 Palestiniens liés à la France sortis de Gaza",
+              "Dont 16 mineurs et un journaliste de Radio France",
+              "90 tonnes d'aide française et ambulances annoncées (franceinfo)",
+              "Version israélienne : ministre resté dans le point de passage",
+              "MSF : « effet d'annonce »",
+              "Journalistes et diplomates : accès demandé, pas encore possible"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-20",
+          "t": "Jean-Noël Barrot rencontre Yaïr Lapid à Jérusalem, puis Hussein al-Sheikh à Ramallah.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Jean-Noël Barrot entre brièvement à Gaza avec un convoi de sept camions d'aide.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "Jean-Noël Barrot annonce la sortie de Gaza de 43 Palestiniens ayant des liens avec la France, dont 16 mineurs.",
+          "v": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "concentrations-lignes-directrices",
+      "rubrique": "Union européenne",
+      "titre": "Concurrence : lignes directrices sur les concentrations",
+      "resume": "Le 7 décembre 2026, la Commission européenne adopte de nouvelles lignes directrices sur le contrôle des concentrations. Elles s'appliquent aux opérations notifiées à partir du 1er janvier 2027 et remplacent les textes de 2004 et de 2008. Elles prennent davantage en compte croissance, innovation et résilience. Un « bouclier pour l'innovation » vise certaines opérations portant sur des projets de recherche ou de jeunes entreprises innovantes sans problème de concurrence. Le texte traite aussi des acquisitions prédatrices. La consultation publique, close le 26 juin, a reçu plus de 200 réponses ; la Commission conserve son pouvoir d'interdire les opérations nuisibles.",
+      "statut": "À venir",
+      "maj": "2026-12-28",
+      "enjeu": "Relie marché intérieur, compétitivité et souveraineté économique. Les lignes directrices exposent la méthode de la Commission sans modifier le règlement. La concurrence nécessaire au marché intérieur est une compétence exclusive de l'Union.",
+      "carte": {
+        "centre": "Concentrations",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "7 déc. 2026 : adoption",
+              "Application aux notifications dès le 1er janv. 2027",
+              "Remplacent les textes de 2004 et 2008"
+            ]
+          },
+          {
+            "t": "Contenu",
+            "f": [
+              "Prise en compte de la croissance, de l'innovation et de la résilience",
+              "« Bouclier pour l'innovation »",
+              "Acquisitions prédatrices traitées"
+            ]
+          },
+          {
+            "t": "Cadre",
+            "f": [
+              "Consultation close le 26 juin : plus de 200 réponses",
+              "Pouvoir d'interdiction maintenu",
+              "Règlement inchangé"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-07",
+          "t": "La Commission adopte de nouvelles lignes directrices sur le contrôle des concentrations.",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Application des lignes directrices aux opérations notifiées à partir de cette date.",
+          "v": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "elargissement-balkans",
+      "rubrique": "Union européenne",
+      "titre": "Élargissement : Balkans occidentaux",
+      "resume": "Le sommet UE-Balkans occidentaux du 25 novembre adopte une « Déclaration de Bruxelles » réaffirmant la perspective d'adhésion ; la Serbie n'y participe pas. Le 15 décembre, le Conseil des affaires générales adopte sans débat ses conclusions annuelles sur l'élargissement : progrès salués au Monténégro et en Albanie, réformes demandées à la Bosnie-Herzégovine et à la Serbie. Le même jour, le Monténégro clôt provisoirement les chapitres 9 et 14, l'Albanie les chapitres 7 et 13. Marta Kos estime que l'année à venir pourrait voir la fin des négociations avec le Monténégro et la signature d'un traité d'adhésion. L'Albanie vise 2027 pour conclure. Le 27 décembre, la Serbie élit président Radomir Saičić, candidat de la Liste étudiante, qui juge son mandat voué à l'échec sans progrès important vers l'adhésion ; le Premier ministre désigné, Dejan Šoškić, ne ferait pas de l'adhésion une priorité et souhaite un référendum, selon la presse.",
+      "statut": "En cours",
+      "maj": "2026-12-28",
+      "enjeu": "Méthode fondée sur le mérite, conditionnalité et intégration graduelle ; articuler logique géopolitique et exigence de réformes, et la nécessité d'adapter l'Union avant de nouvelles adhésions. Procédure à connaître : article 49 du traité sur l'Union européenne, unanimité à chaque étape, mérite propre de chaque candidat. Les conclusions annuelles précèdent le Conseil européen des 17 et 18 décembre.",
+      "carte": {
+        "centre": "Balkans occidentaux",
+        "branches": [
+          {
+            "t": "Sommet du 25 nov.",
+            "f": [
+              "Bruxelles, accueilli par António Costa et Ursula von der Leyen",
+              "Deuxième de l'année après Tivat (Monténégro) en juin",
+              "Nouvelle direction serbe absente"
+            ]
+          },
+          {
+            "t": "Déclaration de Bruxelles",
+            "f": [
+              "Engagement « plein et sans équivoque » envers l'adhésion",
+              "Élargissement : « investissement géostratégique »",
+              "Fonds du plan de croissance conditionnés à des progrès mesurables",
+              "Soutien au dialogue Belgrade-Pristina",
+              "Approuvée par les 27, partenaires présents alignés"
+            ]
+          },
+          {
+            "t": "Avancées",
+            "f": [
+              "Adhésion de partenaires à l'espace SEPA",
+              "Discussions sur l'itinérance au tarif national (Albanie, Monténégro, Macédoine du Nord, Kosovo)",
+              "Travaux sur le traité d'adhésion du Monténégro",
+              "Albanie : clôture de premiers chapitres"
+            ]
+          },
+          {
+            "t": "Décembre",
+            "f": [
+              "15 déc. : conclusions annuelles du Conseil, adoptées sans débat",
+              "Monténégro : chapitres 9 (services financiers) et 14 (transports) clos provisoirement",
+              "Albanie : chapitres 7 (propriété intellectuelle) et 13 (pêche) clos provisoirement",
+              "Réformes demandées : Bosnie-Herzégovine et Serbie",
+              "Albanie : fin des négociations visée en 2027"
+            ]
+          },
+          {
+            "t": "Serbie (27-28 déc.)",
+            "f": [
+              "Saičić (Liste étudiante) élu président, résultats provisoires",
+              "Président : mandat en échec sans progrès vers l'adhésion",
+              "Šoškić, Premier ministre désigné : adhésion non prioritaire, référendum (presse)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-25",
+          "t": "Sommet UE-Balkans occidentaux à Bruxelles et adoption de la Déclaration de Bruxelles.",
+          "v": "2026-11-26"
+        },
+        {
+          "d": "2026-12-15",
+          "t": "Le Conseil des affaires générales adopte ses conclusions sur l'élargissement ; le Monténégro et l'Albanie closent chacun deux chapitres.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "Radomir Saičić est donné élu président de la Serbie ; l'adhésion à l'Union est en question.",
+          "v": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "etias-lancement",
+      "rubrique": "Union européenne",
+      "titre": "ETIAS : autorisation de voyage européenne",
+      "resume": "L'ETIAS n'est pas encore en service. Selon la presse spécialisée, un document de la Commission daté du 1er décembre 2026 prévoit son lancement au deuxième trimestre 2027, sans date précise. Il s'appliquera aux voyageurs dispensés de visa de court séjour dans trente pays européens. L'autorisation coûtera 20 euros (7 euros initialement), gratuite pour les moins de 18 ans et les plus de 70 ans, valable trois ans ou jusqu'à l'expiration du passeport. Une période transitoire d'au moins six mois est prévue ; les Français munis d'un passeport français valide ne sont pas concernés.",
+      "statut": "À venir",
+      "maj": "2026-12-28",
+      "enjeu": "Les postes consulaires devront répondre à de nombreuses questions, notamment de conjoints étrangers de Français. Distinguer ETIAS, visa Schengen et système d'entrée/de sortie. Présenter le calendrier comme une prévision.",
+      "carte": {
+        "centre": "ETIAS",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "Document de la Commission du 1er déc. 2026 (presse spécialisée)",
+              "Lancement prévu au 2e trimestre 2027",
+              "Période transitoire d'au moins six mois"
+            ]
+          },
+          {
+            "t": "Conditions",
+            "f": [
+              "Voyageurs dispensés de visa, court séjour",
+              "Trente pays européens",
+              "20 €, gratuit moins de 18 ans et plus de 70 ans",
+              "Valable trois ans ou jusqu'à expiration du passeport"
+            ]
+          },
+          {
+            "t": "Pour les Français",
+            "f": [
+              "Passeport français valide : non concernés",
+              "Questions de conjoints étrangers aux consulats"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-01",
+          "t": "Un document de la Commission prévoit le lancement de l'ETIAS au deuxième trimestre 2027.",
+          "v": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "onu",
+      "rubrique": "Organisations internationales",
+      "titre": "ONU et organisations internationales",
+      "resume": "Le 23 décembre 2026, la Russie oppose son veto à un projet de résolution, coparrainé par la France, organisant la fin du Mécanisme résiduel des tribunaux pénaux (9 voix pour, 1 contre, 5 abstentions : Chine, RDC, Liberia, Pakistan, Somalie). La Russie juge que le Mécanisme a cessé d'exister faute de résolution en juin 2026 ; les neuf auteurs estiment qu'il continue tant que le Conseil n'en décide pas autrement. Un projet distinct de la RDC avait échoué le 21 décembre (3 voix pour, 1 contre, 11 abstentions). Le 23 décembre 2026, l'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027, suivant la recommandation du Conseil de sécurité (résolution 2846, 21 décembre). Son président, Khalilur Rahman, lui fait prêter serment et parle d'une mesure unique, « exceptionnelle », sans précédent. Il rappelle l'article 97 de la Charte : le Conseil recommande, l'Assemblée nomme. L'Inde juge urgente la réforme du Conseil après son échec à s'accorder sur un successeur à António Guterres. Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+      "statut": "En cours",
+      "maj": "2026-12-28",
+      "enjeu": "Nouvelle étape : la nomination par l'Assemblée. Retenez l'enchaînement recommandation puis nomination, et le poids du veto des membres permanents. Exemple actuel pour une composition sur la capacité d'adaptation du multilatéralisme. Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto. Le veto russe du 23 décembre sur le Mécanisme résiduel illustre le droit de veto : il ne supprime ni le Mécanisme ni les jugements rendus, et laisse entier le désaccord juridique. Ne pas confondre ce Mécanisme, créé par le Conseil de sécurité, avec la Cour pénale internationale, fondée sur un traité.",
+      "carte": {
+        "centre": "ONU",
+        "branches": [
+          {
+            "t": "Veto sur le Mécanisme résiduel (23 déc.)",
+            "f": [
+              "Projet de neuf États dont France, États-Unis, Royaume-Uni",
+              "9 voix pour, 1 contre (Russie), 5 abstentions",
+              "Abstentions : Chine, RDC, Liberia, Pakistan, Somalie",
+              "21 déc. : projet de la RDC rejeté (3 pour, 1 contre, 11 abstentions)",
+              "Russie : le Mécanisme a cessé d'exister (pas de résolution en juin 2026)",
+              "Neuf auteurs : il poursuit ses fonctions tant que le Conseil n'en décide pas autrement",
+              "France : « prétextes pseudo-judiciaires », économies empêchées"
+            ]
+          },
+          {
+            "t": "Nomination par l'Assemblée (23 déc.)",
+            "f": [
+              "Nomination par acclamation de Catherine Pollard",
+              "Mandat d'intérim : 1er janv. - 28 févr. 2027",
+              "Serment devant le président de l'Assemblée, Khalilur Rahman",
+              "Mesure « exceptionnelle », sans précédent",
+              "Article 97 : le Conseil recommande, l'Assemblée nomme",
+              "Inde : l'échec du Conseil rend sa réforme urgente"
+            ]
+          },
+          {
+            "t": "Intérim : Catherine Pollard (21 déc.)",
+            "f": [
+              "Résolution 2846 adoptée par acclamation, à huis clos",
+              "Recommande Catherine Pollard comme Secrétaire générale par intérim",
+              "Du 1er janvier au 28 février 2027 (deux mois)",
+              "Originaire du Guyana ; Secrétaire générale adjointe depuis 2019",
+              "Ne pourra pas être retenue comme prochaine Secrétaire générale",
+              "Nomination par l'Assemblée générale (193 États) : vote non confirmé à ce stade",
+              "Situation inédite dans l'histoire de l'ONU"
+            ]
+          },
+          {
+            "t": "Succession de Guterres",
+            "f": [
+              "Mandat achevé le 31 décembre 2026",
+              "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
+              "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
+              "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
+              "Décomptes différents selon les sources",
+              "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
+              "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
+            ]
+          },
+          {
+            "t": "Autres",
+            "f": [
+              "Houngbo réélu à la tête de l'OIT",
+              "Conseil de la paix pour Gaza",
+              "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
+            ]
+          },
+          {
+            "t": "Sécurité alimentaire",
+            "f": [
+              "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
+              "16 foyers de faim aiguë, contre 13 en juin",
+              "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
+              "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
+              "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
+              "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
+            ]
+          },
+          {
+            "t": "Droit de la mer",
+            "f": [
+              "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
+              "Cible : projet pétrolier Sea Lion, au large des Malouines",
+              "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
+              "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
+              "Pablo Quirno juge « biaisée » la lecture britannique"
+            ]
+          },
+          {
+            "t": "Droits de l'homme (10 déc.)",
+            "f": [
+              "Journée internationale des droits de l'homme",
+              "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
+              "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
+              "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
+              "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
+            ]
+          },
+          {
+            "t": "Résolution 2840 (7 déc.)",
+            "f": [
+              "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
+              "13 voix pour ; abstentions des États-Unis et de la Russie",
+              "Prolonge la résolution 2286 de 2016",
+              "Aborde cyberattaques, drones et armes dotées d'IA",
+              "Le Conseil pourra envisager des mesures, y compris des sanctions",
+              "États-Unis : ne sont pas parties à un traité sous-jacent",
+              "Russie : appliquer les règles existantes plutôt que les réécrire"
+            ]
+          },
+          {
+            "t": "UNESCO : Biou d'Arbois",
+            "f": [
+              "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
+              "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
+              "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
+              "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
+              "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
+            ]
+          },
+          {
+            "t": "Conseil de sécurité (14 déc.)",
+            "f": [
+              "10295e séance : Ukraine, hausse des attaques contre les civils",
+              "10296e séance : examen trimestriel des armes chimiques en Syrie",
+              "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
+              "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
+            ]
+          },
+          {
+            "t": "11e tour (16 déc.)",
+            "f": [
+              "Pas d'accord au Conseil de sécurité",
+              "Selon la presse : Grynspan 10 encouragements, deux oppositions de membres permanents",
+              "Nusseibeh : une seule opposition de membre permanent",
+              "Grossi : 8 votes favorables",
+              "Intérim envisagé à partir du 1er janvier",
+              "Barrot au Sénat : rotation en faveur de l'Amérique latine ; solidarité avec le peuple soudanais"
+            ]
+          },
+          {
+            "t": "Vers un intérim (20 déc.)",
+            "f": [
+              "Mandat de Guterres jusqu'au 31 décembre",
+              "11e scrutin indicatif sans succès (16 déc.)",
+              "Guterres : intérim « très probable » dès le 1er janvier",
+              "Désignation par le Conseil de sécurité et l'Assemblée générale",
+              "Résolution d'hommage adoptée par acclamation",
+              "Réunion du Conseil évoquée par la presse, non confirmée"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "1948-12-10",
+          "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
+          "v": "2026-12-10"
+        },
+        {
+          "d": "2026-09-28",
+          "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-11-05",
+          "t": "Nouveau sondage indicatif pour la succession de Guterres.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-11-19",
+          "t": "Arrêt de la CIJ sur les Rohingyas.",
+          "v": "2026-11-22"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
+          "v": "2026-11-28"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
+          "v": "2026-11-30"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+          "v": "2026-12-12"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
+          "v": "2026-12-16"
+        },
+        {
+          "d": "2026-12-02",
+          "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
+          "v": "2026-12-02"
+        },
+        {
+          "d": "2026-12-07",
+          "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
+          "v": "2026-12-11"
+        },
+        {
+          "d": "2026-12-14",
+          "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
+          "v": "2026-12-15"
+        },
+        {
+          "d": "2026-12-16",
+          "t": "11e scrutin indicatif sans accord sur le successeur de Guterres ; Jean-Noël Barrot défend au Sénat la rotation en faveur de l'Amérique latine.",
+          "v": "2026-12-17"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Le Conseil de sécurité adopte par acclamation la résolution 2846 recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
+          "v": "2026-12-22"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Un projet de résolution de la RDC sur le Mécanisme résiduel échoue : 3 voix pour, 1 contre, 11 abstentions.",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "L'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
+          "v": "2026-12-25"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "Veto russe sur le projet organisant la fin du Mécanisme résiduel des tribunaux pénaux (9 pour, 1 contre, 5 abstentions).",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2026-12-31",
+          "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
+          "v": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "serbie-presidentielle",
+      "rubrique": "Europe et sécurité",
+      "titre": "Serbie : présidentielle anticipée du 27 décembre",
+      "resume": "Radomir Saičić, professeur de chimie à l'université de Belgrade et candidat de la Liste étudiante, remporte dès le premier tour la présidentielle anticipée du 27 décembre 2026. Résultats provisoires : plus de 84 % selon France 24 (près de 98 % des bureaux), 83,7 % selon l'observateur CRTA, 86,6 % selon le mouvement étudiant. La participation est estimée à environ 33 %, très basse. Le Parti progressiste serbe d'Aleksandar Vučić, qui avait quitté la présidence en septembre, n'a pas présenté de candidat. La Liste étudiante a déjà la majorité au Parlement depuis les législatives d'octobre ; Dejan Šoškić a été désigné le 23 décembre pour former le gouvernement.",
+      "statut": "En cours",
+      "maj": "2026-12-28",
+      "enjeu": "Relie élargissement, État de droit, Kosovo et relation avec la Russie. Distinguer la fonction présidentielle, surtout protocolaire, du gouvernement, qui conduit l'essentiel de la politique. Présenter les résultats comme provisoires tant que la commission électorale ne les a pas certifiés.",
+      "carte": {
+        "centre": "Serbie : présidentielle",
+        "branches": [
+          {
+            "t": "Résultats provisoires",
+            "f": [
+              "Saičić : plus de 84 % (France 24, près de 98 % des bureaux)",
+              "CRTA : 83,7 % ; mouvement étudiant : 86,6 %",
+              "Participation estimée : environ 33 %"
+            ]
+          },
+          {
+            "t": "Contexte politique",
+            "f": [
+              "SNS de Vučić : pas de candidat",
+              "Vučić a quitté la présidence en septembre",
+              "Liste étudiante majoritaire au Parlement depuis octobre",
+              "23 déc. : Dejan Šoškić désigné pour former le gouvernement"
+            ]
+          },
+          {
+            "t": "Adhésion à l'Union",
+            "f": [
+              "Saičić : mandat en échec sans progrès important vers l'adhésion",
+              "Šoškić : adhésion non prioritaire, référendum souhaité (presse)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-23",
+          "t": "Dejan Šoškić est désigné pour former le gouvernement serbe.",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "Élection présidentielle anticipée en Serbie : Radomir Saičić largement en tête (résultats provisoires).",
+          "v": "2026-12-28"
+        }
+      ]
+    },
     {
       "id": "cuba-pression-americaine",
       "rubrique": "Action extérieure de la France",
@@ -1256,224 +1784,6 @@
       ]
     },
     {
-      "id": "onu",
-      "rubrique": "Organisations internationales",
-      "titre": "ONU et organisations internationales",
-      "resume": "Le 23 décembre 2026, l'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027, suivant la recommandation du Conseil de sécurité (résolution 2846, 21 décembre). Son président, Khalilur Rahman, lui fait prêter serment et parle d'une mesure unique, « exceptionnelle », sans précédent. Il rappelle l'article 97 de la Charte : le Conseil recommande, l'Assemblée nomme. L'Inde juge urgente la réforme du Conseil après son échec à s'accorder sur un successeur à António Guterres. Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
-      "statut": "En cours",
-      "maj": "2026-12-25",
-      "enjeu": "Nouvelle étape : la nomination par l'Assemblée. Retenez l'enchaînement recommandation puis nomination, et le poids du veto des membres permanents. Exemple actuel pour une composition sur la capacité d'adaptation du multilatéralisme. Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto.",
-      "carte": {
-        "centre": "ONU",
-        "branches": [
-          {
-            "t": "Nomination par l'Assemblée (23 déc.)",
-            "f": [
-              "Nomination par acclamation de Catherine Pollard",
-              "Mandat d'intérim : 1er janv. - 28 févr. 2027",
-              "Serment devant le président de l'Assemblée, Khalilur Rahman",
-              "Mesure « exceptionnelle », sans précédent",
-              "Article 97 : le Conseil recommande, l'Assemblée nomme",
-              "Inde : l'échec du Conseil rend sa réforme urgente"
-            ]
-          },
-          {
-            "t": "Intérim : Catherine Pollard (21 déc.)",
-            "f": [
-              "Résolution 2846 adoptée par acclamation, à huis clos",
-              "Recommande Catherine Pollard comme Secrétaire générale par intérim",
-              "Du 1er janvier au 28 février 2027 (deux mois)",
-              "Originaire du Guyana ; Secrétaire générale adjointe depuis 2019",
-              "Ne pourra pas être retenue comme prochaine Secrétaire générale",
-              "Nomination par l'Assemblée générale (193 États) : vote non confirmé à ce stade",
-              "Situation inédite dans l'histoire de l'ONU"
-            ]
-          },
-          {
-            "t": "Succession de Guterres",
-            "f": [
-              "Mandat achevé le 31 décembre 2026",
-              "Straw polls : Grynspan en tête (12 encouragements, 3 découragements au 5 nov.)",
-              "Fin nov. : dixième scrutin indicatif, Grynspan (Costa Rica) conserve le meilleur résultat",
-              "Lana Nusseibeh (Émirats arabes unis) progresse ; selon la presse, l'opposition des membres permanents a reculé",
-              "Décomptes différents selon les sources",
-              "Tours précédents, selon Middle East Eye : Royaume-Uni, Chine et France auraient voté « décourager » sa candidature",
-              "Critiques sur des liens allégués entre les Émirats et les Forces de soutien rapide au Soudan, rejetés par la candidate"
-            ]
-          },
-          {
-            "t": "Autres",
-            "f": [
-              "Houngbo réélu à la tête de l'OIT",
-              "Conseil de la paix pour Gaza",
-              "CIJ, 19 nov. : génocide contre les Rohingyas (neuf voix contre six), affaire ouverte par la Gambie"
-            ]
-          },
-          {
-            "t": "Sécurité alimentaire",
-            "f": [
-              "27 nov. : rapport FAO-PAM « Hunger Hotspots » (déc. 2026 - mai 2027)",
-              "16 foyers de faim aiguë, contre 13 en juin",
-              "Plus haut niveau : Soudan, Soudan du Sud, Somalie, une partie du Nigeria, Yémen",
-              "El Niño : entrée de l'Afrique australe, du corridor sec d'Amérique centrale et du nord-est de l'Ouganda",
-              "Tchad ajouté (conflit soudanais) ; Liban sorti de la liste",
-              "Risque de famine dans 13 zones du Nord-Darfour et du Sud-Kordofan d'ici janvier 2027 (pire scénario)"
-            ]
-          },
-          {
-            "t": "Droit de la mer",
-            "f": [
-              "28 sept. : l'Argentine engage un arbitrage contre le Royaume-Uni",
-              "Cible : projet pétrolier Sea Lion, au large des Malouines",
-              "28 nov. : le TIDM rejette les mesures conservatoires (18 voix contre 3)",
-              "Motif rapporté : trancher la souveraineté sortirait de la compétence du tribunal arbitral",
-              "Pablo Quirno juge « biaisée » la lecture britannique"
-            ]
-          },
-          {
-            "t": "Droits de l'homme (10 déc.)",
-            "f": [
-              "Journée internationale des droits de l'homme",
-              "10 déc. 1948 : adoption de la Déclaration universelle à Paris, palais de Chaillot",
-              "Commission présidée par Eleanor Roosevelt ; contribution de René Cassin",
-              "Pas un traité en soi ; elle a inspiré les deux pactes de 1966 et de nombreuses conventions",
-              "Bilan des progrès et des défis par l'ONU, le Conseil de l'Europe et les États"
-            ]
-          },
-          {
-            "t": "Résolution 2840 (7 déc.)",
-            "f": [
-              "Protection des soins médicaux en conflit armé, texte porté par le Danemark",
-              "13 voix pour ; abstentions des États-Unis et de la Russie",
-              "Prolonge la résolution 2286 de 2016",
-              "Aborde cyberattaques, drones et armes dotées d'IA",
-              "Le Conseil pourra envisager des mesures, y compris des sanctions",
-              "États-Unis : ne sont pas parties à un traité sous-jacent",
-              "Russie : appliquer les règles existantes plutôt que les réécrire"
-            ]
-          },
-          {
-            "t": "UNESCO : Biou d'Arbois",
-            "f": [
-              "1er déc. : inscription sur la Liste représentative du patrimoine culturel immatériel, à Xiamen (Chine)",
-              "Fête du vin du Jura, premier week-end de septembre, avec deux processions dont une grappe géante",
-              "Candidature désignée par la France en mai 2024 ; inventaire national depuis 2013",
-              "Dossier porté par la société viticole locale, la commune et la fruitière vinicole",
-              "Mesures de sauvegarde, dont un projet de musée de la vigne et du vin"
-            ]
-          },
-          {
-            "t": "Conseil de sécurité (14 déc.)",
-            "f": [
-              "10295e séance : Ukraine, hausse des attaques contre les civils",
-              "10296e séance : examen trimestriel des armes chimiques en Syrie",
-              "Izumi Nakamitsu encourage Damas à coopérer avec l'OIAC",
-              "Objectif : identification, déclaration et destruction vérifiée des armes restantes"
-            ]
-          },
-          {
-            "t": "11e tour (16 déc.)",
-            "f": [
-              "Pas d'accord au Conseil de sécurité",
-              "Selon la presse : Grynspan 10 encouragements, deux oppositions de membres permanents",
-              "Nusseibeh : une seule opposition de membre permanent",
-              "Grossi : 8 votes favorables",
-              "Intérim envisagé à partir du 1er janvier",
-              "Barrot au Sénat : rotation en faveur de l'Amérique latine ; solidarité avec le peuple soudanais"
-            ]
-          },
-          {
-            "t": "Vers un intérim (20 déc.)",
-            "f": [
-              "Mandat de Guterres jusqu'au 31 décembre",
-              "11e scrutin indicatif sans succès (16 déc.)",
-              "Guterres : intérim « très probable » dès le 1er janvier",
-              "Désignation par le Conseil de sécurité et l'Assemblée générale",
-              "Résolution d'hommage adoptée par acclamation",
-              "Réunion du Conseil évoquée par la presse, non confirmée"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "1948-12-10",
-          "t": "L'Assemblée générale des Nations unies adopte la Déclaration universelle des droits de l'homme, à Paris.",
-          "v": "2026-12-10"
-        },
-        {
-          "d": "2026-09-28",
-          "t": "L'Argentine engage une procédure d'arbitrage contre le Royaume-Uni sur le projet pétrolier Sea Lion.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-11-05",
-          "t": "Nouveau sondage indicatif pour la succession de Guterres.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-11-19",
-          "t": "Arrêt de la CIJ sur les Rohingyas.",
-          "v": "2026-11-22"
-        },
-        {
-          "d": "2026-11-27",
-          "t": "La FAO et le PAM recensent 16 foyers de faim aiguë et un risque de famine au Soudan.",
-          "v": "2026-11-28"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Le TIDM rejette, par 18 voix contre 3, les mesures conservatoires demandées par l'Argentine.",
-          "v": "2026-11-30"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "Le Biou d'Arbois est inscrit au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
-          "v": "2026-12-12"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "María Fernanda Espinosa Garcés retire sa candidature au poste de Secrétaire général.",
-          "v": "2026-12-16"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "Succession de Guterres : au dixième scrutin indicatif, tenu fin novembre, Rebeca Grynspan reste en tête et Lana Nusseibeh progresse.",
-          "v": "2026-12-02"
-        },
-        {
-          "d": "2026-12-07",
-          "t": "Résolution 2840 du Conseil de sécurité sur la protection des soins de santé en conflit armé.",
-          "v": "2026-12-11"
-        },
-        {
-          "d": "2026-12-14",
-          "t": "Le Conseil de sécurité examine l'Ukraine, puis le dossier des armes chimiques syriennes avec l'OIAC.",
-          "v": "2026-12-15"
-        },
-        {
-          "d": "2026-12-16",
-          "t": "11e scrutin indicatif sans accord sur le successeur de Guterres ; Jean-Noël Barrot défend au Sénat la rotation en faveur de l'Amérique latine.",
-          "v": "2026-12-17"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "Le Conseil de sécurité adopte par acclamation la résolution 2846 recommandant Catherine Pollard comme Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
-          "v": "2026-12-22"
-        },
-        {
-          "d": "2026-12-23",
-          "t": "L'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim du 1er janvier au 28 février 2027.",
-          "v": "2026-12-25"
-        },
-        {
-          "d": "2026-12-31",
-          "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
-          "v": "2026-12-20"
-        }
-      ]
-    },
-    {
       "id": "puces-controle-exportations-etats-unis",
       "rubrique": "Union européenne",
       "titre": "Puces : contrôle américain des exportations",
@@ -1928,57 +2238,6 @@
           "d": "2026-12-22",
           "t": "La Commission verse 9,82 milliards d'euros à l'Ukraine, dernière tranche de 2026.",
           "v": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "barrot-israel-palestine-gaza",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Jean-Noël Barrot à Jérusalem, Ramallah et Gaza",
-      "resume": "Le 20 décembre 2026, Jean-Noël Barrot rencontre à Jérusalem son homologue israélien Yaïr Lapid. Il demande le retrait des forces israéliennes du sud du Liban et condamne la « progression effrénée de la colonisation » en Cisjordanie ainsi que les actes de colons extrémistes. Yaïr Lapid qualifie d'erreur la reconnaissance de l'État de Palestine par la France. Le ministre voit ensuite à Ramallah Hussein al-Sheikh, vice-président palestinien, notamment sur les élections, reportées à septembre 2027. Le 21 décembre, il entre brièvement à Gaza par Kerem Shalom avec un convoi de sept camions de tentes fournies par la France. Selon La Libre, il est le premier ministre des affaires étrangères à y entrer depuis le début de la guerre ; Médecins du monde juge l'aide insuffisante.",
-      "statut": "En cours",
-      "maj": "2026-12-22",
-      "enjeu": "Une visite ministérielle combine dialogue bilatéral, rappel de positions de principe et action humanitaire. À l'oral, savoir exposer les positions de chaque partie et celle de la France sans les confondre.",
-      "carte": {
-        "centre": "Visite de Barrot",
-        "branches": [
-          {
-            "t": "Jérusalem (20 déc.)",
-            "f": [
-              "Entretien avec Yaïr Lapid",
-              "Demande de retrait israélien du sud du Liban",
-              "Condamnation de la colonisation et des violences de colons",
-              "Lapid : la reconnaissance de la Palestine par la France est une erreur"
-            ]
-          },
-          {
-            "t": "Ramallah (20 déc.)",
-            "f": [
-              "Entretien avec Hussein al-Sheikh",
-              "Élections : législatives du 28 nov. reportées à septembre 2027"
-            ]
-          },
-          {
-            "t": "Gaza (21 déc.)",
-            "f": [
-              "Entrée par Kerem Shalom",
-              "Convoi de sept camions de tentes françaises",
-              "Premier ministre des affaires étrangères à y entrer, selon La Libre",
-              "Médecins du monde : aide insuffisante"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-20",
-          "t": "Jean-Noël Barrot rencontre Yaïr Lapid à Jérusalem, puis Hussein al-Sheikh à Ramallah.",
-          "v": "2026-12-22"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "Jean-Noël Barrot entre brièvement à Gaza avec un convoi de sept camions d'aide.",
-          "v": "2026-12-22"
         }
       ]
     },
@@ -3125,69 +3384,6 @@
           "d": "2026-12-16",
           "t": "Conseil européen à Bruxelles : soutien aux derniers clusters de l'Ukraine et de la Moldavie, nomination à la BCE, budget renvoyé au 21 janvier.",
           "v": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "elargissement-balkans",
-      "rubrique": "Union européenne",
-      "titre": "Élargissement : Balkans occidentaux",
-      "resume": "Le sommet UE-Balkans occidentaux du 25 novembre adopte une « Déclaration de Bruxelles » réaffirmant la perspective d'adhésion ; la Serbie n'y participe pas. Le 15 décembre, le Conseil des affaires générales adopte sans débat ses conclusions annuelles sur l'élargissement : progrès salués au Monténégro et en Albanie, réformes demandées à la Bosnie-Herzégovine et à la Serbie. Le même jour, le Monténégro clôt provisoirement les chapitres 9 et 14, l'Albanie les chapitres 7 et 13. Marta Kos estime que l'année à venir pourrait voir la fin des négociations avec le Monténégro et la signature d'un traité d'adhésion. L'Albanie vise 2027 pour conclure.",
-      "statut": "En cours",
-      "maj": "2026-12-16",
-      "enjeu": "Méthode fondée sur le mérite, conditionnalité et intégration graduelle ; articuler logique géopolitique et exigence de réformes, et la nécessité d'adapter l'Union avant de nouvelles adhésions. Procédure à connaître : article 49 du traité sur l'Union européenne, unanimité à chaque étape, mérite propre de chaque candidat. Les conclusions annuelles précèdent le Conseil européen des 17 et 18 décembre.",
-      "carte": {
-        "centre": "Balkans occidentaux",
-        "branches": [
-          {
-            "t": "Sommet du 25 nov.",
-            "f": [
-              "Bruxelles, accueilli par António Costa et Ursula von der Leyen",
-              "Deuxième de l'année après Tivat (Monténégro) en juin",
-              "Nouvelle direction serbe absente"
-            ]
-          },
-          {
-            "t": "Déclaration de Bruxelles",
-            "f": [
-              "Engagement « plein et sans équivoque » envers l'adhésion",
-              "Élargissement : « investissement géostratégique »",
-              "Fonds du plan de croissance conditionnés à des progrès mesurables",
-              "Soutien au dialogue Belgrade-Pristina",
-              "Approuvée par les 27, partenaires présents alignés"
-            ]
-          },
-          {
-            "t": "Avancées",
-            "f": [
-              "Adhésion de partenaires à l'espace SEPA",
-              "Discussions sur l'itinérance au tarif national (Albanie, Monténégro, Macédoine du Nord, Kosovo)",
-              "Travaux sur le traité d'adhésion du Monténégro",
-              "Albanie : clôture de premiers chapitres"
-            ]
-          },
-          {
-            "t": "Décembre",
-            "f": [
-              "15 déc. : conclusions annuelles du Conseil, adoptées sans débat",
-              "Monténégro : chapitres 9 (services financiers) et 14 (transports) clos provisoirement",
-              "Albanie : chapitres 7 (propriété intellectuelle) et 13 (pêche) clos provisoirement",
-              "Réformes demandées : Bosnie-Herzégovine et Serbie",
-              "Albanie : fin des négociations visée en 2027"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-25",
-          "t": "Sommet UE-Balkans occidentaux à Bruxelles et adoption de la Déclaration de Bruxelles.",
-          "v": "2026-11-26"
-        },
-        {
-          "d": "2026-12-15",
-          "t": "Le Conseil des affaires générales adopte ses conclusions sur l'élargissement ; le Monténégro et l'Albanie closent chacun deux chapitres.",
-          "v": "2026-12-16"
         }
       ]
     },
