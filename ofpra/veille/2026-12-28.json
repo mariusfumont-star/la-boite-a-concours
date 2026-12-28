@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-28",
+ "titre": "Solidarité européenne : l'écart entre annonces et engagements, réforme des IRA au 1er janvier, rappel sur les pays d'origine sûrs et guerre à la frontière soudano-éthiopienne",
+ "chapo": "Le Pacte sur la migration et l'asile montre un écart net entre les chiffres annoncés et les engagements réels de solidarité. Les cinq instituts régionaux d'administration (IRA), qui forment des attachés, doivent être fédérés dans un établissement unique au 1er janvier 2027. Au Soudan, les combats de l'État de Gedaref, à la frontière éthiopienne, menacent plus de 200 000 réfugiés et déplacés.",
+ "chiffres": [
+  {
+   "valeur": "1 283",
+   "libelle": "relocalisations prévues en 2026 au titre du Pacte, toutes depuis Chypre (Euronews, 24 novembre 2026)"
+  },
+  {
+   "valeur": "10 732",
+   "libelle": "relocalisations réellement engagées pour 2027 selon le calcul d'Euronews, contre 30 000 annoncées"
+  },
+  {
+   "valeur": "156,6 M€",
+   "libelle": "contributions financières réellement engagées pour 2027 selon Euronews, contre 600 millions d'euros annoncés"
+  },
+  {
+   "valeur": "5 000",
+   "libelle": "personnes ayant quitté Gallabat (Soudan) le 25 décembre 2026, selon l'OIM"
+  },
+  {
+   "valeur": "205 000",
+   "libelle": "réfugiés et déplacés menacés à Gedaref : plus de 55 000 réfugiés et 150 000 déplacés internes (ONU)"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Union européenne",
+   "titre": "Pacte européen : 1 283 relocalisations en 2026, et des engagements 2027 bien inférieurs aux 30 000 annoncés",
+   "resume": "Selon Euronews (24 novembre 2026), seules 1 283 relocalisations de demandeurs d'asile devraient avoir lieu en 2026, première année du Pacte, toutes depuis Chypre. Le minimum annuel prévu par le Pacte est de 30 000 relocalisations ou 600 millions d'euros de contributions. Le 3 décembre 2026, Euronews rapporte que le « pool de solidarité » 2027 reprend ces références de 30 000 relocalisations ou 600 millions d'euros. Après exemptions et déductions, le même média calcule des engagements réels de 10 732 relocalisations et 156,6 millions d'euros. Seuls l'Allemagne, la France, Malte, la Bulgarie et la Roumanie proposent des relocalisations ; les autres États n'offrent qu'une aide financière. L'Autriche, la Croatie, la Tchéquie, l'Estonie et la Pologne sont exemptées de contribution.",
+   "enjeu": "Pour une note sur le Pacte, retenez la distinction entre le cadre juridique (solidarité obligatoire mais « flexible ») et sa mise en œuvre, très en deçà des références chiffrées. À l'oral, soyez capable d'expliquer pourquoi la solidarité repose sur un choix entre relocalisation et contribution financière, sans prendre parti. Les chiffres cités sont des calculs de presse à manier avec prudence.",
+   "sources": [
+    {
+     "nom": "Euronews, Pacte migratoire de l'UE : seulement 1 283 demandeurs d'asile relocalisés en 2026 (repris par Yahoo Actualités), 24 novembre 2026",
+     "url": "https://fr.news.yahoo.com/pacte-migratoire-l-ue-seulement-071026991.html"
+    },
+    {
+     "nom": "Euronews, EU cuts asylum relocation pledges, leaving frontline countries with less support, 3 décembre 2026",
+     "url": "https://www.euronews.com/2026/12/03/eu-cuts-asylum-relocation-pledges-leaving-frontline-countries-with-less-support"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Le Pacte sur la migration et l'asile, adopté en 2024, est entré en application en juin 2026. Il crée un mécanisme de solidarité obligatoire mais flexible : chaque année, un « pool de solidarité » fixe un minimum de 30 000 relocalisations ou 600 millions d'euros de contributions financières. Les États en situation de pression migratoire (Italie, Espagne, Grèce, Chypre) en sont les bénéficiaires. En 2026, seules 1 283 relocalisations sont attendues, toutes depuis Chypre. Pour 2027, les ministres ont repris les mêmes références, mais les engagements réels calculés par la presse sont nettement inférieurs.",
+    "acteurs": [
+     "Commission européenne : propose le pool de solidarité annuel (35 000 relocalisations ou 700 millions d'euros proposés pour 2027)",
+     "Ministres de l'Intérieur des États membres : fixent les engagements lors du Conseil",
+     "Agence de l'Union européenne pour l'asile (EUAA) : appuie les transferts, par exemple depuis Chypre vers la Roumanie et la Bulgarie",
+     "États de première ligne (Italie, Espagne, Grèce, Chypre) : bénéficiaires de la solidarité",
+     "France : fait partie des cinq États proposant des relocalisations pour 2027"
+    ],
+    "notions": [
+     {
+      "terme": "Pool de solidarité",
+      "def": "Ensemble annuel des engagements des États membres (relocalisations, contributions financières ou autres mesures) au bénéfice des États sous pression migratoire."
+     },
+     {
+      "terme": "Relocalisation",
+      "def": "Transfert d'un demandeur d'asile d'un État membre sous pression vers un autre État membre, qui examine sa demande."
+     },
+     {
+      "terme": "Solidarité obligatoire mais flexible",
+      "def": "Principe du Pacte selon lequel chaque État doit contribuer, mais choisit la forme de sa contribution."
+     },
+     {
+      "terme": "Contribution financière",
+      "def": "Versement permettant à un État de s'acquitter de sa part de solidarité sans accueillir de demandeurs d'asile."
+     }
+    ],
+    "analyse": "Pour l'OFPRA, la relocalisation implique d'examiner des demandes de personnes transférées depuis un autre État membre. Le volume réel en France dépend des engagements pris, aujourd'hui limités. Pour les demandeurs, le mécanisme influe sur le lieu d'examen de leur demande. Pour les États de première ligne, l'écart entre annonces et engagements alimente le débat sur l'équilibre entre responsabilité et solidarité.",
+    "situation": {
+     "cas": "Attaché à l'OFPRA, vous êtes chargé de préparer une note de deux pages pour la direction générale sur l'effet possible des relocalisations du Pacte sur l'activité de l'Office.",
+     "demarche": [
+      "Rassembler les sources officielles : règlement sur la gestion de l'asile et de la migration, décisions du Conseil, données de l'EUAA",
+      "Distinguer les chiffres de référence (30 000) des engagements réels et signaler le caractère de calcul de presse des seconds",
+      "Estimer avec les services statistiques les volumes éventuels de demandes concernées et leur répartition par nationalité",
+      "Identifier les besoins éventuels en interprétariat, en formation et en instruction",
+      "Présenter des options hiérarchisées et leurs limites, sans conclusion partisane"
+     ]
+    },
+    "questions": [
+     "Que signifie « solidarité obligatoire mais flexible » dans le Pacte ?",
+     "Quelle est la différence entre relocalisation et contribution financière ?",
+     "Comment interpréteriez-vous l'écart entre les 30 000 relocalisations de référence et les engagements réels ?"
+    ],
+    "themes": [
+     "T04",
+     "T10"
+    ]
+   }
+  },
+  {
+   "theme": "Organisation de l'État",
+   "titre": "IRA : les cinq instituts régionaux d'administration doivent être fédérés dans un établissement unique au 1er janvier 2027",
+   "resume": "Acteurs publics rapportait le 19 décembre 2025 que les cinq instituts régionaux d'administration (IRA) seraient fusionnés en un établissement public administratif unique, le Groupe des instituts du service public (G-ISP). Le ministre délégué chargé de la Fonction publique et de la Réforme de l'État, David Amiel, avait annoncé le 24 novembre 2025 un siège à Lille. Le calendrier prévu est une création de l'établissement début 2026 et une fédération effective de l'ensemble des IRA au 1er janvier 2027, soit dans quelques jours. Une maquette de formation initiale unique est prévue, fondée sur un socle (droit, finances publiques, ressources humaines, management). L'article date de décembre 2025 : les modalités effectives au 1er janvier 2027 sont à vérifier au Journal officiel.",
+   "enjeu": "Les IRA forment les attachés d'administration de l'État : un candidat doit connaître cette évolution de la formation initiale et de l'organisation de l'État. Pour l'oral, soyez capable de présenter l'objectif de mutualisation et les questions de gestion qu'une fusion pose (conduite du changement, dialogue social). Citez la date avec prudence, faute de texte consulté ce jour.",
+   "sources": [
+    {
+     "nom": "Acteurs publics, Pour demain : réforme des IRA, naissance du Groupe des instituts du service public en 2027, 19 décembre 2025",
+     "url": "https://acteurspublics.fr/articles/pour-demain-reforme-des-ira-naissance-du-groupe-des-instituts-du-service-public-en-2027/"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : l'arrêt Alace et Canpelli de la Cour de justice sur les pays d'origine sûrs",
+   "resume": "Le 1er août 2025, la grande chambre de la Cour de justice de l'Union européenne a rendu l'arrêt Alace et Canpelli (affaires jointes C-758/24 et C-759/24), sur renvoi d'une juridiction italienne. La Cour juge qu'un État peut désigner des pays d'origine sûrs par un acte législatif, à condition qu'un juge puisse exercer un contrôle effectif des critères de l'annexe I de la directive 2013/32/UE. Les sources de cette désignation doivent être accessibles au demandeur et au juge. Sous cette directive, un pays ne peut être désigné sûr s'il ne l'est pas pour certaines catégories de personnes. Depuis le 27 février 2026, le règlement (UE) 2024/1348 permet d'assortir la désignation d'exceptions pour des catégories clairement identifiables. Cette présentation s'appuie sur un commentaire d'avocat, non sur le texte de l'arrêt.",
+   "enjeu": "La notion de pays d'origine sûr est un classique de l'oral, au croisement de la procédure accélérée, du contentieux et du droit européen. Retenez que la désignation ne supprime pas l'examen individuel : la présomption peut être renversée. Pour une note, distinguez bien le régime de la directive et celui du règlement.",
+   "sources": [
+    {
+     "nom": "Commentaire de l'arrêt Alace et Canpelli de la CJUE, avocat-gasimov.fr (arrêt du 1er août 2025)",
+     "url": "https://www.avocat-gasimov.fr/cjue-alace-canpelli-pays-origine-surs-asile"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Pays d'origine et géopolitique",
+   "titre": "Soudan : la guerre gagne l'État de Gedaref, où plus de 200 000 réfugiés et déplacés avaient trouvé refuge",
+   "resume": "Selon ONU Info (27 décembre 2026), des milliers de civils fuient les combats entre l'armée soudanaise et les Forces de soutien rapide (FSR) dans l'État de Gedaref, à la frontière éthiopienne. Les combats se sont intensifiés le vendredi 25 décembre près de Gallabat, ville frontalière. Selon l'Organisation internationale pour les migrations (OIM), près de 5 000 personnes ont quitté Gallabat ce jour-là. La coordonnatrice résidente et humanitaire de l'ONU au Soudan, Denise Brown, indique que plus de 200 000 réfugiés et déplacés sont installés dans la région, dont plus de 55 000 réfugiés et 150 000 déplacés internes menacés. Khartoum accuse l'Éthiopie de soutenir les FSR, ce qu'Addis-Abeba rejette. Les deux camps revendiquent une victoire, sans vérification indépendante.",
+   "enjeu": "Le Soudan est un pays d'origine majeur pour l'OFPRA : suivez l'évolution du conflit, des zones touchées et des déplacements, qui nourrissent l'analyse du risque de persécution et de violence généralisée. Pour l'oral, distinguez déplacés internes, réfugiés dans la région et demandeurs d'asile en Europe, et restez factuel sur les parties au conflit.",
+   "sources": [
+    {
+     "nom": "ONU Info, Soudan : la guerre gagne l'est du pays, où des milliers de civils avaient trouvé refuge, 27 décembre 2026",
+     "url": "https://news.un.org/fr/story/2026/12/1160071"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Un journaliste demande à votre direction pourquoi le Pacte européen annonce 30 000 relocalisations alors que les engagements réels sont bien inférieurs. Vous êtes attaché à l'OFPRA : comment préparez-vous un élément de langage factuel et neutre pour votre directeur ?",
+ "genere": "2026-12-28T07:50:00+01:00"
+}
