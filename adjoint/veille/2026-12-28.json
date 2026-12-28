@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-28",
+ "titre": "Fiche de paie : deux changements au 1er janvier 2027 ; préfecture du Calvados : guichets des titres de séjour fermés les 24 et 31 décembre ; rappel : le Journal officiel ; l'Union européenne arrête le gaz naturel liquéfié russe",
+ "chapo": "À partir du 1er janvier 2027, deux informations changent sur les bulletins de paie : le montant net social et le code de l'activité de l'entreprise. Pendant les fêtes, certaines préfectures ferment exceptionnellement des guichets, comme le service de l'immigration du Calvados les 24 et 31 décembre. Enfin, l'Union européenne cesse d'importer du gaz naturel liquéfié russe le 1er janvier, une étape de sa sortie de l'énergie russe.",
+ "chiffres": [
+  {
+   "valeur": "1er janvier 2027",
+   "libelle": "entrée en vigueur du nouveau calcul du montant net social sur la fiche de paie"
+  },
+  {
+   "valeur": "24 et 31 décembre",
+   "libelle": "jours de fermeture des guichets des titres de séjour de la préfecture du Calvados"
+  },
+  {
+   "valeur": "12 %",
+   "libelle": "part du gaz russe dans les importations de gaz de l'Union européenne en 2025 (45 % en 2021)"
+  },
+  {
+   "valeur": "55,24 %",
+   "libelle": "taux de remplissage des stocks de gaz européens au 20 décembre 2026"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Démarches et usagers",
+   "titre": "Bulletin de paie : le montant net social et le code APE changent au 1er janvier 2027",
+   "resume": "Le site officiel Service Public Entreprendre a publié le 18 décembre 2026 la liste des changements à prévoir sur les bulletins de paie au 1er janvier 2027. Le « montant net social » (MNS), qui figure sur chaque fiche de paie, comprendra désormais les cotisations payées par l'employeur pour la mutuelle obligatoire, la prévoyance et la retraite supplémentaire. Ce montant sert à calculer certaines aides sociales comme le revenu de solidarité active (RSA) et la prime d'activité. Le changement vient d'un décret du 2 décembre 2026. Par ailleurs, l'Institut national de la statistique et des études économiques (Insee) attribue à toutes les entreprises un nouveau code APE (activité principale exercée), qui devra apparaître sur les fiches de paie à partir du 1er janvier 2027.",
+   "enjeu": "À l'oral, un usager peut demander pourquoi le « montant net social » de sa fiche de paie a changé : il faut savoir que ce montant sert aux aides sociales et ne correspond pas au salaire versé sur le compte. Mots à connaître : montant net social, code APE, décret, cotisation patronale.",
+   "sources": [
+    {
+     "nom": "Service Public Entreprendre, 18 décembre 2026",
+     "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192"
+    }
+   ],
+   "fiche_libre": {
+    "contexte": "Depuis 2024, chaque fiche de paie affiche un « montant net social » (MNS). Il permet aux organismes comme la caisse d'allocations familiales de calculer plus simplement le RSA et la prime d'activité. Le décret n° 2026-1129 du 2 décembre 2026 élargit ce montant : il comprendra aussi les cotisations de l'employeur pour la protection sociale complémentaire. En même temps, une nouvelle nomenclature des activités (NAF 2025) remplace celle de 2008, ce qui change le code APE de toutes les entreprises.",
+    "acteurs": [
+     "L'employeur : il établit la fiche de paie et doit mettre à jour son logiciel de paie",
+     "L'Insee (Institut national de la statistique et des études économiques) : il attribue le nouveau code APE à chaque entreprise",
+     "La caisse d'allocations familiales et la Mutualité sociale agricole : elles utilisent le montant net social pour calculer le RSA et la prime d'activité",
+     "Le salarié : il reçoit la fiche de paie et déclare ses revenus pour ses aides"
+    ],
+    "notions": [
+     {
+      "terme": "Montant net social (MNS)",
+      "def": "Montant affiché sur la fiche de paie qui sert de référence pour calculer certaines aides sociales. Il est différent du « net à payer », la somme réellement versée au salarié."
+     },
+     {
+      "terme": "Code APE",
+      "def": "Code de l'activité principale exercée par une entreprise, attribué par l'Insee. Il sert surtout aux statistiques."
+     },
+     {
+      "terme": "Décret",
+      "def": "Texte signé par le Premier ministre (ou par le président de la République) pour fixer des règles ou appliquer une loi. Il est publié au Journal officiel."
+     },
+     {
+      "terme": "Cotisation patronale",
+      "def": "Somme payée par l'employeur, en plus du salaire, pour financer la protection sociale (santé, retraite, prévoyance)."
+     }
+    ],
+    "analyse": "Pour les salariés, le salaire versé ne change pas, mais le montant net social peut augmenter, ce qui peut modifier le calcul de certaines aides. Pour les entreprises, il faut adapter le logiciel de paie dès janvier. Pour un agent d'accueil ou de secrétariat, il est utile de savoir distinguer les lignes de la fiche de paie et d'orienter l'usager vers le bon organisme en cas de question sur ses aides.",
+    "situation": {
+     "cas": "Adjoint administratif à l'accueil d'un service public, un usager vous montre sa fiche de paie de janvier 2027 et vous dit que son « montant net social » a augmenté alors que son salaire n'a pas bougé. Il craint de perdre sa prime d'activité.",
+     "demarche": [
+      "Accueillir l'usager avec calme et l'écouter jusqu'au bout",
+      "Expliquer simplement que le montant net social comprend désormais certaines cotisations de l'employeur depuis le 1er janvier 2027",
+      "Préciser que le salaire versé (net à payer) ne change pas",
+      "L'orienter vers la caisse d'allocations familiales ou son simulateur en ligne pour connaître l'effet sur sa prime d'activité",
+      "Lui remettre les références utiles (site service-public.fr, numéro de la caisse) et noter la demande si votre service assure un suivi"
+     ]
+    },
+    "questions": [
+     "Quelle est la différence entre le salaire net à payer et le montant net social ?",
+     "Où les entreprises peuvent-elles vérifier leur nouveau code APE ?",
+     "Comment orienteriez-vous un usager inquiet pour ses aides sociales ?"
+    ],
+    "themes": [
+     "Fiche de paie",
+     "Aides sociales",
+     "Insee"
+    ]
+   }
+  },
+  {
+   "theme": "Services publics",
+   "titre": "Préfecture du Calvados : les guichets des titres de séjour fermés les 24 et 31 décembre",
+   "resume": "La préfecture du Calvados a annoncé que son service de l'immigration sera exceptionnellement fermé au public les jeudis 24 et 31 décembre 2026. Aucun usager ne pourra être reçu ces jours-là. La fermeture concerne les guichets de délivrance et de renouvellement des titres de séjour, des récépissés, des autorisations provisoires de séjour et des documents de circulation pour étranger mineur. L'information a été publiée le 4 décembre 2026 sur le site de la préfecture, puis mise à jour le 21 décembre.",
+   "enjeu": "Une fermeture exceptionnelle doit être annoncée à l'avance aux usagers : c'est un bon sujet de note d'information ou de message d'accueil téléphonique. À l'oral, il faut savoir accueillir un usager mécontent qui se présente un jour de fermeture.",
+   "sources": [
+    {
+     "nom": "Préfecture du Calvados, 21 décembre 2026",
+     "url": "https://www.calvados.gouv.fr/actualites/demarches-administratives/fermeture-exceptionnelle-des-guichets-dedies-aux-titres-de-sejour-24-et-31-decembre-2026"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Rappel de fond",
+   "titre": "Rappel : le Journal officiel et l'entrée en vigueur des textes au 1er janvier",
+   "resume": "Beaucoup de règles changent au 1er janvier 2027 : fiche de paie, cumul emploi-retraite, tarifs. Ces changements viennent de lois et de décrets publiés au Journal officiel de la République française. Par exemple, les nouvelles règles du cumul emploi-retraite viennent des décrets n° 2026-1016 et n° 2026-1017 du 2 novembre 2026. Un texte publié au Journal officiel s'applique à la date qu'il prévoit ou, à défaut, le lendemain de sa publication. Savoir lire une référence de texte est utile pour l'épreuve de lettre administrative.",
+   "enjeu": "Dans une lettre administrative, on cite souvent la référence d'un texte (« vu le décret n°… du… »). Il faut savoir écrire correctement une référence et expliquer à un usager à partir de quand une règle s'applique.",
+   "sources": [
+    {
+     "nom": "Service-public.fr, mis à jour le 10 novembre 2026",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18914"
+    },
+    {
+     "nom": "Service Public Entreprendre, 18 décembre 2026",
+     "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Union européenne : fin des importations de gaz naturel liquéfié russe au 1er janvier 2027",
+   "resume": "À partir du 1er janvier 2027, l'Union européenne n'importera plus de gaz naturel liquéfié (GNL) russe, même dans le cadre des contrats à long terme. Cette interdiction découle d'un règlement européen adopté le 26 janvier 2026. Le gaz russe livré par gazoduc dans le cadre de contrats longs pourra encore arriver jusqu'au 30 septembre 2027. La part du gaz russe dans les importations européennes est passée de 45 % en 2021 à 12 % en 2025. L'arrêt intervient alors que les stocks de gaz européens étaient remplis à 55,24 % le 20 décembre 2026.",
+   "enjeu": "Ce sujet relie l'actualité internationale (guerre en Ukraine) et la vie quotidienne (prix de l'énergie). À l'entretien, il faut savoir expliquer simplement ce qu'est un règlement européen et pourquoi l'Union européenne veut réduire sa dépendance au gaz russe.",
+   "sources": [
+    {
+     "nom": "Touteleurope.eu, mis à jour le 3 juillet 2026",
+     "url": "https://www.touteleurope.eu/environnement/repowereu-comment-l-union-europeenne-veut-sortir-de-sa-dependance-aux-energies-fossiles-russes/"
+    },
+    {
+     "nom": "Shango Media (reprise de La Nouvelle Tribune), 23 décembre 2026",
+     "url": "https://www.shango.media/la-nouvelle-tribune-leurope-bannit-le-gnl-russe-le-1er-janvier-avec-des-reserves-a-55-12175715"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Vous êtes à l'accueil d'une préfecture le 31 décembre. Le guichet des titres de séjour est fermé exceptionnellement et un usager, venu de loin, s'énerve. Comment gérez-vous la situation ?",
+ "genere": "2026-12-28T07:10:55+01:00"
+}
