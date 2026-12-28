@@ -1,164 +1,72 @@
 {
- "derniere_veille": "2026-12-27",
+ "derniere_veille": "2026-12-28",
  "sujets": [
   {
-   "id": "bac-controle-continu",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Lycées et bac : mesures annoncées le 7 décembre",
-   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère. Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats restent partagés et le calendrier d'application est présenté de façon variable selon les articles. Le ministre affirme que plus de 2 600 postes sont créés, dont plus de 1 800 de professeurs au lycée l'an prochain, et que ces mesures feront l'objet d'amendements du Gouvernement au budget 2027 (sources de presse et intervention au Sénat).",
-   "statut": "À venir",
-   "maj": "2026-12-27",
-   "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
-   "carte": {
-    "centre": "Bac et accès au supérieur",
-    "branches": [
-     {
-      "t": "L'annonce",
-      "f": [
-       "7 déc. 2026 : Sébastien Lecornu et Édouard Geffray présentent les mesures",
-       "Fait suite à plus de deux mois de mobilisation lycéenne",
-       "Réponses opérationnelles promises dès la rentrée prochaine"
-      ]
-     },
-     {
-      "t": "Organisation des lycées",
-      "f": [
-       "Plafond de 28 élèves par classe de seconde",
-       "Combinaisons de spécialités limitées à 20 par lycée à la rentrée 2027, contre 420 l'an dernier",
-       "Exceptions pour les spécialités rares (arts, langues régionales, langues anciennes)",
-       "Création d'un observatoire du bâti scolaire",
-       "Pause déjeuner d'au moins une heure ; selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons"
-      ]
-     },
-     {
-      "t": "Évaluation et bac",
-      "f": [
-       "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
-       "« Droit à l'erreur » promis aux élèves",
-       "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
-       "Coefficient de l'épreuve anticipée de mathématiques doublé (annonce du 7 déc., selon L'Étudiant)",
-       "Selon L'Étudiant (15 déc.), le poids du contrôle continu baisserait ; détails réglementaires non vérifiés"
-      ]
-     },
-     {
-      "t": "Accès au supérieur",
-      "f": [
-       "60 000 places annoncées d'ici 2028 (selon L'Étudiant)",
-       "Rappel d'une promesse de 15 000 places supplémentaires",
-       "Réforme de Parcoursup annoncée pour 2028"
-      ]
-     },
-     {
-      "t": "Mise en œuvre",
-      "f": [
-       "Distinguer annonce, texte réglementaire et moyens budgétaires",
-       "Postes et dotations horaires à traduire localement",
-       "Concertation à conclure en janvier ; syndicats partagés ; mobilisation lycéenne et étudiante possiblement poursuivie (presse)",
-       "Liste nationale de combinaisons probablement en janvier, après débat avec les syndicats (L'Étudiant)",
-       "Selon le ministre : plus de 2 600 postes dont plus de 1 800 de professeurs au lycée ; amendements au PLF 2027"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-07",
-     "t": "Annonce de mesures sur le bac (part réduite du contrôle continu dès la première année de lycée) et de 60 000 places dans le supérieur d'ici 2028, selon L'Étudiant.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le ministre précise les mesures sur le lycée général : 20 combinaisons de spécialités maximum à la rentrée 2027 (exceptions pour les spécialités rares), contrôle continu rééquilibré sans suppression en première, pause déjeuner d'au moins une heure ; concertation attendue en janvier (L'Étudiant, Éducation nationale).",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Dans un entretien à L'Étudiant, le ministre précise ses annonces : 20 combinaisons de spécialités et contrôle continu allégé, à débattre en janvier avec les organisations syndicales (détails réglementaires non vérifiés).",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Le ministre annonce 20 combinaisons de spécialités au lycée général, un coefficient doublé pour l'épreuve anticipée de mathématiques et une pause déjeuner garantie ; une liste nationale de référence serait publiée probablement en janvier (L'Étudiant).",
-     "v": "2026-12-23"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats sont partagés ; calendrier d'application (seconde actuelle, rentrée 2027) présenté de façon variable selon les articles.",
-     "v": "2026-12-23"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "Selon la presse spécialisée et une intervention du ministre au Sénat, plus de 2 600 postes seraient créés, dont plus de 1 800 postes de professeurs au lycée l'an prochain ; les mesures doivent faire l'objet d'amendements du Gouvernement au projet de budget 2027 (aucun texte officiel complet consulté).",
-     "v": "2026-12-27"
-    }
-   ]
-  },
-  {
-   "id": "gaza-treve-force-stabilisation",
+   "id": "israel-etats-unis-syrie",
    "rubrique": "Europe et monde",
-   "titre": "Gaza : une trêve au point mort et une force internationale de stabilisation en préparation",
-   "resume": "Dans un rapport de mi-novembre 2026, le Conseil de la paix a jugé la situation préoccupante. Son responsable a reconnu devant le Conseil de sécurité de l'ONU que la trêve, en vigueur depuis octobre 2025, était au point mort, notamment à cause de la question du désarmement. Le cabinet de sécurité israélien a autorisé le déploiement de la Force internationale de stabilisation ; Nickolay Mladenov a salué cet aval en regrettant l'absence de progrès tangibles pour les Gazaouis.",
+   "titre": "Proche-Orient : rencontre Trump–Eisenkot et casques bleus tués en Syrie",
+   "resume": "Le 22 décembre 2026, Donald Trump a reçu à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens (Iran, Gaza, Syrie, Liban) ; aucun compte rendu final des résultats n'a été trouvé. Le 16 décembre, quatre casques bleus népalais de la FNUOD ont été tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay (circonstances non vérifiées dans une seconde source). Le 20 décembre, Jean-Noël Barrot a rencontré son homologue israélien à Jérusalem et condamné l'expansion des colonies en Cisjordanie occupée.",
    "statut": "En cours",
-   "maj": "2026-12-27",
-   "enjeu": "Il faut comprendre le rôle du Conseil de sécurité et distinguer résolution, force de maintien de la paix et trêve. Les répercussions en France touchent la cohésion sociale et la laïcité à l'école.",
+   "maj": "2026-12-28",
+   "enjeu": "Connaître les grandes lignes du dossier proche-oriental et la position française, qui privilégie la négociation avec l'Iran, ainsi que le rôle des opérations de maintien de la paix de l'ONU. Cet épisode rappelle la fragilité des missions d'interposition.",
    "carte": {
-    "centre": "Gaza : trêve et force de stabilisation",
+    "centre": "Proche-Orient",
     "branches": [
      {
-      "t": "La trêve",
+      "t": "La rencontre du 22 décembre",
       "f": [
-       "En vigueur depuis octobre 2025",
-       "Au point mort selon le responsable du Conseil de la paix devant le Conseil de sécurité",
-       "Le désarmement est l'un des principaux points de blocage",
-       "Rapport de mi-novembre 2026 du Conseil de la paix : situation jugée préoccupante"
+       "Trump reçoit Gadi Eisenkot, nouveau Premier ministre israélien, à Mar-a-Lago (Floride)",
+       "Premiers entretiens en face à face ; sujets : Iran, Gaza, Syrie, Liban (dépêches d'agence)",
+       "Aucun compte rendu final des résultats concrets trouvé"
       ]
      },
      {
-      "t": "La force de stabilisation",
+      "t": "Les positions",
       "f": [
-       "Le cabinet de sécurité israélien a autorisé le déploiement de la Force internationale de stabilisation",
-       "Nickolay Mladenov salue cet aval",
-       "Il regrette l'absence de progrès tangibles pour les Gazaouis"
+       "Eisenkot : Israël fera « tout ce qui est en son pouvoir » pour empêcher l'Iran d'obtenir l'arme nucléaire",
+       "Selon le Conseil de la paix soutenu par les États-Unis : engagement envers le plan américain pour Gaza, désarmement complet du Hamas demandé",
+       "Emmanuel Macron plaide pour la négociation avec l'Iran plutôt que pour une reprise des frappes"
       ]
      },
      {
-      "t": "Le cadre onusien",
+      "t": "Les casques bleus en Syrie",
       "f": [
-       "Résolution du Conseil de sécurité du 17 novembre 2025",
-       "Elle a mandaté le Conseil de la paix pour deux ans",
-       "Résolution ≠ force de maintien de la paix ≠ trêve"
+       "16 déc. : quatre casques bleus népalais de la FNUOD tués par un tir accidentel de l'armée israélienne, sud de la Syrie",
+       "La FNUOD observe le dégagement dans le Golan",
+       "Information issue du point de presse du Quai d'Orsay du 17 déc. ; circonstances non vérifiées dans une seconde source"
       ]
      },
      {
-      "t": "À retenir pour le concours",
+      "t": "La diplomatie française",
       "f": [
-       "Rôle du Conseil de sécurité de l'ONU",
-       "Répercussions en France : cohésion sociale et laïcité à l'école",
-       "Voir aussi le sujet Proche-Orient : rencontre Trump–Eisenkot"
+       "20 déc. : J.-N. Barrot rencontre son homologue israélien à Jérusalem et condamne l'expansion des colonies en Cisjordanie",
+       "Le Quai d'Orsay condamne le siège de Taïz (Yémen) par les Houthis",
+       "Fin de l'année : fin de la présidence française du G7",
+       "Voir aussi le sujet Golfe, Iran et détroit d'Ormuz"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2025-11-17",
-     "t": "Une résolution du Conseil de sécurité de l'ONU mandate le Conseil de la paix pour deux ans.",
-     "v": "2026-12-27"
+     "d": "2026-12-16",
+     "t": "Quatre casques bleus népalais de la FNUOD sont tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay.",
+     "v": "2026-12-24"
     },
     {
-     "d": "2026-11-15",
-     "t": "Dans un rapport de mi-novembre, le Conseil de la paix juge la situation à Gaza préoccupante et craint un effondrement du cessez-le-feu.",
-     "v": "2026-12-27"
+     "d": "2026-12-17",
+     "t": "Le porte-parole du Quai d'Orsay évoque la mort des casques bleus, condamne le siège de Taïz par les Houthis et note la fin de la présidence française du G7 à la fin de l'année.",
+     "v": "2026-12-24"
     },
     {
-     "d": "2026-12-27",
-     "t": "Le responsable du Conseil de la paix reconnaît devant le Conseil de sécurité que la trêve est au point mort ; le cabinet de sécurité israélien autorise le déploiement de la Force internationale de stabilisation (Times of Israel, Noovo Info).",
-     "v": "2026-12-27"
+     "d": "2026-12-22",
+     "t": "Donald Trump reçoit à Mar-a-Lago le Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens en face à face (Iran, Gaza, Syrie, Liban).",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "Le ministre Jean-Noël Barrot rencontre son homologue israélien à Jérusalem et condamne l'expansion des colonies en Cisjordanie occupée.",
+     "v": "2026-12-28"
     }
    ]
   },
@@ -168,7 +76,7 @@
    "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
    "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027. La session 2027 s'est ouverte le 17 décembre (découverte des formations), les inscriptions ouvrant le 18 janvier 2027 ; selon L'Étudiant, les nouveautés sont limitées et beaucoup de détails restent flous pour les universités. Les tutorats santé des universités sont désormais accessibles sur la plateforme ; le déréférencement de 33 établissements fragiles en 2026 pose la question du contrôle de la qualité des formations.",
    "statut": "En cours",
-   "maj": "2026-12-27",
+   "maj": "2026-12-28",
    "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
    "carte": {
     "centre": "Parcoursup",
@@ -226,7 +134,7 @@
       "f": [
        "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
        "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur",
-       "17 déc. 2026 : ouverture de la session 2027 (consultation de l'offre) ; inscriptions à partir du 18 janv. 2027",
+       "17 déc. 2026 : ouverture de la session 2027 (offre de formation, favoris) ; inscriptions et vœux à partir du 18 janv. 2027 ; arrêté du 10 déc. sur les délais",
        "Fiches de formation : profil des candidats admis les années précédentes ; tutorats santé des universités accessibles sur la plateforme",
        "Selon L'Étudiant, peu de nouveautés et beaucoup de flou pour les universités"
       ]
@@ -328,6 +236,204 @@
      "d": "2026-12-17",
      "t": "Selon les ministères de l'Éducation nationale et de l'Enseignement supérieur, la session 2027 est « plus transparente et plus lisible » : lycéens et étudiants en réorientation peuvent consulter l'offre post-bac pour la rentrée 2027 ; les détails chiffrés de l'offre n'ont pas pu être vérifiés dans le communiqué.",
      "v": "2026-12-27"
+    },
+    {
+     "d": "2026-12-10",
+     "t": "Un arrêté du 10 décembre 2026 fixe les délais de la procédure Parcoursup 2027.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Les candidats peuvent consulter le catalogue et sélectionner des favoris jusqu'au 18 janvier 2027, date d'ouverture des inscriptions et des vœux.",
+     "v": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "plf-2027",
+   "rubrique": "Finances publiques",
+   "titre": "Le projet de loi de finances 2027",
+   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre, puis examiné par le Sénat. Il a été définitivement adopté par l'Assemblée nationale le 18 décembre 2026, sans vote, après le recours du gouvernement de Sébastien Lecornu à l'article 49.3 ; les budgets de l'État et de la Sécurité sociale sont concernés (Toute l'Europe). Le Conseil constitutionnel est saisi ; pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre (Legifiscal). Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées. Les sources divergent sur le nombre de recours au 49.3 : ce détail n'est pas retenu.",
+   "statut": "En cours",
+   "maj": "2026-12-28",
+   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
+   "carte": {
+    "centre": "PLF 2027",
+    "branches": [
+     {
+      "t": "Le texte",
+      "f": [
+       "Déposé le 1er octobre 2026 (projet n° 3210)",
+       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026",
+       "Selon Acteurs publics : création nette de 8 025 ETP dans la fonction publique d'État, avec des efforts sur la masse salariale",
+       "Chiffres d'emplois variables selon les versions : 3 257 ETP ou plafond d'emplois +1 875 ETP ; hausse à l'Éducation nationale (900 remplaçants, psychologues), suppressions en administration centrale",
+       "Schéma d'emplois (créations nettes) ≠ plafond d'emplois (limite d'ETP rémunérés) : notions LOLF"
+      ]
+     },
+     {
+      "t": "Le parcours à l'Assemblée",
+      "f": [
+       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
+       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
+       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
+       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
+      ]
+     },
+     {
+      "t": "Conséquence",
+      "f": [
+       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
+       "Il part au Sénat dans la version initiale du Gouvernement",
+       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
+      ]
+     },
+     {
+      "t": "Les règles du jeu",
+      "f": [
+       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
+       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
+       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
+       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
+       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
+       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
+       "Recettes examinées du 20 au 29 nov. ; dépenses du 30 nov. au 9 déc. ; CMP réunie le 9 déc. à la demande du Premier ministre",
+       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
+       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
+      ]
+     },
+     {
+      "t": "Autour du budget",
+      "f": [
+       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
+       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
+       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
+       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
+       "18 déc. : adoption définitive sans vote (49.3) ; Conseil constitutionnel saisi ; promulgation attendue avant le 31 déc."
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-09",
+     "t": "La commission des finances rejette la partie recettes.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-13",
+     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
+     "v": "2026-10-14"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
+     "v": "2026-10-25"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
+     "v": "2026-10-28"
+    },
+    {
+     "d": "2026-10-28",
+     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
+     "v": "2026-11-23"
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Le vote solennel prévu n'a pas lieu.",
+     "v": "2026-11-05"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
+     "v": "2026-11-09"
+    },
+    {
+     "d": "2026-11-09",
+     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
+     "v": "2026-11-13"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Le Sénat commence l'examen du PLF 2027.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique ; issue non vérifiée.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Le PLF 2027 est définitivement adopté par l'Assemblée nationale, sans vote, après recours à l'article 49.3 ; le Conseil constitutionnel est saisi (Toute l'Europe).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "Échéance : pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre, selon Legifiscal.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées dans le budget adopté.",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Selon l'IFRAP, le PLF 2027 prévoit un schéma d'emplois d'environ +8 025 ETP pour l'État ; Acteurs publics relève des hausses à l'Éducation nationale (900 enseignants remplaçants, psychologues) et des suppressions en administration centrale. Les chiffres varient selon les versions du texte (3 257 ETP ; plafond d'emplois relevé de 1 875 ETP).",
+     "v": "2026-12-28"
     }
    ]
   },
@@ -335,9 +441,9 @@
    "id": "remuneration-fonction-publique",
    "rubrique": "Fonction publique",
    "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
-   "resume": "Le point d'indice reste gelé en 2027, confirmé par le budget adopté le 18 décembre : le PLF déposé le 1er octobre prévoyait déjà un quatrième gel consécutif. Le gouvernement privilégie des mesures ciblées plutôt qu'une hausse générale et propose un indice minimum à 372 au 1er janvier 2027, jugé insuffisant par les syndicats. Le PLF prévoit environ 8 000 créations nettes de postes de fonctionnaires de l'État (8 025 ETP selon Acteurs publics). L'intersyndicale a revendiqué quelque 200 000 manifestants lors d'une journée de mobilisation. Selon la presse, un dégel de 0,4 à 0,6 % avait été évoqué, sans confirmation de Matignon ; le rendez-vous du 11 décembre à Matignon a été annulé et de nouvelles discussions sont prévues après les élections professionnelles. Huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les moins rémunérés, mais les décrets n'étaient pas publiés au 15 décembre.",
+   "resume": "Le point d'indice reste gelé en 2027, confirmé par le budget adopté le 18 décembre : le PLF déposé le 1er octobre prévoyait déjà un quatrième gel consécutif. Le Premier ministre a confirmé une économie d'environ 2 Md€ ; selon la CGT, le pouvoir d'achat aurait baissé de plus de 16 % depuis 2017. Le gouvernement privilégie des mesures ciblées plutôt qu'une hausse générale et propose un indice minimum à 372 au 1er janvier 2027, jugé insuffisant par les syndicats. Le PLF prévoit environ 8 000 créations nettes de postes de fonctionnaires de l'État (8 025 ETP selon Acteurs publics). L'intersyndicale a revendiqué quelque 200 000 manifestants lors d'une journée de mobilisation. Selon la presse, un dégel de 0,4 à 0,6 % avait été évoqué, sans confirmation de Matignon ; le rendez-vous du 11 décembre à Matignon a été annulé et de nouvelles discussions sont prévues après les élections professionnelles. Huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les moins rémunérés, mais les décrets n'étaient pas publiés au 15 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-27",
+   "maj": "2026-12-28",
    "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
    "carte": {
     "centre": "Rémunérations publiques",
@@ -345,7 +451,7 @@
      {
       "t": "Les décisions",
       "f": [
-       "Gel du point d'indice en 2027 confirmé par le budget adopté le 18 déc. (4e gel consécutif prévu au PLF du 1er oct.)",
+       "Gel du point d'indice en 2027 confirmé (≈ 2 Md€ d'économie ; 4e gel consécutif selon franceinfo) et par le budget adopté le 18 déc.",
        "2 oct. : minimum relevé de six points (≈ 400 000 agents) ; PLF : indice 372 au 1er janv. 2027",
        "9 nov. : Smic revalorisé de 1,6 % au 1er décembre, soit 1 502 €",
        "13 nov. : Smic répercuté ; 8 points d'indice au 1er janv. 2027 pour les bas salaires, décrets non publiés au 15 déc.",
@@ -355,7 +461,7 @@
      {
       "t": "Matignon, le 13 novembre",
       "f": [
-       "Pas de hausse générale du point d'indice",
+       "Pas de hausse générale du point d'indice ; mesures ciblées : carrières, taux de promotion en catégories B et C (D. Amiel)",
        "Mesure ciblée : 1,35 million d'agents, gain moyen d'environ 350 € bruts par an (annonce du ministre)",
        "Concertation sur cinq chantiers (rémunérations et carrières) ; nouvelles discussions avec les syndicats prévues après les élections professionnelles (3-10 déc.)",
        "Huit points d'indice pour le bas de grille ; environ 200 000 agents au-dessus du Smic aussi concernés",
@@ -368,7 +474,7 @@
        "Journée de grève et de manifestations le 5 novembre",
        "17 nov. : grève dans les trois versants, maintenue par l'intersyndicale après Matignon",
        "Cour des comptes : une des 18 propositions suspendrait en 2027 les avancements et promotions",
-       "Syndicats : pas de dégel du point ; le cabinet du ministre estime qu'aucun agent n'est payé sous le Smic horaire (rémunération globale)",
+       "Syndicats : pas de dégel du point ; la CGT avance une baisse de pouvoir d'achat de plus de 16 % depuis 2017",
        "Revendications : dégel du point d'indice et abrogation du jour de carence ; courrier de la CGT Fonction publique le 8 déc."
       ]
      },
@@ -517,6 +623,16 @@
      "d": "2026-11-13",
      "t": "Selon Weka, les huit points d'indice au 1er janvier 2027 ne se traduisent pas forcément par une hausse du salaire perçu, une indemnité différentielle compensant déjà l'écart avec le Smic pour environ 650 000 agents ; le Gouvernement écarte une hausse générale.",
      "v": "2026-12-27"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Le Premier ministre Sébastien Lecornu confirme le gel du point d'indice 2027, présenté comme une économie d'environ 2 milliards d'euros ; selon franceinfo, ce serait le quatrième gel consécutif.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Selon Acteurs publics, le ministre David Amiel écarte une hausse générale du point d'indice au profit de mesures ciblées (carrières, taux de promotion en catégories B et C) ; la CGT avance une baisse de pouvoir d'achat de plus de 16 % depuis 2017.",
+     "v": "2026-12-28"
     }
    ]
   },
@@ -524,9 +640,9 @@
    "id": "ukraine-negociations",
    "rubrique": "Europe et monde",
    "titre": "Guerre en Ukraine : vers des négociations ?",
-   "resume": "Une trêve de Noël de 48 heures est entrée en vigueur entre la Russie et l'Ukraine les 23-24 décembre, après une journée de frappes russes massives ayant fait au moins douze morts ; trois pauses de 48 heures auraient été convenues (Noël, 30 décembre-1er janvier, 5-7 janvier), mais aucune avancée vers une paix durable n'est constatée et chaque camp dénonce des violations. Le 8 décembre, le Kremlin a indiqué qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'était prévue d'ici la fin de 2026. Le 4 décembre, Européens, OTAN et Ukraine avaient appelé Moscou à négocier sans délai. La décision sur le financement 2027 de l'Ukraine, pour lequel la Commission propose un prêt supplémentaire de 45 Md€, est reportée au sommet européen de janvier (Eurointegration). Le 16 décembre, Zelensky a été reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après un G20 de Floride dont il était écarté. Le 18 décembre, Volodymyr Zelensky a indiqué qu'un nouveau cycle de pourparlers pouvait se tenir à Abou Dhabi après le Nouvel An et refusé un report à avril, que la Russie souhaiterait selon lui.",
+   "resume": "Une trêve de Noël de 48 heures est entrée en vigueur entre la Russie et l'Ukraine les 23-24 décembre, après une journée de frappes russes massives ayant fait au moins douze morts ; deux autres trêves seraient prévues (31 décembre-2 janvier et 6-8 janvier, Noël orthodoxe, sous médiation américaine, selon La Libre Belgique) ; Zelensky propose de prolonger la trêve jusqu'au 7 janvier, Moscou n'envisage pas de l'étendre, mais aucune avancée vers une paix durable n'est constatée et chaque camp dénonce des violations. Le 8 décembre, le Kremlin a indiqué qu'aucune nouvelle session trilatérale Russie, États-Unis, Ukraine n'était prévue d'ici la fin de 2026. Le 4 décembre, Européens, OTAN et Ukraine avaient appelé Moscou à négocier sans délai. La décision sur le financement 2027 de l'Ukraine, pour lequel la Commission propose un prêt supplémentaire de 45 Md€, est reportée au sommet européen de janvier (Eurointegration). Le 16 décembre, Zelensky a été reçu à Paris par Emmanuel Macron lors d'une réunion de la coalition antibalistique, après un G20 de Floride dont il était écarté. Le 18 décembre, Volodymyr Zelensky a indiqué qu'un nouveau cycle de pourparlers pouvait se tenir à Abou Dhabi après le Nouvel An et refusé un report à avril, que la Russie souhaiterait selon lui.",
    "statut": "En cours",
-   "maj": "2026-12-27",
+   "maj": "2026-12-28",
    "enjeu": "Rester neutre et factuel : exposer les positions des parties, les formats de négociation et le rôle de l'Union européenne et de la France, sans prendre parti.",
    "carte": {
     "centre": "Ukraine : négociations",
@@ -574,11 +690,11 @@
      {
       "t": "Sur le terrain",
       "f": [
-       "23-24 déc. : trêve de Noël de 48 h après des frappes massives (au moins 12 morts) ; violations dénoncées de part et d'autre",
+       "23-24 déc. : trêve de Noël de 48 h après des frappes massives (au moins 12 morts) ; violations dénoncées de part et d'autre ; Poutine : la trêve tient malgré des violations mineures",
        "Nuit du 1er déc. : frappe massive sur Kyiv et d'autres villes, au moins six morts et des dizaines de blessés selon Euronews",
        "Selon Zelensky : 4 missiles balistiques, 36 missiles de croisière et environ 100 drones ; attaque après le départ d'émissaires américains",
        "2 déc. : Kharkiv, au moins six morts ; nuit du 4 au 5 déc. : au moins huit à douze morts selon les médias ; 17 déc. : Zaporijjia (Euronews)",
-       "L'Ukraine affirme avoir frappé une entreprise de défense russe et un aérodrome militaire"
+       "Trêves suivantes selon La Libre : 31 déc.-2 janv. et 6-8 janv. ; Zelensky propose une prolongation jusqu'au 7 janv., Moscou n'envisage pas de l'étendre"
       ]
      },
      {
@@ -802,6 +918,182 @@
     {
      "d": "2026-12-18",
      "t": "Selon Zelensky, un nouveau cycle de pourparlers de paix pourrait se tenir à Abou Dhabi après le Nouvel An ; les États-Unis, l'Ukraine, les Européens, l'OTAN et l'UE se coordonnent chaque semaine (Anadolu).",
+     "v": "2026-12-27"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "Selon La Libre Belgique, Volodymyr Zelensky propose de prolonger la trêve de Noël sans interruption jusqu'au 7 janvier et y voit une chance pour un cessez-le-feu permanent.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "Selon La Libre Belgique, deux autres trêves sont prévues du 31 décembre au 2 janvier et du 6 au 8 janvier (Noël orthodoxe), sous médiation américaine ; Vladimir Poutine estime que la trêve tient malgré des violations mineures, Moscou n'envisage pas de l'étendre.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Le secrétaire général de l'OTAN, Mark Rutte, rappelle que l'Ukraine a besoin d'une paix durable.",
+     "v": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "bac-controle-continu",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Lycées et bac : mesures annoncées le 7 décembre",
+   "resume": "Le 7 décembre 2026, le Premier ministre Sébastien Lecornu et le ministre Édouard Geffray ont présenté des mesures après plus de deux mois de mobilisation lycéenne : 28 élèves maximum par classe de seconde, 20 combinaisons de spécialités en première (contre 420 l'an dernier, avec une exception pour les spécialités rares), contrôle continu de première allégé avec un « droit à l'erreur » et création d'un observatoire du bâti scolaire. Selon la veille du 18 décembre, les 20 combinaisons s'appliqueraient à la rentrée 2027 et une pause déjeuner d'au moins une heure serait garantie ; la concertation doit conclure en janvier, et les organisations lycéennes et étudiantes envisagent de poursuivre la mobilisation. Les textes d'application restent à publier et les détails chiffrés sont à confirmer auprès du ministère. Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats restent partagés et le calendrier d'application est présenté de façon variable selon les articles. Le ministre affirme que plus de 2 600 postes sont créés, dont plus de 1 800 de professeurs au lycée l'an prochain, et que ces mesures feront l'objet d'amendements du Gouvernement au budget 2027 (sources de presse et intervention au Sénat).",
+   "statut": "À venir",
+   "maj": "2026-12-27",
+   "enjeu": "Une annonce nationale se traduit ensuite en moyens (postes, dotations horaires) et en organisation locale (emplois du temps, carte des spécialités). Un attaché doit distinguer annonce, texte réglementaire et moyens, et mesurer l'impact sur le pilotage académique et la lisibilité de l'offre de formation de chaque établissement.",
+   "carte": {
+    "centre": "Bac et accès au supérieur",
+    "branches": [
+     {
+      "t": "L'annonce",
+      "f": [
+       "7 déc. 2026 : Sébastien Lecornu et Édouard Geffray présentent les mesures",
+       "Fait suite à plus de deux mois de mobilisation lycéenne",
+       "Réponses opérationnelles promises dès la rentrée prochaine"
+      ]
+     },
+     {
+      "t": "Organisation des lycées",
+      "f": [
+       "Plafond de 28 élèves par classe de seconde",
+       "Combinaisons de spécialités limitées à 20 par lycée à la rentrée 2027, contre 420 l'an dernier",
+       "Exceptions pour les spécialités rares (arts, langues régionales, langues anciennes)",
+       "Création d'un observatoire du bâti scolaire",
+       "Pause déjeuner d'au moins une heure ; selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons"
+      ]
+     },
+     {
+      "t": "Évaluation et bac",
+      "f": [
+       "Contrôle continu de première allégé pour réduire le stress lié à Parcoursup",
+       "« Droit à l'erreur » promis aux élèves",
+       "Selon L'Étudiant, part réduite du contrôle continu dès la première année de lycée",
+       "Coefficient de l'épreuve anticipée de mathématiques doublé (annonce du 7 déc., selon L'Étudiant)",
+       "Selon L'Étudiant (15 déc.), le poids du contrôle continu baisserait ; détails réglementaires non vérifiés"
+      ]
+     },
+     {
+      "t": "Accès au supérieur",
+      "f": [
+       "60 000 places annoncées d'ici 2028 (selon L'Étudiant)",
+       "Rappel d'une promesse de 15 000 places supplémentaires",
+       "Réforme de Parcoursup annoncée pour 2028"
+      ]
+     },
+     {
+      "t": "Mise en œuvre",
+      "f": [
+       "Distinguer annonce, texte réglementaire et moyens budgétaires",
+       "Postes et dotations horaires à traduire localement",
+       "Concertation à conclure en janvier ; syndicats partagés ; mobilisation lycéenne et étudiante possiblement poursuivie (presse)",
+       "Liste nationale de combinaisons probablement en janvier, après débat avec les syndicats (L'Étudiant)",
+       "Selon le ministre : plus de 2 600 postes dont plus de 1 800 de professeurs au lycée ; amendements au PLF 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-07",
+     "t": "Annonce de mesures sur le bac (part réduite du contrôle continu dès la première année de lycée) et de 60 000 places dans le supérieur d'ici 2028, selon L'Étudiant.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le Premier ministre et le ministre de l'Éducation nationale présentent des mesures : 28 élèves maximum en seconde, 20 combinaisons de spécialités en première (contre 420), contrôle continu allégé avec un « droit à l'erreur », observatoire du bâti scolaire (Café pédagogique, franceinfo).",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le ministre précise les mesures sur le lycée général : 20 combinaisons de spécialités maximum à la rentrée 2027 (exceptions pour les spécialités rares), contrôle continu rééquilibré sans suppression en première, pause déjeuner d'au moins une heure ; concertation attendue en janvier (L'Étudiant, Éducation nationale).",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Dans un entretien à L'Étudiant, le ministre précise ses annonces : 20 combinaisons de spécialités et contrôle continu allégé, à débattre en janvier avec les organisations syndicales (détails réglementaires non vérifiés).",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Le ministre annonce 20 combinaisons de spécialités au lycée général, un coefficient doublé pour l'épreuve anticipée de mathématiques et une pause déjeuner garantie ; une liste nationale de référence serait publiée probablement en janvier (L'Étudiant).",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon le SE-Unsa, 93 % des élèves choisissent déjà l'une des 20 combinaisons, ce qui relativise l'effet de la mesure ; les syndicats sont partagés ; calendrier d'application (seconde actuelle, rentrée 2027) présenté de façon variable selon les articles.",
+     "v": "2026-12-23"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "Selon la presse spécialisée et une intervention du ministre au Sénat, plus de 2 600 postes seraient créés, dont plus de 1 800 postes de professeurs au lycée l'an prochain ; les mesures doivent faire l'objet d'amendements du Gouvernement au projet de budget 2027 (aucun texte officiel complet consulté).",
+     "v": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "gaza-treve-force-stabilisation",
+   "rubrique": "Europe et monde",
+   "titre": "Gaza : une trêve au point mort et une force internationale de stabilisation en préparation",
+   "resume": "Dans un rapport de mi-novembre 2026, le Conseil de la paix a jugé la situation préoccupante. Son responsable a reconnu devant le Conseil de sécurité de l'ONU que la trêve, en vigueur depuis octobre 2025, était au point mort, notamment à cause de la question du désarmement. Le cabinet de sécurité israélien a autorisé le déploiement de la Force internationale de stabilisation ; Nickolay Mladenov a salué cet aval en regrettant l'absence de progrès tangibles pour les Gazaouis.",
+   "statut": "En cours",
+   "maj": "2026-12-27",
+   "enjeu": "Il faut comprendre le rôle du Conseil de sécurité et distinguer résolution, force de maintien de la paix et trêve. Les répercussions en France touchent la cohésion sociale et la laïcité à l'école.",
+   "carte": {
+    "centre": "Gaza : trêve et force de stabilisation",
+    "branches": [
+     {
+      "t": "La trêve",
+      "f": [
+       "En vigueur depuis octobre 2025",
+       "Au point mort selon le responsable du Conseil de la paix devant le Conseil de sécurité",
+       "Le désarmement est l'un des principaux points de blocage",
+       "Rapport de mi-novembre 2026 du Conseil de la paix : situation jugée préoccupante"
+      ]
+     },
+     {
+      "t": "La force de stabilisation",
+      "f": [
+       "Le cabinet de sécurité israélien a autorisé le déploiement de la Force internationale de stabilisation",
+       "Nickolay Mladenov salue cet aval",
+       "Il regrette l'absence de progrès tangibles pour les Gazaouis"
+      ]
+     },
+     {
+      "t": "Le cadre onusien",
+      "f": [
+       "Résolution du Conseil de sécurité du 17 novembre 2025",
+       "Elle a mandaté le Conseil de la paix pour deux ans",
+       "Résolution ≠ force de maintien de la paix ≠ trêve"
+      ]
+     },
+     {
+      "t": "À retenir pour le concours",
+      "f": [
+       "Rôle du Conseil de sécurité de l'ONU",
+       "Répercussions en France : cohésion sociale et laïcité à l'école",
+       "Voir aussi le sujet Proche-Orient : rencontre Trump–Eisenkot"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-11-17",
+     "t": "Une résolution du Conseil de sécurité de l'ONU mandate le Conseil de la paix pour deux ans.",
+     "v": "2026-12-27"
+    },
+    {
+     "d": "2026-11-15",
+     "t": "Dans un rapport de mi-novembre, le Conseil de la paix juge la situation à Gaza préoccupante et craint un effondrement du cessez-le-feu.",
+     "v": "2026-12-27"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "Le responsable du Conseil de la paix reconnaît devant le Conseil de sécurité que la trêve est au point mort ; le cabinet de sécurité israélien autorise le déploiement de la Force internationale de stabilisation (Times of Israel, Noovo Info).",
      "v": "2026-12-27"
     }
    ]
@@ -1043,250 +1335,6 @@
      "d": "2026-12-26",
      "t": "Selon Wikipédia, 119 élèves et personnels ont été blessés depuis le début du mouvement ; chiffre rapporté par le ministre.",
      "v": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": "plf-2027",
-   "rubrique": "Finances publiques",
-   "titre": "Le projet de loi de finances 2027",
-   "resume": "Déposé le 1er octobre avec un objectif de déficit de 5 % du PIB, le budget a été rejeté en première partie par l'Assemblée le 4 novembre, puis examiné par le Sénat. Il a été définitivement adopté par l'Assemblée nationale le 18 décembre 2026, sans vote, après le recours du gouvernement de Sébastien Lecornu à l'article 49.3 ; les budgets de l'État et de la Sécurité sociale sont concernés (Toute l'Europe). Le Conseil constitutionnel est saisi ; pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre (Legifiscal). Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées. Les sources divergent sur le nombre de recours au 49.3 : ce détail n'est pas retenu.",
-   "statut": "En cours",
-   "maj": "2026-12-26",
-   "enjeu": "Le calendrier budgétaire, la LOLF et les délais constitutionnels sont des classiques de l'écrit comme de l'oral : savoir expliquer pourquoi un budget peut passer au Sénat sans avoir été voté.",
-   "carte": {
-    "centre": "PLF 2027",
-    "branches": [
-     {
-      "t": "Le texte",
-      "f": [
-       "Déposé le 1er octobre 2026 (projet n° 3210)",
-       "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026",
-       "Selon Acteurs publics : création nette de 8 025 ETP dans la fonction publique d'État, avec des efforts sur la masse salariale"
-      ]
-     },
-     {
-      "t": "Le parcours à l'Assemblée",
-      "f": [
-       "9 oct. : la commission des finances rejette la partie recettes (31 contre, 3 pour)",
-       "13 oct. : motion de rejet repoussée par 236 voix contre 149",
-       "Vote du 20 octobre reporté, puis celui du 3 novembre non tenu",
-       "4 nov. : partie recettes rejetée par 458 voix contre, 0 pour, 2 abstentions"
-      ]
-     },
-     {
-      "t": "Conséquence",
-      "f": [
-       "Le texte est réputé rejeté en première lecture, sans examen des dépenses",
-       "Il part au Sénat dans la version initiale du Gouvernement",
-       "Le vote d'ensemble du 17 novembre n'a donc pas lieu"
-      ]
-     },
-     {
-      "t": "Les règles du jeu",
-      "f": [
-       "LOLF : missions, programmes, actions ; les recettes (1re partie) sont distinctes des crédits des missions (2de partie)",
-       "PLF (État) et PLFSS (Sécurité sociale) : deux textes, deux délais",
-       "Un délai constitutionnel de 70 jours ; le 49.3 a été évoqué",
-       "PLFSS 2027 adopté au Sénat en 1re lecture le 18 nov. (201 voix contre 124) ; CMP prévue le 26 nov.",
-       "Navette : la commission mixte paritaire (CMP) cherche un accord entre Assemblée et Sénat"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "Commission des finances : missions Enseignement scolaire et Recherche-supérieur proposées à l'adoption, sous réserve d'amendements",
-       "En commission : suppression de la réduction d'impôt pour frais de scolarité et d'une demi-part (parents isolés d'enfants majeurs)",
-       "Recettes examinées du 20 au 29 nov. ; dépenses du 30 nov. au 9 déc. ; CMP réunie le 9 déc. à la demande du Premier ministre",
-       "Commission des finances : environ 900 M€ d'économies proposées sur la fonction publique",
-       "Mission Recherche et enseignement supérieur : avis déposés le 19 nov. ; vote en séance non encore établi"
-      ]
-     },
-     {
-      "t": "Autour du budget",
-      "f": [
-       "Cese : convention citoyenne de 150 citoyens tirés au sort, dès fin novembre",
-       "« Jaune » budgétaire : charge des pensions de l'État par ministère",
-       "Un article du PLF rend visible la part des crédits de chaque ministère consacrée aux pensions",
-       "Cour des comptes (9 nov.) : 18 propositions, dont la suspension d'un an des avancements en 2027",
-       "18 déc. : adoption définitive sans vote (49.3) ; Conseil constitutionnel saisi ; promulgation attendue avant le 31 déc."
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-10-01",
-     "t": "Dépôt du PLF 2027 à l'Assemblée nationale.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "La commission des finances rejette la partie recettes.",
-     "v": "2026-10-12"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "Début de la séance publique ; la motion de rejet préalable est repoussée.",
-     "v": "2026-10-14"
-    },
-    {
-     "d": "2026-10-20",
-     "t": "Le vote solennel est reporté : le PLFSS est examiné d'abord, 2 828 amendements restent à examiner.",
-     "v": "2026-10-25"
-    },
-    {
-     "d": "2026-10-27",
-     "t": "Reprise de l'examen ; la seconde partie, par missions, s'ouvre.",
-     "v": "2026-10-28"
-    },
-    {
-     "d": "2026-10-28",
-     "t": "La commission des finances du Sénat examine la mission Enseignement scolaire.",
-     "v": "2026-11-23"
-    },
-    {
-     "d": "2026-11-03",
-     "t": "Le vote solennel prévu n'a pas lieu.",
-     "v": "2026-11-05"
-    },
-    {
-     "d": "2026-11-04",
-     "t": "L'Assemblée rejette la partie recettes par 458 voix contre 0 ; le texte part au Sénat.",
-     "v": "2026-11-09"
-    },
-    {
-     "d": "2026-11-09",
-     "t": "La Cour des comptes publie 18 propositions pour redresser les finances publiques.",
-     "v": "2026-11-13"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "Le Sénat adopte le PLFSS 2027 en première lecture par 201 voix contre 124.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Le Sénat enregistre deux avis budgétaires sur la mission Recherche et enseignement supérieur du PLF 2027.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Le Sénat commence l'examen du PLF 2027.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-26",
-     "t": "Commission mixte paritaire prévue sur le PLFSS 2027 pour chercher un accord avec l'Assemblée nationale.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "La commission des finances du Sénat propose environ 900 M€ d'économies sur les dépenses de fonction publique, selon Acteurs publics.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le Sénat entame l'examen de la seconde partie du PLF 2027 (dépenses), jusqu'au 9 décembre ; la première partie a été examinée du 20 au 29 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Selon Legifiscal, la commission des finances du Sénat a supprimé la réduction d'impôt pour frais de scolarité et la demi-part des parents isolés d'enfants majeurs ; le sort de la mesure dépendra du vote en séance.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Vote solennel du Sénat sur l'ensemble du PLF 2027 prévu ; la première partie est examinée jusqu'au 28 ou 29 novembre.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre ; elle se réunit le jour même. Issue non confirmée dans les sources consultées.",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "Selon Acteurs publics, le PLF 2027 prévoit 8 025 créations nettes d'ETP dans la fonction publique d'État ; le Sénat examine des économies sur le supplément familial de traitement et le temps partiel thérapeutique ; issue non vérifiée.",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Le PLF 2027 est définitivement adopté par l'Assemblée nationale, sans vote, après recours à l'article 49.3 ; le Conseil constitutionnel est saisi (Toute l'Europe).",
-     "v": "2026-12-26"
-    },
-    {
-     "d": "2026-12-31",
-     "t": "Échéance : pour s'appliquer dès le 1er janvier 2027, la loi doit être promulguée et publiée avant le 31 décembre, selon Legifiscal.",
-     "v": "2026-12-26"
-    },
-    {
-     "d": "2026-12-26",
-     "t": "Selon l'AFP, la prime d'activité ne serait pas revalorisée et les APL seraient gelées dans le budget adopté.",
-     "v": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": "israel-etats-unis-syrie",
-   "rubrique": "Europe et monde",
-   "titre": "Proche-Orient : rencontre Trump–Eisenkot et casques bleus tués en Syrie",
-   "resume": "Le 22 décembre 2026, Donald Trump a reçu à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens (Iran, Gaza, Syrie, Liban) ; aucun compte rendu final des résultats n'a été trouvé. Le 16 décembre, quatre casques bleus népalais de la FNUOD ont été tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay (circonstances non vérifiées dans une seconde source).",
-   "statut": "En cours",
-   "maj": "2026-12-24",
-   "enjeu": "Connaître les grandes lignes du dossier proche-oriental et la position française, qui privilégie la négociation avec l'Iran, ainsi que le rôle des opérations de maintien de la paix de l'ONU. Cet épisode rappelle la fragilité des missions d'interposition.",
-   "carte": {
-    "centre": "Proche-Orient",
-    "branches": [
-     {
-      "t": "La rencontre du 22 décembre",
-      "f": [
-       "Trump reçoit Gadi Eisenkot, nouveau Premier ministre israélien, à Mar-a-Lago (Floride)",
-       "Premiers entretiens en face à face ; sujets : Iran, Gaza, Syrie, Liban (dépêches d'agence)",
-       "Aucun compte rendu final des résultats concrets trouvé"
-      ]
-     },
-     {
-      "t": "Les positions",
-      "f": [
-       "Eisenkot : Israël fera « tout ce qui est en son pouvoir » pour empêcher l'Iran d'obtenir l'arme nucléaire",
-       "Selon le Conseil de la paix soutenu par les États-Unis : engagement envers le plan américain pour Gaza, désarmement complet du Hamas demandé",
-       "Emmanuel Macron plaide pour la négociation avec l'Iran plutôt que pour une reprise des frappes"
-      ]
-     },
-     {
-      "t": "Les casques bleus en Syrie",
-      "f": [
-       "16 déc. : quatre casques bleus népalais de la FNUOD tués par un tir accidentel de l'armée israélienne, sud de la Syrie",
-       "La FNUOD observe le dégagement dans le Golan",
-       "Information issue du point de presse du Quai d'Orsay du 17 déc. ; circonstances non vérifiées dans une seconde source"
-      ]
-     },
-     {
-      "t": "La diplomatie française",
-      "f": [
-       "Le Quai d'Orsay condamne le siège de Taïz (Yémen) par les Houthis",
-       "Fin de l'année : fin de la présidence française du G7",
-       "Voir aussi le sujet Golfe, Iran et détroit d'Ormuz"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-16",
-     "t": "Quatre casques bleus népalais de la FNUOD sont tués par un tir accidentel de l'armée israélienne dans le sud de la Syrie, selon le Quai d'Orsay.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "Le porte-parole du Quai d'Orsay évoque la mort des casques bleus, condamne le siège de Taïz par les Houthis et note la fin de la présidence française du G7 à la fin de l'année.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-22",
-     "t": "Donald Trump reçoit à Mar-a-Lago le Premier ministre israélien Gadi Eisenkot pour leurs premiers entretiens en face à face (Iran, Gaza, Syrie, Liban).",
-     "v": "2026-12-24"
     }
    ]
   },
