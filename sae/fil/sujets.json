@@ -1,6 +1,299 @@
 {
-  "derniere_veille": "2026-12-28",
+  "derniere_veille": "2026-12-29",
   "sujets": [
+    {
+      "id": "cuba-pression-americaine",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Cuba : frappes américaines, rupture diplomatique et réactions",
+      "resume": "Dans la nuit du 27 au 28 décembre 2026, des avions américains F-35 ont frappé un chantier naval militaire de La Havane. Donald Trump évoque une « frappe de précision » contre un programme cubain de drones et de missiles ; selon des médias américains, des responsables ont indiqué au Congrès que Cuba ne préparait pas d'attaque imminente. Miguel Díaz-Canel fait état d'un blessé et assure que Cuba n'attaquera jamais les États-Unis. Le 28 décembre, le ministre cubain Bruno Rodríguez annonce la rupture des relations diplomatiques avec Washington. António Guterres condamne les frappes, comme la Chine et la Russie ; Donald Trump n'exclut pas de nouvelles frappes. Le Conseil de sécurité doit se réunir en urgence le 29 décembre à 10 h à New York (16 h à Paris). Le 28 décembre, le ministère français exprime sa « grave préoccupation » et appelle à la désescalade, à la retenue et au dialogue ; Emmanuel Macron déplore sur X une action « menée en violation du droit international ». France Diplomatie classe tout Cuba en zone « formellement déconseillée » ; d'autres opérations et des restrictions aériennes ne sont pas exclues. Selon Le Petit Journal, les Français doivent rester à leur domicile ou hébergement ; 540 Français étaient inscrits au registre consulaire en 2025. Le même jour, Kaja Kallas publie une déclaration soutenue par 26 des 27 États membres : retenue, désescalade, respect du droit international, dialogue ; elle demande aussi à La Havane des réformes et la libération des prisonniers politiques, sans condamner explicitement les frappes. La Slovaquie ne s'y associe pas ; Robert Fico qualifie les frappes d'agression militaire.",
+      "statut": "En cours",
+      "maj": "2026-12-29",
+      "enjeu": "Le dossier mobilise l'interdiction du recours à la force, la légitime défense et le blocage possible du Conseil de sécurité lorsqu'un membre permanent est en cause. Distinguer les faits établis, la justification américaine et la qualification juridique de chaque acteur. La « grave préoccupation » n'est ni une condamnation ni une qualification juridique : citer les termes exacts et leur auteur. La rupture des relations diplomatiques est un cas d'école de droit diplomatique. Une déclaration soutenue par 26 États n'a pas la portée d'une déclaration au nom de l'Union ; les sources ne donnent pas le motif précis de la Slovaquie. Côté réseau : position politique et protection des ressortissants sont menées en parallèle.",
+      "carte": {
+        "centre": "Cuba",
+        "branches": [
+          {
+            "t": "Frappes (27-28 déc.)",
+            "f": [
+              "F-35 américains sur un chantier naval militaire de La Havane",
+              "Trump : « frappe de précision » contre un programme de drones et de missiles",
+              "Responsables américains au Congrès : pas d'attaque cubaine imminente (médias américains)",
+              "Díaz-Canel : un blessé, Cuba n'attaquera jamais",
+              "Trump n'exclut pas de nouvelles frappes"
+            ]
+          },
+          {
+            "t": "Rupture diplomatique",
+            "f": [
+              "28 déc. : Bruno Rodríguez annonce la rupture avec Washington",
+              "Guterres, Chine et Russie condamnent les frappes"
+            ]
+          },
+          {
+            "t": "Conseil de sécurité",
+            "f": [
+              "Réunion d'urgence le 29 déc., 10 h à New York (16 h à Paris)"
+            ]
+          },
+          {
+            "t": "Position française",
+            "f": [
+              "« Grave préoccupation », appel à la désescalade et au dialogue",
+              "Macron : action « en violation du droit international »",
+              "Tout Cuba « formellement déconseillé »",
+              "Rester à domicile, limiter les déplacements",
+              "540 inscrits au registre en 2025"
+            ]
+          },
+          {
+            "t": "Union européenne",
+            "f": [
+              "Déclaration de Kaja Kallas soutenue par 26 États sur 27",
+              "Retenue, désescalade, Charte des Nations unies",
+              "Demande de réformes et de libération des prisonniers politiques",
+              "Pas de condamnation explicite des frappes",
+              "Slovaquie hors du texte ; Fico : agression militaire"
+            ]
+          },
+          {
+            "t": "Avant les frappes",
+            "f": [
+              "Au moins 22 avions ravitailleurs en Floride (AFP)",
+              "24 déc. : Trump décidera « dans les prochaines semaines »",
+              "Voyages non essentiels déjà déconseillés (crise énergétique)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Donald Trump déclare à NBC qu'il décidera « au cours des prochaines semaines » s'il faut une opération militaire contre Cuba.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "Selon l'AFP, au moins 22 avions ravitailleurs américains ont été envoyés vers des bases de Floride, près de Cuba (publication vers le 26 décembre ; date exacte inconnue).",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Frappe américaine de nuit (27 au 28 décembre) sur un chantier naval militaire de La Havane ; un blessé selon Miguel Díaz-Canel.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Cuba rompt ses relations diplomatiques avec les États-Unis.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Le ministère français exprime sa « grave préoccupation » ; Emmanuel Macron déplore une action « en violation du droit international » ; Cuba est classé « formellement déconseillé ».",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Kaja Kallas publie une déclaration sur Cuba soutenue par 26 des 27 États membres ; la Slovaquie ne s'y associe pas.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-29",
+          "t": "Réunion d'urgence du Conseil de sécurité prévue à 10 h à New York (16 h à Paris).",
+          "v": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "espace-aerien-finlande-pologne",
+      "rubrique": "Europe et sécurité",
+      "titre": "Finlande, Pologne : violations de l'espace aérien de l'OTAN",
+      "resume": "Le 26 décembre 2026 à 19 h 24, un drone est entré dans l'espace aérien polonais et s'est écrasé près de Hrubieszów, non loin de la frontière ukrainienne, sans faire de blessé. Donald Tusk le dit « probablement russe » : environ deux minutes et demie de vol sur une vingtaine de kilomètres. Il aurait pu être dévié par le brouillage électronique ukrainien. Le 23 décembre, l'armée finlandaise avait abattu dans le centre du pays un engin que le président Alexander Stubb dit « très probablement » être un missile de croisière russe Kh-101 contenant des explosifs ; rien n'indique que la Finlande ait été visée délibérément. Helsinki a convoqué l'ambassadeur de Russie et enquête sur une seconde violation présumée, par un avion militaire, le 25 décembre. Le ministère français a condamné la violation et exprimé sa « pleine solidarité » ; le Kremlin attendait les résultats d'une enquête. Le 28 décembre, Vladimir Poutine appelle Alexander Stubb, à sa demande selon Helsinki : d'après la présidence finlandaise, il reconnaît que le missile abattu le 23 a dévié à la suite d'une défaillance technique et présente l'intrusion comme involontaire ; selon plusieurs médias, il exprime des excuses. Alexander Stubb rappelle la gravité des faits. Petteri Orpo précise que l'appel ne modifie pas l'enquête, menée de façon indépendante ; Helsinki avait informé ses alliés avant l'entretien.",
+      "statut": "En cours",
+      "maj": "2026-12-29",
+      "enjeu": "Distinguer les faits établis, l'attribution probable et l'intention, qui n'est pas démontrée. Différencier l'article 4 du traité de l'Atlantique Nord (consultations) et l'article 5 (agression armée). Aucun recours à l'article 4 n'est signalé pour ces incidents dans les sources consultées. Distinguer la reconnaissance d'un fait, les excuses et l'établissement des responsabilités : un incident grave n'entraîne pas automatiquement une riposte collective.",
+      "carte": {
+        "centre": "Espace aérien de l'OTAN",
+        "branches": [
+          {
+            "t": "Pologne (26 déc.)",
+            "f": [
+              "Drone écrasé près de Hrubieszów, sans blessé",
+              "Tusk : « probablement russe »",
+              "Environ 20 km en 2 min 30",
+              "Possible déviation par le brouillage ukrainien"
+            ]
+          },
+          {
+            "t": "Finlande",
+            "f": [
+              "23 déc. : engin abattu dans le centre du pays",
+              "Stubb : « très probablement » un missile Kh-101 avec explosifs",
+              "Pas d'indice de ciblage délibéré",
+              "Ambassadeur de Russie convoqué",
+              "25 déc. : seconde violation présumée par un avion militaire, sous enquête"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "France : condamnation et « pleine solidarité » avec Helsinki",
+              "Kremlin : attend les résultats d'une enquête"
+            ]
+          },
+          {
+            "t": "Cadre juridique",
+            "f": [
+              "Article 4 : consultations",
+              "Article 5 : agression armée",
+              "Aucun recours à l'article 4 signalé"
+            ]
+          },
+          {
+            "t": "Appel Poutine-Stubb (28 déc.)",
+            "f": [
+              "Appel à la demande de Poutine, selon Helsinki",
+              "Défaillance technique : missile dévié, intrusion involontaire",
+              "Excuses selon plusieurs médias",
+              "Stubb : gravité des faits, que cela ne se reproduise jamais",
+              "Orpo : l'enquête indépendante se poursuit",
+              "Alliés informés avant l'entretien"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-23",
+          "t": "L'armée finlandaise abat dans le centre du pays un engin décrit comme probablement un missile de croisière russe Kh-101.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-25",
+          "t": "La Finlande enquête sur une seconde violation présumée de son espace aérien, par un avion militaire.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-26",
+          "t": "Un drone que Varsovie juge probablement russe s'écrase près de Hrubieszów, en Pologne.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "La France condamne la violation de l'espace aérien finlandais et exprime sa « pleine solidarité » (date exacte inconnue).",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Vladimir Poutine appelle Alexander Stubb et reconnaît une défaillance technique du missile abattu le 23 décembre.",
+          "v": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "finul-resolution-france",
+      "rubrique": "Organisations internationales",
+      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
+      "resume": "Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien. Le 26 décembre, une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah, nommé Bilal Abou Issa par l'armée israélienne ; le mouvement confirme sa mort sous le nom de Mohammad Ali Sharaf et promet de poursuivre le combat. Israël le tient pour responsable du réarmement du groupe ; d'autres frappes touchent l'est du Liban le 27. Joseph Aoun dénonce une « dangereuse escalade » et une violation de la souveraineté ; l'Iran demande au Conseil de sécurité d'agir. Aucune réaction officielle française n'a été trouvée dans les sources. Le mandat de la FINUL prend fin le 31 décembre.",
+      "statut": "En cours",
+      "maj": "2026-12-29",
+      "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte.",
+      "carte": {
+        "centre": "FINUL après 2026",
+        "branches": [
+          {
+            "t": "Cadre",
+            "f": [
+              "Résolution 2790 (août 2025)",
+              "Fin du mandat le 31 décembre 2026",
+              "Retrait échelonné en 2027"
+            ]
+          },
+          {
+            "t": "Résolution 2844 (18 déc.)",
+            "f": [
+              "Rédigée par la France",
+              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
+              "Déminage et enlèvement des munitions non explosées pendant le retrait",
+              "Escorte de convois humanitaires",
+              "Pas de force de relève",
+              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
+              "Jean-Noël Barrot : pas de vide sécuritaire",
+              "Joseph Aoun et Nawaf Salam saluent le vote",
+              "Hezbollah : pas d'appel explicite au retrait israélien"
+            ]
+          },
+          {
+            "t": "Négociation",
+            "f": [
+              "Texte remanié après des objections américaines",
+              "Médiation militaire entre les deux armées retirée"
+            ]
+          },
+          {
+            "t": "Visite de Macron (21-22 déc.)",
+            "f": [
+              "21 déc. : rencontre avec les militaires français de la FINUL",
+              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
+              "22 déc. : entretien avec Joseph Aoun à Baabda",
+              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
+              "Hezbollah : refus de désarmer",
+              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
+              "Financement et partenaires à préciser",
+              "Conférence internationale de soutien au Liban : pas de date"
+            ]
+          },
+          {
+            "t": "Tensions (26-27 déc.)",
+            "f": [
+              "26 déc. : frappe israélienne au sud de Beyrouth, chef militaire du Hezbollah tué",
+              "Hezbollah : confirme, promet de poursuivre le combat",
+              "27 déc. : autres frappes dans l'est du Liban",
+              "Aoun : « dangereuse escalade », violation de la souveraineté",
+              "Iran : demande une action du Conseil de sécurité",
+              "Pas de réaction française trouvée dans les sources"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
+          "v": "2026-12-19"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-26",
+          "t": "Une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah ; le mouvement confirme sa mort.",
+          "v": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "barrot-israel-palestine-gaza",
       "rubrique": "Action extérieure de la France",
@@ -526,138 +819,6 @@
           "d": "2026-12-27",
           "t": "Élection présidentielle anticipée en Serbie : Radomir Saičić largement en tête (résultats provisoires).",
           "v": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "cuba-pression-americaine",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Cuba : pression américaine et conseils aux voyageurs",
-      "resume": "Au moins 22 avions ravitailleurs américains (KC-135 et KC-46A) ont été envoyés vers des bases de Floride, à MacDill (Tampa) et à Cecil (Jacksonville), selon une analyse de données de vol par l'AFP publiée vers le 26 décembre 2026. Le commandement américain pour l'Amérique latine et les Caraïbes n'en donne pas les raisons. Le 24 décembre, Donald Trump a dit à NBC qu'il déciderait « au cours des prochaines semaines » s'il fallait une opération militaire. Miguel Díaz-Canel assure que Cuba ne se rendra pas et se dit disposé à un dialogue sérieux ; il dénonçait déjà des menaces d'« agression » le 17 décembre. Aucune opération n'est signalée. Le ministère de l'Europe et des affaires étrangères déconseille les voyages non essentiels à Cuba, en raison de la crise énergétique.",
-      "statut": "En cours",
-      "maj": "2026-12-27",
-      "enjeu": "Distinguer un signal militaire, une menace verbale et une décision d'emploi de la force ; ne pas présenter une intervention comme acquise. Le dossier mobilise la Charte des Nations unies et les outils d'anticipation de crise du réseau : conseils aux voyageurs, plan de sécurité du poste, Centre de crise et de soutien.",
-      "carte": {
-        "centre": "Cuba",
-        "branches": [
-          {
-            "t": "Signaux militaires",
-            "f": [
-              "Au moins 22 avions ravitailleurs envoyés en Floride (analyse AFP)",
-              "KC-135 et KC-46A, bases de MacDill (Tampa) et de Cecil (Jacksonville)",
-              "Commandement américain : pas d'explication donnée"
-            ]
-          },
-          {
-            "t": "Washington",
-            "f": [
-              "24 déc. : Trump dit à NBC qu'il décidera « au cours des prochaines semaines »",
-              "17 déc. : un responsable américain évoque des demandes d'aide de membres du gouvernement cubain (AFP)",
-              "Aucune opération signalée"
-            ]
-          },
-          {
-            "t": "La Havane",
-            "f": [
-              "Díaz-Canel : Cuba ne se rendra pas",
-              "Disposé à un dialogue sérieux",
-              "Dénonce des menaces d'« agression »"
-            ]
-          },
-          {
-            "t": "Position française",
-            "f": [
-              "Voyages non essentiels déconseillés",
-              "Motif : crise énergétique et conséquences, y compris aériennes"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-17",
-          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
-          "v": "2026-12-18"
-        },
-        {
-          "d": "2026-12-24",
-          "t": "Donald Trump déclare à NBC qu'il décidera « au cours des prochaines semaines » s'il faut une opération militaire contre Cuba.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-12-27",
-          "t": "Selon l'AFP, au moins 22 avions ravitailleurs américains ont été envoyés vers des bases de Floride, près de Cuba (publication vers le 26 décembre ; date exacte inconnue).",
-          "v": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "espace-aerien-finlande-pologne",
-      "rubrique": "Europe et sécurité",
-      "titre": "Finlande, Pologne : violations de l'espace aérien de l'OTAN",
-      "resume": "Le 26 décembre 2026 à 19 h 24, un drone est entré dans l'espace aérien polonais et s'est écrasé près de Hrubieszów, non loin de la frontière ukrainienne, sans faire de blessé. Donald Tusk le dit « probablement russe » : environ deux minutes et demie de vol sur une vingtaine de kilomètres. Il aurait pu être dévié par le brouillage électronique ukrainien. Le 23 décembre, l'armée finlandaise avait abattu dans le centre du pays un engin que le président Alexander Stubb dit « très probablement » être un missile de croisière russe Kh-101 contenant des explosifs ; rien n'indique que la Finlande ait été visée délibérément. Helsinki a convoqué l'ambassadeur de Russie et enquête sur une seconde violation présumée, par un avion militaire, le 25 décembre. Le ministère français a condamné la violation et exprimé sa « pleine solidarité » ; le Kremlin attendait les résultats d'une enquête.",
-      "statut": "En cours",
-      "maj": "2026-12-27",
-      "enjeu": "Distinguer les faits établis, l'attribution probable et l'intention, qui n'est pas démontrée. Différencier l'article 4 du traité de l'Atlantique Nord (consultations) et l'article 5 (agression armée). Aucun recours à l'article 4 n'est signalé pour ces incidents dans les sources consultées.",
-      "carte": {
-        "centre": "Espace aérien de l'OTAN",
-        "branches": [
-          {
-            "t": "Pologne (26 déc.)",
-            "f": [
-              "Drone écrasé près de Hrubieszów, sans blessé",
-              "Tusk : « probablement russe »",
-              "Environ 20 km en 2 min 30",
-              "Possible déviation par le brouillage ukrainien"
-            ]
-          },
-          {
-            "t": "Finlande",
-            "f": [
-              "23 déc. : engin abattu dans le centre du pays",
-              "Stubb : « très probablement » un missile Kh-101 avec explosifs",
-              "Pas d'indice de ciblage délibéré",
-              "Ambassadeur de Russie convoqué",
-              "25 déc. : seconde violation présumée par un avion militaire, sous enquête"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "France : condamnation et « pleine solidarité » avec Helsinki",
-              "Kremlin : attend les résultats d'une enquête"
-            ]
-          },
-          {
-            "t": "Cadre juridique",
-            "f": [
-              "Article 4 : consultations",
-              "Article 5 : agression armée",
-              "Aucun recours à l'article 4 signalé"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-23",
-          "t": "L'armée finlandaise abat dans le centre du pays un engin décrit comme probablement un missile de croisière russe Kh-101.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-12-25",
-          "t": "La Finlande enquête sur une seconde violation présumée de son espace aérien, par un avion militaire.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-12-26",
-          "t": "Un drone que Varsovie juge probablement russe s'écrase près de Hrubieszów, en Pologne.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-12-27",
-          "t": "La France condamne la violation de l'espace aérien finlandais et exprime sa « pleine solidarité » (date exacte inconnue).",
-          "v": "2026-12-27"
         }
       ]
     },
@@ -2056,90 +2217,6 @@
         {
           "d": "2026-12-18",
           "t": "Le budget de l'État pour 2027 est définitivement adopté ; le Conseil constitutionnel est saisi.",
-          "v": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "finul-resolution-france",
-      "rubrique": "Organisations internationales",
-      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
-      "resume": "Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien.",
-      "statut": "En cours",
-      "maj": "2026-12-23",
-      "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte.",
-      "carte": {
-        "centre": "FINUL après 2026",
-        "branches": [
-          {
-            "t": "Cadre",
-            "f": [
-              "Résolution 2790 (août 2025)",
-              "Fin du mandat le 31 décembre 2026",
-              "Retrait échelonné en 2027"
-            ]
-          },
-          {
-            "t": "Résolution 2844 (18 déc.)",
-            "f": [
-              "Rédigée par la France",
-              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
-              "Déminage et enlèvement des munitions non explosées pendant le retrait",
-              "Escorte de convois humanitaires",
-              "Pas de force de relève",
-              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
-              "Jean-Noël Barrot : pas de vide sécuritaire",
-              "Joseph Aoun et Nawaf Salam saluent le vote",
-              "Hezbollah : pas d'appel explicite au retrait israélien"
-            ]
-          },
-          {
-            "t": "Négociation",
-            "f": [
-              "Texte remanié après des objections américaines",
-              "Médiation militaire entre les deux armées retirée"
-            ]
-          },
-          {
-            "t": "Visite de Macron (21-22 déc.)",
-            "f": [
-              "21 déc. : rencontre avec les militaires français de la FINUL",
-              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
-              "22 déc. : entretien avec Joseph Aoun à Baabda",
-              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
-              "Hezbollah : refus de désarmer",
-              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
-              "Financement et partenaires à préciser",
-              "Conférence internationale de soutien au Liban : pas de date"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-17",
-          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
-          "v": "2026-12-18"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
-          "v": "2026-12-19"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
-          "v": "2026-12-23"
-        },
-        {
-          "d": "2026-12-22",
-          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
           "v": "2026-12-23"
         }
       ]
