@@ -1,6 +1,382 @@
 {
- "derniere_veille": "2026-12-28",
+ "derniere_veille": "2026-12-29",
  "sujets": [
+  {
+   "id": "autorisations-speciales-absence-2027",
+   "rubrique": "Fonction publique et État",
+   "titre": "Autorisations spéciales d'absence : un décret fixe la liste des droits des agents publics au 1er janvier 2027",
+   "resume": "Le décret n° 2026-604 du 6 juillet 2026, publié au Journal officiel du 9 juillet 2026, fixe la liste des autorisations spéciales d'absence (ASA) des agents publics, applicable au 1er janvier 2027 selon Gereso (4 décembre 2026). Jusqu'au 31 décembre 2026, ces droits reposaient surtout sur des circulaires.",
+   "statut": "À venir",
+   "maj": "2026-12-29",
+   "enjeu": "Ce texte illustre le passage d'un droit de circulaires à un décret, après une décision du Conseil d'État de décembre 2025. Pour l'oral, retenez la distinction entre ASA de droit et ASA soumises aux nécessités de service, utile en situation de management d'une équipe.",
+   "carte": {
+    "centre": "Autorisations spéciales d'absence (ASA)",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Décret n° 2026-604 du 6 juillet 2026, publié au Journal officiel du 9 juillet 2026",
+       "Application au 1er janvier 2027 (Gereso, 4 décembre 2026)",
+       "Jusqu'au 31 décembre 2026, droits fondés surtout sur des circulaires",
+       "Fait suite à une décision du Conseil d'État de décembre 2025"
+      ]
+     },
+     {
+      "t": "ASA de droit",
+      "f": [
+       "Mariage ou PACS : 5 jours",
+       "Décès d'un parent, d'un frère ou d'une sœur : 3 jours"
+      ]
+     },
+     {
+      "t": "Sous réserve des nécessités de service",
+      "f": [
+       "Garde d'un enfant de moins de 16 ans : 6 jours par an",
+       "Famille monoparentale : 12 jours par an"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer ASA de droit et ASA soumises aux nécessités de service",
+       "Savoir l'appliquer en management d'équipe",
+       "Passage d'un droit de circulaires à un décret : sécurité juridique accrue"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-07-06",
+     "t": "Signature du décret n° 2026-604 fixant la liste des autorisations spéciales d'absence des agents publics.",
+     "v": "2026-12-29"
+    },
+    {
+     "d": "2026-07-09",
+     "t": "Publication du décret au Journal officiel.",
+     "v": "2026-12-29"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Une analyse de Gereso précise le nouveau régime, applicable au 1er janvier 2027 : 5 jours pour un mariage ou un PACS, 3 jours pour le décès d'un parent, d'un frère ou d'une sœur, 6 jours par an (12 en famille monoparentale) pour la garde d'un enfant de moins de 16 ans.",
+     "v": "2026-12-29"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en application du nouveau régime des ASA.",
+     "v": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "convention-geneve-1951",
+   "rubrique": "Asile et protection",
+   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
+   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967. Le HCR rappelle aussi, dans un communiqué du 21 décembre 2026, que la Convention de 1961 sur la réduction des cas d'apatridie a 65 ans et que l'identité juridique conditionne l'accès aux droits. Le 9 décembre 2026, à Genève, le Haut-Commissaire Barham Salih a tenu un « Dialogue sur la protection et les solutions » ouvrant une consultation sur un « nouveau chapitre » de la protection ; des recommandations sont attendues début 2027 (USA for UNHCR).",
+   "statut": "Rappels",
+   "maj": "2026-12-29",
+   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
+   "carte": {
+    "centre": "Convention de Genève de 1951",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Convention du 28 juillet 1951 relative au statut des réfugiés",
+       "Complétée par le protocole de New York de 1967"
+      ]
+     },
+     {
+      "t": "Notions clés",
+      "f": [
+       "Définition du réfugié : crainte fondée de persécution",
+       "Principe de non-refoulement",
+       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
+      ]
+     },
+     {
+      "t": "Réfugié ou protection subsidiaire",
+      "f": [
+       "L'OFPRA examine d'abord le statut de réfugié, puis la protection subsidiaire si le statut ne peut être accordé",
+       "Réfugié : carte de résident de dix ans ; protection subsidiaire : carte de séjour pluriannuelle",
+       "Titre de séjour et titre de voyage à demander dans les deux cas",
+       "Rejet : recours devant la CNDA dans un délai d'un mois après notification ; droit de travailler pendant l'instruction"
+      ]
+     },
+     {
+      "t": "Actualité des 75 ans",
+      "f": [
+       "Prix Nansen du HCR, créé en 1954",
+       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
+       "Remise prévue le 8 décembre 2026 à Genève",
+       "9 décembre 2026 : premier « Dialogue sur la protection et les solutions » du HCR, à Genève",
+       "Consultation : plus de 300 événements dans 87 pays ; recommandations attendues début 2027",
+       "Initiative « Aiming Higher » : plus de 140 000 places ou bourses d'enseignement supérieur d'ici 2035"
+      ]
+     },
+     {
+      "t": "Identité juridique (HCR)",
+      "f": [
+       "Communiqué du 21 décembre 2026 : le HCR salue les efforts du Bénin (identification numérique incluant réfugiés et apatrides)",
+       "Une identité juridique fiable conditionne santé, éducation, services financiers, téléphonie et emploi",
+       "Convention de 1951 : 75 ans ; Convention de 1961 sur l'apatridie : 65 ans",
+       "À distinguer : réfugié (1951) et apatride (1954 et 1961)"
+      ]
+     },
+     {
+      "t": "Non-refoulement",
+      "f": [
+       "Article 33 de la Convention de Genève : interdiction de renvoyer vers un pays où la vie ou la liberté sont menacées (race, religion, nationalité, groupe social, opinions politiques)",
+       "Complété par l'interdiction des traitements inhumains ou dégradants (CEDH)",
+       "S'applique à toute personne relevant de la juridiction d'un État, y compris aux frontières",
+       "Au cœur des débats sur les expulsions de réfugiés vers leur pays d'origine ou des pays tiers"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-03",
+     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Rappel (Service-public.gouv.fr) : l'OFPRA examine le statut de réfugié avant la protection subsidiaire ; les titres de séjour diffèrent et le recours devant la CNDA s'exerce dans un mois.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "Le HCR rappelle les 75 ans de la Convention de 1951 et les 65 ans de celle de 1961, et souligne l'enjeu de l'identité juridique pour les réfugiés et les personnes à risque d'apatridie (communiqué sur le Bénin).",
+     "v": "2026-12-22"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "Rappel de fond : le principe de non-refoulement (article 33 de la Convention de Genève, complété par la CEDH) s'applique aussi aux frontières.",
+     "v": "2026-12-25"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, le Haut-Commissaire Barham Salih tient le premier « Dialogue sur la protection et les solutions » pour les 75 ans de la Convention : plus de 300 événements dans 87 pays, initiative « Aiming Higher » (plus de 140 000 places ou bourses d'ici 2035), recommandations attendues début 2027.",
+     "v": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %).",
+   "statut": "En cours",
+   "maj": "2026-12-29",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Bilan 2025 (Eurostat)",
+      "f": [
+       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
+       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
+       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
+       "Retours vers un pays hors UE : 139 000, soit +22 %"
+      ]
+     },
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+",
+       "Les Afghans forment le premier groupe ; demandes de Syriens en net recul avec la transition politique",
+       "Moins d'un tiers des demandes traitées au semestre ont abouti"
+      ]
+     },
+     {
+      "t": "Pays et nationalités (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
+      ]
+     },
+     {
+      "t": "Décisions du 3e trimestre 2026",
+      "f": [
+       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
+       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
+       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
+       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Précisions sur le bilan de l'EUAA du premier semestre : Afghans en tête (39 000), demandes de Syriens en net recul, France première (69 000) devant l'Italie (66 000), moins d'un tiers des demandes traitées ayant abouti.",
+     "v": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "syrie",
+   "rubrique": "Asile et protection",
+   "titre": "Syrie : le guide européen d'analyse actualisé",
+   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Selon le HCR, près de 4 millions de Syriens sont rentrés depuis le 8 décembre 2024 (dont 1,86 million de réfugiés revenus de l'étranger d'après le point de presse du 18 décembre), mais son budget pour la Syrie est passé de 789 M$ en 2024 à 420 M$ en 2026. Le 11 décembre, selon ONU Info, le Conseil de sécurité fait le point : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire n'est financé qu'à 34,4 %.",
+   "statut": "En cours",
+   "maj": "2026-12-29",
+   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
+   "carte": {
+    "centre": "Syrie : guide de l'AUEA",
+    "branches": [
+     {
+      "t": "La mise à jour",
+      "f": [
+       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
+       "Les États membres doivent en tenir compte dans l'examen des demandes",
+       "Le guide n'impose pas le sens d'une décision"
+      ]
+     },
+     {
+      "t": "Profils",
+      "f": [
+       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
+       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
+       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
+      ]
+     },
+     {
+      "t": "Sécurité et territoire",
+      "f": [
+       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
+       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
+       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
+      ]
+     },
+     {
+      "t": "Chiffres (AUEA)",
+      "f": [
+       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
+       "Demandes en baisse de plus de moitié",
+       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
+       "Environ 66 000 dossiers en attente en première instance début septembre"
+      ]
+     },
+     {
+      "t": "Retours (HCR)",
+      "f": [
+       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
+       "Selon USA for UNHCR (8 déc.) : 1,86 million de réfugiés revenus, 2,11 millions de déplacés internes",
+       "Environ 5,54 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
+       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
+       "Budget du HCR pour la Syrie : 420 M$ en 2026, contre 789 M$ en 2024",
+       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes (Kevin Allen, HCR)"
+      ]
+     },
+     {
+      "t": "Aide humanitaire 2027",
+      "f": [
+       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
+       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
+      ]
+     },
+     {
+      "t": "Conseil de sécurité (11 décembre)",
+      "f": [
+       "Près de 4 millions de réfugiés et déplacés rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays",
+       "15,6 millions de personnes ont besoin d'aide humanitaire ; appel financé à 34,4 % fin 2026",
+       "Mines et restes explosifs : 2 740 victimes depuis décembre 2024, dont plus de 950 morts",
+       "Le représentant spécial adjoint Claudio Cordone appelle à des élections libres et à une constitution permanente"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
+       "S'appuyer sur une information actualisée sur le pays d'origine"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-04",
+     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
+     "v": "2026-12-07"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Séance du Conseil de sécurité sur la Syrie deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire est financé à 34,4 %.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Point de presse de l'ONU à Genève : près de 4 millions de retours depuis le 8 décembre 2024 (1,86 million de réfugiés, 2,11 millions de déplacés internes) ; le HCR alerte sur la baisse de ses financements (420 M$ en 2026 contre 789 M$ en 2024).",
+     "v": "2026-12-19"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Deux ans après la transition, le HCR fait le point depuis Damas : près de 4 millions de retours (1,86 million de réfugiés, 2,11 millions de déplacés internes), 5,54 millions de déplacés internes restants, financement de 420 M$ en 2026 contre 789 M$ en 2024.",
+     "v": "2026-12-29"
+    }
+   ]
+  },
   {
    "id": "ira-groupe-instituts-service-public",
    "rubrique": "Fonction publique et État",
@@ -1087,101 +1463,6 @@
    ]
   },
   {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
-   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %).",
-   "statut": "En cours",
-   "maj": "2026-12-26",
-   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
-   "carte": {
-    "centre": "Demande d'asile dans l'UE en 2026",
-    "branches": [
-     {
-      "t": "Bilan 2025 (Eurostat)",
-      "f": [
-       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
-       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
-       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
-       "Retours vers un pays hors UE : 139 000, soit +22 %"
-      ]
-     },
-     {
-      "t": "Premier semestre (UE+)",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+"
-      ]
-     },
-     {
-      "t": "Pays et nationalités (1er semestre)",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Septembre 2026 (Eurostat)",
-      "f": [
-       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
-       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
-       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
-      ]
-     },
-     {
-      "t": "Décisions du 3e trimestre 2026",
-      "f": [
-       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
-       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
-       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
-       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
-       "UE+ : 27 États membres, Norvège et Suisse",
-       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
-     "v": "2026-12-26"
-    }
-   ]
-  },
-  {
    "id": "haiti",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Haïti : violences des gangs, déplacements massifs et retours forcés",
@@ -1373,92 +1654,6 @@
      "d": "2026-07-17",
      "t": "Rappel : selon le Service européen pour l'action extérieure, les États membres conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028 (contre le 4 mars 2027), la décision restant à adopter formellement ; plus de 4 millions de bénéficiaires, 4,38 millions au 31 mai 2026.",
      "v": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": "convention-geneve-1951",
-   "rubrique": "Asile et protection",
-   "titre": "Convention de Genève de 1951 : 75 ans, définition du réfugié et non-refoulement",
-   "resume": "La Convention sur les réfugiés fête ses 75 ans, à l'occasion de la remise du prix Nansen du HCR à Tarek Lamloum, défenseur libyen des droits humains, prévue le 8 décembre 2026 à Genève (ONU Info, 3 décembre). Le texte de référence du droit d'asile est la Convention du 28 juillet 1951, complétée par le protocole de New York de 1967. Le HCR rappelle aussi, dans un communiqué du 21 décembre 2026, que la Convention de 1961 sur la réduction des cas d'apatridie a 65 ans et que l'identité juridique conditionne l'accès aux droits.",
-   "statut": "Rappels",
-   "maj": "2026-12-25",
-   "enjeu": "La définition du réfugié (crainte fondée de persécution pour l'un des cinq motifs) est le cœur de l'instruction à l'OFPRA. Sachez l'énoncer précisément et la distinguer de la protection subsidiaire, d'origine européenne et nationale.",
-   "carte": {
-    "centre": "Convention de Genève de 1951",
-    "branches": [
-     {
-      "t": "Texte",
-      "f": [
-       "Convention du 28 juillet 1951 relative au statut des réfugiés",
-       "Complétée par le protocole de New York de 1967"
-      ]
-     },
-     {
-      "t": "Notions clés",
-      "f": [
-       "Définition du réfugié : crainte fondée de persécution",
-       "Principe de non-refoulement",
-       "Protection subsidiaire : régime distinct, d'origine européenne et nationale"
-      ]
-     },
-     {
-      "t": "Réfugié ou protection subsidiaire",
-      "f": [
-       "L'OFPRA examine d'abord le statut de réfugié, puis la protection subsidiaire si le statut ne peut être accordé",
-       "Réfugié : carte de résident de dix ans ; protection subsidiaire : carte de séjour pluriannuelle",
-       "Titre de séjour et titre de voyage à demander dans les deux cas",
-       "Rejet : recours devant la CNDA dans un délai d'un mois après notification ; droit de travailler pendant l'instruction"
-      ]
-     },
-     {
-      "t": "Actualité des 75 ans",
-      "f": [
-       "Prix Nansen du HCR, créé en 1954",
-       "Édition 2026 : Tarek Lamloum, défenseur libyen des droits humains",
-       "Remise prévue le 8 décembre 2026 à Genève"
-      ]
-     },
-     {
-      "t": "Identité juridique (HCR)",
-      "f": [
-       "Communiqué du 21 décembre 2026 : le HCR salue les efforts du Bénin (identification numérique incluant réfugiés et apatrides)",
-       "Une identité juridique fiable conditionne santé, éducation, services financiers, téléphonie et emploi",
-       "Convention de 1951 : 75 ans ; Convention de 1961 sur l'apatridie : 65 ans",
-       "À distinguer : réfugié (1951) et apatride (1954 et 1961)"
-      ]
-     },
-     {
-      "t": "Non-refoulement",
-      "f": [
-       "Article 33 de la Convention de Genève : interdiction de renvoyer vers un pays où la vie ou la liberté sont menacées (race, religion, nationalité, groupe social, opinions politiques)",
-       "Complété par l'interdiction des traitements inhumains ou dégradants (CEDH)",
-       "S'applique à toute personne relevant de la juridiction d'un État, y compris aux frontières",
-       "Au cœur des débats sur les expulsions de réfugiés vers leur pays d'origine ou des pays tiers"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-03",
-     "t": "ONU Info rappelle les 75 ans de la Convention sur les réfugiés à l'occasion du prix Nansen 2026 du HCR, remis le 8 décembre à Genève.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "Rappel (Service-public.gouv.fr) : l'OFPRA examine le statut de réfugié avant la protection subsidiaire ; les titres de séjour diffèrent et le recours devant la CNDA s'exerce dans un mois.",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-21",
-     "t": "Le HCR rappelle les 75 ans de la Convention de 1951 et les 65 ans de celle de 1961, et souligne l'enjeu de l'identité juridique pour les réfugiés et les personnes à risque d'apatridie (communiqué sur le Bénin).",
-     "v": "2026-12-22"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "Rappel de fond : le principe de non-refoulement (article 33 de la Convention de Genève, complété par la CEDH) s'applique aussi aux frontières.",
-     "v": "2026-12-25"
     }
    ]
   },
@@ -2199,114 +2394,6 @@
      "d": "2026-12-17",
      "t": "Le HCR indique qu'environ 1,47 million de personnes sont rentrées en Afghanistan depuis l'Iran et le Pakistan entre janvier et novembre 2026, à parts égales ; 48 % de ces retours sont des expulsions forcées (HCR, d'après IANS).",
      "v": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "syrie",
-   "rubrique": "Asile et protection",
-   "titre": "Syrie : le guide européen d'analyse actualisé",
-   "resume": "Le 4 décembre 2026, l'Agence de l'Union européenne pour l'asile a annoncé une mise à jour de son guide sur la Syrie : elle juge la sécurité améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection, et appelle à un examen individuel. Selon le HCR, près de 4 millions de Syriens sont rentrés depuis le 8 décembre 2024 (dont 1,86 million de réfugiés revenus de l'étranger d'après le point de presse du 18 décembre), mais son budget pour la Syrie est passé de 789 M$ en 2024 à 420 M$ en 2026. Le 11 décembre, selon ONU Info, le Conseil de sécurité fait le point : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire n'est financé qu'à 34,4 %.",
-   "statut": "En cours",
-   "maj": "2026-12-19",
-   "enjeu": "Le guide n'impose pas le sens d'une décision, mais les États membres doivent en tenir compte. Un attaché doit savoir articuler convergence européenne, examen individuel et information actualisée sur le pays d'origine. Les retours massifs sont un élément de contexte, non une preuve que chaque région est sûre pour chaque profil.",
-   "carte": {
-    "centre": "Syrie : guide de l'AUEA",
-    "branches": [
-     {
-      "t": "La mise à jour",
-      "f": [
-       "Annoncée le 4 décembre 2026, validée par le conseil d'administration de l'AUEA",
-       "Les États membres doivent en tenir compte dans l'examen des demandes",
-       "Le guide n'impose pas le sens d'une décision"
-      ]
-     },
-     {
-      "t": "Profils",
-      "f": [
-       "Crainte d'un recrutement forcé par les anciennes forces dirigées par les Kurdes : plus de risque de persécution retenu",
-       "Motif : ces forces ont été intégrées aux institutions syriennes et dissoutes",
-       "Prudence et examen individuel pour les effets de ce changement sur d'autres profils"
-      ]
-     },
-     {
-      "t": "Sécurité et territoire",
-      "f": [
-       "Sécurité jugée améliorée dans la plupart des gouvernorats, sans exclure des besoins de protection",
-       "Pas de risque réel d'atteintes graves retenu à Lattaquié, Tartous et Damas",
-       "Damas peut constituer une alternative de protection interne pour certains demandeurs"
-      ]
-     },
-     {
-      "t": "Chiffres (AUEA)",
-      "f": [
-       "Environ 16 000 demandes de Syriens dans l'UE+ de janvier à septembre 2026, dont 1 100 en France",
-       "Demandes en baisse de plus de moitié",
-       "Taux de reconnaissance en première instance : 15 %, contre 28 % un an plus tôt",
-       "Environ 66 000 dossiers en attente en première instance début septembre"
-      ]
-     },
-     {
-      "t": "Retours (HCR)",
-      "f": [
-       "Point presse de l'ONU à Genève du 8 décembre 2026 : près de 4 millions de retours en deux ans depuis décembre 2024",
-       "Point du 18 décembre : 1,86 million de réfugiés revenus et 2,11 millions de déplacés internes (1,68 million le 8 décembre)",
-       "Environ 5,54 millions de déplacés internes restent dans le pays ; environ 3,8 millions de réfugiés dans les pays voisins",
-       "15,6 millions de personnes ont besoin d'aide humanitaire en 2026",
-       "Budget du HCR pour la Syrie : 420 M$ en 2026, contre 789 M$ en 2024",
-       "Obstacles : logements détruits, documents d'état civil, accès limité aux services ; retours à rendre volontaires, informés, sûrs et dignes"
-      ]
-     },
-     {
-      "t": "Aide humanitaire 2027",
-      "f": [
-       "Appel de l'ONU : 2,9 milliards de dollars pour la Syrie",
-       "S'y ajoutent 2,7 milliards pour un plan de résilience et de retour des réfugiés"
-      ]
-     },
-     {
-      "t": "Conseil de sécurité (11 décembre)",
-      "f": [
-       "Près de 4 millions de réfugiés et déplacés rentrés, mais plus de 5 millions de Syriens restent déplacés dans le pays",
-       "15,6 millions de personnes ont besoin d'aide humanitaire ; appel financé à 34,4 % fin 2026",
-       "Mines et restes explosifs : 2 740 victimes depuis décembre 2024, dont plus de 950 morts",
-       "Le représentant spécial adjoint Claudio Cordone appelle à des élections libres et à une constitution permanente"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Vérifier la situation individuelle avant d'appliquer une conclusion générale du guide",
-       "S'appuyer sur une information actualisée sur le pays d'origine"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-04",
-     "t": "L'Agence de l'Union européenne pour l'asile annonce la mise à jour de son guide par pays sur la Syrie.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "L'appel humanitaire de l'ONU pour 2027 prévoit 2,9 milliards de dollars pour la Syrie, plus 2,7 milliards pour la résilience et le retour des réfugiés.",
-     "v": "2026-12-07"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le HCR indique que près de 4 millions de Syriens sont rentrés en deux ans (1,68 million de réfugiés et plus de 2 millions de déplacés internes).",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Séance du Conseil de sécurité sur la Syrie deux ans après la chute de Bachar Al-Assad : 15,6 millions de personnes ont besoin d'aide et l'appel humanitaire est financé à 34,4 %.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "Point de presse de l'ONU à Genève : près de 4 millions de retours depuis le 8 décembre 2024 (1,86 million de réfugiés, 2,11 millions de déplacés internes) ; le HCR alerte sur la baisse de ses financements (420 M$ en 2026 contre 789 M$ en 2024).",
-     "v": "2026-12-19"
     }
    ]
   },
