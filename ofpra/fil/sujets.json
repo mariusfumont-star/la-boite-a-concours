@@ -1,6 +1,616 @@
 {
- "derniere_veille": "2026-12-29",
+ "derniere_veille": "2026-12-30",
  "sujets": [
+  {
+   "id": "cnda-recours-delais-budget",
+   "rubrique": "Droit et contentieux",
+   "titre": "CNDA : recours des demandeurs, délais de jugement et moyens",
+   "resume": "Après un rejet de l'OFPRA, le demandeur peut saisir la CNDA dans un délai d'un mois. Selon NosParlementaires, les délais moyens atteignent 6 mois et 9 jours en procédure normale, pour 5 mois prévus par la loi, alors que le Sénat a voté le 2 décembre 2026 une coupe de 15 M€ à la justice administrative. En 2025, la CNDA a enregistré 60 065 recours et rendu 53 086 décisions, dont 23,3 % ont abouti à une protection (vie-publique.fr).",
+   "statut": "En cours",
+   "maj": "2026-12-30",
+   "enjeu": "Le budget conditionne la capacité de la CNDA à juger dans les délais, donc la durée de la procédure et le droit au recours effectif. Savoir présenter le rôle de la CNDA par rapport à l'OFPRA ; la qualité de la motivation des décisions de l'Office influe sur le contentieux.",
+   "carte": {
+    "centre": "CNDA : recours et délais",
+    "branches": [
+     {
+      "t": "Le recours",
+      "f": [
+       "Saisine possible après rejet de l'OFPRA",
+       "Délai de recours d'un mois à compter de la notification",
+       "Juridiction administrative spécialisée basée à Montreuil",
+       "Trois catégories de décisions contestables (vie-publique.fr) : refus de protection internationale ; protection subsidiaire accordée avec refus de la qualité de réfugié ; fin du statut de réfugié ou de la protection subsidiaire (initiative de l'OFPRA ou demande de l'autorité administrative)"
+      ]
+     },
+     {
+      "t": "Office du juge",
+      "f": [
+       "Plein contentieux : réexamen de la demande",
+       "Peut annuler la décision, accorder le statut de réfugié ou la protection subsidiaire",
+       "Formation collégiale ou juge unique"
+      ]
+     },
+     {
+      "t": "Délais et formations",
+      "f": [
+       "6 mois et 9 jours en moyenne en procédure normale, pour 5 mois prévus (NosParlementaires)",
+       "27 % des décisions de 2025 prises par un juge unique (même source)",
+       "2025 : 60 065 recours enregistrés et 53 086 décisions rendues (vie-publique.fr)",
+       "23,3 % des décisions ont abouti à une protection ; délai moyen de 5 mois et 15 jours"
+      ]
+     },
+     {
+      "t": "Budget 2027",
+      "f": [
+       "Amendement de 15 M€ adopté par le Sénat le 2 décembre, visant à généraliser le juge unique",
+       "Gouvernement défavorable ; sort final dépendant de la suite de la procédure budgétaire",
+       "Voir le sujet Budget 2027"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-02",
+     "t": "Le Sénat adopte un amendement retirant 15 M€ à la justice administrative, dont la CNDA.",
+     "v": "2026-12-06"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "Rappel : selon vie-publique.fr, trois catégories de décisions de l'OFPRA sont contestables devant la CNDA ; en 2025, 60 065 recours enregistrés, 53 086 décisions et 23,3 % de protections.",
+     "v": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %). Selon l'OIM (via Euronews, 28 décembre), les arrivées en Méditerranée centrale sont passées d'environ 66 000 à 30 000 en 2026 ; des experts évoquent une pression possible à la frontière orientale de l'UE en 2027.",
+   "statut": "En cours",
+   "maj": "2026-12-30",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Bilan 2025 (Eurostat)",
+      "f": [
+       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
+       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
+       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
+       "Retours vers un pays hors UE : 139 000, soit +22 %"
+      ]
+     },
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+",
+       "Les Afghans forment le premier groupe ; demandes de Syriens en net recul avec la transition politique",
+       "Moins d'un tiers des demandes traitées au semestre ont abouti"
+      ]
+     },
+     {
+      "t": "Pays et nationalités (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
+      ]
+     },
+     {
+      "t": "Décisions du 3e trimestre 2026",
+      "f": [
+       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
+       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
+       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
+       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     },
+     {
+      "t": "Frontière orientale (Euronews)",
+      "f": [
+       "Euronews, 28 décembre : des experts voient la prochaine pression migratoire à l'est de l'Union (analyses et projections, non des faits établis)",
+       "OIM : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, en lien avec le recul des départs depuis la Tunisie",
+       "OIM : 3 334 morts ou disparus sur les routes maritimes vers l'Europe en 2026, soit 5 % de plus qu'en 2025",
+       "Plus de 4 millions d'Ukrainiens sous protection temporaire, prolongée jusqu'en 2028 et fermée aux hommes en âge de servir",
+       "Frontex : environ 1 000 franchissements irréguliers depuis l'Ukraine vers la Pologne, la Slovaquie ou la Hongrie en 2026 ; risque lié à la Biélorussie évoqué par Gerald Knaus et Chris Borowski"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Précisions sur le bilan de l'EUAA du premier semestre : Afghans en tête (39 000), demandes de Syriens en net recul, France première (69 000) devant l'Italie (66 000), moins d'un tiers des demandes traitées ayant abouti.",
+     "v": "2026-12-29"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Euronews relaie l'OIM et des experts : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, 3 334 morts ou disparus, et risque de pression migratoire à la frontière orientale de l'UE en 2027.",
+     "v": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "pacte-migration-asile",
+   "rubrique": "Union européenne",
+   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
+   "resume": "Le 15 décembre 2026, la CJUE a rejeté en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration. Six mois après l'application des textes (12 juin 2026), une circulaire du 10 juin et six décrets de juin précisent le rôle de l'OFPRA, qui décide sur le fond à la frontière. Le 3 décembre, les ministres de l'Intérieur avaient trouvé un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros). Le 24 décembre, la presse rapporte que l'Allemagne reprend des transferts Dublin vers l'Italie, presque bloqués depuis quatre ans. Selon Euronews (rappel du 28 décembre), les engagements réels de solidarité pour 2027 restent très inférieurs aux références chiffrées, et seuls cinq États proposent des relocalisations. Le décret n° 2026-1325 du 28 décembre 2026, publié le 30, adapte les procédures d'asile à l'outre-mer à compter du 31 décembre 2026 et vise surtout les nouvelles demandes.",
+   "statut": "En cours",
+   "maj": "2026-12-30",
+   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée : distinguez engagements et transferts effectifs. Distinguez aussi le contrôle de subsidiarité (qui doit agir ?) du débat sur l'opportunité d'une politique, et retenez l'applicabilité directe des règlements. Pour la note, mobilisez l'article 78 du TFUE ; à l'oral, distinguez subsidiarité, attribution et proportionnalité.",
+   "carte": {
+    "centre": "Pacte sur la migration et l'asile",
+    "branches": [
+     {
+      "t": "Solidarité 2027",
+      "f": [
+       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
+       "Seuls Allemagne, France, Malte, Bulgarie, Roumanie relocalisent ; exemptés : Autriche, Croatie, Estonie, Pologne, Tchéquie",
+       "10 732 relocalisations et 156,6 M€ réellement engagés (Euronews), contre 30 000 et 600 M€ de référence",
+       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe) ; part française théorique confirmée par Anadolu",
+       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
+      ]
+     },
+     {
+      "t": "Outils et acteurs",
+      "f": [
+       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
+       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
+       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
+       "Espagne, Italie et Grèce surtout en compensation de responsabilité ; la France parmi les 15 États « exposés à un risque »",
+       "Conseil JAI du 3 décembre : réadmission (Bangladesh jugé insuffisant), mouvements secondaires, pics aux Canaries et en Crète"
+      ]
+     },
+     {
+      "t": "Validation par la CJUE",
+      "f": [
+       "15 décembre 2026 : recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 rejeté en totalité (affaire C-553/24)",
+       "Principe de subsidiarité respecté : sans frontières intérieures, la gestion de l'asile est par nature transnationale",
+       "Recours soutenu par Marine Le Pen et 87 autres députés (Courthouse News)",
+       "Arrêt définitif : le règlement et son mécanisme de solidarité restent pleinement applicables",
+       "La Cour s'est déclarée compétente mais n'a examiné que la subsidiarité ; la solidarité (relocalisations, contributions financières) se réalise mieux au niveau de l'Union"
+      ]
+     },
+     {
+      "t": "Bilan 2026 (Euronews)",
+      "f": [
+       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
+       "Engagements de relocalisation restés inférieurs à 9 000",
+       "1 283 relocalisations attendues en 2026, toutes depuis Chypre, dont 562 déjà réalisées",
+       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France ; 669 000 demandes d'asile dans l'UE en 2025",
+       "Pour l'attaché : distinguer seuil, objectif retenu, engagements pris et transferts réalisés"
+      ]
+     },
+     {
+      "t": "Transposition par ordonnances",
+      "f": [
+       "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
+       "La commission des lois supprime la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée",
+       "Selon Laurent Nuñez, le 12 juin 2026 ne pouvait être tenu pour la directive ; le reste s'applique surtout directement",
+       "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
+       "Plan national : mise en œuvre chiffrée à 508 M€"
+      ]
+     },
+     {
+      "t": "Avis du Conseil d'État du 7 mai 2026",
+      "f": [
+       "Rendu sur saisine du Gouvernement du 23 avril, pour préparer l'application des règlements au 12 juin 2026",
+       "Règlements directement applicables : le droit national contraire cesse de s'appliquer ; une circulaire ne fait qu'interpréter",
+       "Fin de la définition nationale des pays d'origine sûrs (art. L. 531-25 CESEDA) ; liste complémentaire possible par l'OFPRA",
+       "Le délai d'un mois devant la CNDA est jugé incompatible avec le règlement dans certains cas",
+       "Certaines mesures, comme la retenue après la zone d'attente, exigent une loi"
+      ]
+     },
+     {
+      "t": "Règlement, décrets et circulaire",
+      "f": [
+       "Règlement : obligatoire dans tous ses éléments et directement applicable, sans acte de transposition",
+       "Directive : fixe un résultat à atteindre et laisse aux États le choix des moyens",
+       "Le Pacte combine plusieurs règlements, applicables depuis le 12 juin 2026",
+       "Les États adaptent organisation, procédures et parfois loi pour les rendre effectifs ; la CJUE veille à l'interprétation uniforme",
+       "Six décrets du JO du 7 juin 2026 (n° 2026-451 à 456) : recours déposés contre plusieurs d'entre eux",
+       "Circulaire du 10 juin 2026 : filtrage jusqu'à 24 h ; à la frontière, l'OFPRA décide sur le fond (et non plus un avis)"
+      ]
+     },
+     {
+      "t": "Dublin : responsabilité et transferts",
+      "f": [
+       "Depuis le 12 juin 2026, responsabilité du pays d'entrée portée de 12 à 20 mois en cas de franchissement irrégulier ; 12 mois pour les personnes secourues en mer",
+       "Allemagne : reprise de transferts vers l'Italie, quasi bloqués depuis environ quatre ans (Rome les avait largement suspendus en décembre 2022)",
+       "En 2025, un seul transfert abouti sur 6 229 demandes allemandes vers l'Italie",
+       "Joachim Herrmann confirme la reprise (ARD) ; Friedrich Merz, reçu à Rome le 30 novembre, veut augmenter les transferts",
+       "Positions des ministères allemand et italien toujours opposées"
+      ]
+     },
+     {
+      "t": "Outre-mer (décret n° 2026-1325)",
+      "f": [
+       "Décret du 28 décembre 2026, publié au JO du 30 décembre ; entrée en vigueur le 31 décembre 2026",
+       "Vise surtout les nouvelles demandes : celles enregistrées avant restent soumises aux règles en vigueur à leur enregistrement",
+       "Articles 1 à 10 du décret n° 2026-453 (asile à la frontière) exclus en Guadeloupe, Guyane, Martinique, La Réunion, Mayotte et Saint-Pierre-et-Miquelon",
+       "Articles 2 à 6 du décret n° 2026-635 (procédure contentieuse à la frontière) inapplicables dans les onze collectivités listées",
+       "Un commentateur relève une difficulté de renvoi entre articles et déconseille d'en tirer une règle générale sur les délais de recours"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-04-08",
+     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-11",
+     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-06-12",
+     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
+     "v": "2026-10-04"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
+     "v": "2026-12-11"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
+     "v": "2026-12-13"
+    },
+    {
+     "d": "2026-05-20",
+     "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-05-07",
+     "t": "Rappel : dans un avis rendu sur saisine du Gouvernement du 23 avril, le Conseil d'État précise l'articulation entre les règlements du Pacte et le CESEDA : applicabilité directe, fin de la définition nationale des pays d'origine sûrs (art. L. 531-25), délai d'un mois devant la CNDA incompatible dans certains cas, loi nécessaire pour certaines mesures.",
+     "v": "2026-12-15"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "La Cour de justice de l'Union européenne rejette en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration (affaire C-553/24).",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Rappel : la CJUE écarte les moyens tirés de l'attribution des compétences et de la proportionnalité et n'examine que la subsidiarité ; c'est la première fois qu'un parlement national saisit la Cour pour violation de ce principe.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "Rappel de fond : un règlement européen est obligatoire et directement applicable sans transposition (à la différence de la directive), mais les États doivent adapter organisation, procédures et parfois loi pour le rendre effectif.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-06-07",
+     "t": "Six décrets d'adaptation au Pacte (n° 2026-451 du 3 juin et n° 2026-452 à 2026-456 du 6 juin) sont publiés au Journal officiel : examen des demandes par l'OFPRA, procédure à la frontière, adaptation du CESEDA et délais de recours devant la CNDA ; des recours ont été déposés contre plusieurs d'entre eux.",
+     "v": "2026-12-22"
+    },
+    {
+     "d": "2026-06-10",
+     "t": "Une circulaire du ministère de l'Intérieur détaille l'application du Pacte : procédure à la frontière, asile sur le territoire, éloignement ; filtrage jusqu'à 24 heures, décision de l'OFPRA sur le fond à la frontière, empreintes dès 6 ans, entretiens enregistrés.",
+     "v": "2026-12-22"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Selon Anadolu (décembre), l'accord européen du 3 décembre fixe la solidarité 2027 à 30 000 relocalisations ou 600 millions d'euros, soit une part théorique de 4 753 demandeurs pour la France.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-06-17",
+     "t": "Rappel : le Parlement européen adopte le règlement « retour » (418 voix pour, 218 contre, 30 abstentions), qui ouvre la voie aux « hubs de retour » dans des pays tiers (Toute l'Europe).",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "Selon La Nouvelle Tribune, l'Allemagne peut de nouveau renvoyer vers l'Italie des demandeurs d'asile entrés par ce pays, sur la base du Pacte ; un seul transfert avait abouti en 2025 sur 6 229 demandes.",
+     "v": "2026-12-25"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Rappel : selon Euronews, seuls l'Allemagne, la France, Malte, la Bulgarie et la Roumanie proposent des relocalisations pour 2027, les autres États n'offrant qu'une aide financière ; l'Autriche, la Croatie, la Tchéquie, l'Estonie et la Pologne sont exemptées de contribution.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "Publication au Journal officiel du décret n° 2026-1325 du 28 décembre 2026 adaptant l'application du Pacte à l'outre-mer à compter du 31 décembre 2026 (PolitiqueMatin).",
+     "v": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "soudan",
+   "rubrique": "Pays d'origine et géopolitique",
+   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
+   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones et demandé d'étendre l'embargo sur les armes, limité au Darfour. Le 17 décembre, le Secrétaire général de l'ONU, António Guterres, s'est dit très préoccupé par la détérioration de la sécurité et craint une escalade régionale dans la Corne de l'Afrique. Le 19 décembre, des agences de l'ONU et des ONG ont lancé un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans le Nil Bleu. Selon l'ONU (3 décembre), la guerre a déplacé environ 14 millions de personnes depuis 2023. Le 11 décembre, le Conseil de sécurité a reconduit à l'unanimité les sanctions pour deux mois, jusqu'au 12 février 2027, sans étendre l'embargo sur les armes. Selon ONU Info (23 décembre), l'État du Nil Bleu compte plus de 378 000 déplacés depuis janvier. Selon ONU Info (27 décembre), les combats entre l'armée et les FSR se sont étendus à l'État de Gedaref, à la frontière éthiopienne : près de 5 000 personnes ont quitté Gallabat le 25 décembre (OIM) et plus de 200 000 réfugiés et déplacés y sont menacés ; les deux camps revendiquent une victoire, sans vérification indépendante. Selon Madar (29 décembre, d'après ONU Info), l'aide du PAM a touché 1,1 million de personnes en novembre contre 3,4 millions en octobre, faute de financement.",
+   "statut": "En cours",
+   "maj": "2026-12-30",
+   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
+   "carte": {
+    "centre": "Soudan",
+    "branches": [
+     {
+      "t": "Conflit et crise humanitaire",
+      "f": [
+       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
+       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
+       "Appel de l'ONU pour 2027 : 3,3 milliards de dollars ; appel conjoint ONU-ONG du 19 décembre : 1,35 milliard pour 3,7 millions de personnes (Darfour, Kordofan, Nil Bleu), sans montant promis à ce stade",
+       "Malnutrition infantile au-dessus des seuils d'urgence dans près de la moitié des zones évaluées ; sécheresse décrite comme l'une des pires depuis près de quatre décennies",
+       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU) ; ONU (3 décembre 2026) : environ 14 millions de personnes déplacées depuis 2023, périmètres distincts"
+      ]
+     },
+     {
+      "t": "Aide alimentaire (PAM)",
+      "f": [
+       "Faute de fonds, le PAM a réduit son aide à environ 900 000 personnes en novembre 2026, y compris en zones menacées de famine",
+       "Aide ayant touché 1,1 million de personnes en novembre, contre 3,4 millions en octobre : niveau le plus bas de l'année",
+       "Facteurs cités : combats armée–FSR, frappes de drones, hausse des prix alimentaires",
+       "Plus de 34 millions de personnes ont besoin d'une aide vitale depuis avril 2023 (ONU)"
+      ]
+     },
+     {
+      "t": "Nil-Bleu et Gedaref (frontière éthiopienne)",
+      "f": [
+       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
+       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre ; plus de 378 000 déplacés depuis janvier (ONU Info)",
+       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent",
+       "Gedaref : combats intensifiés le 25 décembre près de Gallabat ; près de 5 000 personnes ont quitté la ville (OIM)",
+       "Gedaref : plus de 200 000 réfugiés et déplacés menacés, dont plus de 55 000 réfugiés et 150 000 déplacés internes (ONU)"
+      ]
+     },
+     {
+      "t": "Bilan civil et Kordofan",
+      "f": [
+       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
+       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
+       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
+       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
+       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
+       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
+      ]
+     },
+     {
+      "t": "Jurisprudence CNDA",
+      "f": [
+       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
+       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
+       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
+       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
+      ]
+     },
+     {
+      "t": "Médiations, sanctions et diplomatie",
+      "f": [
+       "24 novembre : Abiy Ahmed propose un dialogue inclusif ; l'armée le rejette, les FSR l'accueillent",
+       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
+       "2 décembre : les Émirats quittent le « Quad » (États-Unis, Arabie saoudite, Égypte) ; ils démentent soutenir les FSR",
+       "11 décembre : sanctions de l'ONU reconduites à l'unanimité jusqu'au 12 février 2027 ; embargo toujours limité au Darfour",
+       "17 décembre : Guterres craint une escalade régionale, dans un contexte de tensions dans la Corne de l'Afrique (ONU Info)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
+       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
+       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
+       "Examiner la région d'origine, le trajet de retour et la date de la décision",
+       "Chiffres divergents : citer la source, la période et le périmètre de chacun ; une situation humanitaire grave ne fonde pas à elle seule une protection individuelle",
+       "Retenir l'effet régional : déplacements vers les pays voisins, pression sur l'aide humanitaire ; ne pas extrapoler un chiffre global à un cas individuel"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-05-12",
+     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
+     "v": "2026-11-08"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-23",
+     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
+     "v": "2026-11-29"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
+     "v": "2026-12-12"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "L'ONU indique que la guerre, commencée en 2023, a déplacé environ 14 millions de personnes et que plus de 19 millions sont en insécurité alimentaire aiguë.",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "António Guterres se dit très préoccupé par la détérioration de la sécurité au Soudan et craint une escalade régionale du conflit, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info).",
+     "v": "2026-12-18"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "Des agences de l'ONU et des ONG internationales lancent un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans l'État du Nil Bleu.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "Le Conseil de sécurité reconduit à l'unanimité le régime de sanctions sur le Soudan pour deux mois (jusqu'au 12 février 2027) et le mandat du groupe d'experts jusqu'au 12 mars ; un projet américain étendant l'embargo sur les armes à tout le pays est retiré après une menace de veto attribuée à la Russie (Allafrica).",
+     "v": "2026-12-22"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Selon ONU Info, plus de 378 000 personnes ont été déplacées depuis janvier dans l'État du Nil Bleu, dont environ 150 000 arrivées au camp de Damazine en six semaines ; l'OIM indique que le nombre de déplacés internes a plus que doublé depuis les 251 000 du 25 novembre. L'OMS signale des épidémies de dengue et d'hépatite E.",
+     "v": "2026-12-24"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "Les combats s'intensifient près de Gallabat, dans l'État de Gedaref, à la frontière éthiopienne ; selon l'OIM, près de 5 000 personnes quittent la ville ce jour-là.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-27",
+     "t": "Selon ONU Info, Denise Brown indique que plus de 200 000 réfugiés et déplacés sont installés dans la région de Gedaref (plus de 55 000 réfugiés, 150 000 déplacés internes) ; Khartoum accuse l'Éthiopie de soutenir les FSR, ce qu'Addis-Abeba rejette.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "Selon Madar (d'après ONU Info), le PAM réduit son aide faute de fonds : 1,1 million de personnes aidées en novembre contre 3,4 millions en octobre.",
+     "v": "2026-12-30"
+    }
+   ]
+  },
   {
    "id": "autorisations-speciales-absence-2027",
    "rubrique": "Fonction publique et État",
@@ -158,108 +768,6 @@
     {
      "d": "2026-12-09",
      "t": "À Genève, le Haut-Commissaire Barham Salih tient le premier « Dialogue sur la protection et les solutions » pour les 75 ans de la Convention : plus de 300 événements dans 87 pays, initiative « Aiming Higher » (plus de 140 000 places ou bourses d'ici 2035), recommandations attendues début 2027.",
-     "v": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
-   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %).",
-   "statut": "En cours",
-   "maj": "2026-12-29",
-   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
-   "carte": {
-    "centre": "Demande d'asile dans l'UE en 2026",
-    "branches": [
-     {
-      "t": "Bilan 2025 (Eurostat)",
-      "f": [
-       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
-       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
-       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
-       "Retours vers un pays hors UE : 139 000, soit +22 %"
-      ]
-     },
-     {
-      "t": "Premier semestre (UE+)",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+",
-       "Les Afghans forment le premier groupe ; demandes de Syriens en net recul avec la transition politique",
-       "Moins d'un tiers des demandes traitées au semestre ont abouti"
-      ]
-     },
-     {
-      "t": "Pays et nationalités (1er semestre)",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Septembre 2026 (Eurostat)",
-      "f": [
-       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
-       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
-       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
-      ]
-     },
-     {
-      "t": "Décisions du 3e trimestre 2026",
-      "f": [
-       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
-       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
-       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
-       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
-       "UE+ : 27 États membres, Norvège et Suisse",
-       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
-     "v": "2026-12-26"
-    },
-    {
-     "d": "2026-09-10",
-     "t": "Précisions sur le bilan de l'EUAA du premier semestre : Afghans en tête (39 000), demandes de Syriens en net recul, France première (69 000) devant l'Italie (66 000), moins d'un tiers des demandes traitées ayant abouti.",
      "v": "2026-12-29"
     }
    ]
@@ -440,228 +948,6 @@
    ]
   },
   {
-   "id": "pacte-migration-asile",
-   "rubrique": "Union européenne",
-   "titre": "Pacte européen sur la migration et l'asile : la solidarité en pratique",
-   "resume": "Le 15 décembre 2026, la CJUE a rejeté en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration. Six mois après l'application des textes (12 juin 2026), une circulaire du 10 juin et six décrets de juin précisent le rôle de l'OFPRA, qui décide sur le fond à la frontière. Le 3 décembre, les ministres de l'Intérieur avaient trouvé un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros). Le 24 décembre, la presse rapporte que l'Allemagne reprend des transferts Dublin vers l'Italie, presque bloqués depuis quatre ans. Selon Euronews (rappel du 28 décembre), les engagements réels de solidarité pour 2027 restent très inférieurs aux références chiffrées, et seuls cinq États proposent des relocalisations.",
-   "statut": "En cours",
-   "maj": "2026-12-28",
-   "enjeu": "La solidarité est l'un des équilibres centraux du Pacte, face à la responsabilité des États de première entrée : distinguez engagements et transferts effectifs. Distinguez aussi le contrôle de subsidiarité (qui doit agir ?) du débat sur l'opportunité d'une politique, et retenez l'applicabilité directe des règlements. Pour la note, mobilisez l'article 78 du TFUE ; à l'oral, distinguez subsidiarité, attribution et proportionnalité.",
-   "carte": {
-    "centre": "Pacte sur la migration et l'asile",
-    "branches": [
-     {
-      "t": "Solidarité 2027",
-      "f": [
-       "3 décembre : accord politique ; référence de 30 000 relocalisations ou 600 M€ (Commission : 35 000 ou 700 M€)",
-       "Seuls Allemagne, France, Malte, Bulgarie, Roumanie relocalisent ; exemptés : Autriche, Croatie, Estonie, Pologne, Tchéquie",
-       "10 732 relocalisations et 156,6 M€ réellement engagés (Euronews), contre 30 000 et 600 M€ de référence",
-       "Dont 5 000 pour l'Allemagne et 4 753 pour la France (Agence Europe) ; part française théorique confirmée par Anadolu",
-       "Adoption formelle par le Conseil prévue le 15 décembre ; elle rendra l'accord contraignant"
-      ]
-     },
-     {
-      "t": "Outils et acteurs",
-      "f": [
-       "Trois formes : relocalisations, contributions financières, « compensation de responsabilité » sans transfert",
-       "Règlement : minimum annuel de 30 000 relocalisations et de 600 millions d'euros",
-       "Agence de l'Union européenne pour l'asile (AUEA), dirigée par Nina Gregori",
-       "Espagne, Italie et Grèce surtout en compensation de responsabilité ; la France parmi les 15 États « exposés à un risque »",
-       "Conseil JAI du 3 décembre : réadmission (Bangladesh jugé insuffisant), mouvements secondaires, pics aux Canaries et en Crète"
-      ]
-     },
-     {
-      "t": "Validation par la CJUE",
-      "f": [
-       "15 décembre 2026 : recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 rejeté en totalité (affaire C-553/24)",
-       "Principe de subsidiarité respecté : sans frontières intérieures, la gestion de l'asile est par nature transnationale",
-       "Recours soutenu par Marine Le Pen et 87 autres députés (Courthouse News)",
-       "Arrêt définitif : le règlement et son mécanisme de solidarité restent pleinement applicables",
-       "La Cour s'est déclarée compétente mais n'a examiné que la subsidiarité ; la solidarité (relocalisations, contributions financières) se réalise mieux au niveau de l'Union"
-      ]
-     },
-     {
-      "t": "Bilan 2026 (Euronews)",
-      "f": [
-       "Objectif retenu par le Conseil : 21 000 relocalisations ou efforts équivalents et 420 millions d'euros",
-       "Engagements de relocalisation restés inférieurs à 9 000",
-       "1 283 relocalisations attendues en 2026, toutes depuis Chypre, dont 562 déjà réalisées",
-       "Pays d'accueil notamment : Roumanie, Bulgarie, Lituanie, France ; 669 000 demandes d'asile dans l'UE en 2025",
-       "Pour l'attaché : distinguer seuil, objectif retenu, engagements pris et transferts réalisés"
-      ]
-     },
-     {
-      "t": "Transposition par ordonnances",
-      "f": [
-       "20 mai 2026 : le Sénat adopte un projet de loi d'habilitation à article unique (article 38 de la Constitution)",
-       "La commission des lois supprime la troisième habilitation, une ordonnance de coordination jugée insuffisamment justifiée",
-       "Selon Laurent Nuñez, le 12 juin 2026 ne pouvait être tenu pour la directive ; le reste s'applique surtout directement",
-       "Débat sur la méthode (peu de débat de fond au Parlement) et sur le concept de « pays tiers sûr »",
-       "Plan national : mise en œuvre chiffrée à 508 M€"
-      ]
-     },
-     {
-      "t": "Avis du Conseil d'État du 7 mai 2026",
-      "f": [
-       "Rendu sur saisine du Gouvernement du 23 avril, pour préparer l'application des règlements au 12 juin 2026",
-       "Règlements directement applicables : le droit national contraire cesse de s'appliquer ; une circulaire ne fait qu'interpréter",
-       "Fin de la définition nationale des pays d'origine sûrs (art. L. 531-25 CESEDA) ; liste complémentaire possible par l'OFPRA",
-       "Le délai d'un mois devant la CNDA est jugé incompatible avec le règlement dans certains cas",
-       "Certaines mesures, comme la retenue après la zone d'attente, exigent une loi"
-      ]
-     },
-     {
-      "t": "Règlement, décrets et circulaire",
-      "f": [
-       "Règlement : obligatoire dans tous ses éléments et directement applicable, sans acte de transposition",
-       "Directive : fixe un résultat à atteindre et laisse aux États le choix des moyens",
-       "Le Pacte combine plusieurs règlements, applicables depuis le 12 juin 2026",
-       "Les États adaptent organisation, procédures et parfois loi pour les rendre effectifs ; la CJUE veille à l'interprétation uniforme",
-       "Six décrets du JO du 7 juin 2026 (n° 2026-451 à 456) : recours déposés contre plusieurs d'entre eux",
-       "Circulaire du 10 juin 2026 : filtrage jusqu'à 24 h ; à la frontière, l'OFPRA décide sur le fond (et non plus un avis)"
-      ]
-     },
-     {
-      "t": "Dublin : responsabilité et transferts",
-      "f": [
-       "Depuis le 12 juin 2026, responsabilité du pays d'entrée portée de 12 à 20 mois en cas de franchissement irrégulier ; 12 mois pour les personnes secourues en mer",
-       "Allemagne : reprise de transferts vers l'Italie, quasi bloqués depuis environ quatre ans (Rome les avait largement suspendus en décembre 2022)",
-       "En 2025, un seul transfert abouti sur 6 229 demandes allemandes vers l'Italie",
-       "Joachim Herrmann confirme la reprise (ARD) ; Friedrich Merz, reçu à Rome le 30 novembre, veut augmenter les transferts",
-       "Positions des ministères allemand et italien toujours opposées"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-04-08",
-     "t": "Le gouvernement dépose le projet de loi n° 526 l'habilitant à prendre par ordonnances les mesures d'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "La commission des affaires européennes du Sénat publie son rapport n° 606 et alerte sur une « vulnérabilité juridique » après le 12 juin.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Le Sénat adopte le projet de loi d'habilitation ; l'Assemblée nationale doit l'examiner en juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-11",
-     "t": "La Cimade dénonce un tri et un enfermement aux frontières à la veille de l'application du Pacte.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-06-12",
-     "t": "Le Pacte sur la migration et l'asile devient opérationnel, certains textes s'appliquant dès le 1er juillet.",
-     "v": "2026-10-04"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Euronews révèle que 1 283 demandeurs d'asile seront relocalisés en 2026, dont 562 déjà transférés depuis Chypre, pour un objectif de 30 000.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Réunion prévue à Bruxelles des ministres de l'Intérieur de l'UE, avec à l'ordre du jour provisoire un accord politique sur la réserve annuelle de solidarité 2027.",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres réunis à Bruxelles font le point sur la mise en œuvre du Pacte et cherchent un accord sur la solidarité 2027 ; selon une source diplomatique citée par l'Agence Europe, environ 30 000 relocalisations sont attendues.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Les ministres de l'Intérieur de l'UE trouvent un accord politique sur la réserve de solidarité 2027 (référence de 30 000 relocalisations ou 600 millions d'euros), qui reste à adopter formellement par le Conseil.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "Selon Euronews, après exemptions et déductions, les promesses pour 2027 atteignent 10 732 relocalisations et 156,6 millions d'euros, loin de la référence de 30 000 relocalisations.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Adoption formelle prévue par le Conseil de l'accord sur la solidarité 2027, qui le rendra juridiquement contraignant.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Selon l'enquête d'Euronews, sept pays acceptent d'accueillir des demandeurs et huit ont choisi uniquement le soutien financier ; l'UE a enregistré 669 000 demandes d'asile en 2025.",
-     "v": "2026-12-11"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Le Conseil valide les décisions d'exécution du deuxième cycle de solidarité du Pacte ; à Schengen, la Commission note une baisse des entrées irrégulières et des demandes d'asile, avec des pics aux Canaries et en Crète.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon le communiqué du ministre luxembourgeois Léon Gloden, le Conseil JAI valide les décisions d'exécution du deuxième cycle de solidarité, évoque la réadmission (Bangladesh jugé insuffisant) et les mouvements secondaires, et adopte une déclaration ministérielle avec l'Amérique latine sur la criminalité organisée.",
-     "v": "2026-12-13"
-    },
-    {
-     "d": "2026-05-20",
-     "t": "Rappel : le Sénat adopte le projet de loi d'habilitation à transposer le Pacte par ordonnances ; la commission des lois supprime la troisième habilitation.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-05-07",
-     "t": "Rappel : dans un avis rendu sur saisine du Gouvernement du 23 avril, le Conseil d'État précise l'articulation entre les règlements du Pacte et le CESEDA : applicabilité directe, fin de la définition nationale des pays d'origine sûrs (art. L. 531-25), délai d'un mois devant la CNDA incompatible dans certains cas, loi nécessaire pour certaines mesures.",
-     "v": "2026-12-15"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "La Cour de justice de l'Union européenne rejette en totalité le recours de l'Assemblée nationale contre le règlement (UE) 2024/1351 sur la gestion de l'asile et de la migration (affaire C-553/24).",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-15",
-     "t": "Rappel : la CJUE écarte les moyens tirés de l'attribution des compétences et de la proportionnalité et n'examine que la subsidiarité ; c'est la première fois qu'un parlement national saisit la Cour pour violation de ce principe.",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "Rappel de fond : un règlement européen est obligatoire et directement applicable sans transposition (à la différence de la directive), mais les États doivent adapter organisation, procédures et parfois loi pour le rendre effectif.",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-06-07",
-     "t": "Six décrets d'adaptation au Pacte (n° 2026-451 du 3 juin et n° 2026-452 à 2026-456 du 6 juin) sont publiés au Journal officiel : examen des demandes par l'OFPRA, procédure à la frontière, adaptation du CESEDA et délais de recours devant la CNDA ; des recours ont été déposés contre plusieurs d'entre eux.",
-     "v": "2026-12-22"
-    },
-    {
-     "d": "2026-06-10",
-     "t": "Une circulaire du ministère de l'Intérieur détaille l'application du Pacte : procédure à la frontière, asile sur le territoire, éloignement ; filtrage jusqu'à 24 heures, décision de l'OFPRA sur le fond à la frontière, empreintes dès 6 ans, entretiens enregistrés.",
-     "v": "2026-12-22"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Selon Anadolu (décembre), l'accord européen du 3 décembre fixe la solidarité 2027 à 30 000 relocalisations ou 600 millions d'euros, soit une part théorique de 4 753 demandeurs pour la France.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-06-17",
-     "t": "Rappel : le Parlement européen adopte le règlement « retour » (418 voix pour, 218 contre, 30 abstentions), qui ouvre la voie aux « hubs de retour » dans des pays tiers (Toute l'Europe).",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-24",
-     "t": "Selon La Nouvelle Tribune, l'Allemagne peut de nouveau renvoyer vers l'Italie des demandeurs d'asile entrés par ce pays, sur la base du Pacte ; un seul transfert avait abouti en 2025 sur 6 229 demandes.",
-     "v": "2026-12-25"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Rappel : selon Euronews, seuls l'Allemagne, la France, Malte, la Bulgarie et la Roumanie proposent des relocalisations pour 2027, les autres États n'offrant qu'une aide financière ; l'Autriche, la Croatie, la Tchéquie, l'Estonie et la Pologne sont exemptées de contribution.",
-     "v": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": "pays-origine-surs-bangladesh",
    "rubrique": "Droit et contentieux",
    "titre": "Pays d'origine sûrs de l'UE : liste européenne, listes nationales et cas du Bangladesh",
@@ -742,188 +1028,6 @@
     {
      "d": "2025-08-01",
      "t": "Rappel : par l'arrêt Alace et Canpelli (C-758/24 et C-759/24), la CJUE juge qu'un État peut désigner des pays d'origine sûrs par un acte législatif si un juge peut contrôler effectivement les critères de l'annexe I de la directive 2013/32/UE ; ce commentaire d'avocat signale qu'une exception par catégories est permise par le règlement (UE) 2024/1348 depuis le 27 février 2026.",
-     "v": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "soudan",
-   "rubrique": "Pays d'origine et géopolitique",
-   "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
-   "resume": "Le conflit qui oppose depuis avril 2023 l'armée régulière aux Forces de soutien rapide reste très meurtrier pour les civils. Le 9 décembre 2026, le Haut-Commissaire de l'ONU aux droits de l'homme a alerté sur les frappes de drones et demandé d'étendre l'embargo sur les armes, limité au Darfour. Le 17 décembre, le Secrétaire général de l'ONU, António Guterres, s'est dit très préoccupé par la détérioration de la sécurité et craint une escalade régionale dans la Corne de l'Afrique. Le 19 décembre, des agences de l'ONU et des ONG ont lancé un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans le Nil Bleu. Selon l'ONU (3 décembre), la guerre a déplacé environ 14 millions de personnes depuis 2023. Le 11 décembre, le Conseil de sécurité a reconduit à l'unanimité les sanctions pour deux mois, jusqu'au 12 février 2027, sans étendre l'embargo sur les armes. Selon ONU Info (23 décembre), l'État du Nil Bleu compte plus de 378 000 déplacés depuis janvier. Selon ONU Info (27 décembre), les combats entre l'armée et les FSR se sont étendus à l'État de Gedaref, à la frontière éthiopienne : près de 5 000 personnes ont quitté Gallabat le 25 décembre (OIM) et plus de 200 000 réfugiés et déplacés y sont menacés ; les deux camps revendiquent une victoire, sans vérification indépendante.",
-   "statut": "En cours",
-   "maj": "2026-12-28",
-   "enjeu": "Pays d'origine important à l'OFPRA, le Soudan impose d'examiner d'abord le rattachement des craintes à un motif conventionnel, par exemple l'appartenance ethnique, puis la protection subsidiaire et le risque de violence aveugle, région par région.",
-   "carte": {
-    "centre": "Soudan",
-    "branches": [
-     {
-      "t": "Conflit et crise humanitaire",
-      "f": [
-       "Depuis avril 2023, l'armée affronte les Forces de soutien rapide (FSR) ; combats au Kordofan, frappes jusqu'à Khartoum",
-       "ONU : plus de 19 millions de personnes en insécurité alimentaire aiguë (alerte du 2 décembre 2026)",
-       "Appel de l'ONU pour 2027 : 3,3 milliards de dollars ; appel conjoint ONU-ONG du 19 décembre : 1,35 milliard pour 3,7 millions de personnes (Darfour, Kordofan, Nil Bleu), sans montant promis à ce stade",
-       "Malnutrition infantile au-dessus des seuils d'urgence dans près de la moitié des zones évaluées ; sécheresse décrite comme l'une des pires depuis près de quatre décennies",
-       "Fin octobre : environ 8,6 millions de déplacés internes et plus de 3,7 millions de réfugiés à l'étranger (ONU) ; ONU (3 décembre 2026) : environ 14 millions de personnes déplacées depuis 2023, périmètres distincts"
-      ]
-     },
-     {
-      "t": "Nil-Bleu et Gedaref (frontière éthiopienne)",
-      "f": [
-       "Offensive des FSR : un front à une quarantaine de km de Damazin ; Kurmuk et Qaysan tenues par les FSR",
-       "OIM : 8 300 familles déplacées du 30 novembre au 4 décembre ; plus de 378 000 déplacés depuis janvier (ONU Info)",
-       "Le Soudan accuse l'Éthiopie et le Soudan du Sud de soutenir les FSR ; les deux pays démentent",
-       "Gedaref : combats intensifiés le 25 décembre près de Gallabat ; près de 5 000 personnes ont quitté la ville (OIM)",
-       "Gedaref : plus de 200 000 réfugiés et déplacés menacés, dont plus de 55 000 réfugiés et 150 000 déplacés internes (ONU)"
-      ]
-     },
-     {
-      "t": "Bilan civil et Kordofan",
-      "f": [
-       "Au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones (HCDH)",
-       "Kordofan : plus des deux tiers des victimes civiles ; plus de 383 000 déplacés d'octobre 2025 à octobre 2026",
-       "Novembre 2026 : plus de 15 000 nouveaux déplacés au Kordofan occidental (OIM)",
-       "22 novembre et 2 décembre : frappes à Khartoum et Nyala touchant des personnels de l'ONU et d'ONG",
-       "9 décembre : au moins 47 civils tués en un week-end par deux frappes de drones au Kordofan occidental (Volker Türk)",
-       "Drones : plus de 70 % des victimes de la guerre cette année, selon l'ONU ; embargo à étendre au-delà du Darfour"
-      ]
-     },
-     {
-      "t": "Jurisprudence CNDA",
-      "f": [
-       "12 mai 2026, n° 26006334 (publiée le 1er juin) : un Soudanais four du Darfour septentrional reconnu réfugié",
-       "La Cour annule la décision de l'OFPRA, qui avait accordé la protection subsidiaire",
-       "Persécutions systématiques des Four par les FSR et leurs alliés, sans protection effective possible",
-       "La violence aveugle d'intensité exceptionnelle ne fait pas obstacle à la qualité de réfugié"
-      ]
-     },
-     {
-      "t": "Médiations, sanctions et diplomatie",
-      "f": [
-       "24 novembre : Abiy Ahmed propose un dialogue inclusif ; l'armée le rejette, les FSR l'accueillent",
-       "Khartoum accuse l'Éthiopie de laisser partir des drones pour les FSR (démenti) ; mesures consulaires réciproques",
-       "2 décembre : les Émirats quittent le « Quad » (États-Unis, Arabie saoudite, Égypte) ; ils démentent soutenir les FSR",
-       "11 décembre : sanctions de l'ONU reconduites à l'unanimité jusqu'au 12 février 2027 ; embargo toujours limité au Darfour",
-       "17 décembre : Guterres craint une escalade régionale, dans un contexte de tensions dans la Corne de l'Afrique (ONU Info)"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Apprécier le caractère généralisé des violences et le risque de violence aveugle (protection subsidiaire)",
-       "S'appuyer sur une information datée et localisée ; suivre l'extension des combats et des médiations",
-       "Examiner le statut de réfugié (motif conventionnel, ex. appartenance ethnique) avant la protection subsidiaire",
-       "Examiner la région d'origine, le trajet de retour et la date de la décision",
-       "Chiffres divergents : citer la source, la période et le périmètre de chacun ; une situation humanitaire grave ne fonde pas à elle seule une protection individuelle",
-       "Retenir l'effet régional : déplacements vers les pays voisins, pression sur l'aide humanitaire ; ne pas extrapoler un chiffre global à un cas individuel"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-05-12",
-     "t": "La CNDA (décision n° 26006334, publiée le 1er juin) annule une décision de l'OFPRA accordant la protection subsidiaire et reconnaît la qualité de réfugié à un Soudanais four du Darfour septentrional.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-06",
-     "t": "Le HCR et l'OIM alertent : 8,5 millions de déplacés internes, 4,6 millions de réfugiés, plan de réponse financé à 47 % et abris à 35 %.",
-     "v": "2026-11-08"
-    },
-    {
-     "d": "2026-11-17",
-     "t": "Le Haut-Commissariat aux droits de l'homme recense au moins 2 230 civils tués de janvier à fin octobre 2026, dont plus de 1 630 par des drones.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-22",
-     "t": "Des drones frappent des quartiers résidentiels de Khartoum et endommagent un bâtiment occupé par du personnel de l'ONU ; Nyala est aussi touchée.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-23",
-     "t": "L'alliance dirigée par les FSR affirme avoir pris plusieurs localités de l'État du Nil-Bleu, les 23 et 25 novembre ; des milliers de familles sont déplacées selon Koaci.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-24",
-     "t": "Le Premier ministre éthiopien Abiy Ahmed propose d'accueillir à Addis-Abeba un dialogue national inclusif entre les parties soudanaises.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Le gouvernement soudanais lié à l'armée rejette la médiation éthiopienne en contestant la neutralité d'Addis-Abeba ; l'administration soutenue par les FSR l'accueille favorablement.",
-     "v": "2026-11-29"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "L'OIM recense plus de 257 000 déplacés dans l'État du Nil-Bleu, contre environ 120 000 à la mi-octobre.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "L'OIM recense plus de 15 000 nouveaux déplacés en novembre au Kordofan occidental, dont près de 12 720 venus d'Abu Zabad.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Une frappe présumée de drone touche à Nyala une résidence de personnels de l'ONU et d'ONG, faisant plusieurs blessés selon Arab News ; une source des FSR accuse l'armée, qui n'avait pas commenté.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Les Émirats arabes unis annoncent leur retrait immédiat du « Quad », groupe de médiation réunissant aussi les États-Unis, l'Arabie saoudite et l'Égypte.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "Le Secrétaire général de l'ONU, António Guterres, alerte sur le risque de catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-07",
-     "t": "The National rapporte des renforts de l'armée dans l'État du Nil-Bleu face à une offensive des FSR ; l'OIM recense 8 300 familles déplacées du 30 novembre au 4 décembre.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "À Genève, Volker Türk alerte sur deux frappes de drones ayant tué au moins 47 civils au Kordofan occidental et demande d'étendre l'embargo sur les armes, limité au Darfour.",
-     "v": "2026-12-12"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "L'ONU indique que la guerre, commencée en 2023, a déplacé environ 14 millions de personnes et que plus de 19 millions sont en insécurité alimentaire aiguë.",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-17",
-     "t": "António Guterres se dit très préoccupé par la détérioration de la sécurité au Soudan et craint une escalade régionale du conflit, dans un contexte de tensions croissantes dans la Corne de l'Afrique (ONU Info).",
-     "v": "2026-12-18"
-    },
-    {
-     "d": "2026-12-19",
-     "t": "Des agences de l'ONU et des ONG internationales lancent un appel de 1,35 milliard de dollars pour 3,7 millions de personnes au Darfour, au Kordofan et dans l'État du Nil Bleu.",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-11",
-     "t": "Le Conseil de sécurité reconduit à l'unanimité le régime de sanctions sur le Soudan pour deux mois (jusqu'au 12 février 2027) et le mandat du groupe d'experts jusqu'au 12 mars ; un projet américain étendant l'embargo sur les armes à tout le pays est retiré après une menace de veto attribuée à la Russie (Allafrica).",
-     "v": "2026-12-22"
-    },
-    {
-     "d": "2026-12-23",
-     "t": "Selon ONU Info, plus de 378 000 personnes ont été déplacées depuis janvier dans l'État du Nil Bleu, dont environ 150 000 arrivées au camp de Damazine en six semaines ; l'OIM indique que le nombre de déplacés internes a plus que doublé depuis les 251 000 du 25 novembre. L'OMS signale des épidémies de dengue et d'hépatite E.",
-     "v": "2026-12-24"
-    },
-    {
-     "d": "2026-12-25",
-     "t": "Les combats s'intensifient près de Gallabat, dans l'État de Gedaref, à la frontière éthiopienne ; selon l'OIM, près de 5 000 personnes quittent la ville ce jour-là.",
-     "v": "2026-12-28"
-    },
-    {
-     "d": "2026-12-27",
-     "t": "Selon ONU Info, Denise Brown indique que plus de 200 000 réfugiés et déplacés sont installés dans la région de Gedaref (plus de 55 000 réfugiés, 150 000 déplacés internes) ; Khartoum accuse l'Éthiopie de soutenir les FSR, ce qu'Addis-Abeba rejette.",
      "v": "2026-12-28"
     }
    ]
@@ -3193,58 +3297,6 @@
      "d": "2026-12-05",
      "t": "823 personnes arrivent au Royaume-Uni par la Manche, record journalier de 2026.",
      "v": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": "cnda-recours-delais-budget",
-   "rubrique": "Droit et contentieux",
-   "titre": "CNDA : recours des demandeurs, délais de jugement et moyens",
-   "resume": "Après un rejet de l'OFPRA, le demandeur peut saisir la CNDA dans un délai d'un mois. Selon NosParlementaires, les délais moyens atteignent 6 mois et 9 jours en procédure normale, pour 5 mois prévus par la loi, alors que le Sénat a voté le 2 décembre 2026 une coupe de 15 M€ à la justice administrative.",
-   "statut": "En cours",
-   "maj": "2026-12-06",
-   "enjeu": "Le budget conditionne la capacité de la CNDA à juger dans les délais, donc la durée de la procédure et le droit au recours effectif. Savoir présenter le rôle de la CNDA par rapport à l'OFPRA ; la qualité de la motivation des décisions de l'Office influe sur le contentieux.",
-   "carte": {
-    "centre": "CNDA : recours et délais",
-    "branches": [
-     {
-      "t": "Le recours",
-      "f": [
-       "Saisine possible après rejet de l'OFPRA",
-       "Délai de recours d'un mois à compter de la notification",
-       "Juridiction administrative spécialisée basée à Montreuil"
-      ]
-     },
-     {
-      "t": "Office du juge",
-      "f": [
-       "Plein contentieux : réexamen de la demande",
-       "Peut annuler la décision, accorder le statut de réfugié ou la protection subsidiaire",
-       "Formation collégiale ou juge unique"
-      ]
-     },
-     {
-      "t": "Délais et formations",
-      "f": [
-       "6 mois et 9 jours en moyenne en procédure normale, pour 5 mois prévus (NosParlementaires)",
-       "27 % des décisions de 2025 prises par un juge unique (même source)"
-      ]
-     },
-     {
-      "t": "Budget 2027",
-      "f": [
-       "Amendement de 15 M€ adopté par le Sénat le 2 décembre, visant à généraliser le juge unique",
-       "Gouvernement défavorable ; sort final dépendant de la suite de la procédure budgétaire",
-       "Voir le sujet Budget 2027"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-12-02",
-     "t": "Le Sénat adopte un amendement retirant 15 M€ à la justice administrative, dont la CNDA.",
-     "v": "2026-12-06"
     }
    ]
   },
