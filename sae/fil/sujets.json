@@ -1,80 +1,137 @@
 {
-  "derniere_veille": "2026-12-30",
+  "derniere_veille": "2026-12-31",
   "sujets": [
     {
-      "id": "cuba-pression-americaine",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Cuba : frappes américaines, rupture diplomatique et réactions",
-      "resume": "Dans la nuit du 27 au 28 décembre 2026, des avions américains F-35 ont frappé un chantier naval militaire de La Havane. Donald Trump évoque une « frappe de précision » contre un programme cubain de drones et de missiles ; selon des médias américains, des responsables ont indiqué au Congrès que Cuba ne préparait pas d'attaque imminente. Miguel Díaz-Canel fait état d'un blessé et assure que Cuba n'attaquera jamais les États-Unis. Le 28 décembre, le ministre cubain Bruno Rodríguez annonce la rupture des relations diplomatiques avec Washington. António Guterres condamne les frappes, comme la Chine et la Russie ; Donald Trump n'exclut pas de nouvelles frappes. Le Conseil de sécurité se réunit en urgence le 29 décembre à New York et se sépare sans décision : António Guterres condamne les frappes comme une violation du droit international, Mike Waltz défend une frappe de précision contre une menace de drones, la Chine et la Russie dénoncent l'opération, le Royaume-Uni plaide pour la diplomatie. Pour la France, Jérôme Bonnafont affirme qu'aucune crise ne peut être durablement résolue par la force ou par des mesures extraterritoriales et que les violations de la Charte par des membres permanents fragilisent l'ordre international. Le même jour, Donald Trump dit que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les détailler. Le 28 décembre, le ministère français exprime sa « grave préoccupation » et appelle à la désescalade, à la retenue et au dialogue ; Emmanuel Macron déplore sur X une action « menée en violation du droit international ». France Diplomatie classe tout Cuba en zone « formellement déconseillée » ; d'autres opérations et des restrictions aériennes ne sont pas exclues. Selon Le Petit Journal, les Français doivent rester à leur domicile ou hébergement ; 540 Français étaient inscrits au registre consulaire en 2025 ; selon la presse citant le ministère, 550 sont inscrits et 33 Français de passage se sont signalés (chiffre limité à ceux qui se sont signalés). L'Agence de l'Union européenne pour la sécurité aérienne recommande d'éviter l'espace aérien cubain jusqu'au 4 janvier 2027, sauf révision. Aucun vol d'évacuation organisé par la France n'est signalé dans les sources consultées. Le même jour, Kaja Kallas publie une déclaration soutenue par 26 des 27 États membres : retenue, désescalade, respect du droit international, dialogue ; elle demande aussi à La Havane des réformes et la libération des prisonniers politiques, sans condamner explicitement les frappes. La Slovaquie ne s'y associe pas ; Robert Fico qualifie les frappes d'agression militaire.",
-      "statut": "En cours",
-      "maj": "2026-12-30",
-      "enjeu": "Le dossier mobilise l'interdiction du recours à la force, la légitime défense et le blocage possible du Conseil de sécurité lorsqu'un membre permanent est en cause. Distinguer les faits établis, la justification américaine et la qualification juridique de chaque acteur. La « grave préoccupation » n'est ni une condamnation ni une qualification juridique : citer les termes exacts et leur auteur. La rupture des relations diplomatiques est un cas d'école de droit diplomatique. Une déclaration soutenue par 26 États n'a pas la portée d'une déclaration au nom de l'Union ; les sources ne donnent pas le motif précis de la Slovaquie. Côté réseau : position politique et protection des ressortissants sont menées en parallèle. Le Conseil a servi de tribune faute de décision possible : savoir exposer la position française, qui distingue rappel du droit et dialogue avec un allié. Côté consulaire, distinguer le registre des Français établis hors de France et le signalement des voyageurs de passage ; les réponses sont graduées (information, mise à l'abri, facilitation des départs, évacuation en dernier recours).",
+      "id": "acier-quotas-ue",
+      "rubrique": "Union européenne",
+      "titre": "Acier : nouvelle répartition des quotas d'importation",
+      "statut": "À venir",
+      "maj": "2026-12-31",
+      "resume": "Un règlement d'exécution de la Commission européenne, publié le 18 décembre 2026, s'applique à partir du 1er janvier 2027. Il redistribue entre les partenaires commerciaux le contingent annuel de 18,3 millions de tonnes d'acier admis en franchise de droits. Au-delà des quotas, un droit de douane de 50 % s'applique à 26 catégories de produits. Le volume global et le taux ne changent pas : le dispositif est en vigueur depuis le 1er juillet 2026. Selon la presse spécialisée, la moitié des quotas est réservée aux pays liés à l'Union par un accord commercial préférentiel. L'objectif est de limiter l'effet du régime sur ces partenaires, face à la surcapacité mondiale.",
+      "enjeu": "Retenez que la politique commerciale commune est une compétence exclusive de l'Union. Distinguez l'acte de base, adopté par le Parlement et le Conseil, et le règlement d'exécution de la Commission. Le dossier illustre la tension entre ouverture commerciale et protection de l'industrie.",
       "carte": {
-        "centre": "Cuba",
+        "centre": "Quotas d'acier de l'UE",
         "branches": [
           {
-            "t": "Frappes (27-28 déc.)",
+            "t": "Règlement d'exécution",
             "f": [
-              "F-35 américains sur un chantier naval militaire de La Havane",
-              "Trump : « frappe de précision » contre un programme de drones et de missiles",
-              "Responsables américains au Congrès : pas d'attaque cubaine imminente (médias américains)",
-              "Díaz-Canel : un blessé, Cuba n'attaquera jamais",
-              "Trump n'exclut pas de nouvelles frappes"
+              "Publié le 18 déc. 2026",
+              "Application le 1er janv. 2027",
+              "Redistribue les quotas entre partenaires"
             ]
           },
           {
-            "t": "Rupture diplomatique",
+            "t": "Régime",
             "f": [
-              "28 déc. : Bruno Rodríguez annonce la rupture avec Washington",
-              "Guterres, Chine et Russie condamnent les frappes"
+              "18,3 Mt importables sans droits chaque année",
+              "Au-delà : droit de 50 % sur 26 catégories de produits",
+              "En vigueur depuis le 1er juillet 2026",
+              "Volume global et taux inchangés"
             ]
           },
           {
-            "t": "Conseil de sécurité",
+            "t": "Objectif",
             "f": [
-              "29 déc. : réunion d'urgence à New York, sans décision",
-              "Guterres : violation du droit international",
-              "Waltz : frappe de précision contre une menace de drones",
-              "Chine et Russie dénoncent ; Royaume-Uni plaide pour la diplomatie",
-              "Bonnafont : pas de solution par la force ni par des mesures extraterritoriales",
-              "Violations de la Charte par des membres permanents : l'ordre international fragilisé"
+              "Répondre à la surcapacité mondiale",
+              "Limiter l'effet du régime sur les partenaires",
+              "Moitié des quotas aux pays à accord préférentiel (presse spécialisée)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-07-01",
+          "t": "Entrée en vigueur du régime de quotas et de droits de 50 % sur l'acier importé.",
+          "v": "2026-12-31"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Publication du règlement d'exécution de la Commission redistribuant les quotas.",
+          "v": "2026-12-31"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Application de la nouvelle répartition des quotas d'acier.",
+          "v": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "finul-resolution-france",
+      "rubrique": "Organisations internationales",
+      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
+      "resume": "Le mandat de la FINUL prend fin le 31 décembre 2026 ; son retrait doit s'étaler sur 2027. Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien. Le 26 décembre, une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah, nommé Bilal Abou Issa par l'armée israélienne ; le mouvement confirme sa mort sous le nom de Mohammad Ali Sharaf et promet de poursuivre le combat. Israël le tient pour responsable du réarmement du groupe ; d'autres frappes touchent l'est du Liban le 27. Joseph Aoun dénonce une « dangereuse escalade » et une violation de la souveraineté ; l'Iran demande au Conseil de sécurité d'agir. Aucune réaction officielle française n'a été trouvée dans les sources. Le mandat de la FINUL prend fin le 31 décembre.",
+      "statut": "En cours",
+      "maj": "2026-12-31",
+      "enjeu": "Le mandat prend fin le 31 décembre, mais le retrait échelonné se poursuit en 2027. Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte.",
+      "carte": {
+        "centre": "FINUL après 2026",
+        "branches": [
+          {
+            "t": "Fin du mandat (31 déc.)",
+            "f": [
+              "Mandat achevé le 31 décembre 2026",
+              "Retrait étalé sur 2027"
             ]
           },
           {
-            "t": "Contacts Washington-La Havane",
+            "t": "Cadre",
             "f": [
-              "29 déc. : Trump évoque des discussions « extrêmement bonnes » menées par Rubio",
-              "Contenu non détaillé"
+              "Résolution 2790 (août 2025)",
+              "Fin du mandat le 31 décembre 2026",
+              "Retrait échelonné en 2027"
             ]
           },
           {
-            "t": "Position française",
+            "t": "Résolution 2844 (18 déc.)",
             "f": [
-              "« Grave préoccupation », appel à la désescalade et au dialogue",
-              "Macron : action « en violation du droit international »",
-              "Tout Cuba « formellement déconseillé »",
-              "Rester à domicile, limiter les déplacements",
-              "550 inscrits au registre et 33 voyageurs signalés (presse citant le ministère)",
-              "Espace aérien à éviter jusqu'au 4 janv. 2027 (AESA)",
-              "Aucun vol d'évacuation français signalé"
+              "Rédigée par la France",
+              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
+              "Déminage et enlèvement des munitions non explosées pendant le retrait",
+              "Escorte de convois humanitaires",
+              "Pas de force de relève",
+              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
             ]
           },
           {
-            "t": "Union européenne",
+            "t": "Réactions",
             "f": [
-              "Déclaration de Kaja Kallas soutenue par 26 États sur 27",
-              "Retenue, désescalade, Charte des Nations unies",
-              "Demande de réformes et de libération des prisonniers politiques",
-              "Pas de condamnation explicite des frappes",
-              "Slovaquie hors du texte ; Fico : agression militaire"
+              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
+              "Jean-Noël Barrot : pas de vide sécuritaire",
+              "Joseph Aoun et Nawaf Salam saluent le vote",
+              "Hezbollah : pas d'appel explicite au retrait israélien"
             ]
           },
           {
-            "t": "Avant les frappes",
+            "t": "Négociation",
             "f": [
-              "Au moins 22 avions ravitailleurs en Floride (AFP)",
-              "24 déc. : Trump décidera « dans les prochaines semaines »",
-              "Voyages non essentiels déjà déconseillés (crise énergétique)"
+              "Texte remanié après des objections américaines",
+              "Médiation militaire entre les deux armées retirée"
+            ]
+          },
+          {
+            "t": "Visite de Macron (21-22 déc.)",
+            "f": [
+              "21 déc. : rencontre avec les militaires français de la FINUL",
+              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
+              "22 déc. : entretien avec Joseph Aoun à Baabda",
+              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
+              "Hezbollah : refus de désarmer",
+              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
+              "Financement et partenaires à préciser",
+              "Conférence internationale de soutien au Liban : pas de date"
+            ]
+          },
+          {
+            "t": "Tensions (26-27 déc.)",
+            "f": [
+              "26 déc. : frappe israélienne au sud de Beyrouth, chef militaire du Hezbollah tué",
+              "Hezbollah : confirme, promet de poursuivre le combat",
+              "27 déc. : autres frappes dans l'est du Liban",
+              "Aoun : « dangereuse escalade », violation de la souveraineté",
+              "Iran : demande une action du Conseil de sécurité",
+              "Pas de réaction française trouvée dans les sources"
             ]
           }
         ]
@@ -82,130 +139,33 @@
       "chrono": [
         {
           "d": "2026-12-17",
-          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
+          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
           "v": "2026-12-18"
         },
         {
-          "d": "2026-12-24",
-          "t": "Donald Trump déclare à NBC qu'il décidera « au cours des prochaines semaines » s'il faut une opération militaire contre Cuba.",
-          "v": "2026-12-27"
+          "d": "2026-12-18",
+          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
+          "v": "2026-12-19"
         },
         {
-          "d": "2026-12-27",
-          "t": "Selon l'AFP, au moins 22 avions ravitailleurs américains ont été envoyés vers des bases de Floride, près de Cuba (publication vers le 26 décembre ; date exacte inconnue).",
-          "v": "2026-12-27"
+          "d": "2026-12-21",
+          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
+          "v": "2026-12-23"
         },
         {
-          "d": "2026-12-28",
-          "t": "Frappe américaine de nuit (27 au 28 décembre) sur un chantier naval militaire de La Havane ; un blessé selon Miguel Díaz-Canel.",
+          "d": "2026-12-22",
+          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-26",
+          "t": "Une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah ; le mouvement confirme sa mort.",
           "v": "2026-12-29"
         },
         {
-          "d": "2026-12-28",
-          "t": "Cuba rompt ses relations diplomatiques avec les États-Unis.",
-          "v": "2026-12-29"
-        },
-        {
-          "d": "2026-12-28",
-          "t": "Le ministère français exprime sa « grave préoccupation » ; Emmanuel Macron déplore une action « en violation du droit international » ; Cuba est classé « formellement déconseillé ».",
-          "v": "2026-12-29"
-        },
-        {
-          "d": "2026-12-28",
-          "t": "Kaja Kallas publie une déclaration sur Cuba soutenue par 26 des 27 États membres ; la Slovaquie ne s'y associe pas.",
-          "v": "2026-12-29"
-        },
-        {
-          "d": "2026-12-29",
-          "t": "Réunion d'urgence du Conseil de sécurité prévue à 10 h à New York (16 h à Paris).",
-          "v": "2026-12-29"
-        },
-        {
-          "d": "2026-12-29",
-          "t": "Le Conseil de sécurité se sépare sans décision ; Jérôme Bonnafont met en garde contre les violations de la Charte par des membres permanents.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-29",
-          "t": "Donald Trump déclare que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les détailler.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-29",
-          "t": "Selon la presse, le ministère recense 550 Français inscrits au registre et 33 voyageurs signalés à Cuba.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-30",
-          "t": "L'Agence de l'Union européenne pour la sécurité aérienne recommande d'éviter l'espace aérien cubain jusqu'au 4 janvier 2027.",
-          "v": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "id": "gouvernance-economique-ue",
-      "rubrique": "Union européenne",
-      "titre": "Gouvernance économique : deux règlements de simplification en vigueur",
-      "resume": "Le 23 décembre 2026, la Commission européenne rappelle que deux règlements de simplification budgétaire entrent en vigueur le 28 décembre. Adoptés par le Parlement européen et le Conseil, ils complètent la réforme de la gouvernance économique engagée en 2023 et allègent les tâches des administrations nationales. Le règlement (UE) 2026/2668, daté du 25 novembre et publié le 8 décembre, révise les sanctions applicables aux États de la zone euro et les règles sur les projets de plans budgétaires. Après une décision du Conseil dans une procédure pour déficit excessif, la Commission peut recommander une amende allant jusqu'à 0,02 % du PIB de l'année précédente. Aucune amende n'est prévue au titre du régime de 2011 lorsque la procédure est suspendue. Le second règlement porte sur la surveillance des États ayant bénéficié d'une assistance financière.",
-      "statut": "En cours",
-      "maj": "2026-12-30",
-      "enjeu": "Retenir la répartition des rôles : la Commission surveille et recommande, le Conseil décide, le Parlement colégifère. Distinguer volet préventif et volet correctif du pacte de stabilité et de croissance. Sujet adapté à une question à réponse courte.",
-      "carte": {
-        "centre": "Gouvernance économique",
-        "branches": [
-          {
-            "t": "Entrée en vigueur",
-            "f": [
-              "28 déc. 2026 : deux règlements",
-              "Complètent la réforme engagée en 2023",
-              "Objectif : alléger les tâches des administrations nationales"
-            ]
-          },
-          {
-            "t": "Règlement (UE) 2026/2668",
-            "f": [
-              "Daté du 25 nov., publié le 8 déc.",
-              "Sanctions révisées pour la zone euro",
-              "Règles sur les projets de plans budgétaires"
-            ]
-          },
-          {
-            "t": "Amende",
-            "f": [
-              "Jusqu'à 0,02 % du PIB de l'année précédente",
-              "Après décision du Conseil (déficit excessif)",
-              "Recommandée par la Commission",
-              "Aucune amende si la procédure est suspendue (régime de 2011)"
-            ]
-          },
-          {
-            "t": "Second règlement",
-            "f": [
-              "Surveillance des États ayant reçu une assistance financière"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-25",
-          "t": "Date du règlement (UE) 2026/2668 révisant les sanctions de la zone euro.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-08",
-          "t": "Publication du règlement (UE) 2026/2668.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-23",
-          "t": "La Commission rappelle l'entrée en vigueur prochaine de deux règlements de simplification budgétaire.",
-          "v": "2026-12-30"
-        },
-        {
-          "d": "2026-12-28",
-          "t": "Entrée en vigueur des deux règlements.",
-          "v": "2026-12-30"
+          "d": "2026-12-31",
+          "t": "Fin du mandat de la FINUL ; le retrait doit s'étaler sur 2027.",
+          "v": "2026-12-31"
         }
       ]
     },
@@ -213,13 +173,23 @@
       "id": "mali-france",
       "rubrique": "Action extérieure de la France",
       "titre": "Mali-France : Bamako se dit ouvert au dialogue, sous conditions",
-      "resume": "Dans un entretien à Al Jazeera mis en ligne le 26 décembre 2026, le ministre malien des affaires étrangères, Abdoulaye Diop, évoque une possible reconstruction des relations avec la France. Selon la presse africaine, il pose trois principes : respect de la souveraineté du Mali, respect de ses choix, prise en compte de ses intérêts. Il exclut un retour aux anciens modes de coopération et accuse une partie des milieux dirigeants français de vouloir dicter ses choix. Les relations se maintiennent au niveau des chargés d'affaires. Le 13 août 2026, Assimi Goïta avait gracié Yann Vézilier, membre de l'ambassade de France détenu pendant un an ; Paris avait salué sa libération. Aucune normalisation ni aucun calendrier ne sont annoncés ; aucune réaction officielle française n'a été trouvée.",
+      "resume": "Le 30 décembre 2026, le ministère malien des affaires étrangères dément qu'Abdoulaye Diop ait annoncé un rapprochement avec la France et publie la transcription complète de l'entretien accordé à Al Jazeera. Selon cette mise au point, le ministre a seulement énoncé des conditions préalables à une éventuelle normalisation : respect de la souveraineté du Mali, de ses choix et de ses intérêts, et attitude « constructive » de la France. Il impute la dégradation des relations à certains dirigeants français, non au peuple français, et la relie au choix malien de coopérer avec la Russie. Aucune réaction officielle française n'a été trouvée. Dans un entretien à Al Jazeera mis en ligne le 26 décembre 2026, le ministre malien des affaires étrangères, Abdoulaye Diop, évoque une possible reconstruction des relations avec la France. Selon la presse africaine, il pose trois principes : respect de la souveraineté du Mali, respect de ses choix, prise en compte de ses intérêts. Il exclut un retour aux anciens modes de coopération et accuse une partie des milieux dirigeants français de vouloir dicter ses choix. Les relations se maintiennent au niveau des chargés d'affaires. Le 13 août 2026, Assimi Goïta avait gracié Yann Vézilier, membre de l'ambassade de France détenu pendant un an ; Paris avait salué sa libération. Aucune normalisation ni aucun calendrier ne sont annoncés ; aucune réaction officielle française n'a été trouvée.",
       "statut": "En cours",
-      "maj": "2026-12-30",
-      "enjeu": "Une ouverture verbale n'est pas une normalisation : distinguer le signal, les conditions et les actes. Relier le cas à la recomposition de la présence française au Sahel. Savoir expliquer ce que signifie une représentation limitée à un chargé d'affaires.",
+      "maj": "2026-12-31",
+      "enjeu": "Remontez à la source : une transcription intégrale prévaut sur les titres de presse. Séparez faits, propos exacts et analyse, et ne parlez pas de normalisation que ni Bamako ni Paris n'ont confirmée. Une ouverture verbale n'est pas une normalisation : distinguer le signal, les conditions et les actes. Relier le cas à la recomposition de la présence française au Sahel. Savoir expliquer ce que signifie une représentation limitée à un chargé d'affaires.",
       "carte": {
         "centre": "Mali-France",
         "branches": [
+          {
+            "t": "Démenti de Bamako (30 déc.)",
+            "f": [
+              "Le ministère dément l'annonce d'un rapprochement",
+              "Transcription intégrale de l'entretien Al Jazeera publiée",
+              "Seulement des conditions préalables à une normalisation",
+              "Dégradation imputée à certains dirigeants français, liée au choix de la Russie",
+              "Pas de réaction française trouvée"
+            ]
+          },
           {
             "t": "Ouverture de Bamako",
             "f": [
@@ -263,6 +233,11 @@
           "d": "2026-12-26",
           "t": "Abdoulaye Diop se dit ouvert à une reprise du dialogue avec la France, sous trois principes (entretien Al Jazeera).",
           "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-30",
+          "t": "Le ministère malien des affaires étrangères dément tout rapprochement annoncé avec la France et publie la transcription de l'entretien.",
+          "v": "2026-12-31"
         }
       ]
     },
@@ -270,13 +245,24 @@
       "id": "onu",
       "rubrique": "Organisations internationales",
       "titre": "ONU et organisations internationales",
-      "resume": "Le 23 décembre 2026, la Russie oppose son veto à un projet de résolution, coparrainé par la France, organisant la fin du Mécanisme résiduel des tribunaux pénaux (9 voix pour, 1 contre, 5 abstentions : Chine, RDC, Liberia, Pakistan, Somalie). La Russie juge que le Mécanisme a cessé d'exister faute de résolution en juin 2026 ; les neuf auteurs estiment qu'il continue tant que le Conseil n'en décide pas autrement. Un projet distinct de la RDC avait échoué le 21 décembre (3 voix pour, 1 contre, 11 abstentions). Le 23 décembre 2026, l'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027, suivant la recommandation du Conseil de sécurité (résolution 2846, 21 décembre). Son président, Khalilur Rahman, lui fait prêter serment et parle d'une mesure unique, « exceptionnelle », sans précédent. Il rappelle l'article 97 de la Charte : le Conseil recommande, l'Assemblée nomme. L'Inde juge urgente la réforme du Conseil après son échec à s'accorder sur un successeur à António Guterres. Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
+      "resume": "Le 31 décembre 2026, le second mandat d'António Guterres s'achève ; il a pris congé du personnel de l'ONU le 30 décembre. Faute d'accord sur un successeur, Catherine Pollard assure l'intérim du 1er janvier au 28 février 2027. Le 1er janvier, l'Autriche, le Kirghizistan, le Portugal, Trinité-et-Tobago et le Zimbabwe entament un mandat de deux ans au Conseil de sécurité ; élus le 3 juin 2026, ils remplacent le Danemark, la Grèce, le Pakistan, le Panama et la Somalie. Le Kirghizistan y siège pour la première fois. Le Portugal préside le Conseil en janvier. Le 23 décembre 2026, la Russie oppose son veto à un projet de résolution, coparrainé par la France, organisant la fin du Mécanisme résiduel des tribunaux pénaux (9 voix pour, 1 contre, 5 abstentions : Chine, RDC, Liberia, Pakistan, Somalie). La Russie juge que le Mécanisme a cessé d'exister faute de résolution en juin 2026 ; les neuf auteurs estiment qu'il continue tant que le Conseil n'en décide pas autrement. Un projet distinct de la RDC avait échoué le 21 décembre (3 voix pour, 1 contre, 11 abstentions). Le 23 décembre 2026, l'Assemblée générale nomme par acclamation Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027, suivant la recommandation du Conseil de sécurité (résolution 2846, 21 décembre). Son président, Khalilur Rahman, lui fait prêter serment et parle d'une mesure unique, « exceptionnelle », sans précédent. Il rappelle l'article 97 de la Charte : le Conseil recommande, l'Assemblée nomme. L'Inde juge urgente la réforme du Conseil après son échec à s'accorder sur un successeur à António Guterres. Le 21 décembre 2026, le Conseil de sécurité, à huis clos, adopte par acclamation la résolution 2846 recommandant à l'Assemblée générale de nommer Catherine Pollard Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Originaire du Guyana, elle est Secrétaire générale adjointe chargée des stratégies et politiques de gestion et de la conformité depuis 2019 ; elle ne pourra pas être retenue comme prochaine Secrétaire générale. La nomination relève de l'Assemblée générale ; aucun vote de sa part n'était confirmé dans les sources consultées. Le mandat d'António Guterres s'achève le 31 décembre, après onze votes indicatifs sans accord. Faute de consensus après onze tours de scrutin indicatifs depuis juillet, un projet de résolution du Conseil de sécurité propose de recommander à l'Assemblée générale Catherine Pollard comme Secrétaire générale par intérim, du 1er janvier au 28 février 2027. Elle est actuellement sous-secrétaire générale chargée de la stratégie, des politiques et de la conformité en matière de gestion ; elle ne pourra pas être considérée pour la nomination comme prochain Secrétaire général. Le texte est soumis à une procédure de silence jusqu'au lundi 21 décembre à 10 heures (New York), avant un possible vote de l'Assemblée générale dans l'après-midi. Le second mandat d'António Guterres s'achève le 31 décembre ; la situation est inédite. Faute d'accord au Conseil de sécurité (11e scrutin indicatif le 16 décembre), la désignation d'un Secrétaire général par intérim devient très probable : António Guterres juge cette hypothèse « très probable » pour une prise de fonctions le 1er janvier, son mandat s'achevant le 31 décembre. Le Conseil a adopté par acclamation une résolution rendant hommage au Secrétaire général sortant. La presse évoque une réunion du Conseil à ce sujet dans les prochains jours, sans confirmation officielle. Le 16 décembre, le 11e scrutin indicatif du Conseil de sécurité ne permet pas de désigner le successeur d'António Guterres. Selon des diplomates cités par la presse, Rebeca Grynspan reste en tête avec 10 encouragements, mais deux membres permanents s'y opposent ; Lana Nusseibeh n'aurait qu'une opposition de membre permanent ; Rafael Grossi obtient 8 votes favorables. Le mandat s'achève le 31 décembre : un intérim est envisagé à partir du 1er janvier. Jean-Noël Barrot indique au Sénat que la France reconnaît la rotation géographique en faveur de l'Amérique latine. Aussi : réélection à l'OIT, Conseil de la paix pour Gaza, justice internationale (CIJ sur les Rohingyas, TIDM sur les Malouines), alerte FAO-PAM sur la faim aiguë et risque de famine au Soudan. Le 10 décembre, Journée internationale des droits de l'homme : commémoration de la Déclaration universelle adoptée en 1948 à Paris. Le 7 décembre, le Conseil de sécurité adopte la résolution 2840 sur la protection des soins de santé dans les conflits armés (13 voix pour, abstentions des États-Unis et de la Russie). Le 1er décembre, le Comité du patrimoine culturel immatériel de l'UNESCO, réuni à Xiamen (Chine), inscrit le Biou d'Arbois (Jura) sur la Liste représentative. Le 14 décembre, le Conseil de sécurité tient deux séances : l'une sur l'Ukraine après la hausse des attaques contre les civils, l'autre sur l'examen trimestriel du dossier chimique syrien, avec Izumi Nakamitsu et la directrice générale de l'OIAC, Sabrina Dallafior.",
       "statut": "En cours",
-      "maj": "2026-12-30",
-      "enjeu": "Nouvelle étape : la nomination par l'Assemblée. Retenez l'enchaînement recommandation puis nomination, et le poids du veto des membres permanents. Exemple actuel pour une composition sur la capacité d'adaptation du multilatéralisme. Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto. Le veto russe du 23 décembre sur le Mécanisme résiduel illustre le droit de veto : il ne supprime ni le Mécanisme ni les jugements rendus, et laisse entier le désaccord juridique. Ne pas confondre ce Mécanisme, créé par le Conseil de sécurité, avec la Cour pénale internationale, fondée sur un traité.",
+      "maj": "2026-12-31",
+      "enjeu": "Retenez la composition du Conseil de sécurité en 2027 : question de QCM ou de réponse courte très plausible. Sachez distinguer la recommandation du Conseil et la nomination par l'Assemblée générale. Nouvelle étape : la nomination par l'Assemblée. Retenez l'enchaînement recommandation puis nomination, et le poids du veto des membres permanents. Exemple actuel pour une composition sur la capacité d'adaptation du multilatéralisme. Parler de « recommandation » et non de nomination tant que l'Assemblée générale ne s'est pas prononcée (article 97 de la Charte). L'article 97 de la Charte prévoit une nomination par l'Assemblée générale sur recommandation du Conseil de sécurité : les membres permanents ont un rôle décisif. L'intérim, sans précédent, illustre les blocages du multilatéralisme ; la France, membre permanent, est directement impliquée. Le mandat de Guterres s'achève le 31 décembre 2026. La désignation du Secrétaire général est un classique de l'oral : rôle du Conseil de sécurité, droit de veto, recommandation à l'Assemblée générale. La position française combine multilatéralisme, rotation régionale et attention aux enjeux humanitaires, notamment au Soudan. Les votes des membres permanents ne sont pas publics : ne citer la position française que si elle est officiellement exprimée. La sécurité alimentaire croise conflits, climat et financement humanitaire. Le rejet par le TIDM de la demande argentine illustre les limites de la compétence des juridictions sur la souveraineté territoriale. Droits de l'homme : connaître la Déclaration universelle de 1948 (commission présidée par Eleanor Roosevelt, apport du juriste français René Cassin), les pactes de 1966 et les priorités françaises (abolition universelle de la peine de mort, liberté de la presse, droits des femmes). Un classique de l'oral. Les inscriptions à l'UNESCO relèvent de la diplomatie culturelle et d'influence : rôle des communautés locales, de l'État et de la délégation permanente de la France auprès de l'UNESCO. Le dossier chimique syrien est un cas d'école de non-prolifération : Convention sur l'interdiction des armes chimiques, résolution 2118 de 2013, rôle respectif du Conseil de sécurité et de l'OIAC, organisation technique spécialisée. La France, membre permanent, participe au processus et attache une importance particulière à la maîtrise du français par le futur titulaire. La situation est inédite : elle permet de revenir sur l'article 97 de la Charte (recommandation du Conseil de sécurité, nomination par l'Assemblée générale) et sur le poids du veto. Le veto russe du 23 décembre sur le Mécanisme résiduel illustre le droit de veto : il ne supprime ni le Mécanisme ni les jugements rendus, et laisse entier le désaccord juridique. Ne pas confondre ce Mécanisme, créé par le Conseil de sécurité, avec la Cour pénale internationale, fondée sur un traité.",
       "carte": {
         "centre": "ONU",
         "branches": [
+          {
+            "t": "Conseil de sécurité 2027 (1er janv.)",
+            "f": [
+              "Entrants : Autriche, Kirghizistan, Portugal, Trinité-et-Tobago, Zimbabwe",
+              "Mandat de deux ans ; élus le 3 juin 2026",
+              "Sortants : Danemark, Grèce, Pakistan, Panama, Somalie",
+              "Kirghizistan : premier mandat",
+              "Présidence tournante en janvier : Portugal",
+              "31 déc. : fin de Guterres, intérim de Catherine Pollard dès le 1er janv."
+            ]
+          },
           {
             "t": "Veto sur le Mécanisme résiduel (23 déc.)",
             "f": [
@@ -505,9 +491,69 @@
           "v": "2026-12-30"
         },
         {
+          "d": "2026-12-30",
+          "t": "António Guterres prend congé du personnel de l'ONU.",
+          "v": "2026-12-31"
+        },
+        {
           "d": "2026-12-31",
           "t": "Fin du mandat d'António Guterres ; un Secrétaire général par intérim est envisagé à partir du 1er janvier.",
           "v": "2026-12-20"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Catherine Pollard devient Secrétaire générale par intérim ; cinq nouveaux membres non permanents entrent au Conseil de sécurité.",
+          "v": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "turquie-s400",
+      "rubrique": "Europe et sécurité",
+      "titre": "Turquie : départ des systèmes russes S-400",
+      "statut": "En cours",
+      "maj": "2026-12-31",
+      "resume": "Le 30 décembre 2026, le ministère turc de la défense annonce que ses systèmes antiaériens russes S-400 ont quitté le territoire ; une lettre a été adressée au secrétaire américain à la guerre, Pete Hegseth. Ankara n'indique pas la destination du matériel ; l'Indonésie, citée par la presse, a démenti le 26 décembre avoir décidé de l'acquérir. Le département d'État américain salue la décision et rappelle que tout transfert d'avions F-35 doit respecter la loi américaine. Dmitri Peskov indique que le sujet a été discuté entre Moscou et Ankara et que ces systèmes appartiennent à la Turquie. La Turquie avait été exclue du programme F-35 en 2019, puis sanctionnée par Washington en 2020.",
+      "enjeu": "Un achat d'armement engage un choix d'alliance. Le dossier illustre la politique d'équilibre de la Turquie, membre de l'OTAN et interlocutrice de Moscou. L'annonce lève un obstacle sans entraîner automatiquement la levée des sanctions ni la livraison d'avions.",
+      "carte": {
+        "centre": "Turquie et S-400",
+        "branches": [
+          {
+            "t": "Annonce (30 déc.)",
+            "f": [
+              "Ministère turc de la défense : les S-400 ont quitté le territoire",
+              "Lettre à Pete Hegseth",
+              "Destination non indiquée"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Washington salue la décision",
+              "F-35 : transfert soumis à la loi américaine",
+              "Kremlin : sujet discuté avec Ankara, systèmes propriété de la Turquie",
+              "Indonésie : démenti du 26 déc. sur un achat"
+            ]
+          },
+          {
+            "t": "Historique",
+            "f": [
+              "2019 : exclusion du programme F-35",
+              "2020 : sanctions américaines"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-26",
+          "t": "L'Indonésie dément avoir décidé d'acquérir les S-400 turcs.",
+          "v": "2026-12-31"
+        },
+        {
+          "d": "2026-12-30",
+          "t": "Le ministère turc de la défense annonce le départ des S-400 ; Washington salue la décision.",
+          "v": "2026-12-31"
         }
       ]
     },
@@ -515,13 +561,25 @@
       "id": "ukraine-garanties",
       "rubrique": "Europe et sécurité",
       "titre": "Ukraine : négociations et garanties de sécurité",
-      "resume": "Fin de la trêve de Noël : la trêve de 48 heures a expiré le vendredi 25 décembre 2026 au soir, sans prolongation. Volodymyr Zelensky proposait de la maintenir jusqu'au Noël orthodoxe, le 7 janvier ; la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les dirigeants de l'Union ont soutenu cette demande. Le Kremlin s'en tient aux trois pauses convenues sous médiation américaine (prochaines : 31 décembre-2 janvier, puis 6-8 janvier). Moscou affirme avoir relevé 3 556 violations ukrainiennes, Kiev dénonce des frappes russes ; ces accusations ne sont pas vérifiées de manière indépendante. Environ une heure après l'expiration, des missiles balistiques ont visé Kiev : au moins 11 blessés et coupures d'eau et d'électricité (bilan provisoire). Une trêve de 48 heures entre la Russie et l'Ukraine entre en vigueur le 23 décembre 2026 à 21 h 01 GMT (22 h 01 à Paris), sous médiation américaine. Elle est la première de trois pauses convenues : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe). Dans les heures précédentes, des frappes russes ont fait de 12 à 19 morts au moins selon les bilans ; le siège du CICR à Kiev a été atteint. Emmanuel Macron dénonce le « cynisme » de la Russie et rappelle que la protection des civils n'est pas négociable. Moscou dit respecter la trêve si Kiev la respecte ; Volodymyr Zelensky promet de répondre à toute violation et propose de la prolonger au-delà du 8 janvier. Le 17 décembre, la Commission européenne verse 2,9 milliards d'euros à l'Ukraine, dont 2,2 milliards au titre de la Facilité pour l'Ukraine (dixième tranche), et signe avec Kiev un protocole d'accord sur un partenariat industriel stratégique de défense, articulé avec SAFE et EDIP. Le prêt de soutien de 90 milliards d'euros couvre 2026 et 2027 (60 milliards pour la défense, 30 pour le budget). Le 18 décembre, trois navires marchands sont frappés par des drones près des côtes roumaines (voir Mer Noire). Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour. Le 16 décembre, les conclusions du Conseil européen réaffirment l'intégrité territoriale de l'Ukraine et le principe que la paix ne peut être décidée sans elle. La suite du prêt de 90 Md€ est renvoyée au 21 janvier. Selon plusieurs médias, Volodymyr Zelensky a été invité au sommet au dernier moment, à la demande d'Emmanuel Macron. Le 17 décembre, Volodymyr Zelensky rencontre à Bruxelles António Costa et Ursula von der Leyen, séparément puis en format trilatéral ; un protocole d'accord sur un partenariat industriel stratégique de défense devait être signé dans la journée et une rencontre avec Mark Rutte était prévue (LaPresse). Dans la nuit du 29 au 30 décembre, des missiles balistiques russes visent Kiev peu après minuit : trois blessés selon le Kyiv Independent, bilan provisoire. Volodymyr Zelensky avait averti d'une attaque d'environ 70 missiles. Une trêve de 48 heures, deuxième des trois pauses, doit débuter le 30 décembre à 22 h 01 (Paris). Le 29 décembre, Donald Trump annonce un échange de 1 400 prisonniers (700 de chaque côté) les 30 et 31 décembre en Biélorussie, confirmé par des négociateurs des deux camps ; son exécution n'est pas établie dans les sources consultées.",
+      "resume": "La trêve de 48 heures a débuté le 30 décembre 2026 à 22 h 01 (Paris) et doit durer jusqu'au soir du 1er janvier ; c'est la deuxième des trois pauses sous médiation américaine, la dernière étant prévue autour du Noël orthodoxe, les 6 et 7 janvier. Avant la trêve, Volodymyr Zelensky fait état d'environ 55 missiles et 350 drones russes contre des infrastructures d'énergie, de chauffage et d'eau ; les autorités russes annoncent 10 morts et 27 blessés à Lgov (région de Koursk) après une attaque de drones ukrainienne. Le 30 décembre, chaque partie remet 350 prisonniers de guerre, première moitié d'un échange de 1 400 personnes ; la suite était attendue le 31. Aucun bilan fiable du respect de la trêve n'était disponible. Fin de la trêve de Noël : la trêve de 48 heures a expiré le vendredi 25 décembre 2026 au soir, sans prolongation. Volodymyr Zelensky proposait de la maintenir jusqu'au Noël orthodoxe, le 7 janvier ; la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les dirigeants de l'Union ont soutenu cette demande. Le Kremlin s'en tient aux trois pauses convenues sous médiation américaine (prochaines : 31 décembre-2 janvier, puis 6-8 janvier). Moscou affirme avoir relevé 3 556 violations ukrainiennes, Kiev dénonce des frappes russes ; ces accusations ne sont pas vérifiées de manière indépendante. Environ une heure après l'expiration, des missiles balistiques ont visé Kiev : au moins 11 blessés et coupures d'eau et d'électricité (bilan provisoire). Une trêve de 48 heures entre la Russie et l'Ukraine entre en vigueur le 23 décembre 2026 à 21 h 01 GMT (22 h 01 à Paris), sous médiation américaine. Elle est la première de trois pauses convenues : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe). Dans les heures précédentes, des frappes russes ont fait de 12 à 19 morts au moins selon les bilans ; le siège du CICR à Kiev a été atteint. Emmanuel Macron dénonce le « cynisme » de la Russie et rappelle que la protection des civils n'est pas négociable. Moscou dit respecter la trêve si Kiev la respecte ; Volodymyr Zelensky promet de répondre à toute violation et propose de la prolonger au-delà du 8 janvier. Le 17 décembre, la Commission européenne verse 2,9 milliards d'euros à l'Ukraine, dont 2,2 milliards au titre de la Facilité pour l'Ukraine (dixième tranche), et signe avec Kiev un protocole d'accord sur un partenariat industriel stratégique de défense, articulé avec SAFE et EDIP. Le prêt de soutien de 90 milliards d'euros couvre 2026 et 2027 (60 milliards pour la défense, 30 pour le budget). Le 18 décembre, trois navires marchands sont frappés par des drones près des côtes roumaines (voir Mer Noire). Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour. Le 16 décembre, les conclusions du Conseil européen réaffirment l'intégrité territoriale de l'Ukraine et le principe que la paix ne peut être décidée sans elle. La suite du prêt de 90 Md€ est renvoyée au 21 janvier. Selon plusieurs médias, Volodymyr Zelensky a été invité au sommet au dernier moment, à la demande d'Emmanuel Macron. Le 17 décembre, Volodymyr Zelensky rencontre à Bruxelles António Costa et Ursula von der Leyen, séparément puis en format trilatéral ; un protocole d'accord sur un partenariat industriel stratégique de défense devait être signé dans la journée et une rencontre avec Mark Rutte était prévue (LaPresse). Dans la nuit du 29 au 30 décembre, des missiles balistiques russes visent Kiev peu après minuit : trois blessés selon le Kyiv Independent, bilan provisoire. Volodymyr Zelensky avait averti d'une attaque d'environ 70 missiles. Une trêve de 48 heures, deuxième des trois pauses, doit débuter le 30 décembre à 22 h 01 (Paris). Le 29 décembre, Donald Trump annonce un échange de 1 400 prisonniers (700 de chaque côté) les 30 et 31 décembre en Biélorussie, confirmé par des négociateurs des deux camps ; son exécution n'est pas établie dans les sources consultées.",
       "statut": "En cours",
-      "maj": "2026-12-30",
-      "enjeu": "À l'oral, attribuer chaque accusation à son auteur et rappeler la position de la France et de ses partenaires : une pause complète et continue. Les bilans de la nuit sont provisoires et doivent être datés. Distinguer la trêve (suspension temporaire des combats) du cessez-le-feu durable, de l'armistice et du traité de paix. Une trêve ne suspend pas les obligations du droit international humanitaire : protection des civils et du CICR. Pour les questions européennes : connaître les instruments (Facilité pour l'Ukraine, SAFE, EDIP) et la logique de versement par tranches ; le partenariat montre l'émergence d'une politique industrielle de défense européenne. La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation. Une trêve limitée, une mesure de confiance et un règlement de paix sont trois choses distinctes : les échanges humanitaires peuvent avancer sans accord politique. Rester prudent sur les bilans et attribuer chaque affirmation à sa source.",
+      "maj": "2026-12-31",
+      "enjeu": "Retenez la gradation entre trêve temporaire, cessez-le-feu durable et accord de paix, et attribuez chaque bilan à la partie qui l'annonce. À l'oral, attribuer chaque accusation à son auteur et rappeler la position de la France et de ses partenaires : une pause complète et continue. Les bilans de la nuit sont provisoires et doivent être datés. Distinguer la trêve (suspension temporaire des combats) du cessez-le-feu durable, de l'armistice et du traité de paix. Une trêve ne suspend pas les obligations du droit international humanitaire : protection des civils et du CICR. Pour les questions européennes : connaître les instruments (Facilité pour l'Ukraine, SAFE, EDIP) et la logique de versement par tranches ; le partenariat montre l'émergence d'une politique industrielle de défense européenne. La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation. Une trêve limitée, une mesure de confiance et un règlement de paix sont trois choses distinctes : les échanges humanitaires peuvent avancer sans accord politique. Rester prudent sur les bilans et attribuer chaque affirmation à sa source.",
       "carte": {
         "centre": "Ukraine : négociations",
         "branches": [
+          {
+            "t": "Trêve en vigueur (30 déc.)",
+            "f": [
+              "Début le 30 déc. à 22 h 01 (Paris), jusqu'au soir du 1er janv.",
+              "Avant : environ 55 missiles et 350 drones russes (selon Zelensky)",
+              "Lgov (Koursk) : 10 morts, 27 blessés selon les autorités russes",
+              "350 prisonniers remis par chaque partie le 30 déc.",
+              "Suite de l'échange de 1 400 attendue le 31 déc.",
+              "Dernière pause : 6 et 7 janv. (Noël orthodoxe)",
+              "Aucun bilan fiable du respect de la trêve"
+            ]
+          },
           {
             "t": "Trêve du Nouvel An (30 déc.)",
             "f": [
@@ -879,6 +937,224 @@
           "d": "2026-12-30",
           "t": "La deuxième trêve de 48 heures doit débuter à 22 h 01, heure de Paris.",
           "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-30",
+          "t": "La trêve du Nouvel An de 48 heures débute à 22 h 01 (Paris) ; chaque partie remet 350 prisonniers de guerre.",
+          "v": "2026-12-31"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Fin prévue de la trêve du Nouvel An, au soir.",
+          "v": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "cuba-pression-americaine",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Cuba : frappes américaines, rupture diplomatique et réactions",
+      "resume": "Dans la nuit du 27 au 28 décembre 2026, des avions américains F-35 ont frappé un chantier naval militaire de La Havane. Donald Trump évoque une « frappe de précision » contre un programme cubain de drones et de missiles ; selon des médias américains, des responsables ont indiqué au Congrès que Cuba ne préparait pas d'attaque imminente. Miguel Díaz-Canel fait état d'un blessé et assure que Cuba n'attaquera jamais les États-Unis. Le 28 décembre, le ministre cubain Bruno Rodríguez annonce la rupture des relations diplomatiques avec Washington. António Guterres condamne les frappes, comme la Chine et la Russie ; Donald Trump n'exclut pas de nouvelles frappes. Le Conseil de sécurité se réunit en urgence le 29 décembre à New York et se sépare sans décision : António Guterres condamne les frappes comme une violation du droit international, Mike Waltz défend une frappe de précision contre une menace de drones, la Chine et la Russie dénoncent l'opération, le Royaume-Uni plaide pour la diplomatie. Pour la France, Jérôme Bonnafont affirme qu'aucune crise ne peut être durablement résolue par la force ou par des mesures extraterritoriales et que les violations de la Charte par des membres permanents fragilisent l'ordre international. Le même jour, Donald Trump dit que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les détailler. Le 28 décembre, le ministère français exprime sa « grave préoccupation » et appelle à la désescalade, à la retenue et au dialogue ; Emmanuel Macron déplore sur X une action « menée en violation du droit international ». France Diplomatie classe tout Cuba en zone « formellement déconseillée » ; d'autres opérations et des restrictions aériennes ne sont pas exclues. Selon Le Petit Journal, les Français doivent rester à leur domicile ou hébergement ; 540 Français étaient inscrits au registre consulaire en 2025 ; selon la presse citant le ministère, 550 sont inscrits et 33 Français de passage se sont signalés (chiffre limité à ceux qui se sont signalés). L'Agence de l'Union européenne pour la sécurité aérienne recommande d'éviter l'espace aérien cubain jusqu'au 4 janvier 2027, sauf révision. Aucun vol d'évacuation organisé par la France n'est signalé dans les sources consultées. Le même jour, Kaja Kallas publie une déclaration soutenue par 26 des 27 États membres : retenue, désescalade, respect du droit international, dialogue ; elle demande aussi à La Havane des réformes et la libération des prisonniers politiques, sans condamner explicitement les frappes. La Slovaquie ne s'y associe pas ; Robert Fico qualifie les frappes d'agression militaire.",
+      "statut": "En cours",
+      "maj": "2026-12-30",
+      "enjeu": "Le dossier mobilise l'interdiction du recours à la force, la légitime défense et le blocage possible du Conseil de sécurité lorsqu'un membre permanent est en cause. Distinguer les faits établis, la justification américaine et la qualification juridique de chaque acteur. La « grave préoccupation » n'est ni une condamnation ni une qualification juridique : citer les termes exacts et leur auteur. La rupture des relations diplomatiques est un cas d'école de droit diplomatique. Une déclaration soutenue par 26 États n'a pas la portée d'une déclaration au nom de l'Union ; les sources ne donnent pas le motif précis de la Slovaquie. Côté réseau : position politique et protection des ressortissants sont menées en parallèle. Le Conseil a servi de tribune faute de décision possible : savoir exposer la position française, qui distingue rappel du droit et dialogue avec un allié. Côté consulaire, distinguer le registre des Français établis hors de France et le signalement des voyageurs de passage ; les réponses sont graduées (information, mise à l'abri, facilitation des départs, évacuation en dernier recours).",
+      "carte": {
+        "centre": "Cuba",
+        "branches": [
+          {
+            "t": "Frappes (27-28 déc.)",
+            "f": [
+              "F-35 américains sur un chantier naval militaire de La Havane",
+              "Trump : « frappe de précision » contre un programme de drones et de missiles",
+              "Responsables américains au Congrès : pas d'attaque cubaine imminente (médias américains)",
+              "Díaz-Canel : un blessé, Cuba n'attaquera jamais",
+              "Trump n'exclut pas de nouvelles frappes"
+            ]
+          },
+          {
+            "t": "Rupture diplomatique",
+            "f": [
+              "28 déc. : Bruno Rodríguez annonce la rupture avec Washington",
+              "Guterres, Chine et Russie condamnent les frappes"
+            ]
+          },
+          {
+            "t": "Conseil de sécurité",
+            "f": [
+              "29 déc. : réunion d'urgence à New York, sans décision",
+              "Guterres : violation du droit international",
+              "Waltz : frappe de précision contre une menace de drones",
+              "Chine et Russie dénoncent ; Royaume-Uni plaide pour la diplomatie",
+              "Bonnafont : pas de solution par la force ni par des mesures extraterritoriales",
+              "Violations de la Charte par des membres permanents : l'ordre international fragilisé"
+            ]
+          },
+          {
+            "t": "Contacts Washington-La Havane",
+            "f": [
+              "29 déc. : Trump évoque des discussions « extrêmement bonnes » menées par Rubio",
+              "Contenu non détaillé"
+            ]
+          },
+          {
+            "t": "Position française",
+            "f": [
+              "« Grave préoccupation », appel à la désescalade et au dialogue",
+              "Macron : action « en violation du droit international »",
+              "Tout Cuba « formellement déconseillé »",
+              "Rester à domicile, limiter les déplacements",
+              "550 inscrits au registre et 33 voyageurs signalés (presse citant le ministère)",
+              "Espace aérien à éviter jusqu'au 4 janv. 2027 (AESA)",
+              "Aucun vol d'évacuation français signalé"
+            ]
+          },
+          {
+            "t": "Union européenne",
+            "f": [
+              "Déclaration de Kaja Kallas soutenue par 26 États sur 27",
+              "Retenue, désescalade, Charte des Nations unies",
+              "Demande de réformes et de libération des prisonniers politiques",
+              "Pas de condamnation explicite des frappes",
+              "Slovaquie hors du texte ; Fico : agression militaire"
+            ]
+          },
+          {
+            "t": "Avant les frappes",
+            "f": [
+              "Au moins 22 avions ravitailleurs en Floride (AFP)",
+              "24 déc. : Trump décidera « dans les prochaines semaines »",
+              "Voyages non essentiels déjà déconseillés (crise énergétique)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "Un responsable américain affirme que des membres du gouvernement cubain ont demandé de l'aide pour quitter l'île ; La Havane dénonce des menaces d'agression.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-24",
+          "t": "Donald Trump déclare à NBC qu'il décidera « au cours des prochaines semaines » s'il faut une opération militaire contre Cuba.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-27",
+          "t": "Selon l'AFP, au moins 22 avions ravitailleurs américains ont été envoyés vers des bases de Floride, près de Cuba (publication vers le 26 décembre ; date exacte inconnue).",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Frappe américaine de nuit (27 au 28 décembre) sur un chantier naval militaire de La Havane ; un blessé selon Miguel Díaz-Canel.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Cuba rompt ses relations diplomatiques avec les États-Unis.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Le ministère français exprime sa « grave préoccupation » ; Emmanuel Macron déplore une action « en violation du droit international » ; Cuba est classé « formellement déconseillé ».",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Kaja Kallas publie une déclaration sur Cuba soutenue par 26 des 27 États membres ; la Slovaquie ne s'y associe pas.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-29",
+          "t": "Réunion d'urgence du Conseil de sécurité prévue à 10 h à New York (16 h à Paris).",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-29",
+          "t": "Le Conseil de sécurité se sépare sans décision ; Jérôme Bonnafont met en garde contre les violations de la Charte par des membres permanents.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-29",
+          "t": "Donald Trump déclare que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les détailler.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-29",
+          "t": "Selon la presse, le ministère recense 550 Français inscrits au registre et 33 voyageurs signalés à Cuba.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-30",
+          "t": "L'Agence de l'Union européenne pour la sécurité aérienne recommande d'éviter l'espace aérien cubain jusqu'au 4 janvier 2027.",
+          "v": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "gouvernance-economique-ue",
+      "rubrique": "Union européenne",
+      "titre": "Gouvernance économique : deux règlements de simplification en vigueur",
+      "resume": "Le 23 décembre 2026, la Commission européenne rappelle que deux règlements de simplification budgétaire entrent en vigueur le 28 décembre. Adoptés par le Parlement européen et le Conseil, ils complètent la réforme de la gouvernance économique engagée en 2023 et allègent les tâches des administrations nationales. Le règlement (UE) 2026/2668, daté du 25 novembre et publié le 8 décembre, révise les sanctions applicables aux États de la zone euro et les règles sur les projets de plans budgétaires. Après une décision du Conseil dans une procédure pour déficit excessif, la Commission peut recommander une amende allant jusqu'à 0,02 % du PIB de l'année précédente. Aucune amende n'est prévue au titre du régime de 2011 lorsque la procédure est suspendue. Le second règlement porte sur la surveillance des États ayant bénéficié d'une assistance financière.",
+      "statut": "En cours",
+      "maj": "2026-12-30",
+      "enjeu": "Retenir la répartition des rôles : la Commission surveille et recommande, le Conseil décide, le Parlement colégifère. Distinguer volet préventif et volet correctif du pacte de stabilité et de croissance. Sujet adapté à une question à réponse courte.",
+      "carte": {
+        "centre": "Gouvernance économique",
+        "branches": [
+          {
+            "t": "Entrée en vigueur",
+            "f": [
+              "28 déc. 2026 : deux règlements",
+              "Complètent la réforme engagée en 2023",
+              "Objectif : alléger les tâches des administrations nationales"
+            ]
+          },
+          {
+            "t": "Règlement (UE) 2026/2668",
+            "f": [
+              "Daté du 25 nov., publié le 8 déc.",
+              "Sanctions révisées pour la zone euro",
+              "Règles sur les projets de plans budgétaires"
+            ]
+          },
+          {
+            "t": "Amende",
+            "f": [
+              "Jusqu'à 0,02 % du PIB de l'année précédente",
+              "Après décision du Conseil (déficit excessif)",
+              "Recommandée par la Commission",
+              "Aucune amende si la procédure est suspendue (régime de 2011)"
+            ]
+          },
+          {
+            "t": "Second règlement",
+            "f": [
+              "Surveillance des États ayant reçu une assistance financière"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-25",
+          "t": "Date du règlement (UE) 2026/2668 révisant les sanctions de la zone euro.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "Publication du règlement (UE) 2026/2668.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-23",
+          "t": "La Commission rappelle l'entrée en vigueur prochaine de deux règlements de simplification budgétaire.",
+          "v": "2026-12-30"
+        },
+        {
+          "d": "2026-12-28",
+          "t": "Entrée en vigueur des deux règlements.",
+          "v": "2026-12-30"
         }
       ]
     },
@@ -964,106 +1240,6 @@
         {
           "d": "2026-12-28",
           "t": "Vladimir Poutine appelle Alexander Stubb et reconnaît une défaillance technique du missile abattu le 23 décembre.",
-          "v": "2026-12-29"
-        }
-      ]
-    },
-    {
-      "id": "finul-resolution-france",
-      "rubrique": "Organisations internationales",
-      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
-      "resume": "Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien. Le 26 décembre, une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah, nommé Bilal Abou Issa par l'armée israélienne ; le mouvement confirme sa mort sous le nom de Mohammad Ali Sharaf et promet de poursuivre le combat. Israël le tient pour responsable du réarmement du groupe ; d'autres frappes touchent l'est du Liban le 27. Joseph Aoun dénonce une « dangereuse escalade » et une violation de la souveraineté ; l'Iran demande au Conseil de sécurité d'agir. Aucune réaction officielle française n'a été trouvée dans les sources. Le mandat de la FINUL prend fin le 31 décembre.",
-      "statut": "En cours",
-      "maj": "2026-12-29",
-      "enjeu": "Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte.",
-      "carte": {
-        "centre": "FINUL après 2026",
-        "branches": [
-          {
-            "t": "Cadre",
-            "f": [
-              "Résolution 2790 (août 2025)",
-              "Fin du mandat le 31 décembre 2026",
-              "Retrait échelonné en 2027"
-            ]
-          },
-          {
-            "t": "Résolution 2844 (18 déc.)",
-            "f": [
-              "Rédigée par la France",
-              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
-              "Déminage et enlèvement des munitions non explosées pendant le retrait",
-              "Escorte de convois humanitaires",
-              "Pas de force de relève",
-              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
-              "Jean-Noël Barrot : pas de vide sécuritaire",
-              "Joseph Aoun et Nawaf Salam saluent le vote",
-              "Hezbollah : pas d'appel explicite au retrait israélien"
-            ]
-          },
-          {
-            "t": "Négociation",
-            "f": [
-              "Texte remanié après des objections américaines",
-              "Médiation militaire entre les deux armées retirée"
-            ]
-          },
-          {
-            "t": "Visite de Macron (21-22 déc.)",
-            "f": [
-              "21 déc. : rencontre avec les militaires français de la FINUL",
-              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
-              "22 déc. : entretien avec Joseph Aoun à Baabda",
-              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
-              "Hezbollah : refus de désarmer",
-              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
-              "Financement et partenaires à préciser",
-              "Conférence internationale de soutien au Liban : pas de date"
-            ]
-          },
-          {
-            "t": "Tensions (26-27 déc.)",
-            "f": [
-              "26 déc. : frappe israélienne au sud de Beyrouth, chef militaire du Hezbollah tué",
-              "Hezbollah : confirme, promet de poursuivre le combat",
-              "27 déc. : autres frappes dans l'est du Liban",
-              "Aoun : « dangereuse escalade », violation de la souveraineté",
-              "Iran : demande une action du Conseil de sécurité",
-              "Pas de réaction française trouvée dans les sources"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-17",
-          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
-          "v": "2026-12-18"
-        },
-        {
-          "d": "2026-12-18",
-          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
-          "v": "2026-12-19"
-        },
-        {
-          "d": "2026-12-21",
-          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
-          "v": "2026-12-23"
-        },
-        {
-          "d": "2026-12-22",
-          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
-          "v": "2026-12-23"
-        },
-        {
-          "d": "2026-12-26",
-          "t": "Une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah ; le mouvement confirme sa mort.",
           "v": "2026-12-29"
         }
       ]
