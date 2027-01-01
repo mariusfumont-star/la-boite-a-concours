@@ -1,6 +1,372 @@
 {
- "derniere_veille": "2026-12-31",
+ "derniere_veille": "2027-01-01",
  "sujets": [
+  {
+   "id": "ada-fausse-information-2027",
+   "rubrique": "Asile et protection",
+   "titre": "Allocation pour demandeur d'asile : la hausse « par huit » au 1er janvier 2027 est une fausse information",
+   "resume": "Une publication du 28 décembre 2026 affirmait que L'Express annonçait une multiplication par huit de l'allocation pour demandeur d'asile (ADA) au 1er janvier 2027. Selon Lead Stories (29 décembre), L'Express n'a publié aucun article de ce type, la vidéo portait un filigrane SynthID (création ou modification par intelligence artificielle) et le décret n° 2026-495 cité ne porte pas sur ce sujet. Les montants restent de 6,80 € par jour pour un demandeur hébergé et 14,20 € sans hébergement.",
+   "statut": "Terminé",
+   "maj": "2027-01-01",
+   "enjeu": "Un attaché de l'OFPRA doit vérifier une information à la source officielle avant de la reprendre dans une note. Distinguez l'ADA, versée pendant la procédure via l'OFII, de la protection accordée par l'OFPRA : l'ADA ne relève pas de l'OFPRA.",
+   "carte": {
+    "centre": "Fausse information sur l'ADA",
+    "branches": [
+     {
+      "t": "La rumeur",
+      "f": [
+       "Publication du 28 décembre 2026 : ADA multipliée par huit au 1er janvier 2027",
+       "Attribuée à tort à L'Express",
+       "Vidéo portant un filigrane SynthID, signe d'une création ou modification par IA"
+      ]
+     },
+     {
+      "t": "Vérification (Lead Stories, 29 décembre)",
+      "f": [
+       "L'Express n'a publié aucun article de ce type",
+       "Le décret n° 2026-495 cité ne porte pas sur ce sujet",
+       "Aucune preuve d'une revalorisation décidée par le Gouvernement"
+      ]
+     },
+     {
+      "t": "Montants en vigueur",
+      "f": [
+       "6,80 € par jour pour un demandeur hébergé gratuitement",
+       "14,20 € par jour sans hébergement",
+       "Montants inchangés selon Lead Stories"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Vérifier à la source officielle avant de reprendre une information",
+       "L'ADA est versée pendant la procédure, via l'OFII, et ne relève pas de l'OFPRA",
+       "Préparer une réponse aux demandeurs et collègues exposés à la rumeur"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-28",
+     "t": "Publication d'une vidéo affirmant que L'Express annonce une ADA multipliée par huit au 1er janvier 2027.",
+     "v": "2027-01-01"
+    },
+    {
+     "d": "2026-12-29",
+     "t": "Lead Stories démentit la rumeur : aucun article de L'Express, vidéo au filigrane SynthID, montants de l'ADA inchangés.",
+     "v": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "demande-asile-ue-bilan-2026",
+   "rubrique": "Union européenne",
+   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
+   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %). Selon l'OIM (via Euronews, 28 décembre), les arrivées en Méditerranée centrale sont passées d'environ 66 000 à 30 000 en 2026 ; des experts évoquent une pression possible à la frontière orientale de l'UE en 2027. Selon le HCR (30 décembre), au moins 4 400 personnes sont mortes ou disparues depuis janvier 2026 sur six routes maritimes migratoires.",
+   "statut": "En cours",
+   "maj": "2027-01-01",
+   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers. Le nombre de traversées et le nombre de morts peuvent évoluer en sens inverse : précisez toujours la source.",
+   "carte": {
+    "centre": "Demande d'asile dans l'UE en 2026",
+    "branches": [
+     {
+      "t": "Bilan 2025 (Eurostat)",
+      "f": [
+       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
+       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
+       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
+       "Retours vers un pays hors UE : 139 000, soit +22 %"
+      ]
+     },
+     {
+      "t": "Premier semestre (UE+)",
+      "f": [
+       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
+       "Plus bas niveau pour un premier semestre depuis 2021",
+       "Taux de reconnaissance en première instance : 31 % dans l'UE+",
+       "Les Afghans forment le premier groupe ; demandes de Syriens en net recul avec la transition politique",
+       "Moins d'un tiers des demandes traitées au semestre ont abouti"
+      ]
+     },
+     {
+      "t": "Pays et nationalités (1er semestre)",
+      "f": [
+       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
+       "Afghans : 39 000 demandes (-7 %)",
+       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
+       "Bangladais : 20 000 (+13 %)"
+      ]
+     },
+     {
+      "t": "Septembre 2026 (Eurostat)",
+      "f": [
+       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
+       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
+       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
+      ]
+     },
+     {
+      "t": "Décisions du 3e trimestre 2026",
+      "f": [
+       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
+       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
+       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
+       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
+      ]
+     },
+     {
+      "t": "Lecture",
+      "f": [
+       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
+       "UE+ : 27 États membres, Norvège et Suisse",
+       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
+       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
+       "Chiffres provisoires : prudence d'interprétation"
+      ]
+     },
+     {
+      "t": "Frontière orientale (Euronews)",
+      "f": [
+       "Euronews, 28 décembre : des experts voient la prochaine pression migratoire à l'est de l'Union (analyses et projections, non des faits établis)",
+       "OIM : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, en lien avec le recul des départs depuis la Tunisie",
+       "OIM : 3 334 morts ou disparus sur les routes maritimes vers l'Europe en 2026, soit 5 % de plus qu'en 2025",
+       "Plus de 4 millions d'Ukrainiens sous protection temporaire, prolongée jusqu'en 2028 et fermée aux hommes en âge de servir",
+       "Frontex : environ 1 000 franchissements irréguliers depuis l'Ukraine vers la Pologne, la Slovaquie ou la Hongrie en 2026 ; risque lié à la Biélorussie évoqué par Gerald Knaus et Chris Borowski"
+      ]
+     },
+     {
+      "t": "Routes maritimes (HCR, Frontex)",
+      "f": [
+       "HCR, 30 décembre : au moins 4 400 morts ou disparus sur six routes maritimes depuis janvier 2026, environ 90 par semaine ; chiffres minimaux",
+       "Selon PolitiqueMatin (d'après le HCR) : 2 233 morts ou disparus en Méditerranée, soit +15 %",
+       "Frontex, janvier-novembre 2026 : 135 700 franchissements irréguliers aux frontières de l'UE, soit -19 %",
+       "Méditerranée orientale : environ 43 300 franchissements (-8 %) mais 625 morts et disparus (+87 %)",
+       "Méditerranée centrale : franchissements -54 %, mais route la plus meurtrière avec 1 133 morts et disparus"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-09-10",
+     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
+     "v": "2026-12-26"
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Précisions sur le bilan de l'EUAA du premier semestre : Afghans en tête (39 000), demandes de Syriens en net recul, France première (69 000) devant l'Italie (66 000), moins d'un tiers des demandes traitées ayant abouti.",
+     "v": "2026-12-29"
+    },
+    {
+     "d": "2026-12-28",
+     "t": "Euronews relaie l'OIM et des experts : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, 3 334 morts ou disparus, et risque de pression migratoire à la frontière orientale de l'UE en 2027.",
+     "v": "2026-12-30"
+    },
+    {
+     "d": "2026-12-30",
+     "t": "Le HCR annonce au moins 4 400 morts ou disparus depuis janvier 2026 sur six grandes routes maritimes migratoires.",
+     "v": "2027-01-01"
+    },
+    {
+     "d": "2026-12-31",
+     "t": "Selon PolitiqueMatin, d'après le HCR et Frontex : 2 233 morts ou disparus en Méditerranée (+15 %), dont 625 en Méditerranée orientale (+87 %) et 1 133 en Méditerranée centrale.",
+     "v": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dgafp-reorganisation-rh-etat",
+   "rubrique": "Fonction publique et État",
+   "titre": "DGAFP : nouvelle organisation des ressources humaines de l'État",
+   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel du 1er décembre, est entré en vigueur le 1er janvier 2027 et remplace le décret n° 2016-1804. La direction générale de l'administration et de la fonction publique comprend une direction de la fonction publique et une direction des ressources humaines de l'État, qui gère le corps des administrateurs de l'État et fixe les orientations pour les attachés d'administration ; une stratégie interministérielle de ressources humaines est arrêtée tous les cinq ans par le Premier ministre. Le décret crée aussi un collège des employeurs publics.",
+   "statut": "En cours",
+   "maj": "2027-01-01",
+   "enjeu": "Un candidat attaché doit savoir qui pilote son futur corps et distinguer ce pilotage interministériel de la gestion assurée par l'administration d'emploi. Retenez le passage d'une logique normative à un pilotage stratégique des ressources humaines de l'État.",
+   "carte": {
+    "centre": "Réorganisation de la DGAFP",
+    "branches": [
+     {
+      "t": "Texte",
+      "f": [
+       "Décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel le 1er décembre",
+       "Entrée en vigueur le 1er janvier 2027 ; remplace le décret n° 2016-1804 du 22 décembre 2016",
+       "Un arrêté du même jour précise l'organisation de la DGAFP",
+       "Mention des attachés d'administration de l'État dans les missions de la direction des ressources humaines de l'État"
+      ]
+     },
+     {
+      "t": "Deux directions",
+      "f": [
+       "Direction de la fonction publique, compétente pour les trois versants",
+       "Direction des ressources humaines de l'État"
+      ]
+     },
+     {
+      "t": "Ressources humaines de l'État",
+      "f": [
+       "Coordonne recrutement, mobilité, parcours et pratiques managériales",
+       "Définit avec la direction du budget la politique salariale de l'État",
+       "Gère le corps des administrateurs de l'État et fixe les orientations pour celui des attachés"
+      ]
+     },
+     {
+      "t": "Pilotage",
+      "f": [
+       "Stratégie interministérielle des ressources humaines arrêtée tous les cinq ans par le Premier ministre",
+       "Plateformes régionales d'appui placées sous l'autorité des préfets de région",
+       "Collège des employeurs publics créé par le décret",
+       "Collège des employeurs publics : six représentants de l'État, six des employeurs territoriaux, six des employeurs hospitaliers"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Distinguer pilotage interministériel du corps et gestion par l'administration d'emploi",
+       "À l'oral : mobilité, parcours professionnels, attractivité"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-11-27",
+     "t": "Signature du décret n° 2026-1107 réorganisant la DGAFP.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Un arrêté du même jour précise l'organisation de la DGAFP ; le décret crée un collège des employeurs publics.",
+     "v": "2026-12-21"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Publication du décret au Journal officiel.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur prévue de la nouvelle organisation.",
+     "v": "2026-12-08"
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Landot & associés commente le décret : la DGAFP comprend une direction de la fonction publique (trois versants) et une direction des ressources humaines de l'État, qui fixe les orientations pour les attachés d'administration de l'État.",
+     "v": "2026-12-25"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur du décret n° 2026-1107 et de la nouvelle organisation de la DGAFP.",
+     "v": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "ira-groupe-instituts-service-public",
+   "rubrique": "Fonction publique et État",
+   "titre": "IRA devenus instituts du service public (ISP) au 1er janvier 2027",
+   "resume": "Depuis le 1er janvier 2027, les instituts régionaux d'administration (IRA) deviennent des instituts du service public (ISP), réunis dans le Groupe des instituts du service public créé par le décret n° 2026-27 du 26 janvier 2026, dont le siège est à Lille. Le groupe rassemble les cinq IRA (Bastia, Lille, Lyon, Metz, Nantes) et le site de Nanterre ; le décret n° 2026-1007 du 27 octobre 2026 adapte les textes. Pour la session 2027, une seconde épreuve écrite d'admissibilité est rétablie (deux heures, coefficient 3 : QCM de 60 questions et deux questions d'analyse de politiques publiques), selon Service-Public.gouv.fr.",
+   "statut": "En cours",
+   "maj": "2027-01-01",
+   "enjeu": "Ce sujet concerne le concours d'attaché d'administration de l'État en général, et non le concours interne de l'OFPRA. Retenez la mutualisation de la formation initiale des attachés et le format de l'épreuve de cas pratique (note argumentée), voisin de votre épreuve écrite.",
+   "carte": {
+    "centre": "Réforme des IRA : les ISP",
+    "branches": [
+     {
+      "t": "Textes",
+      "f": [
+       "Décret n° 2026-27 du 26 janvier 2026 : création du Groupe des instituts du service public, siège à Lille",
+       "Décret n° 2026-1007 du 27 octobre 2026 : adaptation des textes réglementaires",
+       "Au 1er janvier 2027, les IRA deviennent des instituts du service public (ISP)"
+      ]
+     },
+     {
+      "t": "Périmètre",
+      "f": [
+       "Cinq IRA : Bastia, Lille, Lyon, Metz, Nantes",
+       "Site de Nanterre rattaché au groupe",
+       "Lauréats des concours 2026, entrés le 1er octobre 2026 : scolarité poursuivie en ISP"
+      ]
+     },
+     {
+      "t": "Concours 2027",
+      "f": [
+       "Seconde épreuve écrite d'admissibilité rétablie",
+       "Deux heures, coefficient 3",
+       "QCM de 60 questions et deux questions d'analyse de politiques publiques"
+      ]
+     },
+     {
+      "t": "Projet annoncé (2025)",
+      "f": [
+       "Annonce du siège à Lille par David Amiel, ministre délégué, le 24 novembre 2025",
+       "Maquette de formation initiale unique prévue, socle commun (droit, finances publiques, RH, management)"
+      ]
+     },
+     {
+      "t": "Pour l'attaché",
+      "f": [
+       "Savoir présenter l'objectif de mutualisation",
+       "Anticiper les questions de gestion d'une fusion : conduite du changement, dialogue social",
+       "Ne pas confondre ce concours avec le concours interne de l'OFPRA"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2025-11-24",
+     "t": "Le ministre délégué chargé de la Fonction publique et de la Réforme de l'État, David Amiel, annonce un siège à Lille pour le futur établissement.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2025-12-19",
+     "t": "Acteurs publics rapporte que les cinq IRA seraient fusionnés dans le Groupe des instituts du service public, avec une maquette de formation initiale unique.",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Date prévue de la fédération effective de l'ensemble des IRA (à vérifier au Journal officiel).",
+     "v": "2026-12-28"
+    },
+    {
+     "d": "2026-01-26",
+     "t": "Décret n° 2026-27 portant création du Groupe des instituts du service public, dont le siège est à Lille.",
+     "v": "2027-01-01"
+    },
+    {
+     "d": "2026-10-27",
+     "t": "Décret n° 2026-1007 adaptant les textes réglementaires aux instituts du service public.",
+     "v": "2027-01-01"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Les IRA deviennent des instituts du service public ; une seconde épreuve écrite d'admissibilité (QCM et analyse de politiques publiques) est rétablie pour la session 2027.",
+     "v": "2027-01-01"
+    }
+   ]
+  },
   {
    "id": "fonction-publique-remunerations",
    "rubrique": "Fonction publique et État",
@@ -561,123 +927,6 @@
    ]
   },
   {
-   "id": "demande-asile-ue-bilan-2026",
-   "rubrique": "Union européenne",
-   "titre": "Demande d'asile dans l'UE : les chiffres de 2026",
-   "resume": "Selon Eurostat (synthèse du 18 décembre), 672 000 personnes ont déposé une première demande de protection internationale dans l'UE en 2025 (-26 % sur 2024), dont 116 000 en France (17 %). Pour 2026, Eurostat a recensé 37 035 premières demandes en septembre (-37 % sur un an), dont 10 255 en France, et 160 970 décisions de première instance au troisième trimestre, dont 33 % de positives ; l'Agence de l'UE pour l'asile comptait environ 332 000 demandes dans l'UE+ au premier semestre (-17 %). Selon l'OIM (via Euronews, 28 décembre), les arrivées en Méditerranée centrale sont passées d'environ 66 000 à 30 000 en 2026 ; des experts évoquent une pression possible à la frontière orientale de l'UE en 2027.",
-   "statut": "En cours",
-   "maj": "2026-12-30",
-   "enjeu": "Citez toujours la source, la période et le périmètre (UE ou UE+). Depuis juillet 2026, Eurostat compte les demandes enregistrées et non plus introduites : signalez cette rupture avant de comparer 2026 et 2025. Distinguez premières demandes, demandes ultérieures et décisions. Distinguez aussi première demande et demandes totales (réexamens compris) : une baisse européenne ne dit rien de la charge de l'OFPRA, qui dépend des nationalités et des stocks de dossiers.",
-   "carte": {
-    "centre": "Demande d'asile dans l'UE en 2026",
-    "branches": [
-     {
-      "t": "Bilan 2025 (Eurostat)",
-      "f": [
-       "672 000 premiers demandeurs de protection internationale dans l'UE, soit -26 % sur 2024",
-       "Espagne 141 000, Italie 129 000, France 116 000, Allemagne 113 000 : près des trois quarts du total",
-       "France : 17 % des premières demandes de l'UE ; 4,4 millions de ressortissants de pays tiers titulaires d'un titre de séjour valide fin 2025",
-       "Retours vers un pays hors UE : 139 000, soit +22 %"
-      ]
-     },
-     {
-      "t": "Premier semestre (UE+)",
-      "f": [
-       "Environ 332 000 demandes dans l'UE+, soit -17 % sur un an",
-       "Plus bas niveau pour un premier semestre depuis 2021",
-       "Taux de reconnaissance en première instance : 31 % dans l'UE+",
-       "Les Afghans forment le premier groupe ; demandes de Syriens en net recul avec la transition politique",
-       "Moins d'un tiers des demandes traitées au semestre ont abouti"
-      ]
-     },
-     {
-      "t": "Pays et nationalités (1er semestre)",
-      "f": [
-       "France : 69 000 demandes, environ un cinquième du total ; Italie : 66 000 ; Espagne et Allemagne : 55 000 chacune",
-       "Afghans : 39 000 demandes (-7 %)",
-       "Vénézuéliens : 33 000 (environ -un tiers, dont 93 % en Espagne)",
-       "Bangladais : 20 000 (+13 %)"
-      ]
-     },
-     {
-      "t": "Septembre 2026 (Eurostat)",
-      "f": [
-       "37 035 premières demandes dans l'UE : -37 % sur un an, +7 % par rapport à août",
-       "France 10 255, Grèce 6 245, Italie 5 195, Allemagne 3 580",
-       "Afghans 3 975, Soudanais 3 415, Bangladais 2 870"
-      ]
-     },
-     {
-      "t": "Décisions du 3e trimestre 2026",
-      "f": [
-       "160 970 décisions de première instance : -23 % sur un an (209 950) et -11 % sur le 2e trimestre (181 045)",
-       "52 855 décisions positives, soit 33 % : deux demandes sur trois rejetées en première instance",
-       "Protections accordées : France 16 075, Italie 10 920, Allemagne 10 275",
-       "Nationalités protégées : Afghans 8 520, Syriens 4 505, Haïtiens 3 380"
-      ]
-     },
-     {
-      "t": "Lecture",
-      "f": [
-       "Baisse depuis fin 2024 ; l'Agence cite les nationalités, la Syrie et la coopération avec origine et transit",
-       "UE+ : 27 États membres, Norvège et Suisse",
-       "Eurostat, depuis juillet 2026 (Pacte) : demandes enregistrées comptées, et non plus demandes introduites"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Rapprocher chiffres de l'Agence et chiffres de l'OFPRA en précisant périmètre et période",
-       "Un taux de reconnaissance ne se compare pas sans précaution d'un pays à l'autre",
-       "Chiffres provisoires : prudence d'interprétation"
-      ]
-     },
-     {
-      "t": "Frontière orientale (Euronews)",
-      "f": [
-       "Euronews, 28 décembre : des experts voient la prochaine pression migratoire à l'est de l'Union (analyses et projections, non des faits établis)",
-       "OIM : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, en lien avec le recul des départs depuis la Tunisie",
-       "OIM : 3 334 morts ou disparus sur les routes maritimes vers l'Europe en 2026, soit 5 % de plus qu'en 2025",
-       "Plus de 4 millions d'Ukrainiens sous protection temporaire, prolongée jusqu'en 2028 et fermée aux hommes en âge de servir",
-       "Frontex : environ 1 000 franchissements irréguliers depuis l'Ukraine vers la Pologne, la Slovaquie ou la Hongrie en 2026 ; risque lié à la Biélorussie évoqué par Gerald Knaus et Chris Borowski"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-09-10",
-     "t": "L'Agence de l'Union européenne pour l'asile publie son bilan : environ 332 000 demandes dans l'UE+ au premier semestre 2026 (-17 %), dont 69 000 en France.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les chiffres de septembre 2026 : 37 035 premières demandes d'asile dans l'UE, dont 10 255 en France, avec une méthode de comptage modifiée depuis juillet.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Eurostat publie les décisions de première instance du troisième trimestre 2026 : 160 970 décisions, 33 % de positives, la France en tête pour les protections accordées (16 075).",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-18",
-     "t": "À l'occasion de la Journée internationale des migrants, Eurostat publie « Migration et asile en Europe » : 672 000 premières demandes d'asile dans l'UE en 2025 (-26 %), dont 116 000 en France, et 139 000 retours vers un pays hors UE (+22 %).",
-     "v": "2026-12-26"
-    },
-    {
-     "d": "2026-09-10",
-     "t": "Précisions sur le bilan de l'EUAA du premier semestre : Afghans en tête (39 000), demandes de Syriens en net recul, France première (69 000) devant l'Italie (66 000), moins d'un tiers des demandes traitées ayant abouti.",
-     "v": "2026-12-29"
-    },
-    {
-     "d": "2026-12-28",
-     "t": "Euronews relaie l'OIM et des experts : arrivées en Méditerranée centrale d'environ 66 000 à 30 000 en 2026, 3 334 morts ou disparus, et risque de pression migratoire à la frontière orientale de l'UE en 2027.",
-     "v": "2026-12-30"
-    }
-   ]
-  },
-  {
    "id": "soudan",
    "rubrique": "Pays d'origine et géopolitique",
    "titre": "Soudan : guerre entre l'armée et les Forces de soutien rapide",
@@ -1144,68 +1393,6 @@
      "d": "2026-12-08",
      "t": "Deux ans après la transition, le HCR fait le point depuis Damas : près de 4 millions de retours (1,86 million de réfugiés, 2,11 millions de déplacés internes), 5,54 millions de déplacés internes restants, financement de 420 M$ en 2026 contre 789 M$ en 2024.",
      "v": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "id": "ira-groupe-instituts-service-public",
-   "rubrique": "Fonction publique et État",
-   "titre": "IRA : fédération des cinq instituts régionaux d'administration au 1er janvier 2027",
-   "resume": "Selon Acteurs publics (19 décembre 2025), les cinq instituts régionaux d'administration (IRA), qui forment des attachés, seraient fusionnés en un établissement public administratif unique, le Groupe des instituts du service public (G-ISP), avec une fédération effective de l'ensemble des IRA au 1er janvier 2027. Les modalités effectives sont à vérifier au Journal officiel.",
-   "statut": "À venir",
-   "maj": "2026-12-28",
-   "enjeu": "Les IRA forment les attachés d'administration de l'État : retenez l'objectif de mutualisation de la formation initiale et les questions de gestion d'une fusion (conduite du changement, dialogue social). Citez la date avec prudence, faute de texte consulté.",
-   "carte": {
-    "centre": "Réforme des IRA",
-    "branches": [
-     {
-      "t": "Projet",
-      "f": [
-       "Fusion des cinq IRA en un établissement public administratif unique",
-       "Nom annoncé : Groupe des instituts du service public (G-ISP)",
-       "Siège annoncé à Lille par David Amiel, ministre délégué chargé de la Fonction publique, le 24 novembre 2025"
-      ]
-     },
-     {
-      "t": "Calendrier prévu",
-      "f": [
-       "Création de l'établissement début 2026",
-       "Fédération effective de l'ensemble des IRA au 1er janvier 2027",
-       "Modalités effectives à vérifier au Journal officiel"
-      ]
-     },
-     {
-      "t": "Formation",
-      "f": [
-       "Maquette de formation initiale unique prévue",
-       "Socle commun : droit, finances publiques, ressources humaines, management"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Savoir présenter l'objectif de mutualisation",
-       "Anticiper les questions de gestion : conduite du changement, dialogue social",
-       "Citer la date avec prudence"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2025-11-24",
-     "t": "Le ministre délégué chargé de la Fonction publique et de la Réforme de l'État, David Amiel, annonce un siège à Lille pour le futur établissement.",
-     "v": "2026-12-28"
-    },
-    {
-     "d": "2025-12-19",
-     "t": "Acteurs publics rapporte que les cinq IRA seraient fusionnés dans le Groupe des instituts du service public, avec une maquette de formation initiale unique.",
-     "v": "2026-12-28"
-    },
-    {
-     "d": "2027-01-01",
-     "t": "Date prévue de la fédération effective de l'ensemble des IRA (à vérifier au Journal officiel).",
-     "v": "2026-12-28"
     }
    ]
   },
@@ -1836,87 +2023,6 @@
      "d": "2026-07-17",
      "t": "Rappel : selon le Service européen pour l'action extérieure, les États membres conviennent de prolonger la protection temporaire jusqu'au 4 mars 2028 (contre le 4 mars 2027), la décision restant à adopter formellement ; plus de 4 millions de bénéficiaires, 4,38 millions au 31 mai 2026.",
      "v": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": "dgafp-reorganisation-rh-etat",
-   "rubrique": "Fonction publique et État",
-   "titre": "DGAFP : nouvelle organisation des ressources humaines de l'État",
-   "resume": "Le décret n° 2026-1107 du 27 novembre 2026, publié le 1er décembre, réorganise au 1er janvier 2027 la direction générale de l'administration et de la fonction publique, avec une direction de la fonction publique et une direction des ressources humaines de l'État qui fixe les orientations du corps des attachés. Il crée aussi un collège des employeurs publics ; un arrêté du même jour précise l'organisation de la DGAFP.",
-   "statut": "À venir",
-   "maj": "2026-12-25",
-   "enjeu": "Un candidat attaché doit savoir qui pilote son futur corps et distinguer ce pilotage interministériel de la gestion assurée par l'administration d'emploi.",
-   "carte": {
-    "centre": "Réorganisation de la DGAFP",
-    "branches": [
-     {
-      "t": "Texte",
-      "f": [
-       "Décret n° 2026-1107 du 27 novembre 2026, publié au Journal officiel le 1er décembre",
-       "Entrée en vigueur le 1er janvier 2027 ; remplace un décret du 22 décembre 2016",
-       "Un arrêté du même jour précise l'organisation de la DGAFP",
-       "Mention des attachés d'administration de l'État dans les missions de la direction des ressources humaines de l'État"
-      ]
-     },
-     {
-      "t": "Deux directions",
-      "f": [
-       "Direction de la fonction publique, compétente pour les trois versants",
-       "Direction des ressources humaines de l'État"
-      ]
-     },
-     {
-      "t": "Ressources humaines de l'État",
-      "f": [
-       "Coordonne recrutement, mobilité, parcours et pratiques managériales",
-       "Définit avec la direction du budget la politique salariale de l'État",
-       "Gère le corps des administrateurs de l'État et fixe les orientations pour celui des attachés"
-      ]
-     },
-     {
-      "t": "Pilotage",
-      "f": [
-       "Stratégie interministérielle des ressources humaines arrêtée tous les cinq ans par le Premier ministre",
-       "Plateformes régionales d'appui placées sous l'autorité des préfets de région",
-       "Collège des employeurs publics créé par le décret",
-       "Collège des employeurs publics : six représentants de l'État, six des employeurs territoriaux, six des employeurs hospitaliers"
-      ]
-     },
-     {
-      "t": "Pour l'attaché",
-      "f": [
-       "Distinguer pilotage interministériel du corps et gestion par l'administration d'emploi",
-       "À l'oral : mobilité, parcours professionnels, attractivité"
-      ]
-     }
-    ]
-   },
-   "chrono": [
-    {
-     "d": "2026-11-27",
-     "t": "Signature du décret n° 2026-1107 réorganisant la DGAFP.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-11-27",
-     "t": "Un arrêté du même jour précise l'organisation de la DGAFP ; le décret crée un collège des employeurs publics.",
-     "v": "2026-12-21"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Publication du décret au Journal officiel.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2027-01-01",
-     "t": "Entrée en vigueur prévue de la nouvelle organisation.",
-     "v": "2026-12-08"
-    },
-    {
-     "d": "2026-12-03",
-     "t": "Landot & associés commente le décret : la DGAFP comprend une direction de la fonction publique (trois versants) et une direction des ressources humaines de l'État, qui fixe les orientations pour les attachés d'administration de l'État.",
-     "v": "2026-12-25"
     }
    ]
   },
