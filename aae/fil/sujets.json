@@ -1,202 +1,125 @@
 {
- "derniere_veille": "2026-12-30",
+ "derniere_veille": "2027-01-01",
  "sujets": [
   {
-   "id": "budget-education-superieur",
-   "rubrique": "Éducation et jeunesse",
-   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
-   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée. Le Sénat a aussi voté une mesure de revalorisation des enseignants en milieu de carrière ; selon Public Sénat, le projet prévoit 500 postes supplémentaires dans le second degré. Le dossier de presse du ministère annonce 64 Md€ pour l'école hors CAS Pensions et 1 300 AESH supplémentaires (près de 93 000 au total, selon la Banque des Territoires).",
+   "id": "asa-cadre-commun",
+   "rubrique": "Fonction publique",
+   "titre": "Autorisations spéciales d'absence : un cadre commun dans la fonction publique",
+   "resume": "Selon la DGAFP et la presse, un cadre commun aux autorisations spéciales d'absence (ASA) familiales doit s'appliquer à partir du 1er janvier 2027 aux trois versants (mariage, décès d'un proche, enfant malade, grossesse). Le ministère annonce aussi de meilleurs taux de promotion pour les attachés d'administration au 1er janvier 2027 ; certaines mesures attendent encore des textes réglementaires.",
    "statut": "En cours",
-   "maj": "2026-12-30",
-   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
+   "maj": "2027-01-01",
+   "enjeu": "Un attaché gère des agents : il doit connaître l'égalité de traitement entre agents et l'harmonisation entre versants. Les ASA relèvent de la gestion quotidienne du service et de la conciliation entre vie privée et continuité du service public.",
    "carte": {
-    "centre": "Budget éducation 2027",
+    "centre": "Autorisations spéciales d'absence (ASA)",
     "branches": [
      {
-      "t": "Enseignement scolaire",
+      "t": "Le cadre commun",
       "f": [
-       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
-       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
-       "Le ministre Geffray (21 oct.) annonçait 64 Md€ (+ 1,2 Md€) et une possible révision des 1 588 suppressions",
-       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)",
-       "Selon AEF info, la commission de l'Assemblée a rétabli les 1 588 postes ; version définitive non confirmée"
+       "Application annoncée à partir du 1er janvier 2027",
+       "Harmonise les règles entre l'État, les collectivités et la fonction publique hospitalière",
+       "Source : DGAFP, projet de décret sur les ASA familiales, relayé par la presse"
       ]
      },
      {
-      "t": "Enseignement supérieur",
+      "t": "Les événements concernés",
       "f": [
-       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
-       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
-       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
-       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire",
-       "8 déc. : le Sénat vote 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 ; les présidents demandent 1 Md€ par an dès 2028"
+       "Mariage",
+       "Décès d'un proche",
+       "Garde d'un enfant malade",
+       "Grossesse"
       ]
      },
      {
-      "t": "Une mesure retirée",
+      "t": "Les modalités",
       "f": [
-       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
-       "Annoncée, puis retirée le soir même face à la contestation",
-       "Elle devait rapporter environ 300 M€"
+       "Demandes faites par écrit, avec justificatifs",
+       "Certaines mesures attendent encore des textes réglementaires : vérifier leur publication au Journal officiel"
       ]
      },
      {
-      "t": "Ce qui s'y ajoute",
+      "t": "Les attachés (AAE)",
       "f": [
-       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
-       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5",
-       "Selon Public Sénat, 500 postes supplémentaires dans le second degré, alors que les effectifs d'élèves baissent",
-       "1 300 postes d'AESH créés, pour près de 93 000 AESH (Banque des Territoires) ; dossier de presse : 64 Md€ hors CAS Pensions",
-       "Chaque programme a un responsable ; le Parlement vote par mission et suit la performance par indicateurs (LOLF)"
+       "Corps de catégorie A : encadrement, gestion et expertise dans les administrations",
+       "Accès par concours externe, interne et promotion interne",
+       "Taux de promotion des attachés améliorés, avec effet au 1er janvier 2027 (annonce du ministère)"
       ]
      },
      {
-      "t": "Lire le budget",
+      "t": "Pour l'oral",
       "f": [
-       "LOLF (1er août 2001) : missions, programmes, actions ; crédits votés par mission, gestion par programme",
-       "Programmes : notamment 1er degré public, 2nd degré public, enseignement privé, vie de l'élève ; 9 € sur 10 vont au personnel",
-       "Pilotage : responsable de programme, puis budgets opérationnels de programme (BOP) et unités opérationnelles (UO)",
-       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
-       "Commission des finances (crédits) et commission des affaires culturelles (politique éducative) ; vote en séance publique"
-      ]
-     },
-     {
-      "t": "Au Sénat",
-      "f": [
-       "25 nov. : Édouard Geffray défend la mission « Enseignement scolaire », premier budget de l'État, devant le Sénat",
-       "Les sénateurs ont voté une revalorisation des enseignants en milieu de carrière ; ce n'est qu'une étape avant l'adoption définitive",
-       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
-       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
-       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
+       "Principe d'égalité de traitement entre agents",
+       "Équilibre entre vie privée et continuité du service public",
+       "Question type : comment assurer une application équitable dans son service ?"
       ]
      }
     ]
    },
    "chrono": [
     {
-     "d": "2026-10-01",
-     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
-     "v": "2026-10-09"
+     "d": "2027-01-01",
+     "t": "Entrée en vigueur annoncée d'un cadre commun aux autorisations spéciales d'absence familiales dans la fonction publique.",
+     "v": "2027-01-01"
     },
     {
-     "d": "2026-10-05",
-     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
-     "v": "2026-10-12"
+     "d": "2027-01-01",
+     "t": "Effet annoncé de l'amélioration des taux de promotion en catégories B et C de l'État et pour les attachés d'administration.",
+     "v": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "onu-secretaire-general",
+   "rubrique": "Europe et monde",
+   "titre": "ONU : fin du mandat de Guterres et intérim de Catherine Pollard",
+   "resume": "Le second mandat d'António Guterres s'est achevé le 31 décembre 2026. D'après la presse, le Conseil de sécurité n'a pas recommandé de successeur à temps ; Catherine Pollard, secrétaire générale adjointe, assure l'intérim pour deux mois à partir du 1er janvier 2027 selon les sources consultées, après avoir été entérinée par l'Assemblée générale.",
+   "statut": "En cours",
+   "maj": "2027-01-01",
+   "enjeu": "Le secrétaire général est recommandé par le Conseil de sécurité (droit de veto des cinq membres permanents, dont la France) puis nommé par l'Assemblée générale. La situation illustre les blocages du multilatéralisme, qui touchent aussi l'éducation, la science et la jeunesse (UNESCO, Erasmus+).",
+   "carte": {
+    "centre": "ONU sans secrétaire général désigné",
+    "branches": [
+     {
+      "t": "La fin du mandat",
+      "f": [
+       "António Guterres, secrétaire général depuis janvier 2017",
+       "Second mandat achevé le 31 décembre 2026"
+      ]
+     },
+     {
+      "t": "L'intérim",
+      "f": [
+       "Catherine Pollard (Guyana), secrétaire générale adjointe, recommandée par le Conseil de sécurité",
+       "Entérinée par l'Assemblée générale par acclamation",
+       "Durée de deux mois à partir du 1er janvier 2027, selon les sources consultées",
+       "Elle ne pourra pas être candidate au poste permanent"
+      ]
+     },
+     {
+      "t": "La procédure",
+      "f": [
+       "Recommandation du Conseil de sécurité, où les cinq membres permanents disposent d'un droit de veto",
+       "Nomination par l'Assemblée générale"
+      ]
+     },
+     {
+      "t": "Le contexte",
+      "f": [
+       "Le Conseil de sécurité n'est pas parvenu à recommander un successeur à temps (presse)",
+       "Une ONU décrite comme affaiblie par la crise du multilatéralisme (La Libre)"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-12-31",
+     "t": "Fin du second mandat d'António Guterres à la tête de l'ONU.",
+     "v": "2027-01-01"
     },
     {
-     "d": "2026-10-20",
-     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
-     "v": "2026-11-07"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
-     "v": "2026-11-27"
-    },
-    {
-     "d": "2026-11-05",
-     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
-     "v": "2026-11-26"
-    },
-    {
-     "d": "2026-11-18",
-     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
-     "v": "2026-12-02"
-    },
-    {
-     "d": "2026-11-19",
-     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
-     "v": "2026-12-03"
-    },
-    {
-     "d": "2026-11-20",
-     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
-     "v": "2026-11-20"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
-     "v": "2026-11-21"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-28",
-     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
-     "v": "2026-11-28"
-    },
-    {
-     "d": "2026-11-30",
-     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
-     "v": "2026-11-30"
-    },
-    {
-     "d": "2026-12-01",
-     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
-     "v": "2026-12-01"
-    },
-    {
-     "d": "2026-12-02",
-     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
-     "v": "2026-12-04"
-    },
-    {
-     "d": "2026-12-05",
-     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
-     "v": "2026-12-05"
-    },
-    {
-     "d": "2026-10-21",
-     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
-     "v": "2026-12-10"
-    },
-    {
-     "d": "2026-12-14",
-     "t": "Selon AEF info, les députés ont rétabli en commission les 1 588 postes d'enseignants titulaires supprimés dans le texte initial ; la version définitive du budget n'est pas confirmée.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-12-08",
-     "t": "Le Sénat adopte un amendement du gouvernement de 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 selon L'Express Éducation ; les présidents d'université demandent 1 Md€ par an dès 2028.",
-     "v": "2026-12-14"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Entendu au Sénat sur les crédits de l'enseignement scolaire, le ministre Édouard Geffray rappelle que la mission reste le premier budget de l'État.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2026-12-16",
-     "t": "Les sénateurs ont voté une mesure de revalorisation des enseignants en milieu de carrière (date du vote non précisée) ; l'adoption définitive reste à venir.",
-     "v": "2026-12-16"
-    },
-    {
-     "d": "2001-08-01",
-     "t": "Rappel de fond : la LOLF organise le budget de l'État en missions, programmes et actions ; les crédits sont votés par mission et gérés par programme.",
-     "v": "2026-12-17"
-    },
-    {
-     "d": "2026-12-09",
-     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre du 9 décembre ; elle se réunit le jour même (issue non confirmée).",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-12-20",
-     "t": "Le dossier de presse du ministère annonce 64 Md€ pour l'école en 2027, hors CAS Pensions (+ 1,2 Md€ à structure constante), et 1 300 postes d'AESH créés.",
-     "v": "2026-12-20"
-    },
-    {
-     "d": "2026-11-25",
-     "t": "Rappel de fond : audition d'Édouard Geffray au Sénat sur la mission « Enseignement scolaire » du PLF 2027 ; le Parlement vote par mission et suit la performance par indicateurs.",
-     "v": "2026-12-30"
+     "d": "2027-01-01",
+     "t": "Catherine Pollard assure l'intérim du secrétariat général pour deux mois, selon les sources consultées.",
+     "v": "2027-01-01"
     }
    ]
   },
@@ -204,9 +127,9 @@
    "id": "parcoursup",
    "rubrique": "Éducation et jeunesse",
    "titre": "Parcoursup : réforme en 2027, remplacement en 2028",
-   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027. La session 2027 s'est ouverte le 17 décembre (découverte des formations), les inscriptions ouvrant le 18 janvier 2027 ; selon L'Étudiant, les nouveautés sont limitées et beaucoup de détails restent flous pour les universités. Les tutorats santé des universités sont désormais accessibles sur la plateforme ; le déréférencement de 33 établissements fragiles en 2026 pose la question du contrôle de la qualité des formations.",
+   "resume": "Contesté par les lycéens, Parcoursup doit évoluer à la session 2027 puis être remplacé ; un projet de loi serait prêt d'ici la première quinzaine de janvier 2027, en vue de la campagne 2028. Le ministère de l'Enseignement supérieur annonce 60 000 places supplémentaires, dont 30 000 dès 2027. La session 2027 s'est ouverte le 17 décembre (découverte des formations), les inscriptions ouvrant le 18 janvier 2027 ; selon L'Étudiant, les nouveautés sont limitées et beaucoup de détails restent flous pour les universités. Les tutorats santé des universités sont désormais accessibles sur la plateforme ; le déréférencement de 33 établissements fragiles en 2026 pose la question du contrôle de la qualité des formations. Selon le ministère, les vœux sont à formuler du 18 janvier au 11 mars 2027, avec critères d'examen détaillés par formation et refus expliqués à partir de juin 2027 ; une aide de 1 500 € pour les bacheliers changeant de région est à demander avant le 15 janvier 2027.",
    "statut": "En cours",
-   "maj": "2026-12-30",
+   "maj": "2027-01-01",
    "enjeu": "Parcoursup est un sujet d'oral classique : il faut en connaître le principe, les limites (transparence, quotas ORE) et le calendrier de la réforme, sans prendre parti.",
    "carte": {
     "centre": "Parcoursup",
@@ -263,10 +186,10 @@
       "t": "À savoir",
       "f": [
        "Certains paramètres relèvent de la loi : seule la loi peut les modifier",
-       "Aide de 500 € pour les lycéens boursiers qui changent d'académie en entrant dans le supérieur",
-       "Aide de 500 € pour boursiers changeant d'académie ; dossiers examinés par les Crous, bouton « Mobilité » pour les vœux hors académie",
-       "Fiches de formation : profil des candidats admis les années précédentes ; tutorats santé des universités accessibles sur la plateforme",
-       "Selon L'Étudiant, peu de nouveautés et beaucoup de flou pour les universités"
+       "Calendrier 2027 : vœux du 18 janv. au 11 mars ; refus expliqués à partir de juin 2027 (ministère)",
+       "Aide de 500 € pour boursiers changeant d'académie ; bouton « Mobilité » pour les vœux hors académie (Crous)",
+       "Veille du 1er janv. : aide de 1 500 € pour les bacheliers changeant de région, à demander avant le 15 janv. 2027",
+       "Fiches de formation : critères d'examen, débouchés, taux d'insertion et salaires consultables dès le 18 janv."
       ]
      }
     ]
@@ -386,6 +309,16 @@
      "d": "2026-12-17",
      "t": "Le catalogue de l'offre de formation post-bac de la rentrée 2027 est consultable sur Parcoursup ; selon L'Étudiant, l'inscription et les vœux s'ouvrent le 18 janvier 2027.",
      "v": "2026-12-30"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Selon le ministère, les vœux Parcoursup 2027 se formulent du 18 janvier au 11 mars 2027 ; critères d'examen détaillés par formation, refus expliqués à partir de juin 2027 et données sur débouchés et salaires consultables dès le 18 janvier.",
+     "v": "2027-01-01"
+    },
+    {
+     "d": "2027-01-15",
+     "t": "Date limite citée pour demander l'aide de 1 500 € aux bacheliers changeant de région à l'entrée dans le supérieur (rentrée 2026), instruite par le Crous de l'académie de la formation ; les montants diffèrent de l'aide de 500 € citée plus tôt pour les boursiers.",
+     "v": "2027-01-01"
     }
    ]
   },
@@ -395,7 +328,7 @@
    "titre": "Salaires des agents publics : point d'indice gelé, grève du 17 novembre",
    "resume": "Le point d'indice reste gelé en 2027, confirmé par le budget adopté le 18 décembre : le PLF déposé le 1er octobre prévoyait déjà un quatrième gel consécutif. Le Premier ministre a confirmé une économie d'environ 2 Md€ ; selon la CGT, le pouvoir d'achat aurait baissé de plus de 16 % depuis 2017. Le gouvernement privilégie des mesures ciblées plutôt qu'une hausse générale et propose un indice minimum à 372 au 1er janvier 2027, jugé insuffisant par les syndicats. Le PLF prévoit environ 8 000 créations nettes de postes de fonctionnaires de l'État (8 025 ETP selon Acteurs publics). L'intersyndicale a revendiqué quelque 200 000 manifestants lors d'une journée de mobilisation. Selon la presse, un dégel de 0,4 à 0,6 % avait été évoqué, sans confirmation de Matignon ; le rendez-vous du 11 décembre à Matignon a été annulé et de nouvelles discussions sont prévues après les élections professionnelles. Huit points d'indice supplémentaires sont prévus au 1er janvier 2027 pour les moins rémunérés, mais les décrets n'étaient pas publiés au 15 décembre.",
    "statut": "En cours",
-   "maj": "2026-12-30",
+   "maj": "2027-01-01",
    "enjeu": "Un attaché doit savoir comment se construit une rémunération (indice, point d'indice, primes) et pourquoi une hausse du Smic « écrase » le bas des grilles de catégorie C.",
    "carte": {
     "centre": "Rémunérations publiques",
@@ -595,6 +528,210 @@
     {
      "d": "2026-11-13",
      "t": "Rappel de fond : au rendez-vous salarial de novembre 2026, le gouvernement rejette une hausse générale du point d'indice et privilégie des mesures ciblées ; les discussions sur carrières et rémunérations se poursuivent.",
+     "v": "2026-12-30"
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Selon le ministère, amélioration des taux de promotion en catégories B et C de l'État et pour les attachés d'administration, avec effet au 1er janvier 2027 ; certaines mesures attendent des textes réglementaires (à vérifier au Journal officiel).",
+     "v": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "budget-education-superieur",
+   "rubrique": "Éducation et jeunesse",
+   "titre": "Budget 2027 de l'éducation et de l'enseignement supérieur",
+   "resume": "Les crédits augmentent (+ 1,2 Md€ pour l'enseignement scolaire ; environ + 500 M€ pour la mission Recherche et enseignement supérieur) tandis que 1 588 postes d'enseignants titulaires étaient supprimés dans le texte initial ; selon AEF info, les députés les ont rétablis en commission. Le 8 décembre, le Sénat a voté 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027. La version définitive n'est pas confirmée. Le Sénat a aussi voté une mesure de revalorisation des enseignants en milieu de carrière ; selon Public Sénat, le projet prévoit 500 postes supplémentaires dans le second degré. Le dossier de presse du ministère annonce 64 Md€ pour l'école hors CAS Pensions et 1 300 AESH supplémentaires (près de 93 000 au total, selon la Banque des Territoires).",
+   "statut": "En cours",
+   "maj": "2026-12-30",
+   "enjeu": "Savoir lire un budget par mission et programme : hausse des crédits et baisse des emplois ne se contredisent pas, et un montant annoncé (autorisations d'engagement) diffère du montant versé (crédits de paiement).",
+   "carte": {
+    "centre": "Budget éducation 2027",
+    "branches": [
+     {
+      "t": "Enseignement scolaire",
+      "f": [
+       "Mission dotée de 65,53 Md€, contre 64,43 Md€ en 2026",
+       "1 588 emplois d'enseignants titulaires supprimés : 1 250 public (414 1er degré, 836 2nd degré) et 338 privé",
+       "Le ministre Geffray (21 oct.) annonçait 64 Md€ (+ 1,2 Md€) et une possible révision des 1 588 suppressions",
+       "Rapport du Sénat : mission à 90,75 Md€, + 1,2 Md€ sur 2026 (65,5 Md€ hors contribution au CAS « Pensions »)",
+       "Selon AEF info, la commission de l'Assemblée a rétabli les 1 588 postes ; version définitive non confirmée"
+      ]
+     },
+     {
+      "t": "Enseignement supérieur",
+      "f": [
+       "Mission Recherche et enseignement supérieur : environ 31,8 Md€, + 500 M€ sur la LFI 2026 (ministère) ; enveloppe menacée sans vote",
+       "Repas à 1 € généralisé depuis mai 2026, financé en année pleine dans les Crous (143 M€), avec 600 emplois supplémentaires",
+       "Sénat : 32 Md€ selon son périmètre, + 0,5 Md€ en crédits de paiement mais autorisations d'engagement stabilisées",
+       "Recherche publique : + 255 M€ (commission des affaires économiques) ; supérieur stabilisé, effort sur l'immobilier universitaire",
+       "8 déc. : le Sénat vote 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 ; les présidents demandent 1 Md€ par an dès 2028"
+      ]
+     },
+     {
+      "t": "Une mesure retirée",
+      "f": [
+       "Contribution de 178 € en BTS et 270 € en classes préparatoires pour les non-boursiers",
+       "Annoncée, puis retirée le soir même face à la contestation",
+       "Elle devait rapporter environ 300 M€"
+      ]
+     },
+     {
+      "t": "Ce qui s'y ajoute",
+      "f": [
+       "1 264 postes pour les BTS et 500 postes dans les lycées (annonces du 26 oct.)",
+       "Stagiaires et élèves-fonctionnaires : + 3 041 emplois (réforme de la formation initiale) ; 2027, dernier concours à bac+5",
+       "Selon Public Sénat, 500 postes supplémentaires dans le second degré, alors que les effectifs d'élèves baissent",
+       "1 300 postes d'AESH créés, pour près de 93 000 AESH (Banque des Territoires) ; dossier de presse : 64 Md€ hors CAS Pensions",
+       "Chaque programme a un responsable ; le Parlement vote par mission et suit la performance par indicateurs (LOLF)"
+      ]
+     },
+     {
+      "t": "Lire le budget",
+      "f": [
+       "LOLF (1er août 2001) : missions, programmes, actions ; crédits votés par mission, gestion par programme",
+       "Programmes : notamment 1er degré public, 2nd degré public, enseignement privé, vie de l'élève ; 9 € sur 10 vont au personnel",
+       "Pilotage : responsable de programme, puis budgets opérationnels de programme (BOP) et unités opérationnelles (UO)",
+       "Distinguer autorisations d'engagement et crédits de paiement ; les montants varient aussi selon le périmètre retenu",
+       "Commission des finances (crédits) et commission des affaires culturelles (politique éducative) ; vote en séance publique"
+      ]
+     },
+     {
+      "t": "Au Sénat",
+      "f": [
+       "25 nov. : Édouard Geffray défend la mission « Enseignement scolaire », premier budget de l'État, devant le Sénat",
+       "Les sénateurs ont voté une revalorisation des enseignants en milieu de carrière ; ce n'est qu'une étape avant l'adoption définitive",
+       "Rapporteur spécial Olivier Paccaud (LR) : projet insuffisant en ambition, revalorisation plus forte en milieu de carrière voulue",
+       "Commission des finances : + 1,2 Md€, liés au CAS Pensions, au GVT et à la protection sociale complémentaire",
+       "18 nov. : crédits adoptés en commission des finances sous réserve de 3 amendements ; ONISEP − 3 M€, Canopé − 10 M€"
+      ]
+     }
+    ]
+   },
+   "chrono": [
+    {
+     "d": "2026-10-01",
+     "t": "Présentation du PLF 2027 : l'éducation et le supérieur figurent parmi les rares budgets en hausse ; la contribution BTS et CPGE est annoncée puis retirée le soir même.",
+     "v": "2026-10-09"
+    },
+    {
+     "d": "2026-10-05",
+     "t": "Le ministère de l'Enseignement supérieur détaille ses crédits : 31,8 Md€.",
+     "v": "2026-10-12"
+    },
+    {
+     "d": "2026-10-20",
+     "t": "La commission des finances de l'Assemblée nationale examine les crédits de la mission Recherche et enseignement supérieur.",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Geffray présente le budget de l'enseignement scolaire en commission.",
+     "v": "2026-11-07"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Devant la commission de l'Éducation de l'Assemblée, Édouard Geffray annonce 64 Md€ (+ 1,2 Md€) et 1 588 postes d'enseignants supprimés, chiffre qui pourrait être revu à la baisse.",
+     "v": "2026-11-27"
+    },
+    {
+     "d": "2026-11-05",
+     "t": "La commission des finances du Sénat examine la mission « Recherche et enseignement supérieur » : + 300 M€ pour la recherche selon sa note.",
+     "v": "2026-11-26"
+    },
+    {
+     "d": "2026-11-18",
+     "t": "La commission des finances du Sénat adopte les crédits de la mission Enseignement scolaire sous réserve de trois amendements d'Olivier Paccaud, notamment sur les milieux de carrière des enseignants, et réduit ceux de l'ONISEP (3 M€) et de Canopé (10 M€).",
+     "v": "2026-12-02"
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Deux avis budgétaires sur la mission Recherche et enseignement supérieur sont déposés au Sénat : celui de Stéphane Piednoir (commission des affaires économiques) et celui de Béatrice Gosselin (commission de la culture, enseignement supérieur).",
+     "v": "2026-12-03"
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Les crédits de paiement de la mission Enseignement scolaire passent de 89,62 à 90,86 Md€ selon France Épargne.",
+     "v": "2026-11-20"
+    },
+    {
+     "d": "2026-11-21",
+     "t": "Le budget de l'enseignement supérieur : 29,5 Md€, repas à 1 € conditionné au vote du budget.",
+     "v": "2026-11-21"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Philippe Baptiste annonce 500 M€ supplémentaires pour l'enseignement supérieur en 2027, dont 143 M€ pour les Crous, enveloppe menacée si le PLF n'est pas voté.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Le PLF 2027 prévoit + 3 041 emplois de stagiaires et d'élèves-fonctionnaires, lié à la réforme de la formation initiale ; 2027 serait la dernière année de concours à bac+5.",
+     "v": "2026-11-28"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Le rapport de la commission des finances du Sénat relève une hausse de 1,2 Md€ pour l'enseignement scolaire et 1 588 suppressions d'enseignants titulaires (1 250 public, 338 privé) ; examen en séance à partir du 30 novembre.",
+     "v": "2026-11-30"
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Selon Public Sénat, le rapporteur spécial Olivier Paccaud (LR) juge le budget de l'enseignement scolaire (+ 1,2 Md€, surtout liés à la masse salariale) insuffisant en ambition et réclame une revalorisation plus forte des professeurs en milieu de carrière.",
+     "v": "2026-12-01"
+    },
+    {
+     "d": "2026-12-02",
+     "t": "La commission des affaires culturelles du Sénat devait examiner le rapport pour avis de Catherine Belrhiti sur les crédits de l'enseignement scolaire ; le résultat du vote en séance publique n'est pas confirmé au 4 décembre.",
+     "v": "2026-12-04"
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Les chiffres du PLF 2027 pour la recherche et le supérieur : mission à 31,8 Md€ (+ 500 M€) selon le ministère, 32 Md€ selon le Sénat ; + 255 M€ pour la recherche publique selon la commission des affaires économiques, crédits de l'enseignement supérieur stabilisés.",
+     "v": "2026-12-05"
+    },
+    {
+     "d": "2026-10-21",
+     "t": "Le ministre Édouard Geffray s'exprime sur le PLF 2027 ; rappel : le budget est structuré par missions, programmes et actions depuis la LOLF, ce qui relie moyens et objectifs de performance.",
+     "v": "2026-12-10"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Selon AEF info, les députés ont rétabli en commission les 1 588 postes d'enseignants titulaires supprimés dans le texte initial ; la version définitive du budget n'est pas confirmée.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Le Sénat adopte un amendement du gouvernement de 200 M€ pour le bâti universitaire, dont 30 M€ versés en 2027 selon L'Express Éducation ; les présidents d'université demandent 1 Md€ par an dès 2028.",
+     "v": "2026-12-14"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Entendu au Sénat sur les crédits de l'enseignement scolaire, le ministre Édouard Geffray rappelle que la mission reste le premier budget de l'État.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "Les sénateurs ont voté une mesure de revalorisation des enseignants en milieu de carrière (date du vote non précisée) ; l'adoption définitive reste à venir.",
+     "v": "2026-12-16"
+    },
+    {
+     "d": "2001-08-01",
+     "t": "Rappel de fond : la LOLF organise le budget de l'État en missions, programmes et actions ; les crédits sont votés par mission et gérés par programme.",
+     "v": "2026-12-17"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "Le Premier ministre demande une commission mixte paritaire sur le PLF par lettre du 9 décembre ; elle se réunit le jour même (issue non confirmée).",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-12-20",
+     "t": "Le dossier de presse du ministère annonce 64 Md€ pour l'école en 2027, hors CAS Pensions (+ 1,2 Md€ à structure constante), et 1 300 postes d'AESH créés.",
+     "v": "2026-12-20"
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Rappel de fond : audition d'Édouard Geffray au Sénat sur la mission « Enseignement scolaire » du PLF 2027 ; le Parlement vote par mission et suit la performance par indicateurs.",
      "v": "2026-12-30"
     }
    ]
