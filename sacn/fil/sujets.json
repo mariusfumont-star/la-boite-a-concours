@@ -1,14 +1,89 @@
 {
-  "derniere_veille": "2026-12-31",
+  "derniere_veille": "2027-01-01",
   "sujets": [
+    {
+      "id": "autorisations-speciales-absence",
+      "rubrique": "Fonction publique",
+      "titre": "Autorisations spéciales d'absence : un cadre commun au 1er janvier 2027",
+      "statut": "En cours",
+      "maj": "2027-01-01",
+      "resume": "Le décret n° 2026-604 du 6 juillet 2026 fixe un cadre commun pour les autorisations spéciales d'absence (ASA) liées à la parentalité et aux événements familiaux. Il concerne les fonctionnaires et les agents contractuels de l'État, des collectivités territoriales et des hôpitaux. Il s'applique à partir du 1er janvier 2027, donc depuis ce jour. Le texte distingue les ASA accordées de droit (examens médicaux liés à la grossesse, cinq jours en cas de décès du conjoint) et celles soumises aux nécessités de service. Selon la presse spécialisée, les organisations syndicales avaient voté à l'unanimité contre le projet. Le ministre David Amiel a aussi annoncé de meilleurs taux de promotion en catégories B et C de la fonction publique de l'État au 1er janvier 2027 ; les valeurs exactes n'ont pas été retrouvées. La DGAFP a publié un guide d'accompagnement.",
+      "enjeu": "Un SA est souvent le premier interlocuteur des agents pour leurs droits à absence. Il doit connaître la distinction entre droit automatique et autorisation soumise aux nécessités de service, et appliquer la règle de façon égale entre agents. Cas pratique : décès d'un proche, vérifier le motif, appliquer la durée prévue, informer la hiérarchie et organiser la continuité du service.",
+      "carte": {
+        "centre": "ASA",
+        "branches": [
+          {
+            "t": "Le texte",
+            "f": [
+              "Décret n° 2026-604 du 6 juillet 2026",
+              "Cadre commun pour les trois versants de la fonction publique",
+              "Application au 1er janvier 2027"
+            ]
+          },
+          {
+            "t": "Les agents concernés",
+            "f": [
+              "Fonctionnaires",
+              "Agents contractuels",
+              "État, collectivités territoriales, hôpitaux"
+            ]
+          },
+          {
+            "t": "Les motifs",
+            "f": [
+              "Parentalité",
+              "Événements familiaux"
+            ]
+          },
+          {
+            "t": "Accompagnement",
+            "f": [
+              "Guide de la DGAFP",
+              "Fiche recensant les principales autorisations en vigueur"
+            ]
+          },
+          {
+            "t": "Deux régimes",
+            "f": [
+              "ASA de droit : examens médicaux liés à la grossesse, cinq jours en cas de décès du conjoint",
+              "ASA soumises aux nécessités de service : l'employeur apprécie"
+            ]
+          },
+          {
+            "t": "Contexte",
+            "f": [
+              "Vote unanimement contre des organisations syndicales sur le projet de texte (presse spécialisée)",
+              "Promotions B et C : amélioration annoncée au 1er janv. 2027, taux non retrouvés"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-07-06",
+          "t": "Signature du décret n° 2026-604 fixant un cadre commun pour les autorisations spéciales d'absence.",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Entrée en vigueur du cadre commun des ASA dans les trois versants.",
+          "v": "2026-12-28"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Le cadre commun des ASA pour motif familial et parental s'applique depuis ce jour ; distinction entre ASA de droit et ASA soumises aux nécessités de service.",
+          "v": "2027-01-01"
+        }
+      ]
+    },
     {
       "id": "budget-2027",
       "rubrique": "Finances publiques",
       "titre": "Budget de l'État et budget de la Sécurité sociale 2027",
-      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Selon le ministre David Amiel, cette version porterait le déficit à 5,1 % du PIB. Le Sénat a adopté l'ensemble du PLF le 9 décembre par 188 voix contre 123 (32 abstentions). Le soir même, la commission mixte paritaire (CMP) a échoué, sans version commune : le texte retourne à l'Assemblée nationale pour une nouvelle lecture. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée. La commission mixte paritaire du 20 novembre au Sénat portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Le 8 décembre, le Premier ministre Sébastien Lecornu a engagé le 49.3 sur la première partie du PLFSS 2027. Deux motions de censure ont été rejetées le 11 décembre (125 et 172 voix, contre environ 289 requises) : le gouvernement n'est pas renversé et le texte est réputé adopté sur cette partie. Les mesures de redressement atteignent 43 Md€ pour le PLF et le PLFSS réunis. Le 11 décembre, le Premier ministre a engagé le 49.3 sur la première partie du PLF en nouvelle lecture. Veille du 17 décembre : selon Legifiscal, les deux motions de censure ont été rejetées à l'Assemblée et la partie recettes est considérée comme adoptée en nouvelle lecture. Le 16 décembre, le Sénat a rejeté en nouvelle lecture le PLF, par une question préalable, ainsi que le PLFSS (185 voix contre 49). Le budget n'est donc pas définitivement voté. Le délai constitutionnel de 70 jours arrive à échéance le 17 décembre. Faute de loi de finances promulguée au 31 décembre, une loi spéciale pourrait prendre le relais, comme fin 2024 et fin 2025 : c'est une hypothèse, pas une décision. Veille du 18 décembre : selon une source consultée, le délai de l'article 47 expirait le 17 décembre à minuit et une lecture définitive visait les 18 ou 19 décembre ; les sources ne concordent pas sur l'étape exacte atteinte, l'issue reste à confirmer. Avant l'examen de la partie dépenses à l'Assemblée, le Gouvernement a déposé deux amendements ajustant créations et suppressions de postes (Acteurs publics). Veille du 19 décembre : selon Legifiscal, l'Assemblée a rejeté le 18 décembre au soir les quatre motions de censure déposées contre le dernier 49.3 : le PLF et le PLFSS 2027 sont considérés comme définitivement adoptés. Les sources divergent sur la date de la lecture définitive (16 ou 18 décembre). Le texte n'est pas encore une loi : contrôle éventuel du Conseil constitutionnel, promulgation, publication au Journal officiel. Une loi spéciale ne semble plus nécessaire. Veille du 21 décembre : la loi de finances 2027, adoptée le 18 décembre, doit être promulguée et publiée au Journal officiel avant le 31 décembre pour s'appliquer le 1er janvier 2027. Selon la presse spécialisée, le Premier ministre a annoncé une saisine du Conseil constitutionnel, notamment sur des dispositions rétroactives comme la taxe sur les indemnités de rupture ; son statut reste à confirmer sur le site du Conseil. La saisine suspend la promulgation ; le Conseil statue en un mois, ou en huit jours si le Gouvernement demande l'urgence. Veille du 23 décembre : selon l'Assemblée nationale, le PLF 2027 a été adopté en lecture définitive le 18 décembre 2026 après le rejet de deux motions de censure (49.3, article 49 alinéa 3). Il reste soumis au Conseil constitutionnel et doit être publié au Journal officiel avant le 31 décembre pour s'appliquer au 1er janvier 2027. Rappel : en 2026, le budget n'a été promulgué qu'après la décision du Conseil constitutionnel du 19 février, qui a censuré sept cavaliers budgétaires. Veille du 25 décembre : selon les sources consultées, le PLF et le PLFSS 2027 ont été définitivement adoptés le 18 décembre, après le rejet des dernières motions de censure. Le PLF doit être promulgué et publié au Journal officiel au plus tard le 31 décembre. Les résultats consultés ne permettent pas de confirmer la promulgation à ce jour. Veille du 26 décembre : le PLF 2027 a été définitivement adopté par l'Assemblée nationale le 18 décembre, après le rejet des motions de censure déposées contre le dernier recours au 49.3. Le Conseil constitutionnel a enregistré six saisines le 21 décembre (affaire n° 2026-919 DC). La charge de la dette devrait atteindre 91,2 Md€ en 2027, contre 79,2 Md€ en 2026. La promulgation est attendue d'ici au 31 décembre, sauf censure partielle. Veille du 27 décembre : le Conseil constitutionnel est saisi sous le n° 2026-919 DC (saisine du 21 décembre par des groupes de députés, des sénateurs et le Premier ministre). Les députés demandent notamment l'examen des articles liminaire, 2, 3, 7, 21 et 23 ; un autre grief vise l'article 82 (résiliation anticipée de contrats d'achat photovoltaïques sans indemnisation). Au 25 décembre, ni la loi de finances ni la loi de financement de la sécurité sociale n'étaient publiées au Journal officiel. Sans publication avant le 31 décembre, le budget ne pourrait pas s'appliquer au 1er janvier 2027 ; le Gouvernement pourrait alors recourir à une loi spéciale (LOLF, art. 45), qui permet seulement de percevoir les impôts existants et d'emprunter, sans mettre en œuvre les nouvelles mesures (Public Sénat). Veille du 28 décembre : la saisine du 21 décembre porte le n° 2026-919 DC ; elle émane du Premier ministre, de députés et de sénateurs, et vise notamment l'article 2 (imposition des indemnités de rupture du contrat de travail versées en 2026). La loi ne peut pas être promulguée avant la décision du Conseil, qui dispose d'un mois (huit jours en cas d'urgence) selon l'article 61 de la Constitution, soit au plus tard le 21 janvier 2027 d'après les sources consultées. La promulgation avant le 31 décembre n'est donc pas acquise. Veille du 30 décembre : selon Toute l'Europe, les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés le vendredi 18 décembre 2026 à l'Assemblée nationale, après le rejet des dernières motions de censure. Le gouvernement vise un déficit public de 5 % du PIB en 2027, contre 5,4 % attendus en 2026. Le déficit de la Sécurité sociale devrait passer de 23,1 à 13,7 milliards d'euros (chiffres de cette source). La loi de finances de fin de gestion pour 2026 a été promulguée le 3 décembre 2026. Le Sénat a voté contre l'ensemble du texte. Le Conseil constitutionnel, saisi le 21 décembre (affaire 2026-919 DC), doit se prononcer avant la promulgation. Veille du 31 décembre : le Conseil constitutionnel a rendu le 30 décembre 2026 sa décision n° 2026-919 DC. Il valide l'essentiel de la loi de finances pour 2027, adoptée définitivement le 18 décembre, et censure des dispositions étrangères au domaine d'une loi de finances, dites « cavaliers budgétaires » (le décompte varie selon les sources ; huit selon Legifiscal). La « taxe lapin » sur les rendez-vous médicaux non honorés, relevant de la loi de financement de la sécurité sociale, est aussi censurée. Le gel des APL et de la prime d'activité en 2027 est validé, mais le décret permettant de le lever est censuré faute de critères fixés par la loi (Legifiscal). La promulgation puis la publication au Journal officiel doivent suivre.",
+      "resume": "Le PLF 2027, présenté le 1er octobre, a été rejeté à l'Assemblée en première lecture (première partie repoussée le 4 novembre). Le 29 novembre, le Sénat a adopté la première partie (recettes) par 194 voix contre 119, après l'avoir largement modifiée. Le Gouvernement vise un déficit public de 5 % du PIB en 2027 ; selon Legifiscal, la version du Sénat le porterait à 5,1 %. Le déficit de l'État est estimé à 156,4 Md€, soit 19,2 Md€ de plus qu'en 2026, surtout en raison de la charge de la dette. Selon le ministre David Amiel, cette version porterait le déficit à 5,1 % du PIB. Le Sénat a adopté l'ensemble du PLF le 9 décembre par 188 voix contre 123 (32 abstentions). Le soir même, la commission mixte paritaire (CMP) a échoué, sans version commune : le texte retourne à l'Assemblée nationale pour une nouvelle lecture. Le PLFSS a été adopté par le Sénat en première lecture le 18 novembre ; avant la commission mixte paritaire prévue le 26, un accord était jugé peu probable par la source consultée, et son issue n'a pas été vérifiée. La commission mixte paritaire du 20 novembre au Sénat portait sur le projet de loi de finances de fin de gestion pour 2026, et non sur le budget 2027. Le 8 décembre, le Premier ministre Sébastien Lecornu a engagé le 49.3 sur la première partie du PLFSS 2027. Deux motions de censure ont été rejetées le 11 décembre (125 et 172 voix, contre environ 289 requises) : le gouvernement n'est pas renversé et le texte est réputé adopté sur cette partie. Les mesures de redressement atteignent 43 Md€ pour le PLF et le PLFSS réunis. Le 11 décembre, le Premier ministre a engagé le 49.3 sur la première partie du PLF en nouvelle lecture. Veille du 17 décembre : selon Legifiscal, les deux motions de censure ont été rejetées à l'Assemblée et la partie recettes est considérée comme adoptée en nouvelle lecture. Le 16 décembre, le Sénat a rejeté en nouvelle lecture le PLF, par une question préalable, ainsi que le PLFSS (185 voix contre 49). Le budget n'est donc pas définitivement voté. Le délai constitutionnel de 70 jours arrive à échéance le 17 décembre. Faute de loi de finances promulguée au 31 décembre, une loi spéciale pourrait prendre le relais, comme fin 2024 et fin 2025 : c'est une hypothèse, pas une décision. Veille du 18 décembre : selon une source consultée, le délai de l'article 47 expirait le 17 décembre à minuit et une lecture définitive visait les 18 ou 19 décembre ; les sources ne concordent pas sur l'étape exacte atteinte, l'issue reste à confirmer. Avant l'examen de la partie dépenses à l'Assemblée, le Gouvernement a déposé deux amendements ajustant créations et suppressions de postes (Acteurs publics). Veille du 19 décembre : selon Legifiscal, l'Assemblée a rejeté le 18 décembre au soir les quatre motions de censure déposées contre le dernier 49.3 : le PLF et le PLFSS 2027 sont considérés comme définitivement adoptés. Les sources divergent sur la date de la lecture définitive (16 ou 18 décembre). Le texte n'est pas encore une loi : contrôle éventuel du Conseil constitutionnel, promulgation, publication au Journal officiel. Une loi spéciale ne semble plus nécessaire. Veille du 21 décembre : la loi de finances 2027, adoptée le 18 décembre, doit être promulguée et publiée au Journal officiel avant le 31 décembre pour s'appliquer le 1er janvier 2027. Selon la presse spécialisée, le Premier ministre a annoncé une saisine du Conseil constitutionnel, notamment sur des dispositions rétroactives comme la taxe sur les indemnités de rupture ; son statut reste à confirmer sur le site du Conseil. La saisine suspend la promulgation ; le Conseil statue en un mois, ou en huit jours si le Gouvernement demande l'urgence. Veille du 23 décembre : selon l'Assemblée nationale, le PLF 2027 a été adopté en lecture définitive le 18 décembre 2026 après le rejet de deux motions de censure (49.3, article 49 alinéa 3). Il reste soumis au Conseil constitutionnel et doit être publié au Journal officiel avant le 31 décembre pour s'appliquer au 1er janvier 2027. Rappel : en 2026, le budget n'a été promulgué qu'après la décision du Conseil constitutionnel du 19 février, qui a censuré sept cavaliers budgétaires. Veille du 25 décembre : selon les sources consultées, le PLF et le PLFSS 2027 ont été définitivement adoptés le 18 décembre, après le rejet des dernières motions de censure. Le PLF doit être promulgué et publié au Journal officiel au plus tard le 31 décembre. Les résultats consultés ne permettent pas de confirmer la promulgation à ce jour. Veille du 26 décembre : le PLF 2027 a été définitivement adopté par l'Assemblée nationale le 18 décembre, après le rejet des motions de censure déposées contre le dernier recours au 49.3. Le Conseil constitutionnel a enregistré six saisines le 21 décembre (affaire n° 2026-919 DC). La charge de la dette devrait atteindre 91,2 Md€ en 2027, contre 79,2 Md€ en 2026. La promulgation est attendue d'ici au 31 décembre, sauf censure partielle. Veille du 27 décembre : le Conseil constitutionnel est saisi sous le n° 2026-919 DC (saisine du 21 décembre par des groupes de députés, des sénateurs et le Premier ministre). Les députés demandent notamment l'examen des articles liminaire, 2, 3, 7, 21 et 23 ; un autre grief vise l'article 82 (résiliation anticipée de contrats d'achat photovoltaïques sans indemnisation). Au 25 décembre, ni la loi de finances ni la loi de financement de la sécurité sociale n'étaient publiées au Journal officiel. Sans publication avant le 31 décembre, le budget ne pourrait pas s'appliquer au 1er janvier 2027 ; le Gouvernement pourrait alors recourir à une loi spéciale (LOLF, art. 45), qui permet seulement de percevoir les impôts existants et d'emprunter, sans mettre en œuvre les nouvelles mesures (Public Sénat). Veille du 28 décembre : la saisine du 21 décembre porte le n° 2026-919 DC ; elle émane du Premier ministre, de députés et de sénateurs, et vise notamment l'article 2 (imposition des indemnités de rupture du contrat de travail versées en 2026). La loi ne peut pas être promulguée avant la décision du Conseil, qui dispose d'un mois (huit jours en cas d'urgence) selon l'article 61 de la Constitution, soit au plus tard le 21 janvier 2027 d'après les sources consultées. La promulgation avant le 31 décembre n'est donc pas acquise. Veille du 30 décembre : selon Toute l'Europe, les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés le vendredi 18 décembre 2026 à l'Assemblée nationale, après le rejet des dernières motions de censure. Le gouvernement vise un déficit public de 5 % du PIB en 2027, contre 5,4 % attendus en 2026. Le déficit de la Sécurité sociale devrait passer de 23,1 à 13,7 milliards d'euros (chiffres de cette source). La loi de finances de fin de gestion pour 2026 a été promulguée le 3 décembre 2026. Le Sénat a voté contre l'ensemble du texte. Le Conseil constitutionnel, saisi le 21 décembre (affaire 2026-919 DC), doit se prononcer avant la promulgation. Veille du 31 décembre : le Conseil constitutionnel a rendu le 30 décembre 2026 sa décision n° 2026-919 DC. Il valide l'essentiel de la loi de finances pour 2027, adoptée définitivement le 18 décembre, et censure des dispositions étrangères au domaine d'une loi de finances, dites « cavaliers budgétaires » (le décompte varie selon les sources ; huit selon Legifiscal). La « taxe lapin » sur les rendez-vous médicaux non honorés, relevant de la loi de financement de la sécurité sociale, est aussi censurée. Le gel des APL et de la prime d'activité en 2027 est validé, mais le décret permettant de le lever est censuré faute de critères fixés par la loi (Legifiscal). La promulgation puis la publication au Journal officiel doivent suivre. Veille du 1er janvier 2027 : selon Legifiscal, le Conseil constitutionnel a validé l'essentiel des mesures fiscales et censuré 8 dispositions, presque toutes pour vice de procédure ; la promulgation et la publication au Journal officiel n'ont pas pu être vérifiées.",
       "statut": "En cours",
-      "maj": "2026-12-31",
-      "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service. Retenir la mécanique du 49.3 : le texte est adopté sans vote sauf si une motion de censure recueille la majorité absolue des députés (289 sur 577). Retenir le délai de 70 jours de la procédure budgétaire (échéance le 17 décembre 2026). Sans budget voté, la loi spéciale permet seulement de percevoir les impôts et d'assurer la continuité des services : pour un service, crédits reconduits a minima. Un SA peut devoir expliquer à son équipe comment continuer à fonctionner sans budget voté. À l'oral, savoir distinguer loi de finances et loi spéciale. Distinguer les effectifs (plafond d'emplois voté en loi de finances) de la masse salariale : les arbitrages se traduisent localement par des redéploiements d'emplois que le cadre intermédiaire doit expliquer. Procédure : 49.3, adoption sauf censure, saisine éventuelle du Conseil constitutionnel avant promulgation. L'adoption ouvre la notification des crédits et des plafonds d'emplois 2027, donc la programmation des dépenses et des recrutements. Le contrôle de constitutionnalité est à connaître : la saisine suspend la promulgation ; délai d'un mois, ou huit jours en cas d'urgence. Retenir la notion de cavalier budgétaire (disposition étrangère au domaine des lois de finances), censurée par le Conseil constitutionnel. Cas pratique : budget non promulgué et projet urgent, ne pas engager de dépense nouvelle sans crédits notifiés ; se tourner vers le gestionnaire ou le responsable budgétaire et sa hiérarchie. Retenir la chaîne complète : vote, éventuel contrôle du Conseil constitutionnel, promulgation, publication, puis exécution par les ministères. Savoir expliquer le calendrier : vote définitif, saisine et contrôle du Conseil constitutionnel, promulgation, publication au Journal officiel, puis effet sur la gestion de début d'année. Distinguer adoption, contrôle de constitutionnalité, promulgation et publication. Cas pratique : la loi de finances n'est pas promulguée au 31 décembre ; expliquer à l'équipe que seule la loi spéciale s'applique (crédits limités aux services votés) et proposer des consignes prudentes pour janvier : pas d'engagement nouveau sans crédits notifiés, priorité aux dépenses courantes, dialogue avec le gestionnaire budgétaire. Distinguer loi de finances initiale (budget 2027, en attente de la décision du Conseil constitutionnel) et loi de finances de fin de gestion (2026, déjà promulguée le 3 décembre). Une loi de finances ne peut contenir que des dispositions relevant de son domaine (LOLF) : le Conseil constitutionnel censure les cavaliers budgétaires. En poste, anticiper l'application au 1er janvier 2027 des mesures validées (paramètres, circulaires de gestion).",
+      "maj": "2027-01-01",
+      "enjeu": "Savoir décrire le cycle budgétaire : dépôt à l'Assemblée, examen en deux parties (recettes puis dépenses), navette, éventuelle commission mixte paritaire. La LOLF, le rejet en première lecture et le vote par missions, programmes et actions sont des thèmes classiques. Distinguer emplois, ETP et masse salariale, ainsi qu'une proposition de commission d'un texte adopté définitivement. Au cas pratique, comprendre l'impact d'un retard budgétaire sur les crédits, les recrutements et la gestion courante du service. Retenir la mécanique du 49.3 : le texte est adopté sans vote sauf si une motion de censure recueille la majorité absolue des députés (289 sur 577). Retenir le délai de 70 jours de la procédure budgétaire (échéance le 17 décembre 2026). Sans budget voté, la loi spéciale permet seulement de percevoir les impôts et d'assurer la continuité des services : pour un service, crédits reconduits a minima. Un SA peut devoir expliquer à son équipe comment continuer à fonctionner sans budget voté. À l'oral, savoir distinguer loi de finances et loi spéciale. Distinguer les effectifs (plafond d'emplois voté en loi de finances) de la masse salariale : les arbitrages se traduisent localement par des redéploiements d'emplois que le cadre intermédiaire doit expliquer. Procédure : 49.3, adoption sauf censure, saisine éventuelle du Conseil constitutionnel avant promulgation. L'adoption ouvre la notification des crédits et des plafonds d'emplois 2027, donc la programmation des dépenses et des recrutements. Le contrôle de constitutionnalité est à connaître : la saisine suspend la promulgation ; délai d'un mois, ou huit jours en cas d'urgence. Retenir la notion de cavalier budgétaire (disposition étrangère au domaine des lois de finances), censurée par le Conseil constitutionnel. Cas pratique : budget non promulgué et projet urgent, ne pas engager de dépense nouvelle sans crédits notifiés ; se tourner vers le gestionnaire ou le responsable budgétaire et sa hiérarchie. Retenir la chaîne complète : vote, éventuel contrôle du Conseil constitutionnel, promulgation, publication, puis exécution par les ministères. Savoir expliquer le calendrier : vote définitif, saisine et contrôle du Conseil constitutionnel, promulgation, publication au Journal officiel, puis effet sur la gestion de début d'année. Distinguer adoption, contrôle de constitutionnalité, promulgation et publication. Cas pratique : la loi de finances n'est pas promulguée au 31 décembre ; expliquer à l'équipe que seule la loi spéciale s'applique (crédits limités aux services votés) et proposer des consignes prudentes pour janvier : pas d'engagement nouveau sans crédits notifiés, priorité aux dépenses courantes, dialogue avec le gestionnaire budgétaire. Distinguer loi de finances initiale (budget 2027, en attente de la décision du Conseil constitutionnel) et loi de finances de fin de gestion (2026, déjà promulguée le 3 décembre). Une loi de finances ne peut contenir que des dispositions relevant de son domaine (LOLF) : le Conseil constitutionnel censure les cavaliers budgétaires. En poste, anticiper l'application au 1er janvier 2027 des mesures validées (paramètres, circulaires de gestion). Savoir expliquer pourquoi la loi de finances est contrôlée par le Conseil constitutionnel et ce qu'est un cavalier budgétaire.",
       "carte": {
         "centre": "Budget 2027",
         "branches": [
@@ -174,7 +249,10 @@
               "« Taxe lapin » censurée (relève de la LFSS)",
               "Gel des APL et de la prime d'activité validé",
               "Décret permettant de lever le gel censuré faute de critères légaux",
-              "Promulgation et publication au JO à suivre"
+              "Promulgation et publication au JO à suivre",
+              "Veille du 1er janv. 2027 : 8 dispositions censurées, presque toutes pour vice de procédure (Legifiscal)",
+              "Budgets de l'État et de la Sécurité sociale définitivement adoptés le 18 déc. 2026",
+              "Promulgation et publication au JO non vérifiées"
             ]
           }
         ]
@@ -396,6 +474,11 @@
           "v": "2026-12-31"
         },
         {
+          "d": "2026-12-30",
+          "t": "Décision n° 2026-919 DC du Conseil constitutionnel sur la loi de finances 2027 : essentiel validé, 8 dispositions censurées.",
+          "v": "2027-01-01"
+        },
+        {
           "d": "2026-12-31",
           "t": "Date limite avant recours à une loi spéciale si aucun budget n'est promulgué.",
           "v": "2026-12-14"
@@ -414,6 +497,124 @@
           "d": "2027-01-21",
           "t": "Échéance maximale de la décision du Conseil constitutionnel sur la loi de finances 2027, selon les sources consultées.",
           "v": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "presidence-lituanienne-ue",
+      "rubrique": "Europe et monde",
+      "titre": "Présidence lituanienne du Conseil de l'UE (1er semestre 2027)",
+      "resume": "La Lituanie assure la présidence du Conseil de l'Union européenne du 1er janvier au 30 juin 2027, après l'Irlande et avant la Grèce. Selon les sources officielles lituaniennes et la presse, ses priorités portent sur la sécurité et la défense, l'élargissement, la compétitivité et la résilience. Vilnius veut accélérer les négociations d'adhésion de l'Ukraine et de la Moldavie et renforcer les sanctions contre la Russie et la Biélorussie. La présidence s'appuiera aussi sur les travaux relatifs au cadre financier pluriannuel 2028-2034. Une réunion informelle des ministres de la Justice et des Affaires intérieures est prévue à Vilnius les 28 et 29 janvier 2027.",
+      "statut": "En cours",
+      "maj": "2027-01-01",
+      "enjeu": "La présidence tournante oriente l'agenda du Conseil et influence les textes que l'administration française devra appliquer. Un SA doit savoir qu'une politique de l'Union se traduit par des règlements et directives mis en œuvre par les services de l'État.",
+      "carte": {
+        "centre": "Présidence lituanienne",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "1er janv.-30 juin 2027 (six mois)",
+              "Après l'Irlande, avant la Grèce"
+            ]
+          },
+          {
+            "t": "Priorités",
+            "f": [
+              "Sécurité et défense",
+              "Élargissement",
+              "Compétitivité",
+              "Résilience"
+            ]
+          },
+          {
+            "t": "Ukraine et voisinage",
+            "f": [
+              "Accélérer l'adhésion de l'Ukraine et de la Moldavie",
+              "Renforcer les sanctions contre la Russie et la Biélorussie"
+            ]
+          },
+          {
+            "t": "Budget",
+            "f": [
+              "Travaux sur le cadre financier pluriannuel 2028-2034"
+            ]
+          },
+          {
+            "t": "Agenda",
+            "f": [
+              "28-29 janv. 2027 : réunion informelle Justice et Affaires intérieures à Vilnius"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2027-01-01",
+          "t": "La Lituanie prend la présidence du Conseil de l'Union européenne pour six mois.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-28",
+          "t": "Réunion informelle des ministres de la Justice et des Affaires intérieures à Vilnius (28 et 29 janvier).",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-06-30",
+          "t": "Fin de la présidence lituanienne du Conseil de l'UE.",
+          "v": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "simplification-collectivites",
+      "rubrique": "Collectivités et société",
+      "titre": "Simplification pour les collectivités : le troisième « méga-décret »",
+      "resume": "Un troisième décret dit « méga-décret » regroupe 31 mesures de simplification de l'action des collectivités territoriales et de leurs groupements, selon le ministère de la Transition écologique. Il supprime des démarches environnementales en double et prévoit la dématérialisation de plusieurs procédures. Certaines dispositions entrent en vigueur au 1er janvier 2027. Par exemple, le dossier de demande d'agrément doit être déposé auprès du ministre chargé des collectivités et non plus du préfet, avec une date différente dans les DOM (1er janvier 2030). Une source secondaire évoque aussi des règles nouvelles sur la retraite des élus pour les pensions liquidées à partir du 1er janvier 2027.",
+      "statut": "En cours",
+      "maj": "2027-01-01",
+      "enjeu": "Les textes de simplification modifient les circuits de décision entre collectivités et État. Un SA en préfecture doit savoir quelle démarche relève désormais d'un autre niveau et orienter correctement les collectivités et les usagers.",
+      "carte": {
+        "centre": "Méga-décret collectivités",
+        "branches": [
+          {
+            "t": "Le texte",
+            "f": [
+              "Troisième « méga-décret »",
+              "31 mesures de simplification",
+              "Collectivités territoriales et groupements"
+            ]
+          },
+          {
+            "t": "Les mesures",
+            "f": [
+              "Suppression de démarches environnementales en double",
+              "Dématérialisation de plusieurs procédures"
+            ]
+          },
+          {
+            "t": "Au 1er janvier 2027",
+            "f": [
+              "Certaines dispositions entrent en vigueur",
+              "Agrément : dossier déposé auprès du ministre chargé des collectivités, non plus du préfet",
+              "DOM : date différente (1er janv. 2030)",
+              "Retraite des élus : règles nouvelles évoquées par une source secondaire"
+            ]
+          },
+          {
+            "t": "Pour le SA",
+            "f": [
+              "Savoir quel niveau traite désormais la démarche",
+              "Orienter correctement collectivités et usagers"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2027-01-01",
+          "t": "Entrée en vigueur de certaines dispositions du troisième méga-décret de simplification pour les collectivités (31 mesures).",
+          "v": "2027-01-01"
         }
       ]
     },
@@ -1318,62 +1519,6 @@
           "d": "2026-12-26",
           "t": "Les données officielles font état de plus de 7 000 décès liés à Ebola en RDC depuis la mi-mai.",
           "v": "2026-12-29"
-        }
-      ]
-    },
-    {
-      "id": "autorisations-speciales-absence",
-      "rubrique": "Fonction publique",
-      "titre": "Autorisations spéciales d'absence : un cadre commun au 1er janvier 2027",
-      "statut": "À venir",
-      "maj": "2026-12-28",
-      "resume": "Le décret n° 2026-604 du 6 juillet 2026 fixe un cadre commun pour les autorisations spéciales d'absence (ASA) liées à la parentalité et aux événements familiaux. Il concerne les fonctionnaires et les agents contractuels de l'État, des collectivités territoriales et des hôpitaux. Il s'applique à partir du 1er janvier 2027. La DGAFP a publié un guide d'accompagnement, dont une fiche recense les principales autorisations en vigueur.",
-      "enjeu": "Un SA en gestion RH doit connaître les ASA et savoir les appliquer de façon uniforme et équitable. À l'oral, savoir distinguer ASA de droit et ASA accordées sous réserve des nécessités de service est utile.",
-      "carte": {
-        "centre": "ASA",
-        "branches": [
-          {
-            "t": "Le texte",
-            "f": [
-              "Décret n° 2026-604 du 6 juillet 2026",
-              "Cadre commun pour les trois versants de la fonction publique",
-              "Application au 1er janvier 2027"
-            ]
-          },
-          {
-            "t": "Les agents concernés",
-            "f": [
-              "Fonctionnaires",
-              "Agents contractuels",
-              "État, collectivités territoriales, hôpitaux"
-            ]
-          },
-          {
-            "t": "Les motifs",
-            "f": [
-              "Parentalité",
-              "Événements familiaux"
-            ]
-          },
-          {
-            "t": "Accompagnement",
-            "f": [
-              "Guide de la DGAFP",
-              "Fiche recensant les principales autorisations en vigueur"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-07-06",
-          "t": "Signature du décret n° 2026-604 fixant un cadre commun pour les autorisations spéciales d'absence.",
-          "v": "2026-12-28"
-        },
-        {
-          "d": "2027-01-01",
-          "t": "Entrée en vigueur du cadre commun des ASA dans les trois versants.",
-          "v": "2026-12-28"
         }
       ]
     },
