@@ -1,0 +1,169 @@
+{
+ "date": "2027-01-01",
+ "titre": "Budget de l'État en vigueur dès le 1er janvier, présidentielle avancée aux 11 et 25 avril, vœux dans les mairies d'arrondissement, fin du mandat de la FINUL au Liban et incertitude à Cuba",
+ "chapo": "La loi de finances pour 2027 est publiée au Journal officiel du 31 décembre 2026 : la France commence l'année avec un budget, et les collectivités connaissent les règles qui s'imposent à elles. L'année 2027 sera aussi électorale, avec une présidentielle annoncée les 11 et 25 avril, que les mairies d'arrondissement doivent préparer dès maintenant. À l'international, le mandat des Casques bleus au Liban a pris fin le 31 décembre et Cuba redoute de nouvelles frappes américaines.",
+ "chiffres": [
+  {
+   "valeur": "5 mars 2027",
+   "libelle": "date limite annoncée pour s'inscrire sur les listes électorales avant la présidentielle, sauf cas particuliers"
+  },
+  {
+   "valeur": "90 %",
+   "libelle": "part de la contribution des collectivités à l'effort budgétaire qui doit leur être restituée, selon le cabinet Landot & associés"
+  },
+  {
+   "valeur": "10 500",
+   "libelle": "agents de sécurité et de secours annoncés à Paris et en petite couronne pour la nuit du Nouvel An"
+  },
+  {
+   "valeur": "7 500",
+   "libelle": "membres environ de la FINUL au Liban, venus de près de 50 pays"
+  }
+ ],
+ "items": [
+  {
+   "theme": "Institutions",
+   "titre": "Présidentielle 2027 : le scrutin est avancé aux 11 et 25 avril, les inscriptions sur les listes sont ouvertes jusqu'au 5 mars",
+   "resume": "L'Élysée a annoncé le 23 décembre 2026 que l'élection présidentielle se tiendrait les dimanches 11 et 25 avril 2027. Les dates fixées en juillet, le 18 avril et le 2 mai, sont donc abandonnées. Le décret de convocation des électeurs doit encore être publié, au plus tard le 31 janvier. La date limite d'inscription sur les listes électorales est annoncée au 5 mars, avec un délai prolongé jusqu'au 1er avril pour certains cas particuliers. Nouveauté : une procuration devra être établie avant une date limite, soit le vendredi 9 avril à minuit pour le premier tour et le vendredi 23 avril à minuit pour le second. La campagne officielle doit commencer le 29 mars.",
+   "enjeu": "L'organisation matérielle des élections est l'une des missions les plus concrètes des mairies d'arrondissement : inscriptions, bureaux de vote, accueil des électeurs. Un secrétaire administratif doit savoir construire un calendrier à rebours et diffuser une information exacte, car d'anciennes dates circulent encore.",
+   "sources": [
+    {
+     "nom": "LCP, décembre 2026",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+    },
+    {
+     "nom": "Toute l'Europe, décembre 2026",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/"
+    },
+    {
+     "nom": "info.gouv.fr, dossier sur la présidentielle 2027",
+     "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote"
+    }
+   ],
+   "fiche_enc": "rZg4BxlNrZhlF2at4A6jOlyzMeVfXVfTW3gvpSATpyt7JaHB08yXaJqsupiddbNTELQDazh88F+4egEpVVeX46U1x0pEzclmIqUD/kV+LUzvq+fO6sQW5ksLbKG3zKNTaSMTTJTwa2SzcdAYSQ8Rjjds3u1vhDeiO4rHUcNB+a7m2mAm52Mat4Cq/KT2L3hWs3AlhlNEF75W2y4r1qbmsjNU1QTeVLZ6f4sNGOvlYgtvdHaandQef+5ItrmjdJeI8TAAo2thOLUSDTHGC+2IO2n2UEvRs3rhj7QF2J16reLS/lawmLIw6q5oMhSBuSYHyuTh3gW2FhZ4kGcJwvlJaVkRZYWW6sc6+OYQTWIVXKk9KpvVsqvyzPVcZ9qjWPe57YC6WsKU/1CSZm6qknhw4sgT19iNmxze4pbz8eBLQ9FDe1jVkPRaEJ0fNEsiW59zs+KOz76/GAvNHrCUUnNMB+N7MLpHbE3LG+S3z/BK+WZ1fVNzPsZ/+2+DhdLlbSg3Iy6+8EOCUPMIRj84REreOEYqXfUwLOwBh6oY9OAJ+iGqyBPmb7IcijlgXrn34SKUsKbjIGkt3XNENKfgqkG6HNyS6wA1X8N9REnwwlfOIz8UFw1zQX3adYH2fCOdGX6Lj/xtrkbzQr1ps5BWHvMfdn8Rkwa4CEiezLXCz6BJQGfNG2vBnMfVVgTB9klfDeNbYLvVBrRXfM/3kyk2Yzix5UAhgH7S2JPCrKQJdLkAhmdgpeWJShfO6oUZuk6yAXHMbDumrt2UqAsSCuHCZCVBaD5hTyNGI4XAhMzZe/VLlNQxMEVGEchbc7B7Ucacvw8jSw3w6auzoQEMvMXzFvXADz5AQ67JedMQejrf0jeUhZgoncFOWIYTh2wbm50WP2Ior3O0k+lGt3Vd1Wf7TsnN7onc2MBtKLw5peKJm12nGsTqc/52tkZmAAOq51NC7hSmO1ggtyH7CcpqepmY8t/ZwhdE6BCCxJV9cYO0PRjRfPDwxntFDZguR8s0FoR1q/v+rj3Hw1fG7MyuKNxGXP3RCgCwYSZ7aF5xii6If4YtcEcJTM4vppA38vz/8aJjANMfDrlTM0YJKBaH3JNgg6K3afKMT7a/58VPHj9Uv11SJFj6K5d+/fNg1pu39ErqlSwVfX3Zofz5jx0oAuzUP2p+Zh12yM/14OCg+0gZIAUaM7Jdx51uDpChob4s9gywriXxCvysKePa9siNEDuIxjbpDND4ozb3M2+DBqByLSzpVDZdw/lpd4Q/1dtDUaWbN9xj/1RPV4993WJdGh+mAqRCiap6hP7OOmi3E1hdD1Oc1s61AQLumLpRM/Oui097itlNt7qVRFR4GQJRnb1Mu8xtFjEthh9V7yqACHlNljX2RkM/uMd0oWQLaSPl6JOPnLZB/XcCZ/M/Aq8r/fJgrI76nNrErRpKTuZqSUTKeAZsC/tpcCIvE8teuMMbDF892h70cEK/3H9U+AvnSkvaEKoJLgu1UxKosA3fGTL5vBU+oX/cEG5weaIt45ycZ8gTnAJRmdMTkN1SSgyC5vrBlUY1fy/9tc265/xLoJLHCugZnWdYQYl9ornA9lw2d9/8V9uqXG25shUabvdtTz+Wl8M9mQEjzpmo9aj8YzOaDMs/JMLxIaiYj5ThJYIQfSEjrsqXCiFlnF8MrJyPkb2Y4Bb3CvZPuQGx1Rx8FCfOuFjxF4Ax2pHiUdeGisYBGaVsZpCGG/psgwp4DxfQqlujbmTPSGHbPmhVqCq45IjNFxh3O13jWrNL8kvfSqH/PpKF/jHfRKnm2nTt5GYcyU/iIF7Mddiu2ouJ5hDlxSLXnCIoOkpeXI60easF+dtowbNCGe5Xsyeh7n/c8bTRcwsqpVohrty+OkXPmbib+RdrBFtcwalr7qEC8yKIfZj2mtyPFPilfkBQxke6FdU27K3rTxh1I2+q7eeSf921Pv3zHx+xxWRuwZvsnyt+k4RyX1y1ZrkdYe01s8ReoBK53zklDHJ++zrID8R7vwhZ1skC/ERmwyj/3ENxmabtjWV1l0y3+eUGE2EkfaLZU9t4tBi0Lhyp1eXlYWfABNzWKXgi1kfIXEMqWuVl5CPMcDrE0y7oH3D3OYLppuTaM/o+iHJ2ku15HkioXz/6ZDYtptE/GrxFC4bkI9XEeXu7lvIb1daSbvqSyJenmvDqKPIDdLHd7Gw7zQ3ole4nPq9W2o4+8b0mTKz7X9xJm+3UkbXN/wU4A0L+pphPBoYPUL/IK2JsT15P4xOQUUI8jjaheGlduEQeJfV491eh+spCwBnyPowc6mwd7JMF/E+ZyTX+TG9NBac2XpNNQT0HobvPnXfr5OH7lXwsf4AQjJktiWVqrHMlsLY3zN2B2cqYbPy5jailupLr7S0LpCmiKp1fnArC0JjjZdixLMfBKGDAETLCZN0Q28ek+Lx1zJ6yVM+CgliS+MM2CsFEM2vr3bIpQpFk9oNaE5JDQN1OV4T6FzH4QTh5G5i/JxUd2xcpXv4NMiR9G6zrhFSYKfHnF4SjIV4Pwy1BsoHyKmqEawRNg75+gPH+VaEXkRt/DtoK0ragjH4yoE8tnIH+1EeKTptlBB5tU1clZ5nq5r6MasgvpMnLnGNPGd45uVrzDl+DUbUzxBkhKeMVsyiu8vnByyyHvR2kNFlCXZDfpAFz5wp3MY9gPZT48koWUxYMhFqfAOy8goGo04eBOgFxRR6GOf3ntIjyUE3mCgP+bv+VFl2bj1R5LB0WD9px1pCrcF8G3AU2BNJcGj7AH2OfdOWcKvWQ8PGoXnyCEfP2ZDzUluM/VXblFAidXCSZLzvQYMTKPvIom706K0veEUQ/n6tneB4KLA71cCLHsys1wMubrQzIpyDk1yI2lPY3YT+9dzRbHjzFstx2OpBbWqK45JcCodLTNpNckl+j6z0Pfu8ViiuBxXeVt+gp+3KzgC2mCJII1QOOt75cM0rM3e45jQJ/4eAdap1z72MbduzNmlyaHACNyyB4NNe32qQnQMAnhduGzLRT0ia0RqwGd1ySCIdQzw6rhnCShGLMrMEZAiePaO/T5XqE1AhwqUcfJGkcQxwhcFKyR5FOw9oqZRHZwn5xxhbXeNEI1PWIOrPvgmnRHlfPO7yUlV4w5VRPUNvDTudolB2IHNT5GsMmSZWm+7kBStIz8otZ8BeobQ3kJ4wqwhtrUwEto2Dg2z0McPkcdHq3wjNH/ZaSrMMyyosx4Dw9vsTS0UU8L+tzVN37r1rRz053/rmCXq0ej4QOBCPB7Mas1CYk6IdQF/xj9vzbxN+E0wLhoD1zURB+G8mNcBS/99kAFEtAuhU1wXYvcJRMHr4pqP9mA6cZBU00CxzOor/cVjzsK4OVoTkoO3BpnzMMdxX8xNRLkz/3XJlqB9LKvafIqpzRkV1LdZ7KjdK0teVfC09VC8jRs1oA0amI42u6r/PbzHYnjZDC3ZaJmJ1VKugfMMoGaiRSgjofUrUx5nFm5l6xtrnoqbFKb8sk2o4XlbYkjKAA29iuvf2zNgfombhJoQmQWAntciPQYYHzqGLTUV2vtuZ7nDeXG8K6p+vDRpAObRP3PIWAJ4zmmhkB8c1rfNINrEw01INVJbpGCwi8r+WNf1zCDwprJInzjE6c7NH/OWAq3QrzUbL84ESjfotFli6sggMLUK1Zv5AnzXlERvbIVXhi7wymWOgkamKE18MrymwmEHzA21XimB4g4Q4q3AtgS8pzhDk="
+  },
+  {
+   "theme": "Finances locales",
+   "titre": "Loi de finances pour 2027 : le texte est publié au Journal officiel, les collectivités doivent ajuster leurs prévisions",
+   "resume": "La loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027 a été publiée au Journal officiel du 31 décembre. Pour la première fois depuis la dissolution de 2024, la France dispose d'un budget dès le 1er janvier. Le gouvernement vise un déficit public de 5 % du produit intérieur brut (PIB) en 2027 ; le Haut Conseil des finances publiques cite, dans un avis de décembre, une prévision actualisée de 5,2 %. Selon le cabinet Landot & associés, la contribution demandée aux collectivités sera prélevée chaque mois, mise en réserve, puis restituée à hauteur de 90 %. Le même cabinet indique que Paris relève, pour ce calcul, de la catégorie des départements. Il signale aussi que l'État conservera 1,9 % des forfaits de post-stationnement recouvrés après l'émission d'un titre exécutoire.",
+   "enjeu": "Le candidat doit distinguer l'adoption d'une loi, son contrôle par le Conseil constitutionnel, sa promulgation et sa publication, qui la rend applicable. Il doit aussi comprendre qu'un prélèvement restituable pèse d'abord sur la trésorerie et sur la prévision budgétaire.",
+   "sources": [
+    {
+     "nom": "Journal officiel du 31 décembre 2026, budget.gouv.fr",
+     "url": "https://www.budget.gouv.fr/documentation/file-download/34655"
+    },
+    {
+     "nom": "Ouest-France, 31 décembre 2026",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/loi-de-finances-2027-publiee-au-journal-officiel-la-france-aura-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-deux-ans-99f94a7a-04e1-11f2-9efb-48a3d252f214"
+    },
+    {
+     "nom": "Landot & associés, 31 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/31/198629/"
+    },
+    {
+     "nom": "Landot & associés, 21 décembre 2026",
+     "url": "https://blog.landot-avocats.net/2026/12/21/projet-de-loi-de-finances-definitivement-adopte-pour-2027-survol-des-principales-dispositions-pour-les-collectivites/"
+    },
+    {
+     "nom": "Légifrance, avis du Haut Conseil des finances publiques du 17 décembre 2026",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298642"
+    }
+   ],
+   "fiche_enc": "VDfQ5xUflF7+S/BIHzCjcforrDY5tUVLEIUXky0gsRzSfM5jaykz4GeD5HE5i7TE6rBl50AY8qAT3H7j9rCe+JStTuiw/+YqRs6UyOVzdGhezk6TBD7weggrdyQYGoucy8/daoKJxFV2PJQ3V5/MzVR+MI9G5mCYEBulDppxXwt3597tI5mgsmrH2C7tqBD6zac3n/RtVz0O2haDb8gMOYVwgRpgAIb9d9GkKLQ+2OxC62G00o/p7ORVejfUtKVUMIFgGV45509loaw7d+O5VaBvtdKMgEos/dY0DjHSac9fEY5N1K58LB+6qnGoDvKEQXOX6RFuCdbSwsfEJPaV1oyIY7D4SAObHMjKq+cRt0Ycd4k5pR/PxtZEfuPM8AquxTyyGCtrGGkTWWCghAjKgn98GTiynLeJ8hlE+5/qNY2inOCOG4kg5cSJWmA3sFh51Pwud0U0dI0UpRcf1kMKC0ZzQ1H4OtdaqBupA39GiqUlBL3nfvghPVNjYkyTMqm9Byf2mrvstd6PxqFsAy/VJMX9/Q9DVahM5gwDc2Hbq3RaApKSCh9gYe9vul4C4aH/OGBTafUP0n60CmMn+SaNdz1EV6/tQ5CINYMv5291U9cF32TuivULRcx+gnQ6hy+MbQ4o4kT1IynCyKfm2AmJrdj3BBDVriZrDnvLDSqjGm/Dxl74cGoGzL8qy5JrMpnhkmU5lVXyY4bxTJs/66YrbcsM74GuKk4QJcRzvpGlCzV6kUsa116hOd+VCb+13uGTaMNJXIbIiZa3Le3xzdkYMVs8F14Q0x/vrNdgq6JRzmj/NIKOmi9gODFIUAlWz5PfGp92PtHndItGlUY9RhHqUyKMcl0iz6DOMD587TGt9ablk6JirF7rjsvHskhN1AGxvUBM6voC14MARxkYtQG2+JB2ym6qGuD+zrRz6KcMFNcxMgCyZP2QF4uDXUZLaO0wL4ZzXfgLSTdL3PgUGtLmAdLwTP8bMSkVfKABF95ShVLF8/5qtobv08hwHNroNHRJCEvnNg1MJsB8JLY2sey/LKOWXmJMG/TZNJBi14PcEoAKyjYNgvrcLXaca+0Xt05Ny3jl02tfonVlBbxnCV0ryfTNzd9VwUkMAsqpoMlzDeHMMw8R+BE2kfrwPJRwJ1QsWva9k+yXjw5eY8XcnXP3FjKg1FK6F1ZRDuaOiIdDMMTjFgVoBnPETkCSmCXEWwWTiUd0A1VhIjxr5LgGtwcWy77az/cjVqAfTTV3OLnYulwuEuin9kNFPqJM8QNCMFSYbAwdpL4m00+q9Jaopffltu5pzQgjeQmWCHOkJC5nao2Wgxekx8b42AfX7erEhyYbLxnNimG17RtglLk8LgKnTw6TzkKZ/BtWnEt/O96bA9zUawQUx3fzjH7/6Wr4bFEhqO+JFdWZfIydIHvxfgptB3jPVpKAHZxl3FdME3mq3DHRlhFgfagleuUgGuUYxbHX4JboDl3cyFHJhV5sP7hpdD47o7AkXofbMXaPYp3QrBVuiyWP56Ey7oQjTax4OXOl3EL72N4Js0DSwzEio8982WuxgfEyTQNOQAtxP50DHwIOJHh/5Z1OTX4WrUe83JR+HJZ80t2V6d8CqbXi2SbNdbETUpBwF/bGAr6jK7nVu/li9nDjXUJvo1PbS2cAGA5kd0mBx9isccqrpa9GkWyaG7Uto9Aw48hwflcL3yhcepI4WOTzO0SzibjqdxxqvTn73qU5sejq03Q9q2s7wK2FWegoQk3Du8fIuWFSnE0k6o+2r47xFh8WpXA1aG8SHYxZmir0P1cX1afWHTEl+JRfrUBUPXrNVqrBPkntYDDWm9vrMtZEkOTL3M5FOt8FlA1ytCNnwnpBpkpGhCLYQgsq0So1ijUmDTcMgS6F1ShWyaj9cLaf9doLmYGXlxmHwQU5yswMpFk40hS97ds+yaB+yRb4/18AxACps/jB4JJA7v6HryoqwBcfdlBihSa0mMDmf6mxEFNA4upedyA87ecOXE21hFT+Q7qv/aOM1+kbhz3uqUhEN2iIjlzXSr99TPlqgLFL5A53RWpWTa+NltmviHVGjYEEC652yoxfhJ+BZF20cp+jlI0ZX7xRpc9jdmnSLniMxhs6dCbMJaS3062HpK19iklIMlq0YufyOpmk452MhNfrShCNm6LVVXV/3/2jPRMlhgS+XgYCBMsqBdCbV55/8s1+IQDFsLQxSaYyVy7uEXzvZrwvRuVtoohSR03ZYnv7/vqpg30lm8Z+TkukOyQxDQ+ppB3KckjT+ykNQ/6bE7jXpisXNjWDrosCMDz76Sb3Hap4Dj8wxc56/1VaP0MPo+pzT7I5AbOhqhkgAaVFa6zPJTW2TjChdyayBi2LY3BovVUJKLA1CuOWvntHW8jZ85yfYcFRpt73LMwXRvh+SJYYH1EPzohF5Bq6GJz2V5H5AfxrYWpsk1rU6pOdf4kg2tbpv0wusDGYvqTHLqI9Jyb3My6RvjIezMTXcsn+K1J+A1uGf1FPs8+0gjb5DzYOOT85O2FKZJ2LvsGxazSTTFWtDyFnZKSwdNUPAZDBqhy31WqPHmTYycxDgejGHzijUqVjqf5rZWJfFIUlycPE5zpO9ci2h4+kq/hWCVxrr3RBIbnF51a5Cfvhaco0U3mnFfxUq0tcpntSxlzZLvRqrULmHNH/3qCfgoS4Lb6yaRDvR/Zfvk65yWKSy4irta1jMT9x2uIOIYjwxvjnm3Ej70EX4W4eD068KkYBreB1DJNGGTp86gV7B2JMR/JK8rhXK1THsvzogUSMi7cMwJjXHAV/q7W4Rb0NmhvqCASYLjzT/jyCK1G8MKK0IH94pXsIC/hegJjJ4Y3C9IzYtz2HKikHhCdzbxwHqye33EFz6eJuF0Gkzcy9Gty62lQhOQBgsVaDHsAztZhL/NXmJexqiKNhLv2Sxno5hUjJnnnZg49hlGH0mEANeiO+XjdV7vwBpRC/nAocVR8Nl4/DHpSVSIbEONb/01JC2b23tegZrH7SGxJN/HoMscTS12BvPDuGjKZftG5IpL3yiSDDhrHRoi3cHGjjVA+KCSs29lk9129wFjyNEGXaW1aVFP34shFXIW2OPmzH+d6LEGTa+YGlOQV92/TuCe7tysOn5EdI0CD91PGFAOlDCNQ8b2sHCf4l6HykS5XD+w1Kr+ou7Zz8tn7xaEhFW50GLvU8vak13VyIaZpJqrSPbczicV7oZlK2fHnXtloMR8AqPDTxB35uIvjbxHT9XdVyNqVckW6Ck9fgr78vZqFxnngdqbUq/id6uaZpqG/0e8tP3fmfIM5IqDE5bCwbCOfDFESifdH+waRTlrIdJvEl/OIMY9g4rgBMbdO5DhYEFT7fixJyGFZGZ3TZDK6O284bwS8rJKRFi7umwvKnWJ8H0oTqaJML0vRbofOP4S+Tv3uxKJ1NITT7Q1E1OBw2+b77SQRPn4A25H8DG41zsQ9OT9sO7HlF2OjwPi2Zv8lSn28/ardXp987I4ICH3VPn8pC/wAXyHXEe4yM1q5gl2dFoNo="
+  },
+  {
+   "theme": "Sécurité",
+   "titre": "Nuit du Nouvel An : 10 500 agents annoncés à Paris et en petite couronne, le bilan officiel est attendu",
+   "resume": "La préfecture de police avait annoncé la mobilisation de 10 500 agents à Paris et en petite couronne pour la soirée du 31 décembre 2026. Ce total réunit des policiers, des gendarmes, des sapeurs-pompiers de Paris, des militaires de l'opération Sentinelle et des policiers municipaux. Au niveau national, le ministre de l'Intérieur, Laurent Nuñez, a annoncé 93 000 policiers et gendarmes, contre 90 000 un an plus tôt. Un point d'étape diffusé avant minuit décrivait à Paris une situation d'ensemble calme, selon Économie Matin. Aucun bilan officiel de la nuit n'a été trouvé au moment de la rédaction, tôt le 1er janvier. Hors de Paris, une explosion à Montataire (Oise) a fait vingt blessés selon un premier bilan de la préfecture.",
+   "enjeu": "Le dispositif illustre la coordination entre l'État et la Ville : la police municipale parisienne y participe aux côtés des forces nationales. À l'oral, il faut aussi savoir dire qu'un bilan est provisoire et citer sa source.",
+   "sources": [
+    {
+     "nom": "France 24, 31 décembre 2026",
+     "url": "https://www.france24.com/fr/france/20261231-saint-sylvestre-un-dispositif-de-s%C3%A9curit%C3%A9-cons%C3%A9quent-avec-93-000-policiers-et-gendarmes-mobilis%C3%A9s"
+    },
+    {
+     "nom": "Ouest-France, 31 décembre 2026",
+     "url": "https://www.ouest-france.fr/politique/laurent-nunez/reveillon-du-nouvel-an-laurent-nunez-annonce-un-gros-dispositif-pour-ce-soir-avec-le-deploiement-de-93-000-policiers-et-gendarmes-261c5d6a-04ee-11f2-9efb-48a3d252f214"
+    },
+    {
+     "nom": "Économie Matin, 1er janvier 2027",
+     "url": "https://www.economiematin.fr/saint-sylvestre-2027-france-bilan-nuit-reveillon-incendies"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Ville de Paris",
+   "titre": "Vœux aux habitants : les mairies d'arrondissement ouvrent leurs cérémonies de janvier 2027",
+   "resume": "Plusieurs mairies d'arrondissement ont publié la date de leur cérémonie des vœux. Dans le 20e, elle est prévue le mercredi 6 janvier à 18 h 30 dans la salle des fêtes de la mairie, sur inscription. Le 8e reçoit les habitants le mardi 12 janvier à 18 h 30, rue de Lisbonne. Le 11e les accueille le mercredi 13 janvier à 19 heures, salle Olympe de Gouges. Le 10e a choisi le samedi 23 janvier, à partir de 10 h 45, au gymnase de la Grange-aux-Belles. Le 16e a lancé un appel à projets pour un spectacle programmé le dimanche 31 janvier dans le cadre de ses vœux.",
+   "enjeu": "Ces cérémonies sont un cas pratique classique : réservation de salle, inscriptions, sécurité, accessibilité, prestataires, communication. Avec l'élection présidentielle d'avril, elles rappellent aussi l'exigence de neutralité des agents et des moyens publics.",
+   "sources": [
+    {
+     "nom": "Mairie du 20e, vœux 2027",
+     "url": "https://mairie20.paris.fr/pages/bonne-annee-22878"
+    },
+    {
+     "nom": "Mairie du 8e, vœux 2027",
+     "url": "https://mairie08.paris.fr/pages/voeux-aux-habitants-2027-rendez-vous-le-12-janvier-en-mairie-du-8e-37646"
+    },
+    {
+     "nom": "Mairie du 11e, page d'accueil",
+     "url": "https://mairie11.paris.fr/"
+    },
+    {
+     "nom": "Mairie du 10e, vœux 2027",
+     "url": "https://mairie10.paris.fr/pages/ceremonie-des-voeux-aux-habitants-celebrons-ensemble-2027-37768"
+    },
+    {
+     "nom": "Mairie du 16e, appel à projets",
+     "url": "https://mairie16.paris.fr/pages/appel-a-projet-voeux-aux-habitants-2027-37745"
+    }
+   ],
+   "fiche_enc": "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"
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Liban : le mandat de la FINUL a pris fin le 31 décembre, le retrait des Casques bleus commence",
+   "resume": "Le mandat de la Force intérimaire des Nations unies au Liban (FINUL) s'est achevé le 31 décembre 2026, après plus de 48 ans de présence. Cette fin était prévue par la résolution 2790 du Conseil de sécurité, adoptée en août 2025. La force compte environ 7 500 membres, venus de près de 50 pays, et doit se retirer au plus tard à la fin de 2027. Une résolution rédigée par la France, adoptée le 18 décembre, l'autorise à garder certaines tâches, dont l'aide au déminage et les contacts entre les armées libanaise et israélienne. Le responsable des opérations de paix de l'ONU, Jean-Pierre Lacroix, juge « réel » le risque d'un vide sécuritaire. Le dispositif qui pourrait succéder à la force n'est pas encore décidé.",
+   "enjeu": "Ce dossier montre ce qu'est une opération de maintien de la paix : un mandat limité, voté par le Conseil de sécurité, où la France siège en permanence. La stabilité du Liban intéresse aussi la France, liée à ce pays par l'histoire, la langue et une diaspora.",
+   "sources": [
+    {
+     "nom": "France 24, 31 décembre 2026",
+     "url": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu"
+    },
+    {
+     "nom": "ONU Info, décembre 2026",
+     "url": "https://news.un.org/fr/story/2026/12/1160051"
+    },
+    {
+     "nom": "France 24, 18 décembre 2026",
+     "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
+    }
+   ],
+   "fiche_enc": "lSLgEue06BWzgABbOxumA5T7j4D+uNAwLhbzw8xfyf/hojPCKq6qSSP+Ie9CaNWy+avF+tijiJ6geFMHvIZbnrib5FAIhwCk67TOsbpDntqYR+ppLFO9iKmKU5FY993iBx7JYRDOu2WWdtJbQAD+9O7rDXSBUWbcPnW05J01NkKKYkQd7XRSiDBNbHm2xuTjtqY1nJF8UoVf63e0GQ37knRNxdUPSZyeN9AZskPq4bV6FmxAVH6na5TtRyPye2Obsi6dU8bvWvVbXcACcRjBWgOhFlKb7tCWc9Pef+c02r6mylXoTHGEuZnS5qj4wQ1xJVWdZQaVIMYMfr7wVLD4KHCkOuD7GKElOc0PMKtaNyqufpAYBJQDJZJfmJqy4iLgApXdeakOoljJUhz7NnrFZObfu8hz/EN1u4HDSAuYsCvN9u5UREF/J0NDEFDdw1/tjPnd7wbYeSa7hgwjaV5eVSbOLH2Wk2y0zAFFuSqdKOfiJpBXYPYZyusVVHt0y4TSskk/SeXlSQwKuE1qpToNaH+f+do+Gg4cS7jUYBWsto3Tg9iGbHru0L5kFOSyyoIT5HK4NEMDmSYuuvmUon6nuHHi0a/XhYMws7P/XbCwmWbzvxb9xChfH6jB/vGN4kLpv+OPY6odcmtQ0NmmHgk7C+JzEbtMHyZB3OIxMsMDAclTdHJV+fKOEa6vohhPxzz/ijEc3Xhpz77SvdifxL3v5zEkxPRaWqqSqsuWgW+fTzrApGkrgi7RyKUBU8gKKkIculendJ0mZYXrBDzULC3YsaVrdHxPyOywTAkW+tlO/oMPyivc6kmrforrytu+9+aaYd+yLwhOxy+QpJuOc2Jc5Kglo7FN2dYLidYP850UFllV0flFwRVP1twgY9AqTdhPpE2x50fuNi519FhTOLalrF+FEhgk3IUhHS00f5p5DYopCsL7GpJjn0RyHd3OZUOR4rEmlkp7roqmWM4N+WhnpQ1FeFLL7ta4/zareGn77KjxiL33qcP117t0QKHsS0bBdcYTZpPjamI5hIg7/lI3hNk7QkxPtsBSXtgXiLaiKPQ/hYrPdk+6ihm8mWrQ1lyk3Kcq1XaE2EB2FfVcAAiJIMSGb46ofrXgDTlngh57iposs6PaPMldTfSOzMDGsDGms97CXAb9CP6MK9Xfwdl+Q5mZyQlOP6nm7GvWorsb4VRxm24njldthsRTe3T+nNDLXr858KU2Rak/u8K0BubvBpToZMfKL3sBgmXCcRyyyyJwClPCeRRYh4McVrYgk2nPrz15vZfZrBFXB/Jz45KUHGAIKstwwretaaUfrx514YcFYr7Jbg6I/ojco6WeXKQeaJAqmXyN6bCzy4sDQhioOn/fsoWMj5Se1FqceJxgdRSQ/au78Squa9YwiPQKVq5seTg+sp13Ktvhbeh3o323AJOk7M1LUhwIhilLObfo+mmUzs4h2SpzCNJ3oUIAVm3MvRtovD5d0veWAXUMnIZpelpIczQlS0y5YoNqqupD8IzcEzpjEnk6hQzp5sT9dwYQUOMFHfnvNqnuXVLQPdpQArElpN5xIWOhkMP1rI/a8Wxr/f4BfL9nEqLRV7dcDXWDbz9Pxwph7Wb0i3PE1pLfzkuOHUne7BsmIXIvh3i43I4Z5SjlUFmIbk4Bky0hyj650zTGLOlHM5ojvB5XmIoXjdzgsjiKR1VLWOIsSHCkNJGwVm0WCrSZuY/K/Jsiww6jitGIcWVMA+emt8DSpppV+upIwQU1uPkTH19OpQtMur8YFGZQebB/TwwlW9PNlh9lkVSoQpMGb4xBHfocrbiEzJbwP7fipwHOMBb9SsXmFjCwQWG+zYJB8BkZ4IOeMp2UV7qk7CsnAfYmb0H2pRhenpkeZv+priVaX7Tm5b6YMfRW8fsm4odSaGnRrB97ZG6Jl8UA6RQW4Y/EawHwIQ0p8MlV+JYayFYfCJ1akXn5pU/JGbZulBDm8hifKdXf9iMrEaC4W7+Nm6mn+QHX/8cxm5UerafTmlZHsYfHnFUqcqA8mdo+wA+GCOk5BYWcCAiwOXH0AlpOgNPP0MPVw1m4WKMtX/A02tLsd6wSTqSK1FUVSkK/QSjH07y2I7VzTgnfUXwtbAA8t9VfTIwSfHhy7UYsaOAZORIia95nWN1Q5pv6CWLuCqbuopg9+cVOTdhRbk268GUkoGWWDdnYM/uM6GwxvSCBtbrflcEe6jKeCBqqtpjY4idhXaQIEP2/HXIph3sLqeNRPJXZ6VqaDUj/ZTZ7XvCXlRw+pqb+2q0AXWRRPBisdrG4n9A44MBni4F9RmsPoUjeozczLZ/DMdG54ZLgfO0Munoupf8pJU0Hgek95JKoiJRd51iJSZuWOdAHNMM8HtU12Nq7BoX32USxD/yDj/pSnxtpr7/+fVZylacyMBydjP5fykVIdKEE0GzNDZYvsH56lxYLK5gNPXK/BekIL19KnTYC34dxJ6veGM+9bTMtirXaqb74SN+Ss5Bv0J+prHSVvgk1k0ftsWeZd5lXjt2c0nL3Vi4E/BXZ32vLNuo+2Tp/ZP6eW2Pm4CWDP8y951ZLpyKXztrUsoSfKmzY92cmz5oJeBkTYEgWRrAJj0BThYnDkdXbcr1RiWyoHvZ6Y49I16g7DZn17sDxXpq2j02PxrDyBoF4//GLc5PZwiuxtBcp7uukPF8zbY0QBMDsflJG9rp0RYpE9Tnl3S8fr8jKSNkFmCMiX2BvvE6EVrR3RA5dP7ma8CNca21ojysPYJG+Mh6Oy9t8UBOURtiiY/HGmXFz/efePAZSPb+ip8P6sI3P9wMe0R3O+giO4v2GDBZ3wfE5m72QKpbmJO3WoitVKJAXBF0q/mBUzmNLsp3IM9vkMfpUNKt4V+wVRSxMdPkBesX/bUTdwpp2Y4kykvKg4fVmV++T5oYO5Ilh7swulIp8C5zsRPQ2VV8yQ7huX1fFrddjmqqpvZ4Avi8TCQnDeWj1J9dQHb7qdddb0BQ2floK07r8PkiH0v00Wf09mirTgh+guIeFLwDNETA81T2z7Uxuo4Zqc5sKNu/tDLcBUywwpgBvBonsBhZF8YW9G6u+1bKgqOFvowYe7aX3qkamoFrNCLMZpQykPBqCLmuk9URYdglOCpTUrCWTCXkql3JvVA4qhYUDamOkpMB5i3wCJxtQWEITsA=="
+  },
+  {
+   "theme": "Géopolitique",
+   "titre": "Cuba : Washington évoque des discussions, La Havane dément toute négociation structurée",
+   "resume": "Cuba entre dans l'année 2027 avec la crainte de nouvelles frappes, selon une dépêche publiée le 1er janvier. Les États-Unis ont frappé des installations militaires à La Havane le lundi 28 décembre 2026. Donald Trump affirme depuis que les discussions avec l'île sont « extrêmement bonnes ». Le vice-ministre cubain des Affaires étrangères, Carlos Fernandez de Cossio, répond qu'il n'existe ni négociation ni dialogue structuré. Le président Miguel Diaz-Canel se dit ouvert à un dialogue d'égal à égal, sans condition préalable. L'ambassade américaine a recommandé à ses ressortissants d'envisager de quitter l'île.",
+   "enjeu": "Le sujet permet de rappeler un principe du droit international : la Charte des Nations unies interdit en principe le recours à la force, sauf légitime défense ou autorisation du Conseil de sécurité. Un agent public présente les positions des deux parties sans choisir entre elles.",
+   "sources": [
+    {
+     "nom": "Boursorama, 1er janvier 2027",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis-21a7674525e332866e1933b9bae8d380"
+    },
+    {
+     "nom": "La Presse, 31 décembre 2026",
+     "url": "https://www.lapresse.ca/international/caraibes/2026-12-31/crainte-de-nouvelles-frappes-americaines/cuba-tourne-la-page-de-2026-dans-l-incertitude.php"
+    },
+    {
+     "nom": "franceinfo, décembre 2026",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html"
+    }
+   ],
+   "fiche_enc": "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"
+  }
+ ],
+ "question": "Secrétaire administratif en mairie d'arrondissement, vous encadrez une équipe de six agents. En janvier, elle doit à la fois préparer la cérémonie des vœux et lancer l'organisation de l'élection présidentielle, avancée aux 11 et 25 avril 2027. Comment fixez-vous les priorités, répartissez-vous le travail et garantissez-vous la neutralité du service ?",
+ "genere": "2027-01-01T06:57:49+01:00"
+}
