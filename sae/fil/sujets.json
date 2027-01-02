@@ -1,129 +1,146 @@
 {
-  "derniere_veille": "2027-01-01",
+  "derniere_veille": "2027-01-02",
   "sujets": [
     {
-      "id": "finul-resolution-france",
-      "rubrique": "Organisations internationales",
-      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
-      "statut": "En cours",
-      "maj": "2027-01-01",
-      "resume": "Le mandat de la FINUL prend fin le 31 décembre 2026 ; son retrait doit s'étaler sur 2027. Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien. Le 26 décembre, une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah, nommé Bilal Abou Issa par l'armée israélienne ; le mouvement confirme sa mort sous le nom de Mohammad Ali Sharaf et promet de poursuivre le combat. Israël le tient pour responsable du réarmement du groupe ; d'autres frappes touchent l'est du Liban le 27. Joseph Aoun dénonce une « dangereuse escalade » et une violation de la souveraineté ; l'Iran demande au Conseil de sécurité d'agir. Aucune réaction officielle française n'a été trouvée dans les sources. Le mandat de la FINUL prend fin le 31 décembre. Le 1er janvier 2027, le retrait commence : la force compte environ 7 500 Casques bleus et en a perdu 346 depuis 1978 selon l'ONU, après 48 ans de présence. Le retrait doit s'achever dans un délai d'un an. Le chef des opérations de paix de l'ONU juge « réel » le risque de vide sécuritaire ; Israël et les États-Unis avaient soutenu la fin de la mission, qu'ils accusaient d'inaction face au Hezbollah.",
-      "enjeu": "Le mandat prend fin le 31 décembre, mais le retrait échelonné se poursuit en 2027. Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte. Distinguer la fin du mandat, acquise le 31 décembre 2026, du retrait, étalé sur 2027. Échéance à suivre : décision du Conseil de sécurité d'ici au 31 mars 2027.",
+      "id": "cdcs-ariane",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Sécurité des Français à l'étranger : CDCS et Ariane",
+      "statut": "Rappels",
+      "maj": "2027-01-02",
+      "resume": "À l'approche des vacances de fin d'année, le ministère de l'Europe et des affaires étrangères rappelle les outils à disposition des voyageurs. Le Centre de crise et de soutien (CDCS) fonctionne 24 heures sur 24 et 7 jours sur 7. Le service Ariane, gratuit, permet de se signaler sur diplomatie.gouv.fr avant un déplacement et de recevoir par courriel ou SMS des alertes et consignes si la situation du pays le justifie. Les données ne sont utilisées qu'en cas de dégradation de la situation sécuritaire. Ariane ne remplace pas l'inscription au registre des Français établis hors de France, réservée aux résidents, et ne constitue pas une assurance. Le 2 janvier 2027, des missiles ont été interceptés dans plusieurs États du Golfe et certains espaces aériens sont fermés : la situation illustre le rôle du CDCS, des ambassades et d'Ariane. Les consignes françaises se consultent sur la fiche officielle du pays, à la date du jour.",
+      "enjeu": "La protection des Français à l'étranger est une mission centrale du réseau, régulièrement abordée au cas pratique et à l'oral. Il faut savoir articuler les rôles du CDCS, des ambassades et consulats, des conseils aux voyageurs et des outils d'alerte, et distinguer le voyageur de passage du Français résident inscrit au registre.",
       "carte": {
-        "centre": "FINUL après 2026",
+        "centre": "CDCS et Ariane",
         "branches": [
           {
-            "t": "Fin du mandat (31 déc.)",
+            "t": "CDCS",
             "f": [
-              "Mandat achevé le 31 décembre 2026",
-              "Retrait étalé sur 2027"
+              "Centre de crise et de soutien du ministère",
+              "Fonctionne 24 heures sur 24, 7 jours sur 7"
             ]
           },
           {
-            "t": "Cadre",
+            "t": "Service Ariane",
             "f": [
-              "Résolution 2790 (août 2025)",
-              "Fin du mandat le 31 décembre 2026",
-              "Retrait échelonné en 2027"
+              "Gratuit",
+              "Inscription sur diplomatie.gouv.fr avant le départ",
+              "Alertes et consignes par courriel ou SMS",
+              "Données utilisées seulement en cas de dégradation sécuritaire"
             ]
           },
           {
-            "t": "Résolution 2844 (18 déc.)",
+            "t": "À distinguer",
             "f": [
-              "Rédigée par la France",
-              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
-              "Déminage et enlèvement des munitions non explosées pendant le retrait",
-              "Escorte de convois humanitaires",
-              "Pas de force de relève",
-              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
+              "Ariane : voyageur de passage",
+              "Registre des Français établis hors de France : résidents",
+              "Ariane n'est pas une assurance"
             ]
           },
           {
-            "t": "Réactions",
+            "t": "Application : crise du Golfe (2 janv. 2027)",
             "f": [
-              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
-              "Jean-Noël Barrot : pas de vide sécuritaire",
-              "Joseph Aoun et Nawaf Salam saluent le vote",
-              "Hezbollah : pas d'appel explicite au retrait israélien"
-            ]
-          },
-          {
-            "t": "Négociation",
-            "f": [
-              "Texte remanié après des objections américaines",
-              "Médiation militaire entre les deux armées retirée"
-            ]
-          },
-          {
-            "t": "Visite de Macron (21-22 déc.)",
-            "f": [
-              "21 déc. : rencontre avec les militaires français de la FINUL",
-              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
-              "22 déc. : entretien avec Joseph Aoun à Baabda",
-              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
-              "Hezbollah : refus de désarmer",
-              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
-              "Financement et partenaires à préciser",
-              "Conférence internationale de soutien au Liban : pas de date"
-            ]
-          },
-          {
-            "t": "Tensions (26-27 déc.)",
-            "f": [
-              "26 déc. : frappe israélienne au sud de Beyrouth, chef militaire du Hezbollah tué",
-              "Hezbollah : confirme, promet de poursuivre le combat",
-              "27 déc. : autres frappes dans l'est du Liban",
-              "Aoun : « dangereuse escalade », violation de la souveraineté",
-              "Iran : demande une action du Conseil de sécurité",
-              "Pas de réaction française trouvée dans les sources"
-            ]
-          },
-          {
-            "t": "Retrait (1er janv. 2027)",
-            "f": [
-              "Début du retrait, délai d'un an",
-              "Environ 7 500 Casques bleus ; 346 perdus depuis 1978",
-              "Risque de vide sécuritaire jugé « réel » par l'ONU",
-              "Israël et États-Unis : soutien à la fin de la mission"
+              "Espaces aériens partiellement fermés (Émirats, Irak)",
+              "Chaîne : ambassade, consulats, CDCS, Conseils aux voyageurs, Ariane",
+              "Consignes : uniquement d'après la fiche officielle du pays"
             ]
           }
         ]
       },
       "chrono": [
         {
-          "d": "2026-12-17",
-          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
-          "v": "2026-12-18"
+          "d": "2026-12-13",
+          "t": "Rappel du ministère sur le CDCS et le service Ariane avant les vacances de fin d'année.",
+          "v": "2026-12-13"
         },
         {
-          "d": "2026-12-18",
-          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
-          "v": "2026-12-19"
+          "d": "2027-01-02",
+          "t": "Frappes et ripostes dans le Golfe : rappel de la chaîne de gestion de crise française.",
+          "v": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "gnl-russe-interdiction",
+      "rubrique": "Union européenne",
+      "titre": "Gaz russe : interdiction du GNL sous contrat de long terme",
+      "statut": "En cours",
+      "maj": "2027-01-02",
+      "resume": "À partir du 1er janvier 2027, les importations de gaz naturel liquéfié (GNL) russe sont interdites dans l'Union, y compris au titre des contrats de long terme conclus avant le 17 juin 2025. L'étape découle du règlement (UE) 2026/261, adopté le 26 janvier 2026 ; les contrats de court terme sont visés depuis le 25 avril. Le gaz par gazoduc sous contrat de long terme suivra le 30 septembre 2027, ou au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints. Les stockages de l'Union étaient remplis à 54,79 % le 25 décembre, environ 18 points sous la moyenne des cinq dernières années. De janvier à septembre 2026, les ports de l'Union ont reçu 12,18 millions de tonnes de GNL de Yamal (+9,5 % sur un an) ; la France était le premier acheteur européen au premier semestre (3,6 millions de tonnes, selon Kpler). La Commission maintient l'interdiction et dit l'Union prête pour l'hiver. Le 1er janvier 2027, l'interdiction du GNL russe sous contrat de long terme est entrée en application. Selon la presse, la France était la première destination européenne de ce GNL : ses terminaux ont reçu 6,10 millions de tonnes de l'usine de Yamal entre janvier et novembre 2026. TotalEnergies, qui détient 20 % de Yamal LNG, prévoit d'écouler des volumes hors d'Europe.",
+      "enjeu": "Relie marché intérieur, énergie, commerce et politique étrangère. L'Union a choisi un règlement de politique énergétique et commerciale, et non une mesure restrictive de la PESC : cela change la règle de vote, et le choix est contesté devant la Cour de justice (affaire C-46/26). Le règlement est directement applicable dans tous les États membres et son calendrier est progressif. Distinguez cette interdiction commerciale et énergétique des sanctions adoptées au titre de la PESC.",
+      "carte": {
+        "centre": "GNL russe",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "25 avril 2026 : contrats de court terme visés",
+              "1er janv. 2027 : GNL sous contrat de long terme",
+              "30 sept. 2027 : gazoduc sous contrat de long terme (au plus tard 1er nov. si stockage insuffisant)"
+            ]
+          },
+          {
+            "t": "Base juridique",
+            "f": [
+              "Règlement (UE) 2026/261 du 26 janv. 2026",
+              "Mesure énergétique et commerciale, pas PESC",
+              "Recours devant la Cour de justice (C-46/26)"
+            ]
+          },
+          {
+            "t": "Chiffres",
+            "f": [
+              "Stockages à 54,79 % le 25 déc. (environ 18 points sous la moyenne sur cinq ans)",
+              "12,18 Mt de GNL de Yamal, janv.-sept. 2026 (+9,5 %)",
+              "France : 3,6 Mt au premier semestre (Kpler)"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Novak (oct.) : mesure « très surprenante »",
+              "Commission : interdiction maintenue, Union prête pour l'hiver"
+            ]
+          },
+          {
+            "t": "Entrée en application (1er janv. 2027)",
+            "f": [
+              "Interdiction du GNL russe sous contrat de long terme en vigueur",
+              "France : 6,10 Mt reçues de Yamal, janv.-nov. 2026 (presse)",
+              "TotalEnergies (20 % de Yamal LNG) : volumes réorientés hors d'Europe"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-01-26",
+          "t": "Adoption du règlement (UE) 2026/261 sur l'abandon du gaz russe.",
+          "v": "2026-12-27"
         },
         {
-          "d": "2026-12-21",
-          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
-          "v": "2026-12-23"
+          "d": "2026-04-25",
+          "t": "Interdiction des importations de GNL russe sous contrat de court terme.",
+          "v": "2026-12-27"
         },
         {
-          "d": "2026-12-22",
-          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
-          "v": "2026-12-23"
-        },
-        {
-          "d": "2026-12-26",
-          "t": "Une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah ; le mouvement confirme sa mort.",
-          "v": "2026-12-29"
-        },
-        {
-          "d": "2026-12-31",
-          "t": "Fin du mandat de la FINUL ; le retrait doit s'étaler sur 2027.",
-          "v": "2026-12-31"
+          "d": "2026-12-25",
+          "t": "Les stockages de gaz de l'Union sont remplis à 54,79 %.",
+          "v": "2026-12-27"
         },
         {
           "d": "2027-01-01",
-          "t": "Début du retrait de la FINUL, attendu sur un an.",
-          "v": "2027-01-01"
+          "t": "Interdiction du GNL russe sous contrat de long terme dans l'Union.",
+          "v": "2026-12-27"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "L'interdiction du GNL russe sous contrat de long terme s'applique ; la France en était la première destination européenne (presse).",
+          "v": "2027-01-02"
+        },
+        {
+          "d": "2027-09-30",
+          "t": "Échéance prévue pour le gaz russe par gazoduc sous contrat de long terme (au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints).",
+          "v": "2026-12-27"
         }
       ]
     },
@@ -132,9 +149,9 @@
       "rubrique": "Moyen-Orient et Asie-Pacifique",
       "titre": "Golfe, Ormuz et Asie-Pacifique",
       "statut": "En cours",
-      "maj": "2027-01-01",
-      "resume": "Le 24 décembre 2026, Emmanuel Macron s'entretient par téléphone avec le président iranien Massoud Pezeshkian. Il dit avoir condamné les « actions hostiles » de l'Iran contre la France et demandé qu'elles cessent, sans préciser lesquelles. Le 9 novembre, le ministère avait attribué à l'Iran la cyberattaque du 11 au 12 octobre contre les systèmes de réfrigération d'environ 700 supermarchés, via l'unité Shahid Kaveh, liée aux Gardiens de la révolution. Téhéran nie toute implication. Les deux présidents évoquent aussi le détroit d'Ormuz ; Emmanuel Macron affirme son attachement à la poursuite des négociations. Le 18 décembre 2026, à Berlin, les ministres des affaires étrangères de la France, de l'Allemagne, de l'Italie et du Royaume-Uni (format « E4 ») et ceux de l'Égypte, du Pakistan, de l'Arabie saoudite et de la Turquie (format « R4 ») appellent à une navigation libre, sûre et sans entrave dans le détroit d'Ormuz et à Bab el-Mandeb. Ils demandent la fin des attaques contre les navires marchands et les infrastructures civiles, se disent préoccupés par le conflit entre les États-Unis, Israël et l'Iran et saluent l'opération européenne EUNAVFOR Aspides. Il s'agit de la deuxième réunion de ce format après Istanbul (23 octobre) ; la prochaine est prévue en Égypte début 2027. Les incidents se multiplient dans le détroit d'Ormuz et le golfe d'Oman. Début décembre, plusieurs pétroliers sont attaqués près de Fujaïrah. Le 12 décembre, un navire-citerne est touché par un projectile inconnu près de Khasab, sans victime, selon l'agence britannique UKMTO. Le 13, les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; le commandement américain dément et le centre maritime conjoint (JMIC) ne peut corroborer. Avant la guerre déclenchée le 28 février, environ un cinquième du pétrole et du gaz naturel liquéfié mondial transitait par Ormuz. Le 30 décembre 2026, Donald Trump réunit à Mar-a-Lago ses conseillers à la sécurité nationale pour examiner une reprise des frappes contre l'Iran (Axios, New York Times) ; le lendemain, il dit que rien n'est imminent mais reproche à Téhéran de « mal se comporter ». Abbas Araghchi affirme que l'Iran est prêt à la guerre et qu'une attaque menacerait la région. L'Iran soutient que sept pétroliers ont pris feu dans le détroit d'Ormuz après avoir heurté des mines ; le commandement américain conteste, sans vérification indépendante. Téhéran refuse des négociations directes tant que sanctions et blocus naval durent. Le 31 décembre, le Brent progresse de 3,7 % à plus de 5 % selon l'heure du relevé.",
-      "enjeu": "L'attribution publique d'une cyberattaque est un acte politique autant que technique. Un État peut condamner un comportement tout en gardant le dialogue au plus haut niveau. Distinguez ce que la France affirme, ce que l'Iran répond et ce qui est établi publiquement. Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien. La crise mobilise aussi les outils de gestion de crise : conseils aux voyageurs, suivi des communautés françaises dans le Golfe, coordination avec les armateurs. Le format E4-R4 (Berlin, 18 décembre) illustre la diplomatie de coalitions ad hoc, hors cadres institutionnels, et l'articulation entre opérations de l'Union (Aspides) et initiatives nationales ou régionales. À l'écrit, attribuer chaque affirmation à sa source : les versions iranienne et américaine s'opposent. Le dossier relie sécurité maritime, non-prolifération et économie mondiale.",
+      "maj": "2027-01-02",
+      "resume": "Le 24 décembre 2026, Emmanuel Macron s'entretient par téléphone avec le président iranien Massoud Pezeshkian. Il dit avoir condamné les « actions hostiles » de l'Iran contre la France et demandé qu'elles cessent, sans préciser lesquelles. Le 9 novembre, le ministère avait attribué à l'Iran la cyberattaque du 11 au 12 octobre contre les systèmes de réfrigération d'environ 700 supermarchés, via l'unité Shahid Kaveh, liée aux Gardiens de la révolution. Téhéran nie toute implication. Les deux présidents évoquent aussi le détroit d'Ormuz ; Emmanuel Macron affirme son attachement à la poursuite des négociations. Le 18 décembre 2026, à Berlin, les ministres des affaires étrangères de la France, de l'Allemagne, de l'Italie et du Royaume-Uni (format « E4 ») et ceux de l'Égypte, du Pakistan, de l'Arabie saoudite et de la Turquie (format « R4 ») appellent à une navigation libre, sûre et sans entrave dans le détroit d'Ormuz et à Bab el-Mandeb. Ils demandent la fin des attaques contre les navires marchands et les infrastructures civiles, se disent préoccupés par le conflit entre les États-Unis, Israël et l'Iran et saluent l'opération européenne EUNAVFOR Aspides. Il s'agit de la deuxième réunion de ce format après Istanbul (23 octobre) ; la prochaine est prévue en Égypte début 2027. Les incidents se multiplient dans le détroit d'Ormuz et le golfe d'Oman. Début décembre, plusieurs pétroliers sont attaqués près de Fujaïrah. Le 12 décembre, un navire-citerne est touché par un projectile inconnu près de Khasab, sans victime, selon l'agence britannique UKMTO. Le 13, les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ; le commandement américain dément et le centre maritime conjoint (JMIC) ne peut corroborer. Avant la guerre déclenchée le 28 février, environ un cinquième du pétrole et du gaz naturel liquéfié mondial transitait par Ormuz. Le 30 décembre 2026, Donald Trump réunit à Mar-a-Lago ses conseillers à la sécurité nationale pour examiner une reprise des frappes contre l'Iran (Axios, New York Times) ; le lendemain, il dit que rien n'est imminent mais reproche à Téhéran de « mal se comporter ». Abbas Araghchi affirme que l'Iran est prêt à la guerre et qu'une attaque menacerait la région. L'Iran soutient que sept pétroliers ont pris feu dans le détroit d'Ormuz après avoir heurté des mines ; le commandement américain conteste, sans vérification indépendante. Téhéran refuse des négociations directes tant que sanctions et blocus naval durent. Le 31 décembre, le Brent progresse de 3,7 % à plus de 5 % selon l'heure du relevé. Dans la nuit du 1er au 2 janvier 2027, après les frappes américano-israéliennes sur l'Iran, Téhéran riposte par des missiles vers Israël et vers des États du Golfe qui accueillent des forces américaines. L'Arabie saoudite annonce avoir intercepté cinq missiles balistiques dirigés vers Al-Kharj ; le Koweït, le Qatar, Bahreïn et la Jordanie font aussi état de menaces ou d'interceptions. À Dubaï, la chute de débris sur un immeuble tue un ressortissant indien et en blesse deux autres. Les Émirats arabes unis ferment partiellement et temporairement leur espace aérien (retards et annulations) ; l'Irak ferme le sien pour 24 heures. Le département d'État américain porte son alerte au niveau le plus élevé pour sept pays de la région. Selon Axios, des dirigeants du Golfe avaient demandé à Donald Trump de ne pas frapper l'Iran. Voir aussi le sujet sur la reprise des frappes contre l'Iran.",
+      "enjeu": "L'attribution publique d'une cyberattaque est un acte politique autant que technique. Un État peut condamner un comportement tout en gardant le dialogue au plus haut niveau. Distinguez ce que la France affirme, ce que l'Iran répond et ce qui est établi publiquement. Le détroit d'Ormuz est un point de passage énergétique : droit de la mer (passage en transit), sécurité énergétique et des équipages, rôle des opérations navales européennes, prudence dans la qualification de faits non vérifiés. Protection des ressortissants européens dans les pays du Golfe : protestation diplomatique, assistance aux familles, rapatriement, conseils aux voyageurs. Vocabulaire gradué du Quai d'Orsay (« condamne fermement », « pleine solidarité », « appelle à la retenue ») et partenariat stratégique franco-saoudien. La crise mobilise aussi les outils de gestion de crise : conseils aux voyageurs, suivi des communautés françaises dans le Golfe, coordination avec les armateurs. Le format E4-R4 (Berlin, 18 décembre) illustre la diplomatie de coalitions ad hoc, hors cadres institutionnels, et l'articulation entre opérations de l'Union (Aspides) et initiatives nationales ou régionales. À l'écrit, attribuer chaque affirmation à sa source : les versions iranienne et américaine s'opposent. Le dossier relie sécurité maritime, non-prolifération et économie mondiale. Cas d'école de gestion de crise : ressortissants nombreux, aéroports de correspondance perturbés, informations changeantes. Retenez la chaîne française : ambassade et consulats, Centre de crise et de soutien, Conseils aux voyageurs et service Ariane. Citez les consignes françaises uniquement d'après la fiche officielle du pays à la date du jour.",
       "carte": {
         "centre": "Golfe et Asie-Pacifique",
         "branches": [
@@ -230,6 +247,18 @@
               "Pas de négociation directe tant que sanctions et blocus durent",
               "Brent : hausse de 3,7 % à plus de 5 % le 31 déc."
             ]
+          },
+          {
+            "t": "Riposte iranienne (2 janv.)",
+            "f": [
+              "Missiles vers Israël et vers des États du Golfe accueillant des forces américaines",
+              "Arabie saoudite : cinq missiles balistiques interceptés vers Al-Kharj",
+              "Koweït, Qatar, Bahreïn, Jordanie : menaces ou interceptions signalées",
+              "Dubaï : débris sur un immeuble, un Indien tué, deux blessés",
+              "Émirats : espace aérien fermé partiellement et temporairement ; Irak : fermé 24 heures",
+              "Alerte américaine au niveau le plus élevé pour sept pays",
+              "Axios : des dirigeants du Golfe avaient demandé à Trump de ne pas frapper"
+            ]
           }
         ]
       },
@@ -293,159 +322,71 @@
           "d": "2026-12-31",
           "t": "Le Brent progresse nettement ; Téhéran se dit prêt à la guerre.",
           "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-02",
+          "t": "L'Iran riposte par des missiles vers Israël et des États du Golfe ; les Émirats ferment partiellement leur espace aérien.",
+          "v": "2027-01-02"
         }
       ]
     },
     {
-      "id": "presidence-g7",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Présidence française du G7",
-      "statut": "Terminé",
-      "maj": "2027-01-01",
-      "resume": "Réunion des ministres des Affaires étrangères à Paris et déclaration « Children First ». La présidence française s'est achevée le 31 décembre 2026 ; les États-Unis prennent le relais le 1er janvier 2027. Le sommet des dirigeants s'était tenu à Évian du 15 au 17 juin 2026. Le 17 décembre, le porte-parole du ministère a dressé le bilan : quatre réunions de sherpas, 25 réunions ministérielles, plus de 300 réunions de groupes de travail ; travaux sur l'Ukraine, le Proche-Orient et les menaces transversales dont le narcotrafic (engagement de juin sur la coopération de sécurité entre ports). Aucune liste officielle des priorités américaines pour 2027 n'a été trouvée ; les sources divergent sur le lieu du prochain sommet.",
-      "enjeu": "La présidence du G7 donne à la France la maîtrise de l'ordre du jour : à connaître pour les épreuves de culture diplomatique. Le G7 n'est pas une organisation internationale : ni traité fondateur ni secrétariat permanent, ses déclarations sont des engagements politiques. La présidence montre l'initiative de la France mais aussi la dépendance du format aux priorités de chaque hôte.",
-      "carte": {
-        "centre": "G7 sous présidence française",
-        "branches": [
-          {
-            "t": "Ministres des Affaires étrangères",
-            "f": [
-              "Paris, 9-10 novembre",
-              "Déclaration « Children First », soutenue par plus de 56 pays"
-            ]
-          },
-          {
-            "t": "Autres actions",
-            "f": [
-              "Déplacement de Forissier en Jordanie",
-              "Toulouse : 350 M€ pour le CORAC"
-            ]
-          },
-          {
-            "t": "Bilan et passage de relais",
-            "f": [
-              "Sommet d'Évian, 15-17 juin 2026",
-              "4 réunions de sherpas, 25 ministérielles, plus de 300 groupes de travail",
-              "Ukraine, Proche-Orient, narcotrafic",
-              "Présidence américaine dès le 1er janvier 2027",
-              "Priorités américaines et lieu du sommet : non établis dans les sources"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-11-09",
-          "t": "G7 des ministres des Affaires étrangères à Paris.",
-          "v": "2026-11-14"
-        },
-        {
-          "d": "2026-12-17",
-          "t": "Le porte-parole du ministère dresse le bilan de la présidence française du G7.",
-          "v": "2027-01-01"
-        },
-        {
-          "d": "2026-12-31",
-          "t": "Fin de la présidence française du G7.",
-          "v": "2027-01-01"
-        },
-        {
-          "d": "2027-01-01",
-          "t": "Les États-Unis prennent la présidence du G7.",
-          "v": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "id": "presidence-lituanie-conseil-ue",
-      "rubrique": "Union européenne",
-      "titre": "Présidence lituanienne du Conseil de l'Union (1er semestre 2027)",
+      "id": "iran-frappes-reprise-janvier-2027",
+      "rubrique": "Moyen-Orient et Asie-Pacifique",
+      "titre": "Iran : reprise des frappes américano-israéliennes",
       "statut": "En cours",
-      "maj": "2027-01-01",
-      "resume": "La Lituanie exerce la présidence tournante du Conseil de l'Union européenne du 1er janvier au 30 juin 2027, après l'Irlande. Sa devise : « Union in Action, Action in Union ». Cinq priorités : élargissement, défense et sécurité, compétitivité, sécurité intérieure et sociale, valeurs démocratiques. Le Premier ministre, Mindaugas Sinkevičius, veut juger cette présidence aux progrès de la sécurité et de l'intégration européenne de l'Ukraine. Elle devra faire avancer la négociation du prochain budget pluriannuel, défi majeur selon le président Gitanas Nausėda. En santé, elle met l'accent sur le projet de règlement européen sur les biotechnologies. Le 1er janvier 2027, la Lituanie succède à l'Irlande ; son ministre des affaires étrangères, Kęstutis Budrys, place le soutien à l'Ukraine au centre du semestre et évoque une adhésion de ce pays d'ici 2030, objectif politique et non date arrêtée. La cérémonie d'ouverture est annoncée à Vilnius le 7 janvier ; une réunion informelle des ministres de la justice et de l'intérieur suit les 28 et 29 janvier. Le même jour, la Bulgarie et la Roumanie célèbrent vingt ans d'appartenance à l'Union : selon la Commission, leur PIB réel a progressé d'environ 50 % entre 2007 et 2025 et la politique de cohésion a mis plus de 100 milliards d'euros à leur disposition.",
-      "enjeu": "La présidence tournante préside les réunions du Conseil et recherche le compromis ; elle ne dirige pas l'Union. Ne pas la confondre avec la présidence permanente du Conseil européen, ni avec la présidence du Conseil des affaires étrangères, assurée par le haut représentant. Retenir l'ordre Irlande, Lituanie, Grèce. L'exemple bulgare et roumain nourrit un développement sur les effets de l'élargissement et l'intégration différenciée : la Bulgarie utilise l'euro depuis le 1er janvier 2026, la Roumanie poursuit sa convergence. Ne pas présenter 2030 comme une date arrêtée.",
+      "maj": "2027-01-02",
+      "resume": "Dans la nuit du 1er au 2 janvier 2027, les États-Unis et Israël lancent une nouvelle vague de frappes contre l'Iran, notamment à Téhéran, Ispahan et Machhad. Ce sont les premières frappes de cette ampleur depuis plus de trois mois, dans une guerre commencée le 28 février 2026. Donald Trump déclare qu'une réunion à laquelle auraient participé le guide suprême Mojtaba Khamenei et le chef des Gardiens de la révolution Ahmad Vahidi a été visée ; leur sort n'est pas connu. Des médias iraniens annoncent la mort de Saïd Jalili, ancien négociateur nucléaire, et l'Iran affirme que le site nucléaire de Fordo a été attaqué. Washington invoque les attaques contre la navigation et le minage du détroit d'Ormuz. L'Iran dénonce une agression contraire à l'article 2, paragraphe 4, de la Charte des Nations unies et demande une réunion d'urgence du Conseil de sécurité. Selon un décompte du Croissant-Rouge iranien rapporté par l'AFP, 27 provinces sur 31 sont touchées (bilan provisoire). Le Brent avait clôturé à 90,33 dollars le 31 décembre, en hausse de 7,1 %. La veille n'a pas trouvé de réaction officielle de la France à ces frappes.",
+      "enjeu": "Séparez les faits établis, les affirmations des parties et les points non confirmés. Le débat juridique oppose l'interdiction du recours à la force (Charte, art. 2 § 4) et l'invocation de la légitime défense. À l'oral, ne prêtez pas de position à la France : consultez les communiqués du jour.",
       "carte": {
-        "centre": "Présidence lituanienne",
+        "centre": "Iran : frappes du 2 janvier",
         "branches": [
           {
-            "t": "Calendrier",
+            "t": "Frappes",
             "f": [
-              "1er janv.-30 juin 2027",
-              "Succède à l'Irlande",
-              "Devise : « Union in Action, Action in Union »"
+              "Nuit du 1er au 2 janv. 2027 : Téhéran, Ispahan, Machhad",
+              "Premières frappes de cette ampleur depuis plus de trois mois",
+              "Guerre commencée le 28 févr. 2026",
+              "27 provinces sur 31 touchées (Croissant-Rouge iranien, AFP, provisoire)"
             ]
           },
           {
-            "t": "Cinq priorités",
+            "t": "Dirigeants visés",
             "f": [
-              "Élargissement",
-              "Défense et sécurité",
-              "Compétitivité",
-              "Sécurité intérieure et sociale",
-              "Valeurs démocratiques"
+              "Trump : réunion visée avec Mojtaba Khamenei et Ahmad Vahidi",
+              "Sort non connu",
+              "Médias iraniens : mort de Saïd Jalili",
+              "Iran : site de Fordo attaqué (affirmation)"
             ]
           },
           {
-            "t": "Dossiers",
+            "t": "Arguments",
             "f": [
-              "Ukraine : sécurité et intégration européenne",
-              "Négociation du prochain budget pluriannuel",
-              "Règlement européen sur les biotechnologies"
+              "Washington : attaques contre la navigation, minage d'Ormuz",
+              "Iran : violation de l'article 2 § 4 de la Charte",
+              "Iran demande une réunion d'urgence du Conseil de sécurité"
             ]
           },
           {
-            "t": "Rôle",
+            "t": "Conséquences",
             "f": [
-              "Préside les réunions du Conseil, recherche le compromis",
-              "Distincte du Conseil européen et du haut représentant"
-            ]
-          },
-          {
-            "t": "Point du 1er janvier 2027",
-            "f": [
-              "Présidence effective depuis le 1er janvier",
-              "Kęstutis Budrys : Ukraine au centre du semestre, adhésion évoquée d'ici 2030",
-              "Ouverture à Vilnius le 7 janvier",
-              "Réunion informelle justice et intérieur les 28 et 29 janvier"
-            ]
-          },
-          {
-            "t": "20 ans Bulgarie et Roumanie",
-            "f": [
-              "Adhésion au 1er janvier 2007",
-              "PIB réel : environ + 50 % de 2007 à 2025 (Commission)",
-              "Plus de 100 Md€ de politique de cohésion",
-              "Rôle en mer Noire souligné par le ministère français",
-              "Bulgarie dans la zone euro depuis le 1er janvier 2026"
+              "Riposte iranienne contre Israël et le Golfe",
+              "Brent à 90,33 $ le 31 déc. (+7,1 %)",
+              "Pas de réaction officielle française trouvée"
             ]
           }
         ]
       },
       "chrono": [
         {
-          "d": "2026-12-24",
-          "t": "La Lituanie présente son programme de présidence et prend ses fonctions le 1er janvier 2027.",
-          "v": "2026-12-24"
+          "d": "2026-02-28",
+          "t": "Début de la guerre entre les États-Unis, Israël et l'Iran.",
+          "v": "2027-01-02"
         },
         {
-          "d": "2027-01-01",
-          "t": "La Lituanie prend la présidence du Conseil de l'Union européenne, jusqu'au 30 juin.",
-          "v": "2027-01-01"
-        },
-        {
-          "d": "2027-01-01",
-          "t": "La Bulgarie et la Roumanie célèbrent vingt ans d'appartenance à l'Union européenne.",
-          "v": "2027-01-01"
-        },
-        {
-          "d": "2027-01-07",
-          "t": "Cérémonie d'ouverture de la présidence lituanienne annoncée à Vilnius.",
-          "v": "2027-01-01"
-        },
-        {
-          "d": "2027-01-28",
-          "t": "Réunion informelle des ministres de la justice et de l'intérieur, jusqu'au 29 janvier.",
-          "v": "2027-01-01"
+          "d": "2027-01-02",
+          "t": "Nouvelle vague de frappes américano-israéliennes sur l'Iran ; l'Iran demande une réunion d'urgence du Conseil de sécurité.",
+          "v": "2027-01-02"
         }
       ]
     },
@@ -454,9 +395,9 @@
       "rubrique": "Europe et sécurité",
       "titre": "Ukraine : négociations et garanties de sécurité",
       "statut": "En cours",
-      "maj": "2027-01-01",
-      "resume": "La trêve de 48 heures a débuté le 30 décembre 2026 à 22 h 01 (Paris) et doit durer jusqu'au soir du 1er janvier ; c'est la deuxième des trois pauses sous médiation américaine, la dernière étant prévue autour du Noël orthodoxe, les 6 et 7 janvier. Avant la trêve, Volodymyr Zelensky fait état d'environ 55 missiles et 350 drones russes contre des infrastructures d'énergie, de chauffage et d'eau ; les autorités russes annoncent 10 morts et 27 blessés à Lgov (région de Koursk) après une attaque de drones ukrainienne. Le 30 décembre, chaque partie remet 350 prisonniers de guerre, première moitié d'un échange de 1 400 personnes ; la suite était attendue le 31. Aucun bilan fiable du respect de la trêve n'était disponible. Fin de la trêve de Noël : la trêve de 48 heures a expiré le vendredi 25 décembre 2026 au soir, sans prolongation. Volodymyr Zelensky proposait de la maintenir jusqu'au Noël orthodoxe, le 7 janvier ; la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les dirigeants de l'Union ont soutenu cette demande. Le Kremlin s'en tient aux trois pauses convenues sous médiation américaine (prochaines : 31 décembre-2 janvier, puis 6-8 janvier). Moscou affirme avoir relevé 3 556 violations ukrainiennes, Kiev dénonce des frappes russes ; ces accusations ne sont pas vérifiées de manière indépendante. Environ une heure après l'expiration, des missiles balistiques ont visé Kiev : au moins 11 blessés et coupures d'eau et d'électricité (bilan provisoire). Une trêve de 48 heures entre la Russie et l'Ukraine entre en vigueur le 23 décembre 2026 à 21 h 01 GMT (22 h 01 à Paris), sous médiation américaine. Elle est la première de trois pauses convenues : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe). Dans les heures précédentes, des frappes russes ont fait de 12 à 19 morts au moins selon les bilans ; le siège du CICR à Kiev a été atteint. Emmanuel Macron dénonce le « cynisme » de la Russie et rappelle que la protection des civils n'est pas négociable. Moscou dit respecter la trêve si Kiev la respecte ; Volodymyr Zelensky promet de répondre à toute violation et propose de la prolonger au-delà du 8 janvier. Le 17 décembre, la Commission européenne verse 2,9 milliards d'euros à l'Ukraine, dont 2,2 milliards au titre de la Facilité pour l'Ukraine (dixième tranche), et signe avec Kiev un protocole d'accord sur un partenariat industriel stratégique de défense, articulé avec SAFE et EDIP. Le prêt de soutien de 90 milliards d'euros couvre 2026 et 2027 (60 milliards pour la défense, 30 pour le budget). Le 18 décembre, trois navires marchands sont frappés par des drones près des côtes roumaines (voir Mer Noire). Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour. Le 16 décembre, les conclusions du Conseil européen réaffirment l'intégrité territoriale de l'Ukraine et le principe que la paix ne peut être décidée sans elle. La suite du prêt de 90 Md€ est renvoyée au 21 janvier. Selon plusieurs médias, Volodymyr Zelensky a été invité au sommet au dernier moment, à la demande d'Emmanuel Macron. Le 17 décembre, Volodymyr Zelensky rencontre à Bruxelles António Costa et Ursula von der Leyen, séparément puis en format trilatéral ; un protocole d'accord sur un partenariat industriel stratégique de défense devait être signé dans la journée et une rencontre avec Mark Rutte était prévue (LaPresse). Dans la nuit du 29 au 30 décembre, des missiles balistiques russes visent Kiev peu après minuit : trois blessés selon le Kyiv Independent, bilan provisoire. Volodymyr Zelensky avait averti d'une attaque d'environ 70 missiles. Une trêve de 48 heures, deuxième des trois pauses, doit débuter le 30 décembre à 22 h 01 (Paris). Le 29 décembre, Donald Trump annonce un échange de 1 400 prisonniers (700 de chaque côté) les 30 et 31 décembre en Biélorussie, confirmé par des négociateurs des deux camps ; son exécution n'est pas établie dans les sources consultées. Le 31 décembre 2026, dans ses derniers vœux comme Président (dixième et dernière fois), Emmanuel Macron réaffirme le soutien militaire et financier de la France à l'Ukraine et appelle à une paix « juste et durable » ; selon la presse, il souhaite que la trêve débouche sur un armistice et défend la coalition des volontaires. Il rappelle l'attachement au droit international et à la Charte des Nations unies et veut préserver la présidentielle de 2027 de toute ingérence. En Ukraine, la trêve de 48 heures semble globalement tenir, malgré des accusations réciproques de violations.",
-      "enjeu": "Retenez la gradation entre trêve temporaire, cessez-le-feu durable et accord de paix, et attribuez chaque bilan à la partie qui l'annonce. À l'oral, attribuer chaque accusation à son auteur et rappeler la position de la France et de ses partenaires : une pause complète et continue. Les bilans de la nuit sont provisoires et doivent être datés. Distinguer la trêve (suspension temporaire des combats) du cessez-le-feu durable, de l'armistice et du traité de paix. Une trêve ne suspend pas les obligations du droit international humanitaire : protection des civils et du CICR. Pour les questions européennes : connaître les instruments (Facilité pour l'Ukraine, SAFE, EDIP) et la logique de versement par tranches ; le partenariat montre l'émergence d'une politique industrielle de défense européenne. La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation. Une trêve limitée, une mesure de confiance et un règlement de paix sont trois choses distinctes : les échanges humanitaires peuvent avancer sans accord politique. Rester prudent sur les bilans et attribuer chaque affirmation à sa source. Les vœux donnent les priorités extérieures officielles : présenter la position française avec exactitude, sans la commenter.",
+      "maj": "2027-01-02",
+      "resume": "La trêve de 48 heures a débuté le 30 décembre 2026 à 22 h 01 (Paris) et doit durer jusqu'au soir du 1er janvier ; c'est la deuxième des trois pauses sous médiation américaine, la dernière étant prévue autour du Noël orthodoxe, les 6 et 7 janvier. Avant la trêve, Volodymyr Zelensky fait état d'environ 55 missiles et 350 drones russes contre des infrastructures d'énergie, de chauffage et d'eau ; les autorités russes annoncent 10 morts et 27 blessés à Lgov (région de Koursk) après une attaque de drones ukrainienne. Le 30 décembre, chaque partie remet 350 prisonniers de guerre, première moitié d'un échange de 1 400 personnes ; la suite était attendue le 31. Aucun bilan fiable du respect de la trêve n'était disponible. Fin de la trêve de Noël : la trêve de 48 heures a expiré le vendredi 25 décembre 2026 au soir, sans prolongation. Volodymyr Zelensky proposait de la maintenir jusqu'au Noël orthodoxe, le 7 janvier ; la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les dirigeants de l'Union ont soutenu cette demande. Le Kremlin s'en tient aux trois pauses convenues sous médiation américaine (prochaines : 31 décembre-2 janvier, puis 6-8 janvier). Moscou affirme avoir relevé 3 556 violations ukrainiennes, Kiev dénonce des frappes russes ; ces accusations ne sont pas vérifiées de manière indépendante. Environ une heure après l'expiration, des missiles balistiques ont visé Kiev : au moins 11 blessés et coupures d'eau et d'électricité (bilan provisoire). Une trêve de 48 heures entre la Russie et l'Ukraine entre en vigueur le 23 décembre 2026 à 21 h 01 GMT (22 h 01 à Paris), sous médiation américaine. Elle est la première de trois pauses convenues : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe). Dans les heures précédentes, des frappes russes ont fait de 12 à 19 morts au moins selon les bilans ; le siège du CICR à Kiev a été atteint. Emmanuel Macron dénonce le « cynisme » de la Russie et rappelle que la protection des civils n'est pas négociable. Moscou dit respecter la trêve si Kiev la respecte ; Volodymyr Zelensky promet de répondre à toute violation et propose de la prolonger au-delà du 8 janvier. Le 17 décembre, la Commission européenne verse 2,9 milliards d'euros à l'Ukraine, dont 2,2 milliards au titre de la Facilité pour l'Ukraine (dixième tranche), et signe avec Kiev un protocole d'accord sur un partenariat industriel stratégique de défense, articulé avec SAFE et EDIP. Le prêt de soutien de 90 milliards d'euros couvre 2026 et 2027 (60 milliards pour la défense, 30 pour le budget). Le 18 décembre, trois navires marchands sont frappés par des drones près des côtes roumaines (voir Mer Noire). Le 7 décembre, le Kremlin indique qu'aucun accord n'existe encore sur un nouveau cycle trilatéral (Russie, Ukraine, États-Unis) avant le Nouvel An, mais juge prématuré de parler de blocage. Kiev attendait une rencontre dans la semaine, sans date fixée. Le 4 décembre, l'Ukraine, des pays européens, l'Union et l'OTAN avaient demandé à la Russie de fixer une date. L'Ukraine veut associer les Européens à la table ; la Russie le refuse à ce stade. Le 7 décembre, Donald Trump menace de suspendre l'aide à l'Ukraine et de retirer des troupes d'Europe si une paralysie budgétaire (« shutdown ») survient ; l'échéance budgétaire est fixée au 11 décembre. Le 9 décembre, Vladimir Poutine déclare à Valeri Guerassimov que la Russie prendra à terme l'ensemble de la région de Zaporijia (Al Jazeera) ; selon NBC News, Moscou prépare une opération contre la ville de Zaporijia, que l'armée ukrainienne dit repousser. Une attaque de drones ukrainiens à Taganrog (région de Rostov) fait au moins huit morts et 77 blessés selon les autorités russes. Marco Rubio met en garde contre un risque d'extension de la guerre au territoire de l'OTAN. Le 10 décembre, lors de sa conférence de presse annuelle, Vladimir Poutine refuse de fixer une date pour la fin de la guerre et affirme que l'offensive se poursuivra. Selon Volodymyr Zelensky, la Russie tire ensuite 16 missiles balistiques sur Kiev et Dnipro ; le pont Sud sur le Dniepr est touché selon le maire de Kiev. Le Kremlin indique qu'aucune nouvelle session trilatérale n'est prévue d'ici à la fin de l'année. Le 11 décembre, Donald Trump annonce que Vladimir Poutine accepte deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe) ; une pause du 24 au 26 décembre reste à l'étude. Un échange de 3 404 prisonniers, pour moitié de chaque camp, est annoncé. Volodymyr Zelensky dit soutenir la proposition américaine. Le même jour, des frappes russes contre deux bus à Zaporijia font au moins 25 morts selon Kiev ; Moscou n'a pas commenté. Le 11 décembre, l'Élysée demande que Volodymyr Zelensky soit invité au G20 de Miami des 14 et 15 décembre, auquel Donald Trump a invité Vladimir Poutine. Le 16 décembre, Volodymyr Zelensky est attendu à Paris : entretien avec Emmanuel Macron, réunion de la coalition antibalistique et déjeuner de travail. La visite, d'abord prévue le 10 décembre, avait été reportée. Paris veut aider l'Ukraine à concevoir et produire un système européen de défense antimissile face à la menace balistique russe ; le financement est à l'ordre du jour. Le 16 décembre, les conclusions du Conseil européen réaffirment l'intégrité territoriale de l'Ukraine et le principe que la paix ne peut être décidée sans elle. La suite du prêt de 90 Md€ est renvoyée au 21 janvier. Selon plusieurs médias, Volodymyr Zelensky a été invité au sommet au dernier moment, à la demande d'Emmanuel Macron. Le 17 décembre, Volodymyr Zelensky rencontre à Bruxelles António Costa et Ursula von der Leyen, séparément puis en format trilatéral ; un protocole d'accord sur un partenariat industriel stratégique de défense devait être signé dans la journée et une rencontre avec Mark Rutte était prévue (LaPresse). Dans la nuit du 29 au 30 décembre, des missiles balistiques russes visent Kiev peu après minuit : trois blessés selon le Kyiv Independent, bilan provisoire. Volodymyr Zelensky avait averti d'une attaque d'environ 70 missiles. Une trêve de 48 heures, deuxième des trois pauses, doit débuter le 30 décembre à 22 h 01 (Paris). Le 29 décembre, Donald Trump annonce un échange de 1 400 prisonniers (700 de chaque côté) les 30 et 31 décembre en Biélorussie, confirmé par des négociateurs des deux camps ; son exécution n'est pas établie dans les sources consultées. Le 31 décembre 2026, dans ses derniers vœux comme Président (dixième et dernière fois), Emmanuel Macron réaffirme le soutien militaire et financier de la France à l'Ukraine et appelle à une paix « juste et durable » ; selon la presse, il souhaite que la trêve débouche sur un armistice et défend la coalition des volontaires. Il rappelle l'attachement au droit international et à la Charte des Nations unies et veut préserver la présidentielle de 2027 de toute ingérence. En Ukraine, la trêve de 48 heures semble globalement tenir, malgré des accusations réciproques de violations. La trêve de 48 heures, conclue sous médiation américaine, s'est achevée le soir du 1er janvier 2027 (heure de Paris). L'intensité des attaques avait baissé et aucune frappe aérienne majeure n'était signalée le 1er janvier. Chaque camp accuse l'autre de violations massives : 5 726 selon l'état-major ukrainien, 4 007 selon le ministère russe de la défense, chiffres non vérifiés de source indépendante. Kiev fait état d'au moins six civils tués et 15 blessés, dont un enfant tué à Kharkiv. Une troisième pause est annoncée autour du Noël orthodoxe, à partir du 6 janvier.",
+      "enjeu": "Retenez la gradation entre trêve temporaire, cessez-le-feu durable et accord de paix, et attribuez chaque bilan à la partie qui l'annonce. À l'oral, attribuer chaque accusation à son auteur et rappeler la position de la France et de ses partenaires : une pause complète et continue. Les bilans de la nuit sont provisoires et doivent être datés. Distinguer la trêve (suspension temporaire des combats) du cessez-le-feu durable, de l'armistice et du traité de paix. Une trêve ne suspend pas les obligations du droit international humanitaire : protection des civils et du CICR. Pour les questions européennes : connaître les instruments (Facilité pour l'Ukraine, SAFE, EDIP) et la logique de versement par tranches ; le partenariat montre l'émergence d'une politique industrielle de défense européenne. La place des Européens dans la négociation est un enjeu central de la PESC et de la sécurité du continent. Le format E3 (France, Allemagne, Royaume-Uni), hérité du dossier nucléaire iranien, montre que les coopérations de sécurité dépassent le cadre de l'Union. Savoir présenter la position française et européenne : soutien à l'Ukraine, garanties de sécurité, rôle de la Coalition des volontaires. Distinguer le débat politique interne, qu'un diplomate n'a pas à commenter, de la ligne du gouvernement qu'il porte. La menace relie politique intérieure américaine, soutien à l'Ukraine et sécurité européenne : savoir présenter la répartition des pouvoirs budgétaires entre Président et Congrès. Présenter les positions des parties sans les commenter ; rappeler la ligne française : respect de la souveraineté et de l'intégrité territoriale de l'Ukraine, paix juste et durable, interdiction du recours à la force, droit international humanitaire. Une trêve limitée n'est ni un cessez-le-feu général ni un accord de paix : la distinction est utile à l'écrit comme à l'oral. La combinaison des formats (enceintes universelles, coalitions ad hoc, cadre européen) permet de relier soutien militaire à l'Ukraine, base industrielle de défense européenne et recherche d'une négociation. Une trêve limitée, une mesure de confiance et un règlement de paix sont trois choses distinctes : les échanges humanitaires peuvent avancer sans accord politique. Rester prudent sur les bilans et attribuer chaque affirmation à sa source. Les vœux donnent les priorités extérieures officielles : présenter la position française avec exactitude, sans la commenter. Distinguez trêve temporaire, cessez-le-feu durable, armistice et accord de paix. L'absence de mécanisme de vérification accepté par les deux parties explique en partie la bataille des chiffres.",
       "carte": {
         "centre": "Ukraine : négociations",
         "branches": [
@@ -678,6 +619,16 @@
               "Présidentielle 2027 à préserver de toute ingérence",
               "Trêve globalement respectée, accusations réciproques"
             ]
+          },
+          {
+            "t": "Fin de la trêve du Nouvel An (1er janv.)",
+            "f": [
+              "Trêve de 48 h terminée le soir du 1er janv. (Paris)",
+              "Aucune frappe aérienne majeure signalée le 1er janv.",
+              "Violations alléguées : 5 726 (Kiev), 4 007 (Moscou), non vérifiées",
+              "Kiev : au moins 6 civils tués, 15 blessés, dont un enfant à Kharkiv",
+              "Troisième pause annoncée pour le Noël orthodoxe, dès le 6 janv."
+            ]
           }
         ]
       },
@@ -856,6 +807,329 @@
           "d": "2027-01-01",
           "t": "Fin prévue de la trêve du Nouvel An, au soir.",
           "v": "2026-12-31"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "La trêve du Nouvel An s'achève sur des accusations réciproques de violations.",
+          "v": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "voeux-barrot-2027",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Vœux de Jean-Noël Barrot : une Europe « forte et indépendante »",
+      "statut": "Terminé",
+      "maj": "2027-01-02",
+      "resume": "Le 1er janvier 2027, le ministre de l'Europe et des affaires étrangères, Jean-Noël Barrot, diffuse une vidéo de vœux sur les réseaux sociaux. Selon l'agence Anadolu, il appelle à une Europe « forte et indépendante », capable d'assurer sa propre sécurité et de résister aux empires, et démocratique. Son bilan de 2026 cite la libération de Français détenus à l'étranger, les rapatriements depuis le Moyen-Orient et le renforcement des liens avec les partenaires européens et africains. Plus de 20 000 ressortissants présents dans cette région au début de la guerre auraient été aidés à rentrer ; la veille n'a pas trouvé de seconde source pour ce chiffre. Le message est antérieur aux frappes de la nuit suivante contre l'Iran.",
+      "enjeu": "Grille utile pour l'oral : autonomie européenne, protection des Français, partenariats. Associez chaque priorité à un exemple précis et à un instrument du ministère. Attribuez les formules à leur auteur.",
+      "carte": {
+        "centre": "Vœux de Barrot",
+        "branches": [
+          {
+            "t": "Message",
+            "f": [
+              "Vidéo diffusée le 1er janv. 2027",
+              "Europe « forte et indépendante »",
+              "Sécurité propre, résistance aux empires",
+              "Europe démocratique, attachée à la liberté et à la paix"
+            ]
+          },
+          {
+            "t": "Bilan 2026",
+            "f": [
+              "Libération de Français détenus à l'étranger",
+              "Rapatriements depuis le Moyen-Orient",
+              "Liens renforcés avec partenaires européens et africains",
+              "Plus de 20 000 ressortissants aidés (une seule source)"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2027-01-01",
+          "t": "Jean-Noël Barrot présente ses vœux : une Europe « forte et indépendante ».",
+          "v": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "finul-resolution-france",
+      "rubrique": "Organisations internationales",
+      "titre": "FINUL : la France et l'après-mission au Conseil de sécurité",
+      "statut": "En cours",
+      "maj": "2027-01-01",
+      "resume": "Le mandat de la FINUL prend fin le 31 décembre 2026 ; son retrait doit s'étaler sur 2027. Le 21 décembre 2026, Emmanuel Macron rencontre au Liban les militaires français de la FINUL et appelle au déploiement d'une « nouvelle mission multinationale » pour éviter un « vide sécuritaire ». Le 22, il s'entretient à Baabda avec Joseph Aoun, qui salue le soutien constant de la France, et demande à Israël et au Hezbollah de respecter leurs engagements, un retrait israélien du Sud et la remise des armes du Hezbollah à l'État. Le Hezbollah refuse de désarmer ; selon la presse, Avigdor Liberman n'accepterait une nouvelle force que le long de la frontière syro-libanaise, pas dans le Sud. Le financement et les partenaires de la mission restent à préciser ; le Président s'engage à œuvrer à une conférence internationale de soutien au Liban, sans date. Le 18 décembre 2026, le Conseil de sécurité adopte la résolution 2844, rédigée par la France, par 13 voix pour et 2 abstentions (Chine et Russie), sans vote contre. Le mandat de la FINUL prend fin le 31 décembre 2026, mais la force peut poursuivre certaines tâches pendant son retrait en 2027 : aide à l'armée libanaise pour le déminage et l'enlèvement des munitions non explosées, escorte de convois humanitaires. Aucune force de relève n'est créée ; le Conseil doit se prononcer d'ici au 31 mars 2027 sur le soutien international futur au Liban. Jérôme Bonnafont souligne que le texte ne prolonge pas le mandat mais facilite un retrait échelonné ; Jean-Noël Barrot affirme que ce retrait n'entraînera pas de vide sécuritaire. Joseph Aoun et Nawaf Salam saluent le vote ; le Hezbollah critique l'absence d'appel explicite au retrait israélien. Le 26 décembre, une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah, nommé Bilal Abou Issa par l'armée israélienne ; le mouvement confirme sa mort sous le nom de Mohammad Ali Sharaf et promet de poursuivre le combat. Israël le tient pour responsable du réarmement du groupe ; d'autres frappes touchent l'est du Liban le 27. Joseph Aoun dénonce une « dangereuse escalade » et une violation de la souveraineté ; l'Iran demande au Conseil de sécurité d'agir. Aucune réaction officielle française n'a été trouvée dans les sources. Le mandat de la FINUL prend fin le 31 décembre. Le 1er janvier 2027, le retrait commence : la force compte environ 7 500 Casques bleus et en a perdu 346 depuis 1978 selon l'ONU, après 48 ans de présence. Le retrait doit s'achever dans un délai d'un an. Le chef des opérations de paix de l'ONU juge « réel » le risque de vide sécuritaire ; Israël et les États-Unis avaient soutenu la fin de la mission, qu'ils accusaient d'inaction face au Hezbollah.",
+      "enjeu": "Le mandat prend fin le 31 décembre, mais le retrait échelonné se poursuit en 2027. Rôle de la France, membre permanent et rédactrice (« porte-plume ») au Conseil de sécurité : négocier un texte acceptable par les cinq membres permanents, quitte à obtenir des abstentions plutôt qu'un veto. Distinguer fin de mandat, retrait et liquidation d'une opération de maintien de la paix. Relier le dossier à la résolution 1701 (2006), à la place historique de la France au Liban et à la sécurité des Français sur place. La proposition de mission multinationale est une proposition française : aucun mandat ni aucune composition n'est arrêté. Distinguer une opération de maintien de la paix décidée par le Conseil de sécurité d'une mission multinationale, qui suppose au moins le consentement de l'État hôte. Distinguer la fin du mandat, acquise le 31 décembre 2026, du retrait, étalé sur 2027. Échéance à suivre : décision du Conseil de sécurité d'ici au 31 mars 2027.",
+      "carte": {
+        "centre": "FINUL après 2026",
+        "branches": [
+          {
+            "t": "Fin du mandat (31 déc.)",
+            "f": [
+              "Mandat achevé le 31 décembre 2026",
+              "Retrait étalé sur 2027"
+            ]
+          },
+          {
+            "t": "Cadre",
+            "f": [
+              "Résolution 2790 (août 2025)",
+              "Fin du mandat le 31 décembre 2026",
+              "Retrait échelonné en 2027"
+            ]
+          },
+          {
+            "t": "Résolution 2844 (18 déc.)",
+            "f": [
+              "Rédigée par la France",
+              "13 voix pour, abstentions de la Chine et de la Russie, aucun vote contre",
+              "Déminage et enlèvement des munitions non explosées pendant le retrait",
+              "Escorte de convois humanitaires",
+              "Pas de force de relève",
+              "Décision sur le soutien futur au Liban d'ici au 31 mars 2027"
+            ]
+          },
+          {
+            "t": "Réactions",
+            "f": [
+              "Jérôme Bonnafont : retrait échelonné, pas de prolongation du mandat",
+              "Jean-Noël Barrot : pas de vide sécuritaire",
+              "Joseph Aoun et Nawaf Salam saluent le vote",
+              "Hezbollah : pas d'appel explicite au retrait israélien"
+            ]
+          },
+          {
+            "t": "Négociation",
+            "f": [
+              "Texte remanié après des objections américaines",
+              "Médiation militaire entre les deux armées retirée"
+            ]
+          },
+          {
+            "t": "Visite de Macron (21-22 déc.)",
+            "f": [
+              "21 déc. : rencontre avec les militaires français de la FINUL",
+              "Appel à une « nouvelle mission multinationale » contre un « vide sécuritaire »",
+              "22 déc. : entretien avec Joseph Aoun à Baabda",
+              "Demande de retrait israélien du Sud et de remise des armes du Hezbollah à l'État",
+              "Hezbollah : refus de désarmer",
+              "Presse : Liberman n'accepterait une force que sur la frontière syro-libanaise",
+              "Financement et partenaires à préciser",
+              "Conférence internationale de soutien au Liban : pas de date"
+            ]
+          },
+          {
+            "t": "Tensions (26-27 déc.)",
+            "f": [
+              "26 déc. : frappe israélienne au sud de Beyrouth, chef militaire du Hezbollah tué",
+              "Hezbollah : confirme, promet de poursuivre le combat",
+              "27 déc. : autres frappes dans l'est du Liban",
+              "Aoun : « dangereuse escalade », violation de la souveraineté",
+              "Iran : demande une action du Conseil de sécurité",
+              "Pas de réaction française trouvée dans les sources"
+            ]
+          },
+          {
+            "t": "Retrait (1er janv. 2027)",
+            "f": [
+              "Début du retrait, délai d'un an",
+              "Environ 7 500 Casques bleus ; 346 perdus depuis 1978",
+              "Risque de vide sécuritaire jugé « réel » par l'ONU",
+              "Israël et États-Unis : soutien à la fin de la mission"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-17",
+          "t": "La France remanie son projet de résolution sur l'après-FINUL ; aucun vote n'est encore programmé.",
+          "v": "2026-12-18"
+        },
+        {
+          "d": "2026-12-18",
+          "t": "Le Conseil de sécurité adopte la résolution 2844 sur le retrait progressif de la FINUL (13 voix pour, 2 abstentions).",
+          "v": "2026-12-19"
+        },
+        {
+          "d": "2026-12-21",
+          "t": "Emmanuel Macron rencontre les militaires français de la FINUL et appelle à une « nouvelle mission multinationale ».",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-22",
+          "t": "Emmanuel Macron s'entretient avec Joseph Aoun à Baabda et demande le respect des engagements d'Israël et du Hezbollah.",
+          "v": "2026-12-23"
+        },
+        {
+          "d": "2026-12-26",
+          "t": "Une frappe israélienne au sud de Beyrouth tue le chef militaire du Hezbollah ; le mouvement confirme sa mort.",
+          "v": "2026-12-29"
+        },
+        {
+          "d": "2026-12-31",
+          "t": "Fin du mandat de la FINUL ; le retrait doit s'étaler sur 2027.",
+          "v": "2026-12-31"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Début du retrait de la FINUL, attendu sur un an.",
+          "v": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "presidence-g7",
+      "rubrique": "Action extérieure de la France",
+      "titre": "Présidence française du G7",
+      "statut": "Terminé",
+      "maj": "2027-01-01",
+      "resume": "Réunion des ministres des Affaires étrangères à Paris et déclaration « Children First ». La présidence française s'est achevée le 31 décembre 2026 ; les États-Unis prennent le relais le 1er janvier 2027. Le sommet des dirigeants s'était tenu à Évian du 15 au 17 juin 2026. Le 17 décembre, le porte-parole du ministère a dressé le bilan : quatre réunions de sherpas, 25 réunions ministérielles, plus de 300 réunions de groupes de travail ; travaux sur l'Ukraine, le Proche-Orient et les menaces transversales dont le narcotrafic (engagement de juin sur la coopération de sécurité entre ports). Aucune liste officielle des priorités américaines pour 2027 n'a été trouvée ; les sources divergent sur le lieu du prochain sommet.",
+      "enjeu": "La présidence du G7 donne à la France la maîtrise de l'ordre du jour : à connaître pour les épreuves de culture diplomatique. Le G7 n'est pas une organisation internationale : ni traité fondateur ni secrétariat permanent, ses déclarations sont des engagements politiques. La présidence montre l'initiative de la France mais aussi la dépendance du format aux priorités de chaque hôte.",
+      "carte": {
+        "centre": "G7 sous présidence française",
+        "branches": [
+          {
+            "t": "Ministres des Affaires étrangères",
+            "f": [
+              "Paris, 9-10 novembre",
+              "Déclaration « Children First », soutenue par plus de 56 pays"
+            ]
+          },
+          {
+            "t": "Autres actions",
+            "f": [
+              "Déplacement de Forissier en Jordanie",
+              "Toulouse : 350 M€ pour le CORAC"
+            ]
+          },
+          {
+            "t": "Bilan et passage de relais",
+            "f": [
+              "Sommet d'Évian, 15-17 juin 2026",
+              "4 réunions de sherpas, 25 ministérielles, plus de 300 groupes de travail",
+              "Ukraine, Proche-Orient, narcotrafic",
+              "Présidence américaine dès le 1er janvier 2027",
+              "Priorités américaines et lieu du sommet : non établis dans les sources"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-11-09",
+          "t": "G7 des ministres des Affaires étrangères à Paris.",
+          "v": "2026-11-14"
+        },
+        {
+          "d": "2026-12-17",
+          "t": "Le porte-parole du ministère dresse le bilan de la présidence française du G7.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2026-12-31",
+          "t": "Fin de la présidence française du G7.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "Les États-Unis prennent la présidence du G7.",
+          "v": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "presidence-lituanie-conseil-ue",
+      "rubrique": "Union européenne",
+      "titre": "Présidence lituanienne du Conseil de l'Union (1er semestre 2027)",
+      "statut": "En cours",
+      "maj": "2027-01-01",
+      "resume": "La Lituanie exerce la présidence tournante du Conseil de l'Union européenne du 1er janvier au 30 juin 2027, après l'Irlande. Sa devise : « Union in Action, Action in Union ». Cinq priorités : élargissement, défense et sécurité, compétitivité, sécurité intérieure et sociale, valeurs démocratiques. Le Premier ministre, Mindaugas Sinkevičius, veut juger cette présidence aux progrès de la sécurité et de l'intégration européenne de l'Ukraine. Elle devra faire avancer la négociation du prochain budget pluriannuel, défi majeur selon le président Gitanas Nausėda. En santé, elle met l'accent sur le projet de règlement européen sur les biotechnologies. Le 1er janvier 2027, la Lituanie succède à l'Irlande ; son ministre des affaires étrangères, Kęstutis Budrys, place le soutien à l'Ukraine au centre du semestre et évoque une adhésion de ce pays d'ici 2030, objectif politique et non date arrêtée. La cérémonie d'ouverture est annoncée à Vilnius le 7 janvier ; une réunion informelle des ministres de la justice et de l'intérieur suit les 28 et 29 janvier. Le même jour, la Bulgarie et la Roumanie célèbrent vingt ans d'appartenance à l'Union : selon la Commission, leur PIB réel a progressé d'environ 50 % entre 2007 et 2025 et la politique de cohésion a mis plus de 100 milliards d'euros à leur disposition.",
+      "enjeu": "La présidence tournante préside les réunions du Conseil et recherche le compromis ; elle ne dirige pas l'Union. Ne pas la confondre avec la présidence permanente du Conseil européen, ni avec la présidence du Conseil des affaires étrangères, assurée par le haut représentant. Retenir l'ordre Irlande, Lituanie, Grèce. L'exemple bulgare et roumain nourrit un développement sur les effets de l'élargissement et l'intégration différenciée : la Bulgarie utilise l'euro depuis le 1er janvier 2026, la Roumanie poursuit sa convergence. Ne pas présenter 2030 comme une date arrêtée.",
+      "carte": {
+        "centre": "Présidence lituanienne",
+        "branches": [
+          {
+            "t": "Calendrier",
+            "f": [
+              "1er janv.-30 juin 2027",
+              "Succède à l'Irlande",
+              "Devise : « Union in Action, Action in Union »"
+            ]
+          },
+          {
+            "t": "Cinq priorités",
+            "f": [
+              "Élargissement",
+              "Défense et sécurité",
+              "Compétitivité",
+              "Sécurité intérieure et sociale",
+              "Valeurs démocratiques"
+            ]
+          },
+          {
+            "t": "Dossiers",
+            "f": [
+              "Ukraine : sécurité et intégration européenne",
+              "Négociation du prochain budget pluriannuel",
+              "Règlement européen sur les biotechnologies"
+            ]
+          },
+          {
+            "t": "Rôle",
+            "f": [
+              "Préside les réunions du Conseil, recherche le compromis",
+              "Distincte du Conseil européen et du haut représentant"
+            ]
+          },
+          {
+            "t": "Point du 1er janvier 2027",
+            "f": [
+              "Présidence effective depuis le 1er janvier",
+              "Kęstutis Budrys : Ukraine au centre du semestre, adhésion évoquée d'ici 2030",
+              "Ouverture à Vilnius le 7 janvier",
+              "Réunion informelle justice et intérieur les 28 et 29 janvier"
+            ]
+          },
+          {
+            "t": "20 ans Bulgarie et Roumanie",
+            "f": [
+              "Adhésion au 1er janvier 2007",
+              "PIB réel : environ + 50 % de 2007 à 2025 (Commission)",
+              "Plus de 100 Md€ de politique de cohésion",
+              "Rôle en mer Noire souligné par le ministère français",
+              "Bulgarie dans la zone euro depuis le 1er janvier 2026"
+            ]
+          }
+        ]
+      },
+      "chrono": [
+        {
+          "d": "2026-12-24",
+          "t": "La Lituanie présente son programme de présidence et prend ses fonctions le 1er janvier 2027.",
+          "v": "2026-12-24"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "La Lituanie prend la présidence du Conseil de l'Union européenne, jusqu'au 30 juin.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-01",
+          "t": "La Bulgarie et la Roumanie célèbrent vingt ans d'appartenance à l'Union européenne.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-07",
+          "t": "Cérémonie d'ouverture de la présidence lituanienne annoncée à Vilnius.",
+          "v": "2027-01-01"
+        },
+        {
+          "d": "2027-01-28",
+          "t": "Réunion informelle des ministres de la justice et de l'intérieur, jusqu'au 29 janvier.",
+          "v": "2027-01-01"
         }
       ]
     },
@@ -1882,78 +2156,6 @@
           "d": "2026-12-27",
           "t": "Élection présidentielle anticipée en Serbie : Radomir Saičić largement en tête (résultats provisoires).",
           "v": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "gnl-russe-interdiction",
-      "rubrique": "Union européenne",
-      "titre": "Gaz russe : interdiction du GNL sous contrat de long terme",
-      "statut": "À venir",
-      "maj": "2026-12-27",
-      "resume": "À partir du 1er janvier 2027, les importations de gaz naturel liquéfié (GNL) russe sont interdites dans l'Union, y compris au titre des contrats de long terme conclus avant le 17 juin 2025. L'étape découle du règlement (UE) 2026/261, adopté le 26 janvier 2026 ; les contrats de court terme sont visés depuis le 25 avril. Le gaz par gazoduc sous contrat de long terme suivra le 30 septembre 2027, ou au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints. Les stockages de l'Union étaient remplis à 54,79 % le 25 décembre, environ 18 points sous la moyenne des cinq dernières années. De janvier à septembre 2026, les ports de l'Union ont reçu 12,18 millions de tonnes de GNL de Yamal (+9,5 % sur un an) ; la France était le premier acheteur européen au premier semestre (3,6 millions de tonnes, selon Kpler). La Commission maintient l'interdiction et dit l'Union prête pour l'hiver.",
-      "enjeu": "Relie marché intérieur, énergie, commerce et politique étrangère. L'Union a choisi un règlement de politique énergétique et commerciale, et non une mesure restrictive de la PESC : cela change la règle de vote, et le choix est contesté devant la Cour de justice (affaire C-46/26).",
-      "carte": {
-        "centre": "GNL russe",
-        "branches": [
-          {
-            "t": "Calendrier",
-            "f": [
-              "25 avril 2026 : contrats de court terme visés",
-              "1er janv. 2027 : GNL sous contrat de long terme",
-              "30 sept. 2027 : gazoduc sous contrat de long terme (au plus tard 1er nov. si stockage insuffisant)"
-            ]
-          },
-          {
-            "t": "Base juridique",
-            "f": [
-              "Règlement (UE) 2026/261 du 26 janv. 2026",
-              "Mesure énergétique et commerciale, pas PESC",
-              "Recours devant la Cour de justice (C-46/26)"
-            ]
-          },
-          {
-            "t": "Chiffres",
-            "f": [
-              "Stockages à 54,79 % le 25 déc. (environ 18 points sous la moyenne sur cinq ans)",
-              "12,18 Mt de GNL de Yamal, janv.-sept. 2026 (+9,5 %)",
-              "France : 3,6 Mt au premier semestre (Kpler)"
-            ]
-          },
-          {
-            "t": "Réactions",
-            "f": [
-              "Novak (oct.) : mesure « très surprenante »",
-              "Commission : interdiction maintenue, Union prête pour l'hiver"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-01-26",
-          "t": "Adoption du règlement (UE) 2026/261 sur l'abandon du gaz russe.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-04-25",
-          "t": "Interdiction des importations de GNL russe sous contrat de court terme.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2026-12-25",
-          "t": "Les stockages de gaz de l'Union sont remplis à 54,79 %.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2027-01-01",
-          "t": "Interdiction du GNL russe sous contrat de long terme dans l'Union.",
-          "v": "2026-12-27"
-        },
-        {
-          "d": "2027-09-30",
-          "t": "Échéance prévue pour le gaz russe par gazoduc sous contrat de long terme (au plus tard le 1er novembre si les objectifs de stockage ne sont pas atteints).",
-          "v": "2026-12-27"
         }
       ]
     },
@@ -4178,51 +4380,6 @@
           "d": "2026-12-13",
           "t": "Explosion à l'usine Prva Iskra de Baric ; trois jours de deuil national décrétés.",
           "v": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "cdcs-ariane",
-      "rubrique": "Action extérieure de la France",
-      "titre": "Sécurité des Français à l'étranger : CDCS et Ariane",
-      "statut": "Rappels",
-      "maj": "2026-12-13",
-      "resume": "À l'approche des vacances de fin d'année, le ministère de l'Europe et des affaires étrangères rappelle les outils à disposition des voyageurs. Le Centre de crise et de soutien (CDCS) fonctionne 24 heures sur 24 et 7 jours sur 7. Le service Ariane, gratuit, permet de se signaler sur diplomatie.gouv.fr avant un déplacement et de recevoir par courriel ou SMS des alertes et consignes si la situation du pays le justifie. Les données ne sont utilisées qu'en cas de dégradation de la situation sécuritaire. Ariane ne remplace pas l'inscription au registre des Français établis hors de France, réservée aux résidents, et ne constitue pas une assurance.",
-      "enjeu": "La protection des Français à l'étranger est une mission centrale du réseau, régulièrement abordée au cas pratique et à l'oral. Il faut savoir articuler les rôles du CDCS, des ambassades et consulats, des conseils aux voyageurs et des outils d'alerte, et distinguer le voyageur de passage du Français résident inscrit au registre.",
-      "carte": {
-        "centre": "CDCS et Ariane",
-        "branches": [
-          {
-            "t": "CDCS",
-            "f": [
-              "Centre de crise et de soutien du ministère",
-              "Fonctionne 24 heures sur 24, 7 jours sur 7"
-            ]
-          },
-          {
-            "t": "Service Ariane",
-            "f": [
-              "Gratuit",
-              "Inscription sur diplomatie.gouv.fr avant le départ",
-              "Alertes et consignes par courriel ou SMS",
-              "Données utilisées seulement en cas de dégradation sécuritaire"
-            ]
-          },
-          {
-            "t": "À distinguer",
-            "f": [
-              "Ariane : voyageur de passage",
-              "Registre des Français établis hors de France : résidents",
-              "Ariane n'est pas une assurance"
-            ]
-          }
-        ]
-      },
-      "chrono": [
-        {
-          "d": "2026-12-13",
-          "t": "Rappel du ministère sur le CDCS et le service Ariane avant les vacances de fin d'année.",
-          "v": "2026-12-13"
         }
       ]
     },
